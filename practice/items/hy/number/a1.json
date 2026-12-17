@@ -4,7 +4,7 @@
   "lang": "hy",
   "facet": "word.number",
   "level": "A1",
-  "count": 425,
+  "count": 443,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -347,7 +347,7 @@
       "stimulus": {
         "text": "ամառ",
         "emoji": "☀️",
-        "definition": "Տարվա ամենատաք եղանակը։"
+        "definition": "Գարնան և աշնան միջև ընկած եղանակը."
       },
       "options": [
         {
@@ -372,7 +372,7 @@
       "source": {
         "entry": "hy:amar:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%B4%D5%A1%D5%BC"
@@ -419,14 +419,14 @@
       "source": {
         "entry": "hy:amis:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%B4%D5%AB%D5%BD"
       },
       "tags": [
         "time",
-        "frequency_duration"
+        "days_months_seasons"
       ]
     },
     {
@@ -654,14 +654,14 @@
       "source": {
         "entry": "hy:amsativ:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%B4%D5%BD%D5%A1%D5%A9%D5%AB%D5%BE"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -807,6 +807,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:antsyal:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "անցյալ",
+        "emoji": "⌛",
+        "definition": "այն ժամանակը, որն արդեն անցել է"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« անցյալ » is uncountable, so it is used in the singular only. Example: Մենք սովորում ենք անցյալից։",
+      "source": {
+        "entry": "hy:antsyal:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%B6%D6%81%D5%B5%D5%A1%D5%AC"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:anun:noun#number",
       "owner": "COSYdata",
       "lang": "hy",
@@ -850,6 +897,53 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:apaga:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ապագա",
+        "emoji": "🔮",
+        "definition": "այն ժամանակը, որը դեռ չի եկել"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ապագա » is uncountable, so it is used in the singular only. Example: Մենք պլանավորում ենք ապագան։",
+      "source": {
+        "entry": "hy:apaga:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%BA%D5%A1%D5%A3%D5%A1"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -911,7 +1005,7 @@
       "stimulus": {
         "text": "ապրիլ",
         "emoji": "🗓️",
-        "definition": "Տարվա չորրորդ ամիսը։"
+        "definition": "Մարտի և մայիսի միջև ընկած ամիսը."
       },
       "options": [
         {
@@ -936,7 +1030,7 @@
       "source": {
         "entry": "hy:april:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%BA%D6%80%D5%AB%D5%AC"
@@ -1559,6 +1653,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:ashkhatankayin-or:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "աշխատանքային օր",
+        "emoji": "📅",
+        "definition": "երկուշաբթիից ուրբաթ օր"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« աշխատանքային օր » has a singular and a plural: « աշխատանքային օրեր ». Example: Երկուշաբթին աշխատանքային օր է։",
+      "source": {
+        "entry": "hy:ashkhatankayin-or:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%B7%D5%AD%D5%A1%D5%BF%D5%A1%D5%B6%D6%84%D5%A1%D5%B5%D5%AB%D5%B6%20%D6%85%D6%80"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:ashkhatavardz:noun#number",
       "owner": "COSYdata",
       "lang": "hy",
@@ -1616,7 +1757,7 @@
       "stimulus": {
         "text": "աշուն",
         "emoji": "🍂",
-        "definition": "Տարվա եղանակ ամռան և ձմռան միջև։"
+        "definition": "Ամռան և ձմռան միջև ընկած եղանակը."
       },
       "options": [
         {
@@ -1641,7 +1782,7 @@
       "source": {
         "entry": "hy:ashun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%B7%D5%B8%D6%82%D5%B6"
@@ -1974,6 +2115,53 @@
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%BE%D5%BF%D5%B8%D5%A2%D5%B8%D6%82%D5%BD"
+      },
+      "tags": [
+        "transport",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:avtotnak:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ավտոտնակ",
+        "emoji": "🏠",
+        "definition": "Վայր, որտեղ կանգնում է մեքենան։"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ավտոտնակ » has a singular and a plural: « ավտոտնակներ ». Example: Մեքենան կանգնած է ավտոտնակում։",
+      "source": {
+        "entry": "hy:avtotnak:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/transport.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%BE%D5%BF%D5%B8%D5%BF%D5%B6%D5%A1%D5%AF"
       },
       "tags": [
         "transport",
@@ -2969,6 +3157,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:bnakaran:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "բնակարան",
+        "emoji": "🏢",
+        "definition": "բնակության համար տարածք շենքում"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« բնակարան » has a singular and a plural: « բնակարաններ ». Example: Մենք ապրում ենք փոքր բնակարանում։",
+      "source": {
+        "entry": "hy:bnakaran:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A2%D5%B6%D5%A1%D5%AF%D5%A1%D6%80%D5%A1%D5%B6"
+      },
+      "tags": [
+        "housing",
+        "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:brindz:noun#number",
       "owner": "COSYdata",
       "lang": "hy",
@@ -3308,7 +3543,7 @@
       "stimulus": {
         "text": "չորեքշաբթի",
         "emoji": "🗓️",
-        "definition": "Շաբաթվա երրորդ օրը։"
+        "definition": "Երեքշաբթիի և հինգշաբթիի միջև ընկած օրը."
       },
       "options": [
         {
@@ -3333,7 +3568,7 @@
       "source": {
         "entry": "hy:choreqshabti:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B9%D5%B8%D6%80%D5%A5%D6%84%D5%B7%D5%A1%D5%A2%D5%A9%D5%AB"
@@ -3684,7 +3919,7 @@
       "stimulus": {
         "text": "դեկտեմբեր",
         "emoji": "🗓️",
-        "definition": "Տարվա տասներկուերորդ ամիսը։"
+        "definition": "Նոյեմբերի և հունվարի միջև ընկած ամիսը."
       },
       "options": [
         {
@@ -3709,7 +3944,7 @@
       "source": {
         "entry": "hy:dektember:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%A4%D5%A5%D5%AF%D5%BF%D5%A5%D5%B4%D5%A2%D5%A5%D6%80"
@@ -4295,7 +4530,7 @@
       "stimulus": {
         "text": "ձմեռ",
         "emoji": "❄️",
-        "definition": "Տարվա ամենացուրտ եղանակը։"
+        "definition": "Աշնան և գարնան միջև ընկած եղանակը."
       },
       "options": [
         {
@@ -4320,7 +4555,7 @@
       "source": {
         "entry": "hy:dzmer:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B1%D5%B4%D5%A5%D5%BC"
@@ -4812,7 +5047,7 @@
       "stimulus": {
         "text": "երեքշաբթի",
         "emoji": "🗓️",
-        "definition": "Շաբաթվա երկրորդ օրը։"
+        "definition": "Երկուշաբթիի և չորեքշաբթիի միջև ընկած օրը."
       },
       "options": [
         {
@@ -4837,7 +5072,7 @@
       "source": {
         "entry": "hy:ereqshabti:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%A5%D6%80%D5%A5%D6%84%D5%B7%D5%A1%D5%A2%D5%A9%D5%AB"
@@ -4859,7 +5094,7 @@
       "stimulus": {
         "text": "երկուշաբթի",
         "emoji": "📅",
-        "definition": "Շաբաթվա առաջին օրը։"
+        "definition": "Կիրակիի և երեքշաբթիի միջև ընկած օրը."
       },
       "options": [
         {
@@ -4884,7 +5119,7 @@
       "source": {
         "entry": "hy:erkushabti:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%A5%D6%80%D5%AF%D5%B8%D6%82%D5%B7%D5%A1%D5%A2%D5%A9%D5%AB"
@@ -5188,7 +5423,7 @@
       "stimulus": {
         "text": "գարուն",
         "emoji": "🌱",
-        "definition": "Տարվա եղանակ ձմռան և ամռան միջև։"
+        "definition": "Ձմռան և ամռան միջև ընկած եղանակը."
       },
       "options": [
         {
@@ -5213,7 +5448,7 @@
       "source": {
         "entry": "hy:garun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%A3%D5%A1%D6%80%D5%B8%D6%82%D5%B6"
@@ -6774,6 +7009,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:hangstyan-orer:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "հանգստյան օրեր",
+        "emoji": "🏖️",
+        "definition": "շաբաթ և կիրակի օրերը"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« հանգստյան օրեր » is plural only (pluralia tantum). Example: Հանգստյան օրերին ես տանը հանգստանում եմ։",
+      "source": {
+        "entry": "hy:hangstyan-orer:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%B0%D5%A1%D5%B6%D5%A3%D5%BD%D5%BF%D5%B5%D5%A1%D5%B6%20%D6%85%D6%80%D5%A5%D6%80"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:harc:noun#number",
       "owner": "COSYdata",
       "lang": "hy",
@@ -7395,7 +7677,7 @@
       "stimulus": {
         "text": "հինգշաբթի",
         "emoji": "🗓️",
-        "definition": "Շաբաթվա չորրորդ օրը։"
+        "definition": "Չորեքշաբթիի և ուրբաթի միջև ընկած օրը."
       },
       "options": [
         {
@@ -7420,7 +7702,7 @@
       "source": {
         "entry": "hy:hingshabti:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B0%D5%AB%D5%B6%D5%A3%D5%B7%D5%A1%D5%A2%D5%A9%D5%AB"
@@ -7536,7 +7818,7 @@
       "stimulus": {
         "text": "հոկտեմբեր",
         "emoji": "🗓️",
-        "definition": "Տարվա տասներորդ ամիսը։"
+        "definition": "Սեպտեմբերի և նոյեմբերի միջև ընկած ամիսը."
       },
       "options": [
         {
@@ -7561,7 +7843,7 @@
       "source": {
         "entry": "hy:hoktember:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B0%D5%B8%D5%AF%D5%BF%D5%A5%D5%B4%D5%A2%D5%A5%D6%80"
@@ -7771,7 +8053,7 @@
       "stimulus": {
         "text": "հուլիս",
         "emoji": "🗓️",
-        "definition": "Տարվա յոթերորդ ամիսը։"
+        "definition": "Հունիսի և օգոստոսի միջև ընկած ամիսը."
       },
       "options": [
         {
@@ -7796,7 +8078,7 @@
       "source": {
         "entry": "hy:hulis:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B0%D5%B8%D6%82%D5%AC%D5%AB%D5%BD"
@@ -7818,7 +8100,7 @@
       "stimulus": {
         "text": "հունիս",
         "emoji": "🗓️",
-        "definition": "Տարվա վեցերորդ ամիսը։"
+        "definition": "Մայիսի և հուլիսի միջև ընկած ամիսը."
       },
       "options": [
         {
@@ -7843,7 +8125,7 @@
       "source": {
         "entry": "hy:hunis:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B0%D5%B8%D6%82%D5%B6%D5%AB%D5%BD"
@@ -7865,7 +8147,7 @@
       "stimulus": {
         "text": "հունվար",
         "emoji": "🗓️",
-        "definition": "Տարվա առաջին ամիսը։"
+        "definition": "Դեկտեմբերի և փետրվարի միջև ընկած ամիսը."
       },
       "options": [
         {
@@ -7890,7 +8172,7 @@
       "source": {
         "entry": "hy:hunvar:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B0%D5%B8%D6%82%D5%B6%D5%BE%D5%A1%D6%80"
@@ -7945,6 +8227,53 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:hyurasenyak:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "հյուրասենյակ",
+        "emoji": "🛋️",
+        "definition": "սենյակ հյուրեր ընդունելու համար"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« հյուրասենյակ » has a singular and a plural: « հյուրասենյակներ ». Example: Մենք նստում ենք հյուրասենյակում։",
+      "source": {
+        "entry": "hy:hyurasenyak:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%B0%D5%B5%D5%B8%D6%82%D6%80%D5%A1%D5%BD%D5%A5%D5%B6%D5%B5%D5%A1%D5%AF"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -9556,7 +9885,7 @@
       "stimulus": {
         "text": "կիրակի",
         "emoji": "🗓️",
-        "definition": "Շաբաթվա յոթերորդ օրը։"
+        "definition": "Շաբաթի և երկուշաբթիի միջև ընկած օրը."
       },
       "options": [
         {
@@ -9581,7 +9910,7 @@
       "source": {
         "entry": "hy:kiraki:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%AF%D5%AB%D6%80%D5%A1%D5%AF%D5%AB"
@@ -11342,7 +11671,7 @@
       "stimulus": {
         "text": "մարտ",
         "emoji": "🗓️",
-        "definition": "Տարվա երրորդ ամիսը։"
+        "definition": "Փետրվարի և ապրիլի միջև ընկած ամիսը."
       },
       "options": [
         {
@@ -11367,7 +11696,7 @@
       "source": {
         "entry": "hy:mart:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B4%D5%A1%D6%80%D5%BF"
@@ -11859,7 +12188,7 @@
       "stimulus": {
         "text": "մայիս",
         "emoji": "🗓️",
-        "definition": "Տարվա հինգերորդ ամիսը։"
+        "definition": "Ապրիլի և հունիսի միջև ընկած ամիսը."
       },
       "options": [
         {
@@ -11884,7 +12213,7 @@
       "source": {
         "entry": "hy:mayis:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B4%D5%A1%D5%B5%D5%AB%D5%BD"
@@ -12268,6 +12597,53 @@
       "tags": [
         "transport",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:mijantsk:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "միջանցք",
+        "emoji": "🚪",
+        "definition": "Սենյակները միացնող նեղ տարածք։"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« միջանցք » has a singular and a plural: « միջանցքներ ». Example: Միջանցքը տանում էր դեպի խոհանոց։",
+      "source": {
+        "entry": "hy:mijantsk:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%B4%D5%AB%D5%BB%D5%A1%D5%B6%D6%81%D6%84"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -13118,6 +13494,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:nerka:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ներկա",
+        "emoji": "⌛",
+        "definition": "այն ժամանակը, որ հիմա է"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ներկա » is uncountable, so it is used in the singular only. Example: Մենք ապրում ենք ներկայում։",
+      "source": {
+        "entry": "hy:nerka:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%B6%D5%A5%D6%80%D5%AF%D5%A1"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:nkar:noun#number",
       "owner": "COSYdata",
       "lang": "hy",
@@ -13212,6 +13635,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:nnjasenyak:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ննջասենյակ",
+        "emoji": "🛏️",
+        "definition": "սենյակ քնելու համար"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ննջասենյակ » has a singular and a plural: « ննջասենյակներ ». Example: Ննջասենյակը մեծ է։",
+      "source": {
+        "entry": "hy:nnjasenyak:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%B6%D5%B6%D5%BB%D5%A1%D5%BD%D5%A5%D5%B6%D5%B5%D5%A1%D5%AF"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:norvegatsi:noun#number",
       "owner": "COSYdata",
       "lang": "hy",
@@ -13269,7 +13739,7 @@
       "stimulus": {
         "text": "նոյեմբեր",
         "emoji": "🗓️",
-        "definition": "Տարվա տասնմեկերորդ ամիսը։"
+        "definition": "Հոկտեմբերի և դեկտեմբերի միջև ընկած ամիսը."
       },
       "options": [
         {
@@ -13294,7 +13764,7 @@
       "source": {
         "entry": "hy:noyember:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B6%D5%B8%D5%B5%D5%A5%D5%B4%D5%A2%D5%A5%D6%80"
@@ -13598,7 +14068,7 @@
       "stimulus": {
         "text": "օգոստոս",
         "emoji": "🗓️",
-        "definition": "Տարվա ութերորդ ամիսը։"
+        "definition": "Հուլիսի և սեպտեմբերի միջև ընկած ամիսը."
       },
       "options": [
         {
@@ -13623,7 +14093,7 @@
       "source": {
         "entry": "hy:ogostos:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D6%85%D5%A3%D5%B8%D5%BD%D5%BF%D5%B8%D5%BD"
@@ -13670,14 +14140,14 @@
       "source": {
         "entry": "hy:or:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D6%85%D6%80"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -13717,14 +14187,14 @@
       "source": {
         "entry": "hy:oracuyc:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D6%85%D6%80%D5%A1%D6%81%D5%B8%D6%82%D5%B5%D6%81"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -14469,7 +14939,7 @@
       "source": {
         "entry": "hy:petruar:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D6%83%D5%A5%D5%BF%D6%80%D5%B8%D6%82%D5%A1%D6%80"
@@ -14491,7 +14961,7 @@
       "stimulus": {
         "text": "փետրվար",
         "emoji": "🗓️",
-        "definition": "Տարվա երկրորդ ամիսը։"
+        "definition": "Հունվարի և մարտի միջև ընկած ամիսը."
       },
       "options": [
         {
@@ -14516,7 +14986,7 @@
       "source": {
         "entry": "hy:petrvar:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D6%83%D5%A5%D5%BF%D6%80%D5%BE%D5%A1%D6%80"
@@ -14664,6 +15134,53 @@
       },
       "tags": [
         "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:poghoc:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "փողոց",
+        "emoji": "🛣️",
+        "definition": "ճանապարհ քաղաքում"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« փողոց » has a singular and a plural: « փողոցներ ». Example: Մեր փողոցը հանգիստ է։",
+      "source": {
+        "entry": "hy:poghoc:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D6%83%D5%B8%D5%B2%D5%B8%D6%81"
+      },
+      "tags": [
+        "geography",
         "general"
       ]
     },
@@ -15243,7 +15760,7 @@
       "stimulus": {
         "text": "սեպտեմբեր",
         "emoji": "🗓️",
-        "definition": "Տարվա իններորդ ամիսը։"
+        "definition": "Օգոստոսի և հոկտեմբերի միջև ընկած ամիսը."
       },
       "options": [
         {
@@ -15268,7 +15785,7 @@
       "source": {
         "entry": "hy:september:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%BD%D5%A5%D5%BA%D5%BF%D5%A5%D5%B4%D5%A2%D5%A5%D6%80"
@@ -15315,10 +15832,57 @@
       "source": {
         "entry": "hy:sezon:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%BD%D5%A5%D5%A6%D5%B8%D5%B6"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:shabat-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "շաբաթ",
+        "emoji": "📅",
+        "definition": "յոթ օր տևող ժամանակահատված"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« շաբաթ » has a singular and a plural: « շաբաթներ ». Example: Ես շաբաթը երկու անգամ լողում եմ։",
+      "source": {
+        "entry": "hy:shabat-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%B7%D5%A1%D5%A2%D5%A1%D5%A9"
       },
       "tags": [
         "time",
@@ -15337,7 +15901,7 @@
       "stimulus": {
         "text": "շաբաթ",
         "emoji": "🗓️",
-        "definition": "Շաբաթվա վեցերորդ օրը կամ յոթ օր տևող ժամանակահատված։"
+        "definition": "Ուրբաթի և կիրակիի միջև ընկած օրը."
       },
       "options": [
         {
@@ -15362,7 +15926,7 @@
       "source": {
         "entry": "hy:shabat:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B7%D5%A1%D5%A2%D5%A1%D5%A9"
@@ -17629,6 +18193,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:tserek:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ցերեկ",
+        "emoji": "🌤️",
+        "definition": "օրվա այն մասը, երբ արևը երկնքում է"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ցերեկ » is uncountable, so it is used in the singular only. Example: Ցերեկը ես աշխատում եմ։",
+      "source": {
+        "entry": "hy:tserek:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D6%81%D5%A5%D6%80%D5%A5%D5%AF"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:tsiatsan:noun#number",
       "owner": "COSYdata",
       "lang": "hy",
@@ -17672,6 +18283,53 @@
       "tags": [
         "weather",
         "precipitation_sky"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:tsnndyan-or:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ծննդյան օր",
+        "emoji": "🎂",
+        "definition": "այն օրը, երբ մարդը ծնվել է"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ծննդյան օր » has a singular and a plural: « ծննդյան օրեր ». Example: Ծնունդդ շնորհավոր!",
+      "source": {
+        "entry": "hy:tsnndyan-or:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%AE%D5%B6%D5%B6%D5%A4%D5%B5%D5%A1%D5%B6%20%D6%85%D6%80"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -18015,7 +18673,7 @@
       "stimulus": {
         "text": "ուրբաթ",
         "emoji": "🗓️",
-        "definition": "Շաբաթվա հինգերորդ օրը։"
+        "definition": "Հինգշաբթիի և շաբաթի միջև ընկած օրը."
       },
       "options": [
         {
@@ -18040,7 +18698,7 @@
       "source": {
         "entry": "hy:urbat:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B8%D6%82%D6%80%D5%A2%D5%A1%D5%A9"
@@ -18991,6 +19649,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:yeghanak-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "եղանակ",
+        "emoji": "🌦️",
+        "definition": "տարվա չորս մասերից մեկը՝ իր օդային պայմաններով"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« եղանակ » has a singular and a plural: « եղանակներ ». Example: Գարունը իմ սիրելի եղանակն է։",
+      "source": {
+        "entry": "hy:yeghanak-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A5%D5%B2%D5%A1%D5%B6%D5%A1%D5%AF"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:yeghborordi:noun#number",
       "owner": "COSYdata",
       "lang": "hy",
@@ -19273,6 +19978,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:ynkeruhi:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ընկերուհի",
+        "emoji": "👩",
+        "definition": "աղջիկ, որի հետ սիրային հարաբերություն կա"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ընկերուհի » has a singular and a plural: « ընկերուհիներ ». Example: Նրա ընկերուհին Երևանում է ապրում։",
+      "source": {
+        "entry": "hy:ynkeruhi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A8%D5%B6%D5%AF%D5%A5%D6%80%D5%B8%D6%82%D5%B0%D5%AB"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:yogurt:noun#number",
       "owner": "COSYdata",
       "lang": "hy",
@@ -19355,7 +20107,7 @@
       "source": {
         "entry": "hy:yulis:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B5%D5%B8%D6%82%D5%AC%D5%AB%D5%BD"
@@ -19402,7 +20154,7 @@
       "source": {
         "entry": "hy:yunis:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B5%D5%B8%D6%82%D5%B6%D5%AB%D5%BD"
@@ -19449,7 +20201,7 @@
       "source": {
         "entry": "hy:yunuar:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/hy/a1/time.json"
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/hy/index.html?word=%D5%B5%D5%B8%D6%82%D5%B6%D5%B8%D6%82%D5%A1%D6%80"
@@ -19837,6 +20589,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:zhamanak:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ժամանակ",
+        "emoji": "⌛",
+        "definition": "օրերի, ժամերի և տարիների ընթացքը"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ժամանակ » is uncountable, so it is used in the singular only. Example: Ես այսօր շատ ժամանակ չունեմ։",
+      "source": {
+        "entry": "hy:zhamanak:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%AA%D5%A1%D5%B4%D5%A1%D5%B6%D5%A1%D5%AF"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:zhayr:noun#number",
       "owner": "COSYdata",
       "lang": "hy",
@@ -19927,6 +20726,53 @@
       "tags": [
         "communication",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:zugaran:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "զուգարան",
+        "emoji": "🚻",
+        "definition": "սենյակ լվացվելու և զուգարանի համար"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« զուգարան » has a singular and a plural: « զուգարաններ ». Example: Զուգարանը միջանցքի վերջում է։",
+      "source": {
+        "entry": "hy:zugaran:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A6%D5%B8%D6%82%D5%A3%D5%A1%D6%80%D5%A1%D5%B6"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {

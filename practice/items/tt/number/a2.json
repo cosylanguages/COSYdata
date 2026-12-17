@@ -4,7 +4,7 @@
   "lang": "tt",
   "facet": "word.number",
   "level": "A2",
-  "count": 967,
+  "count": 968,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -9972,100 +9972,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "tt:fasyl:noun#number",
-      "owner": "COSYdata",
-      "lang": "tt",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "фасыл",
-        "emoji": "🍂",
-        "definition": "Елның дүрт өлешенең берсе."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« фасыл » has a singular and a plural: « фасыллар ». Example: Яз — матур фасыл.",
-      "source": {
-        "entry": "tt:fasyl:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/tt/a2/time.json"
-      },
-      "links": {
-        "entry": "vocabulary/tt/index.html?word=%D1%84%D0%B0%D1%81%D1%8B%D0%BB"
-      },
-      "tags": [
-        "time",
-        "days_months_seasons"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "tt:fatir:noun#number",
-      "owner": "COSYdata",
-      "lang": "tt",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "фатир",
-        "emoji": "🏠",
-        "definition": "Күп катлы йорттагы торак."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« фатир » has a singular and a plural: « фатирлар ». Example: Бу фатир бик якты.",
-      "source": {
-        "entry": "tt:fatir:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/tt/a2/housing.json"
-      },
-      "links": {
-        "entry": "vocabulary/tt/index.html?word=%D1%84%D0%B0%D1%82%D0%B8%D1%80"
-      },
-      "tags": [
-        "housing",
-        "building_types"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "tt:faydalylyk:noun#number",
       "owner": "COSYdata",
       "lang": "tt",
@@ -12929,6 +12835,52 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:irta-toruchy:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "иртә торучы",
+        "definition": "иртән торган кеше"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« иртә торучы » has a singular and a plural: « иртә торучылар ». Example: Ул — иртә торучы.",
+      "source": {
+        "entry": "tt:irta-toruchy:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B8%D1%80%D1%82%D3%99%20%D1%82%D0%BE%D1%80%D1%83%D1%87%D1%8B"
+      },
+      "tags": [
+        "time",
+        "general"
       ]
     },
     {
@@ -18099,6 +18051,98 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:kon-vakyty:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "көн вакыты",
+        "definition": "якты вакыт"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« көн вакыты » is uncountable, so it is used in the singular only. Example: Көн вакытында эшлим.",
+      "source": {
+        "entry": "tt:kon-vakyty:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BA%D3%A9%D0%BD%20%D0%B2%D0%B0%D0%BA%D1%8B%D1%82%D1%8B"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:kon-yaktycy:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "көн яктысы",
+        "definition": "табигый яктылык"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« көн яктысы » is uncountable, so it is used in the singular only. Example: Бүлмәдә күп көн яктысы.",
+      "source": {
+        "entry": "tt:kon-yaktycy:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BA%D3%A9%D0%BD%20%D1%8F%D0%BA%D1%82%D1%8B%D1%81%D1%8B"
+      },
+      "tags": [
+        "time",
+        "time_periods"
       ]
     },
     {
@@ -25854,53 +25898,6 @@
       "tags": [
         "society",
         "social_structures"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "tt:ofis:noun#number",
-      "owner": "COSYdata",
-      "lang": "tt",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "офис",
-        "emoji": "🏢",
-        "definition": "Эш кәгазьләре белән эшләү өчен бүлмә."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« офис » has a singular and a plural: « офислар ». Example: Офис бик заманча.",
-      "source": {
-        "entry": "tt:ofis:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/tt/a2/work.json"
-      },
-      "links": {
-        "entry": "vocabulary/tt/index.html?word=%D0%BE%D1%84%D0%B8%D1%81"
-      },
-      "tags": [
-        "work",
-        "office_business"
       ]
     },
     {
@@ -38031,6 +38028,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "tt:ton-koshy:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "төн кошы",
+        "definition": "төнлә йокламый торган кеше"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« төн кошы » has a singular and a plural: « төн кошлары ». Example: Ул — төн кошы.",
+      "source": {
+        "entry": "tt:ton-koshy:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D1%82%D3%A9%D0%BD%20%D0%BA%D0%BE%D1%88%D1%8B"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:ton-vakyty:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "төн вакыты",
+        "definition": "караңгы вакыт"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« төн вакыты » is uncountable, so it is used in the singular only. Example: Төн вакытында йоклыйм.",
+      "source": {
+        "entry": "tt:ton-vakyty:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D1%82%D3%A9%D0%BD%20%D0%B2%D0%B0%D0%BA%D1%8B%D1%82%D1%8B"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "tt:tor:noun#number",
       "owner": "COSYdata",
       "lang": "tt",
@@ -41881,53 +41970,6 @@
       "tags": [
         "descriptors",
         "quality_condition"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "tt:yal:noun#number",
-      "owner": "COSYdata",
-      "lang": "tt",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "ял",
-        "emoji": "🛋️",
-        "definition": "Эштән соң тыныч вакыт."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« ял » has a singular and a plural: « яллар ». Example: Ял көне бик күңелле.",
-      "source": {
-        "entry": "tt:yal:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/tt/a2/time.json"
-      },
-      "links": {
-        "entry": "vocabulary/tt/index.html?word=%D1%8F%D0%BB"
-      },
-      "tags": [
-        "time",
-        "general"
       ]
     },
     {

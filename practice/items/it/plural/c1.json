@@ -4,8 +4,104 @@
   "lang": "it",
   "facet": "word.plural",
   "level": "C1",
-  "count": 5,
+  "count": 36,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:acquisizione:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "acquisizione",
+        "emoji": "🏷️",
+        "transcription": "/akkwizitˈtsjone/",
+        "definition": "processo di ottenere qualcosa; acquisto di un’azienda"
+      },
+      "options": [
+        {
+          "value": "sforzi",
+          "label": "sforzi"
+        },
+        {
+          "value": "fallacie",
+          "label": "fallacie"
+        },
+        {
+          "value": "acquisizioni",
+          "label": "acquisizioni"
+        },
+        {
+          "value": "sanzioni",
+          "label": "sanzioni"
+        }
+      ],
+      "answer": "acquisizioni",
+      "explain": "The plural of « acquisizione » is « acquisizioni ». Example: L’acquisizione della start-up è costata 4,2 miliardi di dollari.",
+      "source": {
+        "entry": "it:acquisizione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=acquisizione"
+      },
+      "tags": [
+        "business",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:aggregato:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "aggregato",
+        "emoji": "➕",
+        "transcription": "/aɡɡreˈɡato/",
+        "definition": "totale o insieme combinato"
+      },
+      "options": [
+        {
+          "value": "aggregati",
+          "label": "aggregati"
+        },
+        {
+          "value": "sconvolgimenti",
+          "label": "sconvolgimenti"
+        },
+        {
+          "value": "estratti",
+          "label": "estratti"
+        },
+        {
+          "value": "gerarchie",
+          "label": "gerarchie"
+        }
+      ],
+      "answer": "aggregati",
+      "explain": "The plural of « aggregato » is « aggregati ». Example: L’aggregato dei punteggi determina la tua posizione finale.",
+      "source": {
+        "entry": "it:aggregato:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=aggregato"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "it:algoritmo:noun#plural",
@@ -23,16 +119,16 @@
       },
       "options": [
         {
-          "value": "dialettiche",
-          "label": "dialettiche"
+          "value": "gerarchie",
+          "label": "gerarchie"
         },
         {
-          "value": "fallacie",
-          "label": "fallacie"
+          "value": "mandati",
+          "label": "mandati"
         },
         {
-          "value": "gastronomie",
-          "label": "gastronomie"
+          "value": "aneddoti",
+          "label": "aneddoti"
         },
         {
           "value": "algoritmi",
@@ -56,6 +152,102 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:aneddoto:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "aneddoto",
+        "emoji": "💬",
+        "transcription": "/aˈnɛddoto/",
+        "definition": "breve storia personale interessante"
+      },
+      "options": [
+        {
+          "value": "gerarchie",
+          "label": "gerarchie"
+        },
+        {
+          "value": "disastri",
+          "label": "disastri"
+        },
+        {
+          "value": "acquisizioni",
+          "label": "acquisizioni"
+        },
+        {
+          "value": "aneddoti",
+          "label": "aneddoti"
+        }
+      ],
+      "answer": "aneddoti",
+      "explain": "The plural of « aneddoto » is « aneddoti ». Example: Ha iniziato la presentazione con un aneddoto sul suo primo giorno di lavoro.",
+      "source": {
+        "entry": "it:aneddoto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=aneddoto"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:anomalia:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "anomalia",
+        "emoji": "📊",
+        "transcription": "/anomaˈlia/",
+        "definition": "cosa diversa da ciò che è normale o atteso"
+      },
+      "options": [
+        {
+          "value": "dialettiche",
+          "label": "dialettiche"
+        },
+        {
+          "value": "anomalie",
+          "label": "anomalie"
+        },
+        {
+          "value": "connotazioni",
+          "label": "connotazioni"
+        },
+        {
+          "value": "traiettorie",
+          "label": "traiettorie"
+        }
+      ],
+      "answer": "anomalie",
+      "explain": "The plural of « anomalia » is « anomalie ». Example: Il picco di temperatura a febbraio è stato un’anomalia statistica.",
+      "source": {
+        "entry": "it:anomalia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=anomalia"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:arredamento:noun#plural",
       "owner": "COSYdata",
       "lang": "it",
@@ -71,12 +263,12 @@
       },
       "options": [
         {
-          "value": "gastronomie",
-          "label": "gastronomie"
+          "value": "anomalie",
+          "label": "anomalie"
         },
         {
-          "value": "fallacie",
-          "label": "fallacie"
+          "value": "paradossi",
+          "label": "paradossi"
         },
         {
           "value": "dialettiche",
@@ -104,6 +296,246 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:carenza:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "carenza",
+        "emoji": "📉",
+        "transcription": "/kaˈrɛntsa/",
+        "definition": "mancanza o insufficienza di qualcosa"
+      },
+      "options": [
+        {
+          "value": "fallacie",
+          "label": "fallacie"
+        },
+        {
+          "value": "acquisizioni",
+          "label": "acquisizioni"
+        },
+        {
+          "value": "carenze",
+          "label": "carenze"
+        },
+        {
+          "value": "anomalie",
+          "label": "anomalie"
+        }
+      ],
+      "answer": "carenze",
+      "explain": "The plural of « carenza » is « carenze ». Example: La carenza di infermieri formati preoccupa la regione.",
+      "source": {
+        "entry": "it:carenza:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=carenza"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:catalizzatore:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "catalizzatore",
+        "emoji": "⚡",
+        "transcription": "/kataliddzaˈtore/",
+        "definition": "elemento che provoca un cambiamento importante"
+      },
+      "options": [
+        {
+          "value": "catalizzatori",
+          "label": "catalizzatori"
+        },
+        {
+          "value": "leve",
+          "label": "leve"
+        },
+        {
+          "value": "aneddoti",
+          "label": "aneddoti"
+        },
+        {
+          "value": "variabili",
+          "label": "variabili"
+        }
+      ],
+      "answer": "catalizzatori",
+      "explain": "The plural of « catalizzatore » is « catalizzatori ». Example: La crisi economica è stata un catalizzatore di riforme politiche.",
+      "source": {
+        "entry": "it:catalizzatore:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=catalizzatore"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:coalizione:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "coalizione",
+        "emoji": "🤝",
+        "transcription": "/koalitˈtsjone/",
+        "definition": "alleanza temporanea tra gruppi o partiti"
+      },
+      "options": [
+        {
+          "value": "coalizioni",
+          "label": "coalizioni"
+        },
+        {
+          "value": "gastronomie",
+          "label": "gastronomie"
+        },
+        {
+          "value": "sconvolgimenti",
+          "label": "sconvolgimenti"
+        },
+        {
+          "value": "aggregati",
+          "label": "aggregati"
+        }
+      ],
+      "answer": "coalizioni",
+      "explain": "The plural of « coalizione » is « coalizioni ». Example: La coalizione di governo comprende tre partiti.",
+      "source": {
+        "entry": "it:coalizione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=coalizione"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:connotazione:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "connotazione",
+        "emoji": "💬",
+        "transcription": "/konnotatˈtsjone/",
+        "definition": "significato aggiuntivo o sfumatura di una parola"
+      },
+      "options": [
+        {
+          "value": "connotazioni",
+          "label": "connotazioni"
+        },
+        {
+          "value": "aggregati",
+          "label": "aggregati"
+        },
+        {
+          "value": "fallacie",
+          "label": "fallacie"
+        },
+        {
+          "value": "dilemmi",
+          "label": "dilemmi"
+        }
+      ],
+      "answer": "connotazioni",
+      "explain": "The plural of « connotazione » is « connotazioni ». Example: La parola “casa” ha una forte connotazione emotiva.",
+      "source": {
+        "entry": "it:connotazione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=connotazione"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:contingenza:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "contingenza",
+        "emoji": "🎲",
+        "transcription": "/kontinˈdʒɛntsa/",
+        "definition": "circostanza imprevista o possibile"
+      },
+      "options": [
+        {
+          "value": "anomalie",
+          "label": "anomalie"
+        },
+        {
+          "value": "variabili",
+          "label": "variabili"
+        },
+        {
+          "value": "acquisizioni",
+          "label": "acquisizioni"
+        },
+        {
+          "value": "contingenze",
+          "label": "contingenze"
+        }
+      ],
+      "answer": "contingenze",
+      "explain": "The plural of « contingenza » is « contingenze ». Example: Il piano prevede un fondo per far fronte a ogni contingenza.",
+      "source": {
+        "entry": "it:contingenza:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=contingenza"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:dialettica:noun#plural",
       "owner": "COSYdata",
       "lang": "it",
@@ -119,20 +551,20 @@
       },
       "options": [
         {
-          "value": "arredamenti",
-          "label": "arredamenti"
+          "value": "variabili",
+          "label": "variabili"
         },
         {
           "value": "dialettiche",
           "label": "dialettiche"
         },
         {
-          "value": "algoritmi",
-          "label": "algoritmi"
+          "value": "disastri",
+          "label": "disastri"
         },
         {
-          "value": "gastronomie",
-          "label": "gastronomie"
+          "value": "discrepanze",
+          "label": "discrepanze"
         }
       ],
       "answer": "dialettiche",
@@ -148,6 +580,246 @@
       "tags": [
         "philosophy",
         "logic"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:dilemma:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "dilemma",
+        "emoji": "⚖️",
+        "transcription": "/diˈlɛmma/",
+        "definition": "scelta difficile tra due possibilità"
+      },
+      "options": [
+        {
+          "value": "dilemmi",
+          "label": "dilemmi"
+        },
+        {
+          "value": "aggregati",
+          "label": "aggregati"
+        },
+        {
+          "value": "fallacie",
+          "label": "fallacie"
+        },
+        {
+          "value": "arredamenti",
+          "label": "arredamenti"
+        }
+      ],
+      "answer": "dilemmi",
+      "explain": "The plural of « dilemma » is « dilemmi ». Example: Deve affrontare un dilemma: accettare il lavoro o restare vicino alla famiglia.",
+      "source": {
+        "entry": "it:dilemma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=dilemma"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:disastro:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "disastro",
+        "emoji": "💥",
+        "transcription": "/diˈzastro/",
+        "definition": "evento improvviso e grave che causa molti danni"
+      },
+      "options": [
+        {
+          "value": "disastri",
+          "label": "disastri"
+        },
+        {
+          "value": "dialettiche",
+          "label": "dialettiche"
+        },
+        {
+          "value": "aggregati",
+          "label": "aggregati"
+        },
+        {
+          "value": "variabili",
+          "label": "variabili"
+        }
+      ],
+      "answer": "disastri",
+      "explain": "The plural of « disastro » is « disastri ». Example: Il lancio del prodotto è stato un disastro: nulla funzionava come previsto.",
+      "source": {
+        "entry": "it:disastro:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=disastro"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:discrepanza:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "discrepanza",
+        "emoji": "📊",
+        "transcription": "/diskrepˈpantsa/",
+        "definition": "differenza o incoerenza tra due cose"
+      },
+      "options": [
+        {
+          "value": "anomalie",
+          "label": "anomalie"
+        },
+        {
+          "value": "enigmi",
+          "label": "enigmi"
+        },
+        {
+          "value": "mandati",
+          "label": "mandati"
+        },
+        {
+          "value": "discrepanze",
+          "label": "discrepanze"
+        }
+      ],
+      "answer": "discrepanze",
+      "explain": "The plural of « discrepanza » is « discrepanze ». Example: C’è una discrepanza tra i dati del rapporto e le cifre ufficiali.",
+      "source": {
+        "entry": "it:discrepanza:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=discrepanza"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:enigma:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "enigma",
+        "emoji": "❓",
+        "transcription": "/eˈniɡma/",
+        "definition": "cosa difficile da capire o spiegare"
+      },
+      "options": [
+        {
+          "value": "enigmi",
+          "label": "enigmi"
+        },
+        {
+          "value": "leve",
+          "label": "leve"
+        },
+        {
+          "value": "catalizzatori",
+          "label": "catalizzatori"
+        },
+        {
+          "value": "implicazioni",
+          "label": "implicazioni"
+        }
+      ],
+      "answer": "enigmi",
+      "explain": "The plural of « enigma » is « enigmi ». Example: La scomparsa del documento resta un enigma.",
+      "source": {
+        "entry": "it:enigma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=enigma"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:estratto:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "estratto",
+        "emoji": "📑",
+        "transcription": "/esˈtratto/",
+        "definition": "breve parte di un testo, film o musica"
+      },
+      "options": [
+        {
+          "value": "anomalie",
+          "label": "anomalie"
+        },
+        {
+          "value": "acquisizioni",
+          "label": "acquisizioni"
+        },
+        {
+          "value": "aneddoti",
+          "label": "aneddoti"
+        },
+        {
+          "value": "estratti",
+          "label": "estratti"
+        }
+      ],
+      "answer": "estratti",
+      "explain": "The plural of « estratto » is « estratti ». Example: L’articolo include un estratto del discorso del primo ministro.",
+      "source": {
+        "entry": "it:estratto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/media.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=estratto"
+      },
+      "tags": [
+        "media",
+        "general"
       ]
     },
     {
@@ -171,16 +843,16 @@
           "label": "fallacie"
         },
         {
-          "value": "dialettiche",
-          "label": "dialettiche"
-        },
-        {
-          "value": "algoritmi",
-          "label": "algoritmi"
-        },
-        {
           "value": "arredamenti",
           "label": "arredamenti"
+        },
+        {
+          "value": "contingenze",
+          "label": "contingenze"
+        },
+        {
+          "value": "carenze",
+          "label": "carenze"
         }
       ],
       "answer": "fallacie",
@@ -215,20 +887,20 @@
       },
       "options": [
         {
-          "value": "arredamenti",
-          "label": "arredamenti"
+          "value": "dilemmi",
+          "label": "dilemmi"
         },
         {
           "value": "gastronomie",
           "label": "gastronomie"
         },
         {
-          "value": "fallacie",
-          "label": "fallacie"
+          "value": "acquisizioni",
+          "label": "acquisizioni"
         },
         {
-          "value": "algoritmi",
-          "label": "algoritmi"
+          "value": "coalizioni",
+          "label": "coalizioni"
         }
       ],
       "answer": "gastronomie",
@@ -243,6 +915,822 @@
       },
       "tags": [
         "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:gerarchia:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "gerarchia",
+        "emoji": "🏢",
+        "transcription": "/dʒerarˈkia/",
+        "definition": "sistema ordinato per status o autorità"
+      },
+      "options": [
+        {
+          "value": "acquisizioni",
+          "label": "acquisizioni"
+        },
+        {
+          "value": "estratti",
+          "label": "estratti"
+        },
+        {
+          "value": "gerarchie",
+          "label": "gerarchie"
+        },
+        {
+          "value": "contingenze",
+          "label": "contingenze"
+        }
+      ],
+      "answer": "gerarchie",
+      "explain": "The plural of « gerarchia » is « gerarchie ». Example: Nella gerarchia aziendale riferisce direttamente al direttore generale.",
+      "source": {
+        "entry": "it:gerarchia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=gerarchia"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:implicazione:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "implicazione",
+        "emoji": "🌊",
+        "transcription": "/implikatˈtsjone/",
+        "definition": "conseguenza o effetto di un’azione"
+      },
+      "options": [
+        {
+          "value": "algoritmi",
+          "label": "algoritmi"
+        },
+        {
+          "value": "implicazioni",
+          "label": "implicazioni"
+        },
+        {
+          "value": "discrepanze",
+          "label": "discrepanze"
+        },
+        {
+          "value": "estratti",
+          "label": "estratti"
+        }
+      ],
+      "answer": "implicazioni",
+      "explain": "The plural of « implicazione » is « implicazioni ». Example: La decisione ha implicazioni importanti per tutta l’industria.",
+      "source": {
+        "entry": "it:implicazione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=implicazione"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:inferenza:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "inferenza",
+        "emoji": "🧠",
+        "transcription": "/infeˈrɛntsa/",
+        "definition": "conclusione raggiunta mediante il ragionamento"
+      },
+      "options": [
+        {
+          "value": "dilemmi",
+          "label": "dilemmi"
+        },
+        {
+          "value": "contingenze",
+          "label": "contingenze"
+        },
+        {
+          "value": "coalizioni",
+          "label": "coalizioni"
+        },
+        {
+          "value": "inferenze",
+          "label": "inferenze"
+        }
+      ],
+      "answer": "inferenze",
+      "explain": "The plural of « inferenza » is « inferenze ». Example: L’inferenza dei ricercatori si basa su dati incompleti.",
+      "source": {
+        "entry": "it:inferenza:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=inferenza"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:leva:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "leva",
+        "emoji": "🪝",
+        "transcription": "/ˈlɛva/",
+        "definition": "mezzo di azione o influenza"
+      },
+      "options": [
+        {
+          "value": "contingenze",
+          "label": "contingenze"
+        },
+        {
+          "value": "gastronomie",
+          "label": "gastronomie"
+        },
+        {
+          "value": "sforzi",
+          "label": "sforzi"
+        },
+        {
+          "value": "leve",
+          "label": "leve"
+        }
+      ],
+      "answer": "leve",
+      "explain": "The plural of « leva » is « leve ». Example: I social media possono essere una leva per raggiungere un pubblico globale.",
+      "source": {
+        "entry": "it:leva:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=leva"
+      },
+      "tags": [
+        "business",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:mandato:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "mandato",
+        "emoji": "📜",
+        "transcription": "/manˈdato/",
+        "definition": "autorità o incarico ufficiale"
+      },
+      "options": [
+        {
+          "value": "estratti",
+          "label": "estratti"
+        },
+        {
+          "value": "algoritmi",
+          "label": "algoritmi"
+        },
+        {
+          "value": "catalizzatori",
+          "label": "catalizzatori"
+        },
+        {
+          "value": "mandati",
+          "label": "mandati"
+        }
+      ],
+      "answer": "mandati",
+      "explain": "The plural of « mandato » is « mandati ». Example: Il governo ha ricevuto un mandato chiaro dagli elettori.",
+      "source": {
+        "entry": "it:mandato:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=mandato"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:omologo:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "omologo",
+        "emoji": "🤝",
+        "transcription": "/oˈmɔloɡo/",
+        "definition": "persona o cosa corrispondente a un’altra"
+      },
+      "options": [
+        {
+          "value": "contingenze",
+          "label": "contingenze"
+        },
+        {
+          "value": "discrepanze",
+          "label": "discrepanze"
+        },
+        {
+          "value": "sforzi",
+          "label": "sforzi"
+        },
+        {
+          "value": "omologhi",
+          "label": "omologhi"
+        }
+      ],
+      "answer": "omologhi",
+      "explain": "The plural of « omologo » is « omologhi ». Example: Il primo ministro britannico ha incontrato il suo omologo francese a Parigi.",
+      "source": {
+        "entry": "it:omologo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=omologo"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:paradigma:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "paradigma",
+        "emoji": "🧩",
+        "transcription": "/paraˈdiɡma/",
+        "definition": "modello o esempio tipico di qualcosa"
+      },
+      "options": [
+        {
+          "value": "coalizioni",
+          "label": "coalizioni"
+        },
+        {
+          "value": "connotazioni",
+          "label": "connotazioni"
+        },
+        {
+          "value": "paradigmi",
+          "label": "paradigmi"
+        },
+        {
+          "value": "anomalie",
+          "label": "anomalie"
+        }
+      ],
+      "answer": "paradigmi",
+      "explain": "The plural of « paradigma » is « paradigmi ». Example: La scoperta ha cambiato il paradigma della ricerca medica.",
+      "source": {
+        "entry": "it:paradigma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=paradigma"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:paradosso:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "paradosso",
+        "emoji": "🔄",
+        "transcription": "/paraˈdɔsso/",
+        "definition": "affermazione che sembra contraddittoria ma può essere vera"
+      },
+      "options": [
+        {
+          "value": "carenze",
+          "label": "carenze"
+        },
+        {
+          "value": "anomalie",
+          "label": "anomalie"
+        },
+        {
+          "value": "enigmi",
+          "label": "enigmi"
+        },
+        {
+          "value": "paradossi",
+          "label": "paradossi"
+        }
+      ],
+      "answer": "paradossi",
+      "explain": "The plural of « paradosso » is « paradossi ». Example: È un paradosso che chi ha meno tempo riesca a fare di più.",
+      "source": {
+        "entry": "it:paradosso:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=paradosso"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:prerogativa:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "prerogativa",
+        "emoji": "👑",
+        "transcription": "/prerɔɡaˈtiva/",
+        "definition": "diritto o privilegio esclusivo"
+      },
+      "options": [
+        {
+          "value": "contingenze",
+          "label": "contingenze"
+        },
+        {
+          "value": "prerogative",
+          "label": "prerogative"
+        },
+        {
+          "value": "leve",
+          "label": "leve"
+        },
+        {
+          "value": "algoritmi",
+          "label": "algoritmi"
+        }
+      ],
+      "answer": "prerogative",
+      "explain": "The plural of « prerogativa » is « prerogative ». Example: È prerogativa del direttore approvare le richieste di congedo.",
+      "source": {
+        "entry": "it:prerogativa:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=prerogativa"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:ripercussione:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "ripercussione",
+        "emoji": "🌊",
+        "transcription": "/riperkusˈsjone/",
+        "definition": "conseguenza indiretta di un’azione"
+      },
+      "options": [
+        {
+          "value": "sforzi",
+          "label": "sforzi"
+        },
+        {
+          "value": "arredamenti",
+          "label": "arredamenti"
+        },
+        {
+          "value": "ripercussioni",
+          "label": "ripercussioni"
+        },
+        {
+          "value": "fallacie",
+          "label": "fallacie"
+        }
+      ],
+      "answer": "ripercussioni",
+      "explain": "The plural of « ripercussione » is « ripercussioni ». Example: La decisione ha avuto gravi ripercussioni su tutta l’industria.",
+      "source": {
+        "entry": "it:ripercussione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=ripercussione"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:sanzione:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "sanzione",
+        "emoji": "⚖️",
+        "transcription": "/sanˈtsjone/",
+        "definition": "punizione o misura punitiva"
+      },
+      "options": [
+        {
+          "value": "sanzioni",
+          "label": "sanzioni"
+        },
+        {
+          "value": "sostenitori",
+          "label": "sostenitori"
+        },
+        {
+          "value": "aneddoti",
+          "label": "aneddoti"
+        },
+        {
+          "value": "aggregati",
+          "label": "aggregati"
+        }
+      ],
+      "answer": "sanzioni",
+      "explain": "The plural of « sanzione » is « sanzioni ». Example: L’Unione europea ha imposto sanzioni economiche al paese.",
+      "source": {
+        "entry": "it:sanzione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sanzione"
+      },
+      "tags": [
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:sconvolgimento:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "sconvolgimento",
+        "emoji": "🌪️",
+        "transcription": "/skonvodʒiˈmento/",
+        "definition": "cambiamento o perturbazione violenta e improvvisa"
+      },
+      "options": [
+        {
+          "value": "arredamenti",
+          "label": "arredamenti"
+        },
+        {
+          "value": "aneddoti",
+          "label": "aneddoti"
+        },
+        {
+          "value": "sconvolgimenti",
+          "label": "sconvolgimenti"
+        },
+        {
+          "value": "dilemmi",
+          "label": "dilemmi"
+        }
+      ],
+      "answer": "sconvolgimenti",
+      "explain": "The plural of « sconvolgimento » is « sconvolgimenti ». Example: Lo sconvolgimento politico ha portato mesi di instabilità.",
+      "source": {
+        "entry": "it:sconvolgimento:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sconvolgimento"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:sforzo:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "sforzo",
+        "emoji": "💪",
+        "transcription": "/ˈsfɔrtso/",
+        "definition": "energia o impegno impiegato per fare qualcosa"
+      },
+      "options": [
+        {
+          "value": "sostenitori",
+          "label": "sostenitori"
+        },
+        {
+          "value": "aggregati",
+          "label": "aggregati"
+        },
+        {
+          "value": "sforzi",
+          "label": "sforzi"
+        },
+        {
+          "value": "coalizioni",
+          "label": "coalizioni"
+        }
+      ],
+      "answer": "sforzi",
+      "explain": "The plural of « sforzo » is « sforzi ». Example: Il progetto ha richiesto uno sforzo enorme da parte di tutto il team.",
+      "source": {
+        "entry": "it:sforzo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sforzo"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:sfumatura:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "sfumatura",
+        "emoji": "🎨",
+        "transcription": "/sfumaˈtura/",
+        "definition": "piccola differenza di significato o colore"
+      },
+      "options": [
+        {
+          "value": "acquisizioni",
+          "label": "acquisizioni"
+        },
+        {
+          "value": "carenze",
+          "label": "carenze"
+        },
+        {
+          "value": "sfumature",
+          "label": "sfumature"
+        },
+        {
+          "value": "anomalie",
+          "label": "anomalie"
+        }
+      ],
+      "answer": "sfumature",
+      "explain": "The plural of « sfumatura » is « sfumature ». Example: La traduzione ha perso alcune sfumature del testo originale.",
+      "source": {
+        "entry": "it:sfumatura:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sfumatura"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:sostenitore:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "sostenitore",
+        "emoji": "📢",
+        "transcription": "/sosteniˈtore/",
+        "definition": "persona che difende una causa"
+      },
+      "options": [
+        {
+          "value": "sostenitori",
+          "label": "sostenitori"
+        },
+        {
+          "value": "enigmi",
+          "label": "enigmi"
+        },
+        {
+          "value": "aneddoti",
+          "label": "aneddoti"
+        },
+        {
+          "value": "implicazioni",
+          "label": "implicazioni"
+        }
+      ],
+      "answer": "sostenitori",
+      "explain": "The plural of « sostenitore » is « sostenitori ». Example: I sostenitori della nuova legge affermano che ridurrà le disuguaglianze.",
+      "source": {
+        "entry": "it:sostenitore:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sostenitore"
+      },
+      "tags": [
+        "politics",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:traiettoria:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "traiettoria",
+        "emoji": "📈",
+        "transcription": "/trajetˈtɔria/",
+        "definition": "percorso di un oggetto in movimento; direzione di sviluppo"
+      },
+      "options": [
+        {
+          "value": "coalizioni",
+          "label": "coalizioni"
+        },
+        {
+          "value": "traiettorie",
+          "label": "traiettorie"
+        },
+        {
+          "value": "anomalie",
+          "label": "anomalie"
+        },
+        {
+          "value": "discrepanze",
+          "label": "discrepanze"
+        }
+      ],
+      "answer": "traiettorie",
+      "explain": "The plural of « traiettoria » is « traiettorie ». Example: La traiettoria di crescita dell’azienda suggerisce che raddoppierà entro il 2028.",
+      "source": {
+        "entry": "it:traiettoria:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=traiettoria"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:variabile:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "variabile",
+        "emoji": "📈",
+        "transcription": "/vaˈrjabile/",
+        "definition": "fattore che può cambiare o essere misurato"
+      },
+      "options": [
+        {
+          "value": "variabili",
+          "label": "variabili"
+        },
+        {
+          "value": "acquisizioni",
+          "label": "acquisizioni"
+        },
+        {
+          "value": "connotazioni",
+          "label": "connotazioni"
+        },
+        {
+          "value": "gerarchie",
+          "label": "gerarchie"
+        }
+      ],
+      "answer": "variabili",
+      "explain": "The plural of « variabile » is « variabili ». Example: Il tempo è una variabile importante nell’esperimento.",
+      "source": {
+        "entry": "it:variabile:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=variabile"
+      },
+      "tags": [
+        "science",
         "general"
       ]
     }

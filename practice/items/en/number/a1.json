@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "A1",
-  "count": 918,
+  "count": 923,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1218,7 +1218,7 @@
         "text": "autumn",
         "emoji": "🍂",
         "transcription": "/ˈɔː.təm/",
-        "definition": "the season between summer and winter when leaves fall"
+        "definition": "the season after summer and before winter"
       },
       "options": [
         {
@@ -1239,11 +1239,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« autumn » has a singular and a plural: « autumns ». Example: Autumn leaves cover the garden ground.",
+      "explain": "« autumn » has a singular and a plural: « autumns ». Example: The leaves fall in autumn.",
       "source": {
         "entry": "en:autumn:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=autumn"
@@ -4994,6 +4994,54 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:calendar:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "calendar",
+        "emoji": "📅",
+        "transcription": "/ˈkæl.ən.dər/",
+        "definition": "a chart or book that shows the days, weeks and months of a year"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« calendar » has a singular and a plural: « calendars ». Example: I write my appointments on the calendar.",
+      "source": {
+        "entry": "en:calendar:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=calendar"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -9892,6 +9940,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:date:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "date",
+        "emoji": "📅",
+        "transcription": "/deɪt/",
+        "definition": "a particular day of a month or year"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« date » has a singular and a plural: « dates ». Example: What is today's date?",
+      "source": {
+        "entry": "en:date:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=date"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:daughter:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -9951,7 +10047,7 @@
         "text": "day",
         "emoji": "☀️",
         "transcription": "/deɪ/",
-        "definition": "a period of twenty four hours"
+        "definition": "a period of twenty-four hours"
       },
       "options": [
         {
@@ -9972,18 +10068,18 @@
         }
       ],
       "answer": "both",
-      "explain": "« day » has a singular and a plural: « days ». Example: Have a nice day friend.",
+      "explain": "« day » has a singular and a plural: « days ». Example: I read for one hour every day.",
       "source": {
         "entry": "en:day:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=day"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -10464,54 +10560,6 @@
       "tags": [
         "shopping",
         "money_currency"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "en:do-homework:noun#number",
-      "owner": "COSYdata",
-      "lang": "en",
-      "level": "A1",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "do homework",
-        "emoji": "📝",
-        "transcription": "/də ˈhəʊm.wɜːk/",
-        "definition": "doing school tasks at home"
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "singular",
-      "explain": "« do homework » is uncountable, so it is used in the singular only. Example: I do homework before playing.",
-      "source": {
-        "entry": "en:do-homework:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/en/a1/activities.json"
-      },
-      "links": {
-        "entry": "vocabulary/en/index.html?word=do%20homework"
-      },
-      "tags": [
-        "activities",
-        "general"
       ]
     },
     {
@@ -14458,7 +14506,7 @@
         "text": "future",
         "emoji": "🔮",
         "transcription": "/ˈfjuː.tʃə/",
-        "definition": "the time coming later"
+        "definition": "the time that comes after now"
       },
       "options": [
         {
@@ -14479,18 +14527,18 @@
         }
       ],
       "answer": "both",
-      "explain": "« future » has a singular and a plural: « futures ». Example: Work hard for your future.",
+      "explain": "« future » has a singular and a plural: « futures ». Example: We plan for the future.",
       "source": {
         "entry": "en:future:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/general.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=future"
       },
       "tags": [
-        "general",
-        "common_things"
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -16689,7 +16737,7 @@
       "source": {
         "entry": "en:half-past:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=half%20past"
@@ -16697,6 +16745,54 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:hall:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "hall",
+        "emoji": "🚪",
+        "transcription": "/hɔːl/",
+        "definition": "A passage inside a building with doors leading into rooms."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« hall » has a singular and a plural: « halls ». Example: Walk down the hall to the left.",
+      "source": {
+        "entry": "en:hall:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=hall"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
@@ -23570,7 +23666,7 @@
         "text": "month",
         "emoji": "📅",
         "transcription": "/mʌnθ/",
-        "definition": "one of twelve periods in year"
+        "definition": "one of the twelve periods in a year"
       },
       "options": [
         {
@@ -23595,14 +23691,14 @@
       "source": {
         "entry": "en:month:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=month"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -25609,7 +25705,7 @@
       "source": {
         "entry": "en:o-clock:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=o'clock"
@@ -26898,11 +26994,11 @@
         }
       ],
       "answer": "singular",
-      "explain": "« past » is uncountable, so it is used in the singular only. Example: Learn from events in past.",
+      "explain": "« past » is uncountable, so it is used in the singular only. Example: We learn from the past.",
       "source": {
         "entry": "en:past:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=past"
@@ -29070,6 +29166,54 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:present-now:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "present",
+        "emoji": "⌛",
+        "transcription": "/ˈprez.ənt/",
+        "definition": "the time that is happening now"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« present » is uncountable, so it is used in the singular only. Example: We live in the present.",
+      "source": {
+        "entry": "en:present-now:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=present"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -32203,7 +32347,7 @@
         "text": "season",
         "emoji": "🍂",
         "transcription": "/ˈsiː.zən/",
-        "definition": "one of four weather times of year"
+        "definition": "one of the four parts of the year with its own weather"
       },
       "options": [
         {
@@ -32224,18 +32368,18 @@
         }
       ],
       "answer": "both",
-      "explain": "« season » has a singular and a plural: « seasons ». Example: Spring is a beautiful season.",
+      "explain": "« season » has a singular and a plural: « seasons ». Example: Spring is my favourite season.",
       "source": {
         "entry": "en:season:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/weather.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=season"
       },
       "tags": [
-        "weather",
-        "seasons_atmosphere"
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -33919,6 +34063,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:sitting-room:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sitting room",
+        "emoji": "🛋️",
+        "transcription": "/ˈsɪt.ɪŋ ˌruːm/",
+        "definition": "A room in a house where people sit and relax (British term)."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sitting room » has a singular and a plural: « sitting rooms ». Example: They watched television in the sitting room.",
+      "source": {
+        "entry": "en:sitting-room:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=sitting%20room"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:size:noun#number",
       "owner": "COSYdata",
       "lang": "en",
@@ -35511,7 +35703,7 @@
         "text": "spring",
         "emoji": "🌱",
         "transcription": "/sprɪŋ/",
-        "definition": "the season between winter and summer when plants begin to grow"
+        "definition": "the season after winter and before summer"
       },
       "options": [
         {
@@ -35532,11 +35724,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« spring » has a singular and a plural: « springs ». Example: Flowers bloom in green spring.",
+      "explain": "« spring » has a singular and a plural: « springs ». Example: Flowers grow in spring.",
       "source": {
         "entry": "en:spring:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=spring"
@@ -36950,7 +37142,7 @@
         "text": "summer",
         "emoji": "☀️",
         "transcription": "/ˈsʌm.ə/",
-        "definition": "the warmest season of the year, between spring and autumn"
+        "definition": "the season after spring and before autumn"
       },
       "options": [
         {
@@ -36971,11 +37163,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« summer » has a singular and a plural: « summers ». Example: Children enjoy swimming in summer.",
+      "explain": "« summer » has a singular and a plural: « summers ». Example: It is hot in summer.",
       "source": {
         "entry": "en:summer:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=summer"
@@ -39301,7 +39493,7 @@
         "text": "time",
         "emoji": "⏰",
         "transcription": "/taɪm/",
-        "definition": "The ongoing sequence of events measured in seconds, minutes, and hours."
+        "definition": "the passing of seconds, minutes and hours"
       },
       "options": [
         {
@@ -39326,14 +39518,14 @@
       "source": {
         "entry": "en:time:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=time"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -39670,6 +39862,54 @@
       "tags": [
         "time",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:tonight:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "tonight",
+        "emoji": "🌃",
+        "transcription": "/təˈnaɪt/",
+        "definition": "On or during the present evening or night."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« tonight » has a singular and a plural: « tonights ». Example: Are you going out tonight?",
+      "source": {
+        "entry": "en:tonight:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=tonight"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
@@ -42489,18 +42729,18 @@
         }
       ],
       "answer": "both",
-      "explain": "« week » has a singular and a plural: « weeks ». Example: We meet once a week.",
+      "explain": "« week » has a singular and a plural: « weeks ». Example: I go swimming twice a week.",
       "source": {
         "entry": "en:week:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=week"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -42541,7 +42781,7 @@
       "source": {
         "entry": "en:weekday:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=weekday"
@@ -42564,7 +42804,7 @@
         "text": "weekend",
         "emoji": "🗓️",
         "transcription": "/ˌwiːkˈend/",
-        "definition": "Saturday and Sunday together rest"
+        "definition": "Saturday and Sunday, when many people do not work"
       },
       "options": [
         {
@@ -42585,18 +42825,18 @@
         }
       ],
       "answer": "both",
-      "explain": "« weekend » has a singular and a plural: « weekends ». Example: Have a nice weekend friend.",
+      "explain": "« weekend » has a singular and a plural: « weekends ». Example: I rest at home at the weekend.",
       "source": {
         "entry": "en:weekend:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=weekend"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -43091,7 +43331,7 @@
         "text": "winter",
         "emoji": "❄️",
         "transcription": "/ˈwɪn.tə/",
-        "definition": "the coldest season of the year, between autumn and spring"
+        "definition": "the season after autumn and before spring"
       },
       "options": [
         {
@@ -43112,11 +43352,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« winter » has a singular and a plural: « winters ». Example: Snow falls during cold winter.",
+      "explain": "« winter » has a singular and a plural: « winters ». Example: It is cold in winter.",
       "source": {
         "entry": "en:winter:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/en/a1/time.json"
+        "path": "vocabulary/en/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=winter"

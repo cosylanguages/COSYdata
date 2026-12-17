@@ -297,73 +297,6 @@
     "sense_group": "ru:попробовать:verb"
   },
   {
-    "id": "ru:delat:verb",
-    "word": "делать",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "actions",
-    "sub_theme": "general",
-    "transliteration": "delat",
-    "emoji": "🛠️",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Выполнять работу, совершать какое-либо действие."
-        ],
-        "examples": [
-          "Что ты делаешь сейчас дома вечером?"
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "ru:sdelat:verb",
-      "COSYtools:ru-spryazhenie:делать"
-    ],
-    "derivations": [
-      {
-        "term": "сделать",
-        "type": "aspectual_prefix",
-        "prefix": "с-",
-        "meaning_shift": "довести действие до результата"
-      },
-      {
-        "term": "переделать",
-        "type": "prefix",
-        "prefix": "пере-",
-        "meaning_shift": "сделать заново или перестроить"
-      },
-      {
-        "term": "поделать",
-        "type": "prefix",
-        "prefix": "по-",
-        "meaning_shift": "заниматься делами некоторое время"
-      },
-      {
-        "term": "отделать",
-        "type": "prefix",
-        "prefix": "от-",
-        "meaning_shift": "завершить оформление или украшение"
-      }
-    ],
-    "collocations": [
-      "делать ошибки",
-      "делать уроки",
-      "делать фотографии"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:делать:verb"
-  },
-  {
     "id": "ru:sdelat:verb",
     "word": "сделать",
     "level": "A1",
@@ -400,49 +333,6 @@
     "sense_group": "ru:сделать:verb"
   },
   {
-    "id": "ru:idti:verb",
-    "word": "идти",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "actions",
-    "sub_theme": "physical_movement",
-    "transliteration": "idti",
-    "emoji": "🚶",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Двигаться пешком в определённом направлении."
-        ],
-        "examples": [
-          "Мы идём в школу каждый день."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "prepositions": [
-      {
-        "preposition": "в",
-        "example": "Я иду в школу утром."
-      },
-      {
-        "preposition": "на",
-        "example": "Мы идём на работу вместе."
-      }
-    ],
-    "related_forms": [
-      "ru:poiti:verb",
-      "COSYtools:ru-spryazhenie:идти"
-    ],
-    "motion_type": "unidirectional",
-    "aspect": "imperfective",
-    "transitivity": "intransitive",
-    "pos": "verb",
-    "sense_group": "ru:идти:verb"
-  },
-  {
     "id": "ru:poiti:verb",
     "word": "пойти",
     "level": "A1",
@@ -472,40 +362,6 @@
     "aspect": "perfective",
     "pos": "verb",
     "sense_group": "ru:пойти:verb"
-  },
-  {
-    "id": "ru:prikhodit:verb",
-    "word": "приходить",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "actions",
-    "sub_theme": "physical_movement",
-    "transliteration": "prikhodit",
-    "emoji": "🚶‍♀️",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Прибывать пешком в какое-либо место."
-        ],
-        "examples": [
-          "Ученики приходят в школу утром рано."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "ru:priiti:verb",
-      "COSYtools:ru-spryazhenie:приходить"
-    ],
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:приходить:verb",
-    "antonym_ids": [
-      "ru:ukhodit:verb"
-    ]
   },
   {
     "id": "ru:priiti:verb",
@@ -539,42 +395,6 @@
     "unresolved_antonyms": [
       "уйти"
     ]
-  },
-  {
-    "id": "ru:khotet:verb",
-    "word": "хотеть",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "actions",
-    "sub_theme": "mental_cognition",
-    "transliteration": "khotet",
-    "emoji": "💭",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Иметь желание сделать или получить что-либо."
-        ],
-        "examples": [
-          "Я хочу выпить чашку горячего чая."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:хотеть"
-    ],
-    "transitivity": "complex_transitive",
-    "valency": [
-      "sth",
-      "to-infinitive"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:хотеть:verb"
   },
   {
     "id": "ru:moch:verb",
@@ -1596,109 +1416,6 @@
     "sense_group": "ru:подумать:verb"
   },
   {
-    "id": "ru:lyubit:verb",
-    "word": "любить",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "transliteration": "lyubit",
-    "emoji": "❤️",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Чувствовать глубокую привязанность и симпатию."
-        ],
-        "examples": [
-          "Дети очень любят свою добрую маму."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:любить"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sb/sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:любить:verb",
-    "antonym_ids": [
-      "ru:nenavidet:verb"
-    ]
-  },
-  {
-    "id": "ru:nravitsya:verb",
-    "word": "нравиться",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "transliteration": "nravitsya",
-    "emoji": "👍",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Вызывать приятное впечатление у кого-либо."
-        ],
-        "examples": [
-          "Мне очень нравится эта красивая книга."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:нравиться:verb"
-  },
-  {
-    "id": "ru:pokupat:verb",
-    "word": "покупать",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "transliteration": "pokupat",
-    "emoji": "🛒",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Приобретать вещи за деньги в магазине."
-        ],
-        "examples": [
-          "Мы покупаем свежие овощи каждый день."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "ru:kupit:verb",
-      "COSYtools:ru-spryazhenie:покупать"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:покупать:verb",
-    "antonym_ids": [
-      "ru:prodavat:verb"
-    ]
-  },
-  {
     "id": "ru:kupit:verb",
     "word": "купить",
     "level": "A1",
@@ -1808,85 +1525,6 @@
     "sense_group": "ru:продать:verb",
     "antonym_ids": [
       "ru:kupit:verb"
-    ]
-  },
-  {
-    "id": "ru:platit:verb",
-    "word": "платить",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "actions",
-    "sub_theme": "daily_routines",
-    "transliteration": "platit",
-    "emoji": "💳",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Отдавать деньги за купленный товар."
-        ],
-        "examples": [
-          "Покупатель платит за продукты в кассе."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:платить"
-    ],
-    "aspect": "imperfective",
-    "aspect_pair": "заплатить",
-    "collocations": [
-      "платить за проезд",
-      "платить налоги",
-      "платить картой"
-    ],
-    "transitivity": "prepositional",
-    "valency": [
-      "for sth"
-    ],
-    "governs_case": "accusative",
-    "pos": "verb",
-    "sense_group": "ru:платить:verb"
-  },
-  {
-    "id": "ru:otkryvat:verb",
-    "word": "открывать",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "actions",
-    "sub_theme": "physical_actions",
-    "transliteration": "otkryvat",
-    "emoji": "🔓",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Распахивать закрытую дверь или окно."
-        ],
-        "examples": [
-          "Утром мы открываем окно в комнате."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:открывать"
-    ],
-    "aspect": "imperfective",
-    "aspect_pair": "открыть",
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "pos": "verb",
-    "sense_group": "ru:открывать:verb",
-    "antonym_ids": [
-      "ru:zakryvat:verb"
     ]
   },
   {
@@ -3067,42 +2705,6 @@
     "sense_group": "ru:приносить:verb"
   },
   {
-    "id": "ru:nesti:verb",
-    "word": "нести",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "actions",
-    "sub_theme": "physical_actions",
-    "transliteration": "nesti",
-    "emoji": "🎒",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Перемещать тяжесть руками в движении."
-        ],
-        "examples": [
-          "Ученик несёт тяжёлый портфель в школу."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:нести"
-    ],
-    "motion_type": "unidirectional",
-    "aspect": "imperfective",
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "pos": "verb",
-    "sense_group": "ru:нести:verb"
-  },
-  {
     "id": "ru:gotovit:verb",
     "word": "готовить",
     "level": "A1",
@@ -3476,38 +3078,6 @@
     "sense_group": "ru:класть:verb"
   },
   {
-    "id": "ru:ispolzovat:verb",
-    "word": "использовать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "ispolzovat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Пользоваться чем-либо."
-        ],
-        "examples": [
-          "Ученики используют новые компьютеры на школьном уроке."
-        ]
-      }
-    },
-    "theme": "actions",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "emoji": "🛠️",
-    "no_antonym": true,
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "biaspectual",
-    "pos": "verb",
-    "sense_group": "ru:использовать:verb"
-  },
-  {
     "id": "ru:probovat:verb",
     "word": "пробовать",
     "language": "ru",
@@ -3868,72 +3438,6 @@
     "sense_group": "ru:тратить:verb"
   },
   {
-    "id": "ru:nuzhdatsya:verb",
-    "word": "нуждаться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "nuzhdatsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Испытывать потребность в чем-либо."
-        ],
-        "examples": [
-          "Растения нуждаются в воде и свете."
-        ]
-      }
-    },
-    "theme": "actions",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "emoji": "🆘",
-    "no_antonym": true,
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:нуждаться"
-    ],
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:нуждаться:verb"
-  },
-  {
-    "id": "ru:nenavidet:verb",
-    "word": "ненавидеть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "nenavidet",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Испытывать сильную неприязнь."
-        ],
-        "examples": [
-          "Я ненавижу холодную погоду."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "negative_feelings",
-    "updated": "2026-12-11",
-    "emoji": "😡",
-    "no_antonym": true,
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:ненавидеть"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sb/sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:ненавидеть:verb"
-  },
-  {
     "id": "ru:naslazhdatsya:verb",
     "word": "наслаждаться",
     "language": "ru",
@@ -4062,40 +3566,6 @@
     "aspect": "imperfective",
     "pos": "verb",
     "sense_group": "ru:добавлять:verb"
-  },
-  {
-    "id": "ru:pobezhdat:verb",
-    "word": "побеждать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "pobezhdat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Быть лучшим в игре или соревновании."
-        ],
-        "examples": [
-          "Наша команда хочет побеждать в каждом матче."
-        ]
-      }
-    },
-    "theme": "actions",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "emoji": "🏆",
-    "transitivity": "prepositional",
-    "valency": [
-      "in sth"
-    ],
-    "governs_case": "prepositional",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:побеждать:verb",
-    "antonym_ids": [
-      "ru:teryat:verb"
-    ]
   },
   {
     "id": "ru:umirat:verb",

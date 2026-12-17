@@ -63,42 +63,6 @@
     "sense_group": "fr:salaire:noun"
   },
   {
-    "id": "fr:bureau-travail:noun",
-    "word": "bureau",
-    "language": "fr",
-    "form": "noun",
-    "level": "A2",
-    "introduced_at": "A2",
-    "transcription": "/by.ʁo/",
-    "cefr_views": {
-      "A2": {
-        "definitions": [
-          "Pièce où travaillent les employés."
-        ],
-        "examples": [
-          "Mon bureau se trouve au deuxième étage."
-        ]
-      }
-    },
-    "theme": "Travail & Professions",
-    "sub_theme": "Bureau et affaires",
-    "updated": "2026-12-11",
-    "emoji": "🏢",
-    "no_antonym": true,
-    "countability": "countable",
-    "article": "le",
-    "gender": "masculine",
-    "plural_form": "bureaux",
-    "sense": "office",
-    "sense_group": "fr:bureau:noun",
-    "sense_index": 2,
-    "sense_label": "bureau (lieu)",
-    "related_forms": [
-      "COSYtools:fr-genre:bureau"
-    ],
-    "pos": "noun"
-  },
-  {
     "id": "fr:contrat:noun",
     "word": "contrat",
     "language": "fr",
@@ -685,41 +649,8 @@
       "COSYtools:fr-conjugeur:produire"
     ],
     "pos": "verb",
-    "sense_group": "fr:produire:verb"
-  },
-  {
-    "id": "fr:postuler:verb",
-    "word": "postuler",
-    "language": "fr",
-    "form": "verb",
-    "level": "A2",
-    "introduced_at": "A2",
-    "transcription": "/pɔstyle/",
-    "is_irregular": false,
-    "aspect": "action",
-    "conjugation_class": "er",
-    "auxiliary": "avoir",
-    "emoji": "📝",
-    "cefr_views": {
-      "A2": {
-        "definitions": [
-          "Faire une demande écrite formelle pour un emploi ou un poste."
-        ],
-        "examples": [
-          "Elle veut postuler à un poste de traductrice."
-        ]
-      }
-    },
-    "no_antonym": true,
-    "theme": "Travail & Professions",
-    "sub_theme": "Professions et métiers",
-    "updated": "2026-12-13",
-    "transitivity": "intransitive",
-    "related_forms": [
-      "COSYtools:fr-conjugeur:postuler"
-    ],
-    "pos": "verb",
-    "sense_group": "fr:postuler:verb"
+    "sense_group": "fr:produire:verb",
+    "replaces": "produire"
   },
   {
     "id": "fr:promouvoir:verb",
@@ -827,7 +758,8 @@
       "COSYtools:fr-conjugeur:déléguer"
     ],
     "pos": "verb",
-    "sense_group": "fr:déléguer:verb"
+    "sense_group": "fr:déléguer:verb",
+    "replaces": "confier"
   },
   {
     "id": "fr:negocier:verb",
@@ -1482,43 +1414,6 @@
     ],
     "pos": "verb",
     "sense_group": "fr:prévoir:verb"
-  },
-  {
-    "id": "fr:remplacer:verb",
-    "word": "remplacer",
-    "language": "fr",
-    "form": "verb",
-    "level": "A2",
-    "introduced_at": "A2",
-    "transcription": "/ʁɑ̃plase/",
-    "is_irregular": false,
-    "aspect": "action",
-    "conjugation_class": "er",
-    "auxiliary": "avoir",
-    "emoji": "🔄",
-    "cefr_views": {
-      "A2": {
-        "definitions": [
-          "Prendre la place de quelqu'un ou de quelque chose."
-        ],
-        "examples": [
-          "Le nouveau logiciel remplacera l'ancien système l'année prochaine."
-        ]
-      }
-    },
-    "no_antonym": true,
-    "theme": "Travail & Professions",
-    "sub_theme": "Professions et métiers",
-    "related_forms": [
-      "COSYtools:fr-conjugeur:remplacer"
-    ],
-    "updated": "2026-12-13",
-    "transitivity": "transitive",
-    "valency": [
-      "sb/sth"
-    ],
-    "pos": "verb",
-    "sense_group": "fr:remplacer:verb"
   },
   {
     "id": "fr:promotion:noun",

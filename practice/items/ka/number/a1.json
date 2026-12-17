@@ -4,7 +4,7 @@
   "lang": "ka",
   "facet": "word.number",
   "level": "A1",
-  "count": 570,
+  "count": 585,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -205,7 +205,7 @@
       "stimulus": {
         "text": "აგვისტო",
         "emoji": "🗓️",
-        "definition": "წლის მერვე თვე."
+        "definition": "ივლისსა და სექტემბერს შორის თვე."
       },
       "options": [
         {
@@ -230,7 +230,7 @@
       "source": {
         "entry": "ka:agvisto:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%90%E1%83%92%E1%83%95%E1%83%98%E1%83%A1%E1%83%A2%E1%83%9D"
@@ -390,7 +390,7 @@
       "stimulus": {
         "text": "აპრილი",
         "emoji": "🗓️",
-        "definition": "წლის მეოთხე თვე"
+        "definition": "მარტსა და მაისს შორის თვე."
       },
       "options": [
         {
@@ -415,7 +415,7 @@
       "source": {
         "entry": "ka:aprili:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%90%E1%83%9E%E1%83%A0%E1%83%98%E1%83%9A%E1%83%98"
@@ -563,6 +563,53 @@
       "tags": [
         "geography",
         "nationalities_languages"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:atsmqo:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "აწმყო",
+        "emoji": "🕰️",
+        "definition": "დრო, რომელიც ახლა მიმდინარეობს."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« აწმყო » is uncountable, so it is used in the singular only. Example: აწმყო წარსულსა და მომავალს შორისაა.",
+      "source": {
+        "entry": "ka:atsmqo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%90%E1%83%AC%E1%83%9B%E1%83%A7%E1%83%9D"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -843,6 +890,53 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:avtoparekhi:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ავტოფარეხი",
+        "emoji": "🚗",
+        "definition": "სადგომი მანქანისთვის"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ავტოფარეხი » has a singular and a plural: « ავტოფარეხები ». Example: მანქანა ავტოფარეხშია.",
+      "source": {
+        "entry": "ka:avtoparekhi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%90%E1%83%95%E1%83%A2%E1%83%9D%E1%83%A4%E1%83%90%E1%83%A0%E1%83%94%E1%83%AE%E1%83%98"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -3707,7 +3801,7 @@
       "stimulus": {
         "text": "დეკემბერი",
         "emoji": "🗓️",
-        "definition": "წლის მეთორმეტე თვე"
+        "definition": "ნოემბერსა და იანვარს შორის თვე."
       },
       "options": [
         {
@@ -3732,7 +3826,7 @@
       "source": {
         "entry": "ka:dekemberi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%93%E1%83%94%E1%83%99%E1%83%94%E1%83%9B%E1%83%91%E1%83%94%E1%83%A0%E1%83%98"
@@ -3740,6 +3834,53 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:derepani:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "დერეფანი",
+        "emoji": "🚪",
+        "definition": "სივრცე, რომელიც აკავშირებს ოთახებს"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« დერეფანი » has a singular and a plural: « დერეფნები ». Example: დერეფანი სამზარეულომდე მიდის.",
+      "source": {
+        "entry": "ka:derepani:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%93%E1%83%94%E1%83%A0%E1%83%94%E1%83%A4%E1%83%90%E1%83%9C%E1%83%98"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -3779,14 +3920,14 @@
       "source": {
         "entry": "ka:dge:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%93%E1%83%A6%E1%83%94"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -3967,14 +4108,14 @@
       "source": {
         "entry": "ka:dro:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/general.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%93%E1%83%A0%E1%83%9D"
       },
       "tags": [
-        "general",
-        "abstract_concepts"
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -5435,7 +5576,7 @@
       "stimulus": {
         "text": "გაზაფხული",
         "emoji": "🌱",
-        "definition": "წელიწადის დრო ზამთარსა და ზაფხულს შორის"
+        "definition": "ზამთარსა და ზაფხულს შორის წელიწადის დრო."
       },
       "options": [
         {
@@ -5460,7 +5601,7 @@
       "source": {
         "entry": "ka:gazapkhuli:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%92%E1%83%90%E1%83%96%E1%83%90%E1%83%A4%E1%83%AE%E1%83%A3%E1%83%9A%E1%83%98"
@@ -6370,7 +6511,7 @@
       "stimulus": {
         "text": "იანვარი",
         "emoji": "🗓️",
-        "definition": "წლის პირველი თვე"
+        "definition": "დეკემბერსა და თებერვალს შორის თვე."
       },
       "options": [
         {
@@ -6395,7 +6536,7 @@
       "source": {
         "entry": "ka:ianvari:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%98%E1%83%90%E1%83%9C%E1%83%95%E1%83%90%E1%83%A0%E1%83%98"
@@ -6839,7 +6980,7 @@
       "stimulus": {
         "text": "ივლისი",
         "emoji": "🗓️",
-        "definition": "წლის მეშვიდე თვე"
+        "definition": "ივნისსა და აგვისტოს შორის თვე."
       },
       "options": [
         {
@@ -6864,7 +7005,7 @@
       "source": {
         "entry": "ka:ivlisi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%98%E1%83%95%E1%83%9A%E1%83%98%E1%83%A1%E1%83%98"
@@ -6886,7 +7027,7 @@
       "stimulus": {
         "text": "ივნისი",
         "emoji": "🗓️",
-        "definition": "წლის მეექვსე თვე"
+        "definition": "მაისსა და ივლისს შორის თვე."
       },
       "options": [
         {
@@ -6911,7 +7052,7 @@
       "source": {
         "entry": "ka:ivnisi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%98%E1%83%95%E1%83%9C%E1%83%98%E1%83%A1%E1%83%98"
@@ -7388,6 +7529,53 @@
       "tags": [
         "sports",
         "sports"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:kalendari:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "კალენდარი",
+        "emoji": "📅",
+        "definition": "დღეების, კვირებისა და თვეების ცხრილი."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« კალენდარი » has a singular and a plural: « კალენდრები ». Example: კალენდარი კედელზე კიდია.",
+      "source": {
+        "entry": "ka:kalendari:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%99%E1%83%90%E1%83%9A%E1%83%94%E1%83%9C%E1%83%93%E1%83%90%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -8572,7 +8760,7 @@
       "stimulus": {
         "text": "ხუთშაბათი",
         "emoji": "🗓️",
-        "definition": "კვირის მეოთხე დღე"
+        "definition": "ოთხშაბათსა და პარასკევს შორის დღე."
       },
       "options": [
         {
@@ -8597,7 +8785,7 @@
       "source": {
         "entry": "ka:khutshabati:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%AE%E1%83%A3%E1%83%97%E1%83%A8%E1%83%90%E1%83%91%E1%83%90%E1%83%97%E1%83%98"
@@ -9828,7 +10016,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "ka:kvira:noun#number",
+      "id": "ka:kvira-1:noun#number",
       "owner": "COSYdata",
       "lang": "ka",
       "level": "A1",
@@ -9837,8 +10025,8 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "კვირა",
-        "emoji": "🗓️",
-        "definition": "შვიდდღიანი ციკლის ბოლო დღე, დასვენების დღე."
+        "emoji": "📅",
+        "definition": "შვიდი დღის პერიოდი"
       },
       "options": [
         {
@@ -9859,11 +10047,58 @@
         }
       ],
       "answer": "both",
-      "explain": "« კვირა » has a singular and a plural: « კვირები ». Example: კვირას ოჯახთან ერთად ვატარებთ.",
+      "explain": "« კვირა » has a singular and a plural: « კვირები ». Example: მე კვირაში ორჯერ ვცურავ.",
+      "source": {
+        "entry": "ka:kvira-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%99%E1%83%95%E1%83%98%E1%83%A0%E1%83%90"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:kvira:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "კვირა",
+        "emoji": "🗓️",
+        "definition": "შაბათსა და ორშაბათს შორის დღე."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« კვირა » has a singular and a plural: « კვირები ». Example: კვირას ოჯახთან ერთად ვატარებ.",
       "source": {
         "entry": "ka:kvira:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%99%E1%83%95%E1%83%98%E1%83%A0%E1%83%90"
@@ -10400,7 +10635,7 @@
       "stimulus": {
         "text": "მაისი",
         "emoji": "🗓️",
-        "definition": "წლის მეხუთე თვე"
+        "definition": "აპრილსა და ივნისს შორის თვე."
       },
       "options": [
         {
@@ -10425,7 +10660,7 @@
       "source": {
         "entry": "ka:maisi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%90%E1%83%98%E1%83%A1%E1%83%98"
@@ -10776,7 +11011,7 @@
       "stimulus": {
         "text": "მარტი",
         "emoji": "🗓️",
-        "definition": "წლის მესამე თვე"
+        "definition": "თებერვალსა და აპრილს შორის თვე."
       },
       "options": [
         {
@@ -10801,7 +11036,7 @@
       "source": {
         "entry": "ka:marti:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%90%E1%83%A0%E1%83%A2%E1%83%98"
@@ -11656,6 +11891,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:metro:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "მეტრო",
+        "emoji": "🚇",
+        "definition": "მიწისქვეშა სარკინიგზო ტრანსპორტი დიდ ქალაქებში."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« მეტრო » has a singular and a plural: « მეტროები ». Example: მეტრო ყოველ ხუთ წუთში მოდის.",
+      "source": {
+        "entry": "ka:metro:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/transport.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%94%E1%83%A2%E1%83%A0%E1%83%9D"
+      },
+      "tags": [
+        "transport",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:meughle:noun#number",
       "owner": "COSYdata",
       "lang": "ka",
@@ -11840,6 +12122,53 @@
       "tags": [
         "navigation",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:misaghebi-otakhi:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "მისაღები ოთახი",
+        "emoji": "🛋️",
+        "definition": "ოთახი სტუმრების მისაღებად"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« მისაღები ოთახი » has a singular and a plural: « მისაღები ოთახები ». Example: მისაღებ ოთახში ვსხდებით.",
+      "source": {
+        "entry": "ka:misaghebi-otakhi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%98%E1%83%A1%E1%83%90%E1%83%A6%E1%83%94%E1%83%91%E1%83%98%20%E1%83%9D%E1%83%97%E1%83%90%E1%83%AE%E1%83%98"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -12397,6 +12726,53 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:momavali:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "მომავალი",
+        "emoji": "🔮",
+        "definition": "წინ მდგომი დრო."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« მომავალი » is uncountable, so it is used in the singular only. Example: მომავლის რწმენა გვაქვს.",
+      "source": {
+        "entry": "ka:momavali:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%9D%E1%83%9B%E1%83%90%E1%83%95%E1%83%90%E1%83%9A%E1%83%98"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -14186,7 +14562,7 @@
       "stimulus": {
         "text": "ნოემბერი",
         "emoji": "🗓️",
-        "definition": "წლის მეთერთმეტე თვე."
+        "definition": "ოქტომბერსა და დეკემბერს შორის თვე."
       },
       "options": [
         {
@@ -14211,7 +14587,7 @@
       "source": {
         "entry": "ka:noemberi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%9C%E1%83%9D%E1%83%94%E1%83%9B%E1%83%91%E1%83%94%E1%83%A0%E1%83%98"
@@ -14420,7 +14796,7 @@
       "stimulus": {
         "text": "ოქტომბერი",
         "emoji": "🗓️",
-        "definition": "წლის მეათე თვე"
+        "definition": "სექტემბერსა და ნოემბერს შორის თვე."
       },
       "options": [
         {
@@ -14445,7 +14821,7 @@
       "source": {
         "entry": "ka:oktomberi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%9D%E1%83%A5%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%91%E1%83%94%E1%83%A0%E1%83%98"
@@ -14560,7 +14936,7 @@
       "stimulus": {
         "text": "ორშაბათი",
         "emoji": "📅",
-        "definition": "კვირის პირველი სამუშაო დღე"
+        "definition": "კვირასა და სამშაბათს შორის დღე."
       },
       "options": [
         {
@@ -14585,7 +14961,7 @@
       "source": {
         "entry": "ka:orshabati:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%9D%E1%83%A0%E1%83%A8%E1%83%90%E1%83%91%E1%83%90%E1%83%97%E1%83%98"
@@ -14654,7 +15030,7 @@
       "stimulus": {
         "text": "ოთხშაბათი",
         "emoji": "🗓️",
-        "definition": "კვირის მესამე დღე"
+        "definition": "სამშაბათსა და ხუთშაბათს შორის დღე."
       },
       "options": [
         {
@@ -14679,7 +15055,7 @@
       "source": {
         "entry": "ka:otkhshabati:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%9D%E1%83%97%E1%83%AE%E1%83%A8%E1%83%90%E1%83%91%E1%83%90%E1%83%97%E1%83%98"
@@ -14888,7 +15264,7 @@
       "stimulus": {
         "text": "პარასკევი",
         "emoji": "🗓️",
-        "definition": "კვირის მეხუთე დღე"
+        "definition": "ხუთშაბათსა და შაბათს შორის დღე."
       },
       "options": [
         {
@@ -14913,7 +15289,7 @@
       "source": {
         "entry": "ka:paraskevi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%9E%E1%83%90%E1%83%A0%E1%83%90%E1%83%A1%E1%83%99%E1%83%94%E1%83%95%E1%83%98"
@@ -18019,6 +18395,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:sadguri:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "სადგური",
+        "emoji": "🚉",
+        "definition": "ადგილი, სადაც მატარებლები ან ავტობუსები ჩერდებიან და მგზავრებს ემსახურებიან."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« სადგური » has a singular and a plural: « სადგურები ». Example: სადგური ქალაქის ცენტრშია.",
+      "source": {
+        "entry": "ka:sadguri:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/transport.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "transport",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:sadili:noun#number",
       "owner": "COSYdata",
       "lang": "ka",
@@ -18867,7 +19290,7 @@
       "stimulus": {
         "text": "სამშაბათი",
         "emoji": "🗓️",
-        "definition": "კვირის მეორე დღე"
+        "definition": "ორშაბათსა და ოთხშაბათს შორის დღე."
       },
       "options": [
         {
@@ -18892,7 +19315,7 @@
       "source": {
         "entry": "ka:samshabati:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%90%E1%83%9B%E1%83%A8%E1%83%90%E1%83%91%E1%83%90%E1%83%97%E1%83%98"
@@ -20039,7 +20462,7 @@
       "stimulus": {
         "text": "სექტემბერი",
         "emoji": "🗓️",
-        "definition": "წლის მეცხრე თვე"
+        "definition": "აგვისტოსა და ოქტომბერს შორის თვე."
       },
       "options": [
         {
@@ -20064,7 +20487,7 @@
       "source": {
         "entry": "ka:sektemberi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%94%E1%83%A5%E1%83%A2%E1%83%94%E1%83%9B%E1%83%91%E1%83%94%E1%83%A0%E1%83%98"
@@ -20123,6 +20546,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:sezoni:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "სეზონი",
+        "emoji": "🍂",
+        "definition": "წლის ერთი ნაწილი განსაკუთრებული ამინდით ან საქმიანობით."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« სეზონი » has a singular and a plural: « სეზონები ». Example: სეზონი გაზაფხულზე იწყება.",
+      "source": {
+        "entry": "ka:sezoni:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%94%E1%83%96%E1%83%9D%E1%83%9C%E1%83%98"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:shabat-kvira:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "შაბათ-კვირა",
+        "emoji": "🗓️",
+        "definition": "შაბათი და კვირა, სამუშაო კვირის დასვენების დღეები."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« შაბათ-კვირა » has a singular and a plural: « შაბათ-კვირები ». Example: შაბათ-კვირა ოჯახთან ერთად ვატარებ.",
+      "source": {
+        "entry": "ka:shabat-kvira:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A8%E1%83%90%E1%83%91%E1%83%90%E1%83%97-%E1%83%99%E1%83%95%E1%83%98%E1%83%A0%E1%83%90"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:shabati:noun#number",
       "owner": "COSYdata",
       "lang": "ka",
@@ -20133,7 +20650,7 @@
       "stimulus": {
         "text": "შაბათი",
         "emoji": "🗓️",
-        "definition": "კვირის მეექვსე დღე, დასვენების დღე"
+        "definition": "პარასკევსა და კვირას შორის დღე."
       },
       "options": [
         {
@@ -20158,7 +20675,7 @@
       "source": {
         "entry": "ka:shabati:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%A8%E1%83%90%E1%83%91%E1%83%90%E1%83%97%E1%83%98"
@@ -20508,7 +21025,7 @@
       "stimulus": {
         "text": "შემოდგომა",
         "emoji": "🍂",
-        "definition": "წელიწადის დრო ზაფხულსა და ზამთარს შორის"
+        "definition": "ზაფხულსა და ზამთარს შორის წელიწადის დრო."
       },
       "options": [
         {
@@ -20533,7 +21050,7 @@
       "source": {
         "entry": "ka:shemodgoma:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%A8%E1%83%94%E1%83%9B%E1%83%9D%E1%83%93%E1%83%92%E1%83%9D%E1%83%9B%E1%83%90"
@@ -23301,6 +23818,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:tarigi:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "თარიღი",
+        "emoji": "📅",
+        "definition": "თვის ან წლის კონკრეტული დღე"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« თარიღი » has a singular and a plural: « თარიღები ». Example: რა არის დღეს თარიღი?",
+      "source": {
+        "entry": "ka:tarigi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%97%E1%83%90%E1%83%A0%E1%83%98%E1%83%A6%E1%83%98"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:tavi:noun#number",
       "owner": "COSYdata",
       "lang": "ka",
@@ -23499,7 +24063,7 @@
       "stimulus": {
         "text": "თებერვალი",
         "emoji": "🗓️",
-        "definition": "წლის მეორე თვე"
+        "definition": "იანვარსა და მარტს შორის თვე."
       },
       "options": [
         {
@@ -23524,7 +24088,7 @@
       "source": {
         "entry": "ka:tebervali:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%97%E1%83%94%E1%83%91%E1%83%94%E1%83%A0%E1%83%95%E1%83%90%E1%83%9A%E1%83%98"
@@ -24472,6 +25036,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:tsarsuli:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "წარსული",
+        "emoji": "⏳",
+        "definition": "გავლილი დრო."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« წარსული » is uncountable, so it is used in the singular only. Example: წარსულის გახსენება უყვარს.",
+      "source": {
+        "entry": "ka:tsarsuli:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%AC%E1%83%90%E1%83%A0%E1%83%A1%E1%83%A3%E1%83%9A%E1%83%98"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:tseli-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "წელი",
+        "emoji": "📆",
+        "definition": "თორმეტი თვის პერიოდი"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« წელი » has a singular and a plural: « წლები ». Example: ყოველ წელს მთაში მივდივარ.",
+      "source": {
+        "entry": "ka:tseli-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%AC%E1%83%94%E1%83%9A%E1%83%98"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:tseli:noun#number",
       "owner": "COSYdata",
       "lang": "ka",
@@ -25266,6 +25924,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:tualeti:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ტუალეტი",
+        "emoji": "🚻",
+        "definition": "ოთახი დასაბანად და ტუალეტისთვის"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ტუალეტი » has a singular and a plural: « ტუალეტები ». Example: ტუალეტი დერეფნის ბოლოსაა.",
+      "source": {
+        "entry": "ka:tualeti:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A2%E1%83%A3%E1%83%90%E1%83%9A%E1%83%94%E1%83%A2%E1%83%98"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:turi:noun#number",
       "owner": "COSYdata",
       "lang": "ka",
@@ -25488,7 +26193,7 @@
       "source": {
         "entry": "ka:tve:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%97%E1%83%95%E1%83%94"
@@ -26259,7 +26964,7 @@
       "stimulus": {
         "text": "ზამთარი",
         "emoji": "❄️",
-        "definition": "წელიწადის ყველაზე ცივი დრო"
+        "definition": "შემოდგომასა და გაზაფხულს შორის წელიწადის დრო."
       },
       "options": [
         {
@@ -26284,7 +26989,7 @@
       "source": {
         "entry": "ka:zamtari:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%96%E1%83%90%E1%83%9B%E1%83%97%E1%83%90%E1%83%A0%E1%83%98"
@@ -26306,7 +27011,7 @@
       "stimulus": {
         "text": "ზაფხული",
         "emoji": "☀️",
-        "definition": "წელიწადის ყველაზე თბილი დრო"
+        "definition": "გაზაფხულსა და შემოდგომას შორის წელიწადის დრო."
       },
       "options": [
         {
@@ -26331,7 +27036,7 @@
       "source": {
         "entry": "ka:zapkhuli:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ka/a1/time.json"
+        "path": "vocabulary/ka/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ka/index.html?word=%E1%83%96%E1%83%90%E1%83%A4%E1%83%AE%E1%83%A3%E1%83%9A%E1%83%98"

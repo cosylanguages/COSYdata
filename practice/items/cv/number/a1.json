@@ -4,7 +4,7 @@
   "lang": "cv",
   "facet": "word.number",
   "level": "A1",
-  "count": 191,
+  "count": 205,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -65,7 +65,7 @@
       "stimulus": {
         "text": "ака",
         "emoji": "🗓️",
-        "definition": "ҫулталӑкӑн тӑваттӑмӗш уйӑхӗ"
+        "definition": "Пушпа май хушшинчи уйӑх."
       },
       "options": [
         {
@@ -90,7 +90,7 @@
       "source": {
         "entry": "cv:aka:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D0%B0%D0%BA%D0%B0"
@@ -629,7 +629,7 @@
       "stimulus": {
         "text": "авӑн",
         "emoji": "🗓️",
-        "definition": "ҫулталӑкӑн тӑххӑрмӗш уйӑхӗ"
+        "definition": "Ҫурлапа юпа хушшинчи уйӑх."
       },
       "options": [
         {
@@ -654,7 +654,7 @@
       "source": {
         "entry": "cv:avan:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D0%B0%D0%B2%D3%91%D0%BD"
@@ -1569,7 +1569,7 @@
       "stimulus": {
         "text": "чӳк",
         "emoji": "🗓️",
-        "definition": "ҫулталӑкӑн вун пӗрремӗш уйӑхӗ"
+        "definition": "Юпапа раштав хушшинчи уйӑх."
       },
       "options": [
         {
@@ -1594,7 +1594,7 @@
       "source": {
         "entry": "cv:chuk:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D1%87%D3%B3%D0%BA"
@@ -2076,6 +2076,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:data:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "дата",
+        "emoji": "📅",
+        "definition": "уйӑхӑн е ҫулталӑкӑн пӗр кунӗ"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« дата » has a singular and a plural: « датасем ». Example: Паян мӗнле дата?",
+      "source": {
+        "entry": "cv:data:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B4%D0%B0%D1%82%D0%B0"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:divan:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -2264,6 +2311,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:erne-vece:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "эрне вӗҫӗ",
+        "emoji": "🏖️",
+        "definition": "шӑматкун тата вырсарникун — канмалли кунсем"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« эрне вӗҫӗ » is uncountable, so it is used in the singular only. Example: Эрне вӗҫӗнче эпӗ килте канса ларатӑп.",
+      "source": {
+        "entry": "cv:erne-vece:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%8D%D1%80%D0%BD%D0%B5%20%D0%B2%D3%97%D2%AB%D3%97"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:erne:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -2299,14 +2393,14 @@
       "source": {
         "entry": "cv:erne:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D1%8D%D1%80%D0%BD%D0%B5"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -2321,7 +2415,7 @@
       "stimulus": {
         "text": "эрнекун",
         "emoji": "🗓️",
-        "definition": "эрнен пиллӗкӗмӗш кунӗ"
+        "definition": "Кӗҫнерникунпе шӑматкун хушшинчи кун."
       },
       "options": [
         {
@@ -2346,10 +2440,57 @@
       "source": {
         "entry": "cv:ernekun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D1%8D%D1%80%D0%BD%D0%B5%D0%BA%D1%83%D0%BD"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:esh-kune:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ӗҫ кунӗ",
+        "emoji": "📅",
+        "definition": "тунтикунран эрнекунчченхи кун"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ӗҫ кунӗ » has a singular and a plural: « ӗҫ кунӗсем ». Example: Тунтикун — ӗҫ кунӗ.",
+      "source": {
+        "entry": "cv:esh-kune:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D3%97%D2%AB%20%D0%BA%D1%83%D0%BD%D3%97"
       },
       "tags": [
         "time",
@@ -2495,6 +2636,53 @@
       "tags": [
         "time",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:irtne-vakhat:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "иртнӗ вӑхӑт",
+        "emoji": "⌛",
+        "definition": "иртсе кайнӑ вӑхӑт"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« иртнӗ вӑхӑт » is uncountable, so it is used in the singular only. Example: Эпир иртнӗ вӑхӑтран вӗренетпӗр.",
+      "source": {
+        "entry": "cv:irtne-vakhat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B8%D1%80%D1%82%D0%BD%D3%97%20%D0%B2%D3%91%D1%85%D3%91%D1%82"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -2777,6 +2965,53 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:kalendar:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "календарь",
+        "emoji": "📅",
+        "definition": "ҫулталӑкри кунсене, эрнесене тата уйӑхсене кӑтартакан кӗнеке е таблица"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« календарь » has a singular and a plural: « календарсем ». Example: Эпӗ тӗлпулусене календаре ҫыратӑп.",
+      "source": {
+        "entry": "cv:kalendar:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -3073,7 +3308,7 @@
       "stimulus": {
         "text": "кӑрлач",
         "emoji": "🗓️",
-        "definition": "ҫулталӑкӑн пӗрремӗш уйӑхӗ"
+        "definition": "Раштавпа нарӑс хушшинчи уйӑх."
       },
       "options": [
         {
@@ -3098,7 +3333,7 @@
       "source": {
         "entry": "cv:karlach:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D0%BA%D3%91%D1%80%D0%BB%D0%B0%D1%87"
@@ -3308,7 +3543,7 @@
       "stimulus": {
         "text": "кӗр",
         "emoji": "🍂",
-        "definition": "ҫупа хӗл хушшинчи ҫулталӑк вӑхӑчӗ"
+        "definition": "Ҫупа хӗл хушшинчи ҫулталӑк вӑхӑчӗ."
       },
       "options": [
         {
@@ -3333,7 +3568,7 @@
       "source": {
         "entry": "cv:ker:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D0%BA%D3%97%D1%80"
@@ -3355,7 +3590,7 @@
       "stimulus": {
         "text": "кӗҫнерникун",
         "emoji": "🗓️",
-        "definition": "эрнен тӑваттӑмӗш кунӗ"
+        "definition": "Юнкунпа эрнекун хушшинчи кун."
       },
       "options": [
         {
@@ -3380,7 +3615,7 @@
       "source": {
         "entry": "cv:kesnernikun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D0%BA%D3%97%D2%AB%D0%BD%D0%B5%D1%80%D0%BD%D0%B8%D0%BA%D1%83%D0%BD"
@@ -3486,6 +3721,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:khalkhi-vakhat:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "хальхи вӑхӑт",
+        "emoji": "⌛",
+        "definition": "халӗ пулса иртекен вӑхӑт"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« хальхи вӑхӑт » is uncountable, so it is used in the singular only. Example: Эпир хальхи вӑхӑтра пурӑнатпӑр.",
+      "source": {
+        "entry": "cv:khalkhi-vakhat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%85%D0%B0%D0%BB%D1%8C%D1%85%D0%B8%20%D0%B2%D3%91%D1%85%D3%91%D1%82"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:khayar:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -3543,7 +3825,7 @@
       "stimulus": {
         "text": "хӗл",
         "emoji": "❄️",
-        "definition": "ҫулталӑкӑн чи сивӗ вӑхӑчӗ"
+        "definition": "Кӗрпе ҫуркунне хушшинчи ҫулталӑк вӑхӑчӗ."
       },
       "options": [
         {
@@ -3568,7 +3850,7 @@
       "source": {
         "entry": "cv:khel:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D1%85%D3%97%D0%BB"
@@ -4226,14 +4508,14 @@
       "source": {
         "entry": "cv:kun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D0%BA%D1%83%D0%BD"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -4483,7 +4765,7 @@
       "stimulus": {
         "text": "май",
         "emoji": "🗓️",
-        "definition": "ҫулталӑкӑн пиллӗкӗмӗш уйӑхӗ"
+        "definition": "Акапа ҫӗртме хушшинчи уйӑх."
       },
       "options": [
         {
@@ -4508,7 +4790,7 @@
       "source": {
         "entry": "cv:may:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D0%BC%D0%B0%D0%B9"
@@ -4516,6 +4798,53 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:minut:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "минут",
+        "emoji": "⏱️",
+        "definition": "алтмӑш ҫеккунта тан вӑхӑт виҫи"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« минут » has a singular and a plural: « минутсем ». Example: Пӗр минут кӗт.",
+      "source": {
+        "entry": "cv:minut:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BC%D0%B8%D0%BD%D1%83%D1%82"
+      },
+      "tags": [
+        "time",
+        "general"
       ]
     },
     {
@@ -4530,7 +4859,7 @@
       "stimulus": {
         "text": "нарӑс",
         "emoji": "🗓️",
-        "definition": "ҫулталӑкӑн иккӗмӗш уйӑхӗ"
+        "definition": "Кӑрлачпа пуш хушшинчи уйӑх."
       },
       "options": [
         {
@@ -4555,10 +4884,57 @@
       "source": {
         "entry": "cv:naras:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D0%BD%D0%B0%D1%80%D3%91%D1%81"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:otpusk:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "отпуск",
+        "emoji": "🏖️",
+        "definition": "ӗҫлемес вӑхӑт, кану"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« отпуск » has a singular and a plural: « отпусксем ». Example: Эпӗ отпускра ҫулла.",
+      "source": {
+        "entry": "cv:otpusk:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BE%D1%82%D0%BF%D1%83%D1%81%D0%BA"
       },
       "tags": [
         "time",
@@ -5319,6 +5695,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:pulas-vakhat:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "пулас вӑхӑт",
+        "emoji": "🔮",
+        "definition": "килес вӑхӑт"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« пулас вӑхӑт » is uncountable, so it is used in the singular only. Example: Эпир пулас вӑхӑта планлатпӑр.",
+      "source": {
+        "entry": "cv:pulas-vakhat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BF%D1%83%D0%BB%D0%B0%D1%81%20%D0%B2%D3%91%D1%85%D3%91%D1%82"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:pulem:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -5376,7 +5799,7 @@
       "stimulus": {
         "text": "пуш",
         "emoji": "🗓️",
-        "definition": "ҫулталӑкӑн виҫҫӗмӗш уйӑхӗ"
+        "definition": "Нарӑспа ака хушшинчи уйӑх."
       },
       "options": [
         {
@@ -5401,7 +5824,7 @@
       "source": {
         "entry": "cv:push:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D0%BF%D1%83%D1%88"
@@ -5423,7 +5846,7 @@
       "stimulus": {
         "text": "раштав",
         "emoji": "🗓️",
-        "definition": "ҫулталӑкӑн вун иккӗмӗш уйӑхӗ"
+        "definition": "Чӳкпе кӑрлач хушшинчи уйӑх."
       },
       "options": [
         {
@@ -5448,7 +5871,7 @@
       "source": {
         "entry": "cv:rashtav:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D1%80%D0%B0%D1%88%D1%82%D0%B0%D0%B2"
@@ -5695,6 +6118,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:sehet:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "сехет",
+        "emoji": "⏰",
+        "definition": "алтмӑш минутран тӑракан вӑхӑт виҫи"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« сехет » has a singular and a plural: « сехетсем ». Example: Пӗр сехет кӗт.",
+      "source": {
+        "entry": "cv:sehet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%81%D0%B5%D1%85%D0%B5%D1%82"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:sekund:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ҫеккунт",
+        "emoji": "⏱️",
+        "definition": "вӑхӑтӑн питӗ пӗчӗк виҫи"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ҫеккунт » has a singular and a plural: « ҫеккунтсем ». Example: Пӗр ҫеккунт кӗт.",
+      "source": {
+        "entry": "cv:sekund:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D2%AB%D0%B5%D0%BA%D0%BA%D1%83%D0%BD%D1%82"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:sertme:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -5705,7 +6222,7 @@
       "stimulus": {
         "text": "ҫӗртме",
         "emoji": "🗓️",
-        "definition": "ҫулталӑкӑн улттӑмӗш уйӑхӗ"
+        "definition": "Майпа утӑ хушшинчи уйӑх."
       },
       "options": [
         {
@@ -5730,7 +6247,7 @@
       "source": {
         "entry": "cv:sertme:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D2%AB%D3%97%D1%80%D1%82%D0%BC%D0%B5"
@@ -5832,6 +6349,53 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:sezon:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "сезон",
+        "emoji": "🌦️",
+        "definition": "ҫулталӑкӑн тӑватӑ пайӗсенчен пӗри, хӑйӗн ҫанталӑкӗпе"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« сезон » has a singular and a plural: « сезонсем ». Example: Ҫуркунне — манӑн юратнӑ сезон.",
+      "source": {
+        "entry": "cv:sezon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%81%D0%B5%D0%B7%D0%BE%D0%BD"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -5940,7 +6504,7 @@
       "stimulus": {
         "text": "шӑматкун",
         "emoji": "🗓️",
-        "definition": "эрнен улттӑмӗш кунӗ, канмалли кун"
+        "definition": "Эрнекунпа вырсарникун хушшинчи кун."
       },
       "options": [
         {
@@ -5965,7 +6529,7 @@
       "source": {
         "entry": "cv:shamatkun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D1%88%D3%91%D0%BC%D0%B0%D1%82%D0%BA%D1%83%D0%BD"
@@ -6165,6 +6729,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:shuralna-kun:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ҫуралнӑ кун",
+        "emoji": "🎂",
+        "definition": "ҫын ҫутҫанталӑка килнӗ вӑхӑт"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ҫуралнӑ кун » has a singular and a plural: « ҫуралнӑ кунсем ». Example: Ҫуралнӑ кун ячӗпе!",
+      "source": {
+        "entry": "cv:shuralna-kun:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D2%AB%D1%83%D1%80%D0%B0%D0%BB%D0%BD%D3%91%20%D0%BA%D1%83%D0%BD"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:shyv:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -6315,7 +6926,7 @@
       "stimulus": {
         "text": "ҫу",
         "emoji": "☀️",
-        "definition": "ҫулталӑкӑн чи ӑшӑ вӑхӑчӗ"
+        "definition": "Ҫуркуннепе кӗр хушшинчи ҫулталӑк вӑхӑчӗ."
       },
       "options": [
         {
@@ -6340,7 +6951,7 @@
       "source": {
         "entry": "cv:su:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D2%AB%D1%83"
@@ -6456,7 +7067,7 @@
       "stimulus": {
         "text": "ҫуркунне",
         "emoji": "🌱",
-        "definition": "хӗлпе ҫу хушшинчи ҫулталӑк вӑхӑчӗ"
+        "definition": "Хӗлпе ҫу хушшинчи ҫулталӑк вӑхӑчӗ."
       },
       "options": [
         {
@@ -6481,7 +7092,7 @@
       "source": {
         "entry": "cv:surkunne:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D2%AB%D1%83%D1%80%D0%BA%D1%83%D0%BD%D0%BD%D0%B5"
@@ -6503,7 +7114,7 @@
       "stimulus": {
         "text": "ҫурла",
         "emoji": "☀️",
-        "definition": "ҫулталӑкӑн саккӑрмӗш уйӑхӗ"
+        "definition": "Утӑпа авӑн хушшинчи уйӑх."
       },
       "options": [
         {
@@ -6528,7 +7139,7 @@
       "source": {
         "entry": "cv:surla:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D2%AB%D1%83%D1%80%D0%BB%D0%B0"
@@ -7159,7 +7770,7 @@
       "stimulus": {
         "text": "тунтикун",
         "emoji": "📅",
-        "definition": "эрнен пӗрремӗш кунӗ"
+        "definition": "Вырсарникунпа ытларикун хушшинчи кун."
       },
       "options": [
         {
@@ -7184,7 +7795,7 @@
       "source": {
         "entry": "cv:tuntikun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D1%82%D1%83%D0%BD%D1%82%D0%B8%D0%BA%D1%83%D0%BD"
@@ -7427,6 +8038,53 @@
       "tags": [
         "education",
         "academic_roles"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:uiakh-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "уйӑх",
+        "emoji": "📅",
+        "definition": "ҫулталӑкӑн вун икӗ пайӗнчен пӗри"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« уйӑх » has a singular and a plural: « уйӑхсем ». Example: Ҫу уйӑхӗ ӑшӑ.",
+      "source": {
+        "entry": "cv:uiakh-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%83%D0%B9%D3%91%D1%85"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -7770,7 +8428,7 @@
       "stimulus": {
         "text": "утӑ",
         "emoji": "🗓️",
-        "definition": "ҫулталӑкӑн ҫиччӗмӗш уйӑхӗ"
+        "definition": "Ҫӗртмепе ҫурла хушшинчи уйӑх."
       },
       "options": [
         {
@@ -7795,7 +8453,7 @@
       "source": {
         "entry": "cv:uta:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D1%83%D1%82%D3%91"
@@ -7889,14 +8547,14 @@
       "source": {
         "entry": "cv:vakhat:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/core.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D0%B2%D3%91%D1%85%D3%91%D1%82"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -8287,7 +8945,7 @@
       "stimulus": {
         "text": "вырсарникун",
         "emoji": "🗓️",
-        "definition": "эрнен ҫиччӗмӗш кунӗ, канни кунӗ"
+        "definition": "Шӑматкунпа тунтикун хушшинчи кун."
       },
       "options": [
         {
@@ -8312,7 +8970,7 @@
       "source": {
         "entry": "cv:vyrsarnikun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D0%B2%D1%8B%D1%80%D1%81%D0%B0%D1%80%D0%BD%D0%B8%D0%BA%D1%83%D0%BD"
@@ -8616,7 +9274,7 @@
       "stimulus": {
         "text": "ытларикун",
         "emoji": "🗓️",
-        "definition": "эрнен иккӗмӗш кунӗ"
+        "definition": "Тунтикунпа юнкун хушшинчи кун."
       },
       "options": [
         {
@@ -8641,7 +9299,7 @@
       "source": {
         "entry": "cv:ytlarikun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D1%8B%D1%82%D0%BB%D0%B0%D1%80%D0%B8%D0%BA%D1%83%D0%BD"
@@ -8804,7 +9462,7 @@
       "stimulus": {
         "text": "юнкун",
         "emoji": "🗓️",
-        "definition": "эрнен виҫҫӗмӗш кунӗ"
+        "definition": "Ытларикунпа кӗҫнерникун хушшинчи кун."
       },
       "options": [
         {
@@ -8829,7 +9487,7 @@
       "source": {
         "entry": "cv:yunkun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D1%8E%D0%BD%D0%BA%D1%83%D0%BD"
@@ -8851,7 +9509,7 @@
       "stimulus": {
         "text": "юпа",
         "emoji": "🗓️",
-        "definition": "ҫулталӑкӑн вуннӑмӗш уйӑхӗ"
+        "definition": "Авӑнпа чӳк хушшинчи уйӑх."
       },
       "options": [
         {
@@ -8876,7 +9534,7 @@
       "source": {
         "entry": "cv:yupa:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/cv/a1/time.json"
+        "path": "vocabulary/cv/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/cv/index.html?word=%D1%8E%D0%BF%D0%B0"

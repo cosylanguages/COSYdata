@@ -4,8 +4,102 @@
   "lang": "el",
   "facet": "word.plural",
   "level": "C1",
-  "count": 26,
+  "count": 55,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ainigma:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "αίνιγμα",
+        "emoji": "❓",
+        "definition": "κάτι δύσκολο να κατανοηθεί"
+      },
+      "options": [
+        {
+          "value": "εντάξεις",
+          "label": "εντάξεις"
+        },
+        {
+          "value": "διαστάσεις",
+          "label": "διαστάσεις"
+        },
+        {
+          "value": "αλγόριθμοι",
+          "label": "αλγόριθμοι"
+        },
+        {
+          "value": "αινίγματα",
+          "label": "αινίγματα"
+        }
+      ],
+      "answer": "αινίγματα",
+      "explain": "The plural of « αίνιγμα » is « αινίγματα ». Example: Η εξαφάνιση του εγγράφου παραμένει αίνιγμα.",
+      "source": {
+        "entry": "el:ainigma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%AF%CE%BD%CE%B9%CE%B3%CE%BC%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:aitiologisi:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "αιτιολόγηση",
+        "emoji": "🧾",
+        "definition": "εξήγηση των λόγων για μια απόφαση"
+      },
+      "options": [
+        {
+          "value": "εντάξεις",
+          "label": "εντάξεις"
+        },
+        {
+          "value": "αμφισημίες",
+          "label": "αμφισημίες"
+        },
+        {
+          "value": "αιτιολογήσεις",
+          "label": "αιτιολογήσεις"
+        },
+        {
+          "value": "διαλεκτικές",
+          "label": "διαλεκτικές"
+        }
+      ],
+      "answer": "αιτιολογήσεις",
+      "explain": "The plural of « αιτιολόγηση » is « αιτιολογήσεις ». Example: Η αιτιολόγηση της απόφασης δημοσιεύθηκε στην ιστοσελίδα.",
+      "source": {
+        "entry": "el:aitiologisi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%B9%CF%84%CE%B9%CE%BF%CE%BB%CF%8C%CE%B3%CE%B7%CF%83%CE%B7"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "el:algorithmos:noun#plural",
@@ -26,16 +120,16 @@
           "label": "αλγόριθμοι"
         },
         {
-          "value": "συνθέσεις",
-          "label": "συνθέσεις"
-        },
-        {
           "value": "αναδιανομές",
           "label": "αναδιανομές"
         },
         {
-          "value": "μεροληψίες",
-          "label": "μεροληψίες"
+          "value": "ανεπάρκειες",
+          "label": "ανεπάρκειες"
+        },
+        {
+          "value": "αμφισημίες",
+          "label": "αμφισημίες"
         }
       ],
       "answer": "αλγόριθμοι",
@@ -68,20 +162,20 @@
       },
       "options": [
         {
-          "value": "μεροληψίες",
-          "label": "μεροληψίες"
+          "value": "μεταρρυθμίσεις",
+          "label": "μεταρρυθμίσεις"
         },
         {
           "value": "αμφισημίες",
           "label": "αμφισημίες"
         },
         {
-          "value": "παρανομίες",
-          "label": "παρανομίες"
+          "value": "αιτιολογήσεις",
+          "label": "αιτιολογήσεις"
         },
         {
-          "value": "αποκλεισμοί",
-          "label": "αποκλεισμοί"
+          "value": "αναδιανομές",
+          "label": "αναδιανομές"
         }
       ],
       "answer": "αμφισημίες",
@@ -119,16 +213,16 @@
           "label": "αναδιανομές"
         },
         {
-          "value": "διαδρομές",
-          "label": "διαδρομές"
+          "value": "εντάξεις",
+          "label": "εντάξεις"
         },
         {
-          "value": "αμφισημίες",
-          "label": "αμφισημίες"
+          "value": "ανεπάρκειες",
+          "label": "ανεπάρκειες"
         },
         {
-          "value": "λογικές πλάνες",
-          "label": "λογικές πλάνες"
+          "value": "τροχιές",
+          "label": "τροχιές"
         }
       ],
       "answer": "αναδιανομές",
@@ -144,6 +238,241 @@
       "tags": [
         "money",
         "finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anatarachi:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "αναταραχή",
+        "emoji": "🌪️",
+        "definition": "βίαιη ή ξαφνική αναστάτωση"
+      },
+      "options": [
+        {
+          "value": "καταλύτες",
+          "label": "καταλύτες"
+        },
+        {
+          "value": "ενδεχόμενα",
+          "label": "ενδεχόμενα"
+        },
+        {
+          "value": "διαστάσεις",
+          "label": "διαστάσεις"
+        },
+        {
+          "value": "αναταραχές",
+          "label": "αναταραχές"
+        }
+      ],
+      "answer": "αναταραχές",
+      "explain": "The plural of « αναταραχή » is « αναταραχές ». Example: Η πολιτική αναταραχή έφερε μήνες αστάθειας.",
+      "source": {
+        "entry": "el:anatarachi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B1%CF%84%CE%B1%CF%81%CE%B1%CF%87%CE%AE"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anekdoto:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "ανέκδοτο",
+        "emoji": "💬",
+        "definition": "σύντομη προσωπική ιστορία"
+      },
+      "options": [
+        {
+          "value": "ανέκδοτα",
+          "label": "ανέκδοτα"
+        },
+        {
+          "value": "πανωλεθρίες",
+          "label": "πανωλεθρίες"
+        },
+        {
+          "value": "συνυποδηλώσεις",
+          "label": "συνυποδηλώσεις"
+        },
+        {
+          "value": "αποχρώσεις",
+          "label": "αποχρώσεις"
+        }
+      ],
+      "answer": "ανέκδοτα",
+      "explain": "The plural of « ανέκδοτο » is « ανέκδοτα ». Example: Ξεκίνησε την παρουσίαση με ένα ανέκδοτο από την πρώτη του μέρα στη δουλειά.",
+      "source": {
+        "entry": "el:anekdoto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%AD%CE%BA%CE%B4%CE%BF%CF%84%CE%BF"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:aneparkeia:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "ανεπάρκεια",
+        "emoji": "📉",
+        "definition": "έλλειψη ή ανεπαρκής ποσότητα"
+      },
+      "options": [
+        {
+          "value": "ανεπάρκειες",
+          "label": "ανεπάρκειες"
+        },
+        {
+          "value": "άσυλα",
+          "label": "άσυλα"
+        },
+        {
+          "value": "διλήμματα",
+          "label": "διλήμματα"
+        },
+        {
+          "value": "αλγόριθμοι",
+          "label": "αλγόριθμοι"
+        }
+      ],
+      "answer": "ανεπάρκειες",
+      "explain": "The plural of « ανεπάρκεια » is « ανεπάρκειες ». Example: Η ανεπάρκεια εκπαιδευμένων νοσηλευτών ανησυχεί την περιοχή.",
+      "source": {
+        "entry": "el:aneparkeia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B5%CF%80%CE%AC%CF%81%CE%BA%CE%B5%CE%B9%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anomalia:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "ανωμαλία",
+        "emoji": "📊",
+        "definition": "κάτι που διαφέρει από το κανονικό"
+      },
+      "options": [
+        {
+          "value": "σύνολα",
+          "label": "σύνολα"
+        },
+        {
+          "value": "ανωμαλίες",
+          "label": "ανωμαλίες"
+        },
+        {
+          "value": "ανεπάρκειες",
+          "label": "ανεπάρκειες"
+        },
+        {
+          "value": "διλήμματα",
+          "label": "διλήμματα"
+        }
+      ],
+      "answer": "ανωμαλίες",
+      "explain": "The plural of « ανωμαλία » is « ανωμαλίες ». Example: Η άνοδος της θερμοκρασίας τον Φεβρουάριο ήταν στατιστική ανωμαλία.",
+      "source": {
+        "entry": "el:anomalia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CF%89%CE%BC%CE%B1%CE%BB%CE%AF%CE%B1"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:apochrosi:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "απόχρωση",
+        "emoji": "🎨",
+        "definition": "μικρή διαφορά σημασίας ή χρώματος"
+      },
+      "options": [
+        {
+          "value": "ενδεχόμενα",
+          "label": "ενδεχόμενα"
+        },
+        {
+          "value": "ανέκδοτα",
+          "label": "ανέκδοτα"
+        },
+        {
+          "value": "σύνολα",
+          "label": "σύνολα"
+        },
+        {
+          "value": "αποχρώσεις",
+          "label": "αποχρώσεις"
+        }
+      ],
+      "answer": "αποχρώσεις",
+      "explain": "The plural of « απόχρωση » is « αποχρώσεις ». Example: Η μετάφραση έχασε ορισμένες αποχρώσεις του πρωτότυπου.",
+      "source": {
+        "entry": "el:apochrosi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CF%8C%CF%87%CF%81%CF%89%CF%83%CE%B7"
+      },
+      "tags": [
+        "communication",
+        "general"
       ]
     },
     {
@@ -166,16 +495,16 @@
           "label": "αποκλεισμοί"
         },
         {
-          "value": "μεταναστεύσεις",
-          "label": "μεταναστεύσεις"
+          "value": "ανωμαλίες",
+          "label": "ανωμαλίες"
         },
         {
-          "value": "διαδρομές",
-          "label": "διαδρομές"
+          "value": "συνυποδηλώσεις",
+          "label": "συνυποδηλώσεις"
         },
         {
-          "value": "προοπτικές",
-          "label": "προοπτικές"
+          "value": "αινίγματα",
+          "label": "αινίγματα"
         }
       ],
       "answer": "αποκλεισμοί",
@@ -191,6 +520,194 @@
       "tags": [
         "society",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:apoktisi:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "απόκτηση",
+        "emoji": "🏷️",
+        "definition": "διαδικασία απόκτησης κάτι· εξαγορά εταιρείας"
+      },
+      "options": [
+        {
+          "value": "παρανομίες",
+          "label": "παρανομίες"
+        },
+        {
+          "value": "αποκτήσεις",
+          "label": "αποκτήσεις"
+        },
+        {
+          "value": "αιτιολογήσεις",
+          "label": "αιτιολογήσεις"
+        },
+        {
+          "value": "λογικές πλάνες",
+          "label": "λογικές πλάνες"
+        }
+      ],
+      "answer": "αποκτήσεις",
+      "explain": "The plural of « απόκτηση » is « αποκτήσεις ». Example: Η απόκτηση της νεοφυούς επιχείρησης κόστισε 4,2 δισεκατομμύρια δολάρια.",
+      "source": {
+        "entry": "el:apoktisi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CF%8C%CE%BA%CF%84%CE%B7%CF%83%CE%B7"
+      },
+      "tags": [
+        "business",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:apospasma:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "απόσπασμα",
+        "emoji": "📑",
+        "definition": "σύντομο μέρος ενός κειμένου, ταινίας ή μουσικής"
+      },
+      "options": [
+        {
+          "value": "αναδιανομές",
+          "label": "αναδιανομές"
+        },
+        {
+          "value": "διαλεκτικές",
+          "label": "διαλεκτικές"
+        },
+        {
+          "value": "αποσπάσματα",
+          "label": "αποσπάσματα"
+        },
+        {
+          "value": "πλάνες",
+          "label": "πλάνες"
+        }
+      ],
+      "answer": "αποσπάσματα",
+      "explain": "The plural of « απόσπασμα » is « αποσπάσματα ». Example: Το άρθρο περιλαμβάνει απόσπασμα από την ομιλία του πρωθυπουργού.",
+      "source": {
+        "entry": "el:apospasma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/media.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CF%8C%CF%83%CF%80%CE%B1%CF%83%CE%BC%CE%B1"
+      },
+      "tags": [
+        "media",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:asylo:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "άσυλο",
+        "emoji": "🛡️",
+        "definition": "προστασία που παρέχεται σε πρόσφυγα"
+      },
+      "options": [
+        {
+          "value": "ανεπάρκειες",
+          "label": "ανεπάρκειες"
+        },
+        {
+          "value": "αποκτήσεις",
+          "label": "αποκτήσεις"
+        },
+        {
+          "value": "αναταραχές",
+          "label": "αναταραχές"
+        },
+        {
+          "value": "άσυλα",
+          "label": "άσυλα"
+        }
+      ],
+      "answer": "άσυλα",
+      "explain": "The plural of « άσυλο » is « άσυλα ». Example: Η χώρα του χορήγησε πολιτικό άσυλο.",
+      "source": {
+        "entry": "el:asylo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%AC%CF%83%CF%85%CE%BB%CE%BF"
+      },
+      "tags": [
+        "politics",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:asymfonia:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "ασυμφωνία",
+        "emoji": "📊",
+        "definition": "διαφορά ή ασυνέπεια μεταξύ δύο πραγμάτων"
+      },
+      "options": [
+        {
+          "value": "ασυμφωνίες",
+          "label": "ασυμφωνίες"
+        },
+        {
+          "value": "πανωλεθρίες",
+          "label": "πανωλεθρίες"
+        },
+        {
+          "value": "σύνολα",
+          "label": "σύνολα"
+        },
+        {
+          "value": "διλήμματα",
+          "label": "διλήμματα"
+        }
+      ],
+      "answer": "ασυμφωνίες",
+      "explain": "The plural of « ασυμφωνία » is « ασυμφωνίες ». Example: Υπάρχει ασυμφωνία ανάμεσα στα δεδομένα της έκθεσης και στα επίσημα στοιχεία.",
+      "source": {
+        "entry": "el:asymfonia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%83%CF%85%CE%BC%CF%86%CF%89%CE%BD%CE%AF%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {
@@ -213,16 +730,16 @@
           "label": "διαδρομές"
         },
         {
-          "value": "πρωτοπορίες",
-          "label": "πρωτοπορίες"
+          "value": "προνόμια",
+          "label": "προνόμια"
         },
         {
-          "value": "τείχη προστασίας",
-          "label": "τείχη προστασίας"
+          "value": "τεκμηριώσεις",
+          "label": "τεκμηριώσεις"
         },
         {
-          "value": "αμφισημίες",
-          "label": "αμφισημίες"
+          "value": "αινίγματα",
+          "label": "αινίγματα"
         }
       ],
       "answer": "διαδρομές",
@@ -260,16 +777,16 @@
           "label": "διακοσμήσεις"
         },
         {
-          "value": "αμφισημίες",
-          "label": "αμφισημίες"
-        },
-        {
-          "value": "αποκλεισμοί",
-          "label": "αποκλεισμοί"
-        },
-        {
           "value": "διαλεκτικές",
           "label": "διαλεκτικές"
+        },
+        {
+          "value": "πανωλεθρίες",
+          "label": "πανωλεθρίες"
+        },
+        {
+          "value": "αναδιανομές",
+          "label": "αναδιανομές"
         }
       ],
       "answer": "διακοσμήσεις",
@@ -303,20 +820,20 @@
       },
       "options": [
         {
-          "value": "θεσμοί",
-          "label": "θεσμοί"
+          "value": "ασυμφωνίες",
+          "label": "ασυμφωνίες"
         },
         {
-          "value": "αποκλεισμοί",
-          "label": "αποκλεισμοί"
+          "value": "συνυποδηλώσεις",
+          "label": "συνυποδηλώσεις"
         },
         {
           "value": "διαλεκτικές",
           "label": "διαλεκτικές"
         },
         {
-          "value": "αμφισημίες",
-          "label": "αμφισημίες"
+          "value": "εντολές",
+          "label": "εντολές"
         }
       ],
       "answer": "διαλεκτικές",
@@ -350,20 +867,20 @@
       },
       "options": [
         {
-          "value": "αλγόριθμοι",
-          "label": "αλγόριθμοι"
+          "value": "άσυλα",
+          "label": "άσυλα"
         },
         {
           "value": "διαστάσεις",
           "label": "διαστάσεις"
         },
         {
-          "value": "μεταρρυθμίσεις",
-          "label": "μεταρρυθμίσεις"
+          "value": "προηγούμενα",
+          "label": "προηγούμενα"
         },
         {
-          "value": "τείχη προστασίας",
-          "label": "τείχη προστασίας"
+          "value": "αποχρώσεις",
+          "label": "αποχρώσεις"
         }
       ],
       "answer": "διαστάσεις",
@@ -375,6 +892,100 @@
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:dilimma:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "δίλημμα",
+        "emoji": "⚖️",
+        "definition": "δύσκολη επιλογή ανάμεσα σε δύο δυνατότητες"
+      },
+      "options": [
+        {
+          "value": "διλήμματα",
+          "label": "διλήμματα"
+        },
+        {
+          "value": "καταλύτες",
+          "label": "καταλύτες"
+        },
+        {
+          "value": "τείχη προστασίας",
+          "label": "τείχη προστασίας"
+        },
+        {
+          "value": "μετριασμοί",
+          "label": "μετριασμοί"
+        }
+      ],
+      "answer": "διλήμματα",
+      "explain": "The plural of « δίλημμα » is « διλήμματα ». Example: Πρέπει να αντιμετωπίσει ένα δίλημμα: να δεχτεί τη δουλειά ή να μείνει κοντά στην οικογένεια.",
+      "source": {
+        "entry": "el:dilimma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%AF%CE%BB%CE%B7%CE%BC%CE%BC%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:endechomeno:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "ενδεχόμενο",
+        "emoji": "🎲",
+        "definition": "πιθανή ή απρόβλεπτη περίσταση"
+      },
+      "options": [
+        {
+          "value": "αναταραχές",
+          "label": "αναταραχές"
+        },
+        {
+          "value": "πανωλεθρίες",
+          "label": "πανωλεθρίες"
+        },
+        {
+          "value": "ενδεχόμενα",
+          "label": "ενδεχόμενα"
+        },
+        {
+          "value": "πολιτείες",
+          "label": "πολιτείες"
+        }
+      ],
+      "answer": "ενδεχόμενα",
+      "explain": "The plural of « ενδεχόμενο » is « ενδεχόμενα ». Example: Το σχέδιο προβλέπει κεφάλαιο για κάθε ενδεχόμενο.",
+      "source": {
+        "entry": "el:endechomeno:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%BD%CE%B4%CE%B5%CF%87%CF%8C%CE%BC%CE%B5%CE%BD%CE%BF"
       },
       "tags": [
         "general",
@@ -397,20 +1008,20 @@
       },
       "options": [
         {
-          "value": "αναδιανομές",
-          "label": "αναδιανομές"
+          "value": "σύνολα",
+          "label": "σύνολα"
         },
         {
-          "value": "λογικές πλάνες",
-          "label": "λογικές πλάνες"
+          "value": "καταλύτες",
+          "label": "καταλύτες"
         },
         {
           "value": "εντάξεις",
           "label": "εντάξεις"
         },
         {
-          "value": "διαλεκτικές",
-          "label": "διαλεκτικές"
+          "value": "ενδεχόμενα",
+          "label": "ενδεχόμενα"
         }
       ],
       "answer": "εντάξεις",
@@ -448,16 +1059,16 @@
           "label": "εντολές εισαγωγής"
         },
         {
-          "value": "αναδιανομές",
-          "label": "αναδιανομές"
+          "value": "καταλύτες",
+          "label": "καταλύτες"
         },
         {
-          "value": "μετριασμοί",
-          "label": "μετριασμοί"
+          "value": "ασυμφωνίες",
+          "label": "ασυμφωνίες"
         },
         {
-          "value": "θεσμοί",
-          "label": "θεσμοί"
+          "value": "διαστάσεις",
+          "label": "διαστάσεις"
         }
       ],
       "answer": "εντολές εισαγωγής",
@@ -477,6 +1088,194 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:entoli:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "εντολή",
+        "emoji": "📜",
+        "definition": "επίσημη εξουσία ή ανάθεση"
+      },
+      "options": [
+        {
+          "value": "εντολές",
+          "label": "εντολές"
+        },
+        {
+          "value": "τεκμηριώσεις",
+          "label": "τεκμηριώσεις"
+        },
+        {
+          "value": "αλγόριθμοι",
+          "label": "αλγόριθμοι"
+        },
+        {
+          "value": "διακοσμήσεις",
+          "label": "διακοσμήσεις"
+        }
+      ],
+      "answer": "εντολές",
+      "explain": "The plural of « εντολή » is « εντολές ». Example: Η κυβέρνηση έλαβε σαφή εντολή από τους ψηφοφόρους.",
+      "source": {
+        "entry": "el:entoli:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%BD%CF%84%CE%BF%CE%BB%CE%AE"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ierarchia:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "ιεραρχία",
+        "emoji": "🏢",
+        "definition": "σύστημα οργανωμένο κατά βαθμό ή εξουσία"
+      },
+      "options": [
+        {
+          "value": "αποκτήσεις",
+          "label": "αποκτήσεις"
+        },
+        {
+          "value": "αιτιολογήσεις",
+          "label": "αιτιολογήσεις"
+        },
+        {
+          "value": "προνόμια",
+          "label": "προνόμια"
+        },
+        {
+          "value": "ιεραρχίες",
+          "label": "ιεραρχίες"
+        }
+      ],
+      "answer": "ιεραρχίες",
+      "explain": "The plural of « ιεραρχία » is « ιεραρχίες ». Example: Στην εταιρική ιεραρχία αναφέρεται απευθείας στον γενικό διευθυντή.",
+      "source": {
+        "entry": "el:ierarchia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B9%CE%B5%CF%81%CE%B1%CF%81%CF%87%CE%AF%CE%B1"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:katalytis:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "καταλύτης",
+        "emoji": "⚡",
+        "definition": "στοιχείο που προκαλεί σημαντική αλλαγή"
+      },
+      "options": [
+        {
+          "value": "αναταραχές",
+          "label": "αναταραχές"
+        },
+        {
+          "value": "καταλύτες",
+          "label": "καταλύτες"
+        },
+        {
+          "value": "ιεραρχίες",
+          "label": "ιεραρχίες"
+        },
+        {
+          "value": "κυρώσεις",
+          "label": "κυρώσεις"
+        }
+      ],
+      "answer": "καταλύτες",
+      "explain": "The plural of « καταλύτης » is « καταλύτες ». Example: Η οικονομική κρίση ήταν καταλύτης για πολιτικές μεταρρυθμίσεις.",
+      "source": {
+        "entry": "el:katalytis:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CF%84%CE%B1%CE%BB%CF%8D%CF%84%CE%B7%CF%82"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:kyrosi:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "κύρωση",
+        "emoji": "⚖️",
+        "definition": "τιμωρία ή κυρωτικό μέτρο"
+      },
+      "options": [
+        {
+          "value": "κυρώσεις",
+          "label": "κυρώσεις"
+        },
+        {
+          "value": "ανέκδοτα",
+          "label": "ανέκδοτα"
+        },
+        {
+          "value": "προνόμια",
+          "label": "προνόμια"
+        },
+        {
+          "value": "αλγόριθμοι",
+          "label": "αλγόριθμοι"
+        }
+      ],
+      "answer": "κυρώσεις",
+      "explain": "The plural of « κύρωση » is « κυρώσεις ». Example: Η Ευρωπαϊκή Ένωση επέβαλε οικονομικές κυρώσεις στη χώρα.",
+      "source": {
+        "entry": "el:kyrosi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CF%8D%CF%81%CF%89%CF%83%CE%B7"
+      },
+      "tags": [
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:logiki-plani:noun#plural",
       "owner": "COSYdata",
       "lang": "el",
@@ -491,16 +1290,16 @@
       },
       "options": [
         {
-          "value": "παρανομίες",
-          "label": "παρανομίες"
+          "value": "αποχρώσεις",
+          "label": "αποχρώσεις"
         },
         {
-          "value": "αμφισημίες",
-          "label": "αμφισημίες"
+          "value": "αινίγματα",
+          "label": "αινίγματα"
         },
         {
-          "value": "αλγόριθμοι",
-          "label": "αλγόριθμοι"
+          "value": "διαδρομές",
+          "label": "διαδρομές"
         },
         {
           "value": "λογικές πλάνες",
@@ -538,20 +1337,20 @@
       },
       "options": [
         {
-          "value": "διακοσμήσεις",
-          "label": "διακοσμήσεις"
+          "value": "αποσπάσματα",
+          "label": "αποσπάσματα"
         },
         {
-          "value": "διαστάσεις",
-          "label": "διαστάσεις"
+          "value": "αναδιανομές",
+          "label": "αναδιανομές"
         },
         {
           "value": "μεροληψίες",
           "label": "μεροληψίες"
         },
         {
-          "value": "αμφισημίες",
-          "label": "αμφισημίες"
+          "value": "αινίγματα",
+          "label": "αινίγματα"
         }
       ],
       "answer": "μεροληψίες",
@@ -585,20 +1384,20 @@
       },
       "options": [
         {
-          "value": "αναδιανομές",
-          "label": "αναδιανομές"
+          "value": "πολιτείες",
+          "label": "πολιτείες"
         },
         {
-          "value": "εντάξεις",
-          "label": "εντάξεις"
+          "value": "καταλύτες",
+          "label": "καταλύτες"
         },
         {
           "value": "μεταναστεύσεις",
           "label": "μεταναστεύσεις"
         },
         {
-          "value": "θεσμοί",
-          "label": "θεσμοί"
+          "value": "παρανομίες",
+          "label": "παρανομίες"
         }
       ],
       "answer": "μεταναστεύσεις",
@@ -632,16 +1431,16 @@
       },
       "options": [
         {
-          "value": "προοπτικές",
-          "label": "προοπτικές"
+          "value": "διαλεκτικές",
+          "label": "διαλεκτικές"
+        },
+        {
+          "value": "εντάξεις",
+          "label": "εντάξεις"
         },
         {
           "value": "αναδιανομές",
           "label": "αναδιανομές"
-        },
-        {
-          "value": "θεσμοί",
-          "label": "θεσμοί"
         },
         {
           "value": "μεταρρυθμίσεις",
@@ -665,6 +1464,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:metavliti:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "μεταβλητή",
+        "emoji": "📈",
+        "definition": "παράγοντας που μπορεί να αλλάξει ή να μετρηθεί"
+      },
+      "options": [
+        {
+          "value": "αποκλεισμοί",
+          "label": "αποκλεισμοί"
+        },
+        {
+          "value": "προνόμια",
+          "label": "προνόμια"
+        },
+        {
+          "value": "μεταβλητές",
+          "label": "μεταβλητές"
+        },
+        {
+          "value": "πολιτείες",
+          "label": "πολιτείες"
+        }
+      ],
+      "answer": "μεταβλητές",
+      "explain": "The plural of « μεταβλητή » is « μεταβλητές ». Example: Ο χρόνος είναι σημαντική μεταβλητή στο πείραμα.",
+      "source": {
+        "entry": "el:metavliti:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CE%B5%CF%84%CE%B1%CE%B2%CE%BB%CE%B7%CF%84%CE%AE"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:methodologia:noun#plural",
       "owner": "COSYdata",
       "lang": "el",
@@ -679,16 +1525,16 @@
       },
       "options": [
         {
-          "value": "τείχη προστασίας",
-          "label": "τείχη προστασίας"
+          "value": "ασυμφωνίες",
+          "label": "ασυμφωνίες"
         },
         {
-          "value": "εντάξεις",
-          "label": "εντάξεις"
+          "value": "διλήμματα",
+          "label": "διλήμματα"
         },
         {
-          "value": "μετριασμοί",
-          "label": "μετριασμοί"
+          "value": "συνυποδηλώσεις",
+          "label": "συνυποδηλώσεις"
         },
         {
           "value": "μεθοδολογίες",
@@ -726,20 +1572,20 @@
       },
       "options": [
         {
-          "value": "μεθοδολογίες",
-          "label": "μεθοδολογίες"
+          "value": "προνόμια",
+          "label": "προνόμια"
         },
         {
-          "value": "πρωτοπορίες",
-          "label": "πρωτοπορίες"
+          "value": "αποκτήσεις",
+          "label": "αποκτήσεις"
         },
         {
           "value": "μετριασμοί",
           "label": "μετριασμοί"
         },
         {
-          "value": "λογικές πλάνες",
-          "label": "λογικές πλάνες"
+          "value": "ασυμφωνίες",
+          "label": "ασυμφωνίες"
         }
       ],
       "answer": "μετριασμοί",
@@ -759,6 +1605,147 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:omologos:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "ομόλογος",
+        "emoji": "🤝",
+        "definition": "πρόσωπο ή πράγμα που αντιστοιχεί σε άλλο"
+      },
+      "options": [
+        {
+          "value": "ομόλογοι",
+          "label": "ομόλογοι"
+        },
+        {
+          "value": "ανέκδοτα",
+          "label": "ανέκδοτα"
+        },
+        {
+          "value": "αναδιανομές",
+          "label": "αναδιανομές"
+        },
+        {
+          "value": "αλγόριθμοι",
+          "label": "αλγόριθμοι"
+        }
+      ],
+      "answer": "ομόλογοι",
+      "explain": "The plural of « ομόλογος » is « ομόλογοι ». Example: Ο Βρετανός πρωθυπουργός συνάντησε τον Γάλλο ομόλογό του στο Παρίσι.",
+      "source": {
+        "entry": "el:omologos:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BF%CE%BC%CF%8C%CE%BB%CE%BF%CE%B3%CE%BF%CF%82"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:panolethria:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "πανωλεθρία",
+        "emoji": "💥",
+        "definition": "ξαφνική και σοβαρή καταστροφή"
+      },
+      "options": [
+        {
+          "value": "πανωλεθρίες",
+          "label": "πανωλεθρίες"
+        },
+        {
+          "value": "διαστάσεις",
+          "label": "διαστάσεις"
+        },
+        {
+          "value": "ιεραρχίες",
+          "label": "ιεραρχίες"
+        },
+        {
+          "value": "αινίγματα",
+          "label": "αινίγματα"
+        }
+      ],
+      "answer": "πανωλεθρίες",
+      "explain": "The plural of « πανωλεθρία » is « πανωλεθρίες ». Example: Η κυκλοφορία του προϊόντος ήταν πανωλεθρία: τίποτα δεν λειτουργούσε.",
+      "source": {
+        "entry": "el:panolethria:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CE%BD%CF%89%CE%BB%CE%B5%CE%B8%CF%81%CE%AF%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:paradeigma:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "παράδειγμα",
+        "emoji": "🧩",
+        "definition": "τυπικό μοντέλο ή υπόδειγμα"
+      },
+      "options": [
+        {
+          "value": "παραδείγματα",
+          "label": "παραδείγματα"
+        },
+        {
+          "value": "κυρώσεις",
+          "label": "κυρώσεις"
+        },
+        {
+          "value": "πρωτοπορίες",
+          "label": "πρωτοπορίες"
+        },
+        {
+          "value": "μεταρρυθμίσεις",
+          "label": "μεταρρυθμίσεις"
+        }
+      ],
+      "answer": "παραδείγματα",
+      "explain": "The plural of « παράδειγμα » is « παραδείγματα ». Example: Η ανακάλυψη άλλαξε το παράδειγμα της ιατρικής έρευνας.",
+      "source": {
+        "entry": "el:paradeigma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CF%81%CE%AC%CE%B4%CE%B5%CE%B9%CE%B3%CE%BC%CE%B1"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:parametros:noun#plural",
       "owner": "COSYdata",
       "lang": "el",
@@ -773,20 +1760,20 @@
       },
       "options": [
         {
-          "value": "μεθοδολογίες",
-          "label": "μεθοδολογίες"
+          "value": "αμφισημίες",
+          "label": "αμφισημίες"
         },
         {
           "value": "παράμετροι",
           "label": "παράμετροι"
         },
         {
-          "value": "εντάξεις",
-          "label": "εντάξεις"
+          "value": "διλήμματα",
+          "label": "διλήμματα"
         },
         {
-          "value": "διαλεκτικές",
-          "label": "διαλεκτικές"
+          "value": "καταλύτες",
+          "label": "καταλύτες"
         }
       ],
       "answer": "παράμετροι",
@@ -820,16 +1807,16 @@
       },
       "options": [
         {
-          "value": "τείχη προστασίας",
-          "label": "τείχη προστασίας"
+          "value": "αιτιολογήσεις",
+          "label": "αιτιολογήσεις"
         },
         {
-          "value": "αλγόριθμοι",
-          "label": "αλγόριθμοι"
+          "value": "διακοσμήσεις",
+          "label": "διακοσμήσεις"
         },
         {
-          "value": "πρωτοπορίες",
-          "label": "πρωτοπορίες"
+          "value": "αναταραχές",
+          "label": "αναταραχές"
         },
         {
           "value": "παρανομίες",
@@ -853,6 +1840,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:parapono:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "παράπονο",
+        "emoji": "😞",
+        "definition": "δήλωση δυσαρέσκειας"
+      },
+      "options": [
+        {
+          "value": "μεροληψίες",
+          "label": "μεροληψίες"
+        },
+        {
+          "value": "παράπονα",
+          "label": "παράπονα"
+        },
+        {
+          "value": "εντολές εισαγωγής",
+          "label": "εντολές εισαγωγής"
+        },
+        {
+          "value": "σύνολα",
+          "label": "σύνολα"
+        }
+      ],
+      "answer": "παράπονα",
+      "explain": "The plural of « παράπονο » is « παράπονα ». Example: Κατέθεσε επίσημο παράπονο για την εξυπηρέτηση.",
+      "source": {
+        "entry": "el:parapono:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CF%81%CE%AC%CF%80%CE%BF%CE%BD%CE%BF"
+      },
+      "tags": [
+        "emotions",
+        "negative_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:plani:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "πλάνη",
+        "emoji": "❌",
+        "definition": "λανθασμένη πεποίθηση ή συλλογισμός"
+      },
+      "options": [
+        {
+          "value": "πολιτείες",
+          "label": "πολιτείες"
+        },
+        {
+          "value": "πρωτοπορίες",
+          "label": "πρωτοπορίες"
+        },
+        {
+          "value": "αμφισημίες",
+          "label": "αμφισημίες"
+        },
+        {
+          "value": "πλάνες",
+          "label": "πλάνες"
+        }
+      ],
+      "answer": "πλάνες",
+      "explain": "The plural of « πλάνη » is « πλάνες ». Example: Η ιδέα ότι τα χρήματα φέρνουν την ευτυχία είναι κοινή πλάνη.",
+      "source": {
+        "entry": "el:plani:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%BB%CE%AC%CE%BD%CE%B7"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:politeia:noun#plural",
       "owner": "COSYdata",
       "lang": "el",
@@ -871,16 +1952,16 @@
           "label": "πολιτείες"
         },
         {
-          "value": "αποκλεισμοί",
-          "label": "αποκλεισμοί"
+          "value": "αναδιανομές",
+          "label": "αναδιανομές"
         },
         {
-          "value": "διαδρομές",
-          "label": "διαδρομές"
+          "value": "ομόλογοι",
+          "label": "ομόλογοι"
         },
         {
-          "value": "διακοσμήσεις",
-          "label": "διακοσμήσεις"
+          "value": "ιεραρχίες",
+          "label": "ιεραρχίες"
         }
       ],
       "answer": "πολιτείες",
@@ -900,7 +1981,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "el:prooptiki:noun#plural",
+      "id": "el:proigoumeno:noun#plural",
       "owner": "COSYdata",
       "lang": "el",
       "level": "C1",
@@ -908,41 +1989,88 @@
       "format": "choice",
       "prompt": "Choose the plural form.",
       "stimulus": {
-        "text": "προοπτική",
-        "emoji": "🔭",
-        "definition": "Η άποψη από την οποία βλέπουμε κάτι ή η μελλοντική εξέλιξη."
+        "text": "προηγούμενο",
+        "emoji": "📚",
+        "definition": "πράξη ή απόφαση που χρησιμεύει ως παράδειγμα"
       },
       "options": [
         {
-          "value": "προοπτικές",
-          "label": "προοπτικές"
+          "value": "αιτιολογήσεις",
+          "label": "αιτιολογήσεις"
         },
         {
-          "value": "διαδρομές",
-          "label": "διαδρομές"
+          "value": "ασυμφωνίες",
+          "label": "ασυμφωνίες"
         },
         {
-          "value": "μεταναστεύσεις",
-          "label": "μεταναστεύσεις"
+          "value": "ανωμαλίες",
+          "label": "ανωμαλίες"
         },
         {
-          "value": "διακοσμήσεις",
-          "label": "διακοσμήσεις"
+          "value": "προηγούμενα",
+          "label": "προηγούμενα"
         }
       ],
-      "answer": "προοπτικές",
-      "explain": "The plural of « προοπτική » is « προοπτικές ». Example: Η προοπτική της οικονομίας είναι θετική.",
+      "answer": "προηγούμενα",
+      "explain": "The plural of « προηγούμενο » is « προηγούμενα ». Example: Η απόφαση δημιούργησε νομικό προηγούμενο για παρόμοιες υποθέσεις.",
       "source": {
-        "entry": "el:prooptiki:noun",
+        "entry": "el:proigoumeno:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/c1/general.json"
+        "path": "vocabulary/el/c1/law.json"
       },
       "links": {
-        "entry": "vocabulary/el/index.html?word=%CF%80%CF%81%CE%BF%CE%BF%CF%80%CF%84%CE%B9%CE%BA%CE%AE"
+        "entry": "vocabulary/el/index.html?word=%CF%80%CF%81%CE%BF%CE%B7%CE%B3%CE%BF%CF%8D%CE%BC%CE%B5%CE%BD%CE%BF"
       },
       "tags": [
-        "general",
-        "abstract_concepts"
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:pronomio:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "προνόμιο",
+        "emoji": "👑",
+        "definition": "αποκλειστικό δικαίωμα ή πλεονέκτημα"
+      },
+      "options": [
+        {
+          "value": "προνόμια",
+          "label": "προνόμια"
+        },
+        {
+          "value": "μεταρρυθμίσεις",
+          "label": "μεταρρυθμίσεις"
+        },
+        {
+          "value": "καταλύτες",
+          "label": "καταλύτες"
+        },
+        {
+          "value": "τροχιές",
+          "label": "τροχιές"
+        }
+      ],
+      "answer": "προνόμια",
+      "explain": "The plural of « προνόμιο » is « προνόμια ». Example: Είναι προνόμιο του διευθυντή να εγκρίνει τις άδειες.",
+      "source": {
+        "entry": "el:pronomio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CF%81%CE%BF%CE%BD%CF%8C%CE%BC%CE%B9%CE%BF"
+      },
+      "tags": [
+        "work",
+        "general"
       ]
     },
     {
@@ -965,16 +2093,16 @@
           "label": "προτεραιότητες"
         },
         {
-          "value": "πολιτείες",
-          "label": "πολιτείες"
+          "value": "συνυποδηλώσεις",
+          "label": "συνυποδηλώσεις"
         },
         {
-          "value": "αποκλεισμοί",
-          "label": "αποκλεισμοί"
+          "value": "αλγόριθμοι",
+          "label": "αλγόριθμοι"
         },
         {
-          "value": "διαλεκτικές",
-          "label": "διαλεκτικές"
+          "value": "αινίγματα",
+          "label": "αινίγματα"
         }
       ],
       "answer": "προτεραιότητες",
@@ -1012,16 +2140,16 @@
           "label": "πρωτοπορίες"
         },
         {
-          "value": "τεκμηριώσεις",
-          "label": "τεκμηριώσεις"
+          "value": "ανέκδοτα",
+          "label": "ανέκδοτα"
         },
         {
-          "value": "παρανομίες",
-          "label": "παρανομίες"
+          "value": "αναταραχές",
+          "label": "αναταραχές"
         },
         {
-          "value": "διαλεκτικές",
-          "label": "διαλεκτικές"
+          "value": "αναδιανομές",
+          "label": "αναδιανομές"
         }
       ],
       "answer": "πρωτοπορίες",
@@ -1036,6 +2164,100 @@
       },
       "tags": [
         "arts",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:simeioanaforas:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "σημείο αναφοράς",
+        "emoji": "📏",
+        "definition": "πρότυπο σύγκρισης"
+      },
+      "options": [
+        {
+          "value": "σημεία αναφοράς",
+          "label": "σημεία αναφοράς"
+        },
+        {
+          "value": "ανωμαλίες",
+          "label": "ανωμαλίες"
+        },
+        {
+          "value": "ομόλογοι",
+          "label": "ομόλογοι"
+        },
+        {
+          "value": "ανέκδοτα",
+          "label": "ανέκδοτα"
+        }
+      ],
+      "answer": "σημεία αναφοράς",
+      "explain": "The plural of « σημείο αναφοράς » is « σημεία αναφοράς ». Example: Τα αποτελέσματα αποτελούν σημείο αναφοράς για μελλοντικές μελέτες.",
+      "source": {
+        "entry": "el:simeioanaforas:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CE%B7%CE%BC%CE%B5%CE%AF%CE%BF%20%CE%B1%CE%BD%CE%B1%CF%86%CE%BF%CF%81%CE%AC%CF%82"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:synolo:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "σύνολο",
+        "emoji": "➕",
+        "definition": "συνολικό ή συνδυασμένο ποσό"
+      },
+      "options": [
+        {
+          "value": "αιτιολογήσεις",
+          "label": "αιτιολογήσεις"
+        },
+        {
+          "value": "προηγούμενα",
+          "label": "προηγούμενα"
+        },
+        {
+          "value": "τεκμηριώσεις",
+          "label": "τεκμηριώσεις"
+        },
+        {
+          "value": "σύνολα",
+          "label": "σύνολα"
+        }
+      ],
+      "answer": "σύνολα",
+      "explain": "The plural of « σύνολο » is « σύνολα ». Example: Το σύνολο των βαθμών καθορίζει την τελική σου θέση.",
+      "source": {
+        "entry": "el:synolo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%8D%CE%BD%CE%BF%CE%BB%CE%BF"
+      },
+      "tags": [
+        "science",
         "general"
       ]
     },
@@ -1059,16 +2281,16 @@
           "label": "συνθέσεις"
         },
         {
-          "value": "αναδιανομές",
-          "label": "αναδιανομές"
+          "value": "αλγόριθμοι",
+          "label": "αλγόριθμοι"
         },
         {
-          "value": "παράμετροι",
-          "label": "παράμετροι"
+          "value": "σημεία αναφοράς",
+          "label": "σημεία αναφοράς"
         },
         {
-          "value": "αμφισημίες",
-          "label": "αμφισημίες"
+          "value": "αινίγματα",
+          "label": "αινίγματα"
         }
       ],
       "answer": "συνθέσεις",
@@ -1083,6 +2305,53 @@
       },
       "tags": [
         "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:synypodilosi:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "συνυποδήλωση",
+        "emoji": "💬",
+        "definition": "πρόσθετη σημασία ή χροιά μιας λέξης"
+      },
+      "options": [
+        {
+          "value": "άσυλα",
+          "label": "άσυλα"
+        },
+        {
+          "value": "εντάξεις",
+          "label": "εντάξεις"
+        },
+        {
+          "value": "αποχρώσεις",
+          "label": "αποχρώσεις"
+        },
+        {
+          "value": "συνυποδηλώσεις",
+          "label": "συνυποδηλώσεις"
+        }
+      ],
+      "answer": "συνυποδηλώσεις",
+      "explain": "The plural of « συνυποδήλωση » is « συνυποδηλώσεις ». Example: Η λέξη «σπίτι» έχει έντονη συναισθηματική συνυποδήλωση.",
+      "source": {
+        "entry": "el:synypodilosi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%BD%CF%85%CF%80%CE%BF%CE%B4%CE%AE%CE%BB%CF%89%CF%83%CE%B7"
+      },
+      "tags": [
+        "communication",
         "general"
       ]
     },
@@ -1106,16 +2375,16 @@
           "label": "αποκλεισμοί"
         },
         {
-          "value": "συνθέσεις",
-          "label": "συνθέσεις"
+          "value": "αποσπάσματα",
+          "label": "αποσπάσματα"
         },
         {
           "value": "τείχη προστασίας",
           "label": "τείχη προστασίας"
         },
         {
-          "value": "μεθοδολογίες",
-          "label": "μεθοδολογίες"
+          "value": "διακοσμήσεις",
+          "label": "διακοσμήσεις"
         }
       ],
       "answer": "τείχη προστασίας",
@@ -1149,20 +2418,20 @@
       },
       "options": [
         {
-          "value": "μεθοδολογίες",
-          "label": "μεθοδολογίες"
+          "value": "διλήμματα",
+          "label": "διλήμματα"
         },
         {
-          "value": "μεταναστεύσεις",
-          "label": "μεταναστεύσεις"
+          "value": "προτεραιότητες",
+          "label": "προτεραιότητες"
         },
         {
           "value": "τεκμηριώσεις",
           "label": "τεκμηριώσεις"
         },
         {
-          "value": "διαλεκτικές",
-          "label": "διαλεκτικές"
+          "value": "αμφισημίες",
+          "label": "αμφισημίες"
         }
       ],
       "answer": "τεκμηριώσεις",
@@ -1200,16 +2469,16 @@
           "label": "θεσμοί"
         },
         {
-          "value": "εντολές εισαγωγής",
-          "label": "εντολές εισαγωγής"
+          "value": "ανέκδοτα",
+          "label": "ανέκδοτα"
         },
         {
-          "value": "διακοσμήσεις",
-          "label": "διακοσμήσεις"
+          "value": "ανωμαλίες",
+          "label": "ανωμαλίες"
         },
         {
-          "value": "προτεραιότητες",
-          "label": "προτεραιότητες"
+          "value": "μεροληψίες",
+          "label": "μεροληψίες"
         }
       ],
       "answer": "θεσμοί",
@@ -1224,6 +2493,100 @@
       },
       "tags": [
         "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:trochia:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "τροχιά",
+        "emoji": "📈",
+        "definition": "πορεία κινούμενου αντικειμένου· κατεύθυνση εξέλιξης"
+      },
+      "options": [
+        {
+          "value": "ανεπάρκειες",
+          "label": "ανεπάρκειες"
+        },
+        {
+          "value": "πλάνες",
+          "label": "πλάνες"
+        },
+        {
+          "value": "αποκλεισμοί",
+          "label": "αποκλεισμοί"
+        },
+        {
+          "value": "τροχιές",
+          "label": "τροχιές"
+        }
+      ],
+      "answer": "τροχιές",
+      "explain": "The plural of « τροχιά » is « τροχιές ». Example: Η τροχιά ανάπτυξης της εταιρείας δείχνει διπλασιασμό έως το 2028.",
+      "source": {
+        "entry": "el:trochia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CF%81%CE%BF%CF%87%CE%B9%CE%AC"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ypostiriktis:noun#plural",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "υποστηρικτής",
+        "emoji": "📢",
+        "definition": "πρόσωπο που υπερασπίζεται έναν σκοπό"
+      },
+      "options": [
+        {
+          "value": "εντάξεις",
+          "label": "εντάξεις"
+        },
+        {
+          "value": "πρωτοπορίες",
+          "label": "πρωτοπορίες"
+        },
+        {
+          "value": "ενδεχόμενα",
+          "label": "ενδεχόμενα"
+        },
+        {
+          "value": "υποστηρικτές",
+          "label": "υποστηρικτές"
+        }
+      ],
+      "answer": "υποστηρικτές",
+      "explain": "The plural of « υποστηρικτής » is « υποστηρικτές ». Example: Οι υποστηρικτές του νέου νόμου λένε ότι θα μειώσει τις ανισότητες.",
+      "source": {
+        "entry": "el:ypostiriktis:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%85%CF%80%CE%BF%CF%83%CF%84%CE%B7%CF%81%CE%B9%CE%BA%CF%84%CE%AE%CF%82"
+      },
+      "tags": [
+        "politics",
         "general"
       ]
     }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14",
-  "entries": 55408,
+  "generatedAt": "2026-12-17",
+  "entries": 56996,
   "withValency": 6185,
   "missing": 780,
   "problems": 0,
@@ -27,17 +27,17 @@
     "phrase": 18
   },
   "byLevel": {
-    "A1": 1505,
-    "A2": 1492,
+    "A1": 1506,
+    "A2": 1489,
     "B1": 1039,
-    "B2": 959,
-    "C1": 606,
-    "C2": 584
+    "B2": 960,
+    "C1": 650,
+    "C2": 541
   },
   "values": {
     "sth": 3807,
-    "sb": 650,
     "to sth": 86,
+    "sb": 650,
     "adj": 72,
     "sth to sb": 160,
     "to sb": 57,
@@ -51,10 +51,10 @@
     "with sth": 47,
     "to sb/sth": 31,
     "in sth": 71,
-    "in a place": 26,
     "that-clause": 151,
     "at sb/sth": 14,
     "of sb/sth": 13,
+    "in a place": 26,
     "sb sth": 91,
     "sb about sth": 5,
     "about sth": 22,
@@ -74,7 +74,6 @@
     "at sth": 27,
     "at a place": 4,
     "sb for sth": 5,
-    "sth for sb": 2,
     "to a place": 31,
     "gerund": 33,
     "sb do sth": 6,
@@ -82,6 +81,7 @@
     "for a place": 2,
     "sth from sb": 6,
     "sth with sth": 9,
+    "sth for sb": 2,
     "at sb": 10,
     "sth on sth": 3,
     "sth in sth": 3,
@@ -111,10 +111,10 @@
     "in sb/sth": 1,
     "as adj": 1,
     "on sb": 15,
-    "sb from gerund": 2,
     "sb from sth": 3,
     "for sb": 8,
     "around sb/sth": 4,
+    "sb from gerund": 2,
     "across sb/sth": 1,
     "sth against sth": 1,
     "upon sb/sth": 2,
@@ -501,13 +501,6 @@
       "transitivity": "transitive"
     },
     {
-      "id": "de:wahrnehmen:verb",
-      "language": "de",
-      "level": "B1",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
       "id": "de:verzichten:verb",
       "language": "de",
       "level": "B1",
@@ -711,13 +704,6 @@
       "transitivity": "transitive"
     },
     {
-      "id": "de:annehmen:verb",
-      "language": "de",
-      "level": "B1",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
       "id": "de:angeben:verb",
       "language": "de",
       "level": "B1",
@@ -831,6 +817,20 @@
     },
     {
       "id": "de:beantragen:verb",
+      "language": "de",
+      "level": "B1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "de:wahrnehmen:verb",
+      "language": "de",
+      "level": "B1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "de:annehmen:verb",
       "language": "de",
       "level": "B1",
       "form": "verb",
@@ -1215,13 +1215,6 @@
       "transitivity": "transitive"
     },
     {
-      "id": "el:ekmetallevomai:verb",
-      "language": "el",
-      "level": "B1",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
       "id": "el:engyomai:verb",
       "language": "el",
       "level": "B1",
@@ -1243,13 +1236,6 @@
       "transitivity": "transitive"
     },
     {
-      "id": "el:epimeno:verb",
-      "language": "el",
-      "level": "B1",
-      "form": "verb",
-      "transitivity": "prepositional"
-    },
-    {
       "id": "el:epivallo:verb",
       "language": "el",
       "level": "B1",
@@ -1258,13 +1244,6 @@
     },
     {
       "id": "el:paramorfono:verb",
-      "language": "el",
-      "level": "B1",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
-      "id": "el:prokalo:verb",
       "language": "el",
       "level": "B1",
       "form": "verb",
@@ -1297,6 +1276,27 @@
       "level": "B1",
       "form": "verb",
       "transitivity": "transitive"
+    },
+    {
+      "id": "el:ekmetallevomai:verb",
+      "language": "el",
+      "level": "B1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "el:prokalo:verb",
+      "language": "el",
+      "level": "B1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "el:epimeno:verb",
+      "language": "el",
+      "level": "B1",
+      "form": "verb",
+      "transitivity": "prepositional"
     },
     {
       "id": "el:analyo:verb",
@@ -1395,13 +1395,6 @@
       "level": "B2",
       "form": "verb",
       "transitivity": "transitive"
-    },
-    {
-      "id": "el:epikrato:verb",
-      "language": "el",
-      "level": "B2",
-      "form": "verb",
-      "transitivity": "prepositional"
     },
     {
       "id": "el:exago:verb",
@@ -1535,6 +1528,13 @@
       "level": "B2",
       "form": "verb",
       "transitivity": "complex_transitive"
+    },
+    {
+      "id": "el:epikrato:verb",
+      "language": "el",
+      "level": "B2",
+      "form": "verb",
+      "transitivity": "prepositional"
     },
     {
       "id": "en:apologize-to:verb",
@@ -2517,14 +2517,14 @@
       "transitivity": "transitive"
     },
     {
-      "id": "es:comprender:verb",
+      "id": "es:detestar:verb",
       "language": "es",
       "level": "A1",
       "form": "verb",
       "transitivity": "transitive"
     },
     {
-      "id": "es:detestar:verb",
+      "id": "es:comprender:verb",
       "language": "es",
       "level": "A1",
       "form": "verb",
@@ -2601,13 +2601,6 @@
       "transitivity": "transitive"
     },
     {
-      "id": "es:percibir:verb",
-      "language": "es",
-      "level": "B2",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
       "id": "es:diversificar:verb",
       "language": "es",
       "level": "B2",
@@ -2616,6 +2609,13 @@
     },
     {
       "id": "es:frenar:verb",
+      "language": "es",
+      "level": "B2",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "es:percibir:verb",
       "language": "es",
       "level": "B2",
       "form": "verb",
@@ -2651,13 +2651,6 @@
     },
     {
       "id": "fr:telephoner:verb",
-      "language": "fr",
-      "level": "A1",
-      "form": "verb",
-      "transitivity": "prepositional"
-    },
-    {
-      "id": "fr:avoir-besoin:verb",
       "language": "fr",
       "level": "A1",
       "form": "verb",
@@ -2769,6 +2762,13 @@
       "transitivity": "prepositional"
     },
     {
+      "id": "fr:avoir-besoin:verb",
+      "language": "fr",
+      "level": "A1",
+      "form": "verb",
+      "transitivity": "prepositional"
+    },
+    {
       "id": "fr:accuser:verb",
       "language": "fr",
       "level": "A2",
@@ -2790,13 +2790,6 @@
       "transitivity": "transitive"
     },
     {
-      "id": "fr:approuver:verb",
-      "language": "fr",
-      "level": "A2",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
       "id": "fr:batir:verb",
       "language": "fr",
       "level": "A2",
@@ -2812,13 +2805,6 @@
     },
     {
       "id": "fr:corriger:verb",
-      "language": "fr",
-      "level": "A2",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
-      "id": "fr:defendre:verb",
       "language": "fr",
       "level": "A2",
       "form": "verb",
@@ -2966,13 +2952,6 @@
     },
     {
       "id": "fr:etonner:verb",
-      "language": "fr",
-      "level": "A2",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
-      "id": "fr:interdire:verb",
       "language": "fr",
       "level": "A2",
       "form": "verb",
@@ -3175,6 +3154,27 @@
       "transitivity": "prepositional"
     },
     {
+      "id": "fr:defendre:verb",
+      "language": "fr",
+      "level": "A2",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "fr:approuver:verb",
+      "language": "fr",
+      "level": "A2",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "fr:interdire:verb",
+      "language": "fr",
+      "level": "A2",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
       "id": "fr:mentionner:verb",
       "language": "fr",
       "level": "B1",
@@ -3260,13 +3260,6 @@
     },
     {
       "id": "fr:acquerir:verb",
-      "language": "fr",
-      "level": "B1",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
-      "id": "fr:preceder:verb",
       "language": "fr",
       "level": "B1",
       "form": "verb",
@@ -3469,6 +3462,13 @@
       "transitivity": "transitive"
     },
     {
+      "id": "fr:preceder:verb",
+      "language": "fr",
+      "level": "B1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
       "id": "fr:aspirer:verb",
       "language": "fr",
       "level": "B2",
@@ -3511,13 +3511,6 @@
       "transitivity": "transitive"
     },
     {
-      "id": "fr:envisager:verb",
-      "language": "fr",
-      "level": "B2",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
       "id": "fr:imputer:verb",
       "language": "fr",
       "level": "B2",
@@ -3551,13 +3544,6 @@
       "level": "B2",
       "form": "verb",
       "transitivity": "transitive"
-    },
-    {
-      "id": "fr:prevaloir:verb",
-      "language": "fr",
-      "level": "B2",
-      "form": "verb",
-      "transitivity": "prepositional"
     },
     {
       "id": "fr:s-abstenir:verb",
@@ -3770,6 +3756,20 @@
       "transitivity": "transitive"
     },
     {
+      "id": "fr:envisager:verb",
+      "language": "fr",
+      "level": "B2",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "fr:prevaloir:verb",
+      "language": "fr",
+      "level": "B2",
+      "form": "verb",
+      "transitivity": "prepositional"
+    },
+    {
       "id": "hy:khndrel:verb",
       "language": "hy",
       "level": "A1",
@@ -3959,13 +3959,6 @@
       "transitivity": "prepositional"
     },
     {
-      "id": "it:coincidere:verb",
-      "language": "it",
-      "level": "B1",
-      "form": "verb",
-      "transitivity": "prepositional"
-    },
-    {
       "id": "it:conformarsi:verb",
       "language": "it",
       "level": "B1",
@@ -3981,13 +3974,6 @@
     },
     {
       "id": "it:cooperare:verb",
-      "language": "it",
-      "level": "B1",
-      "form": "verb",
-      "transitivity": "prepositional"
-    },
-    {
-      "id": "it:corrispondere:verb",
       "language": "it",
       "level": "B1",
       "form": "verb",
@@ -4125,6 +4111,20 @@
       "level": "B1",
       "form": "verb",
       "transitivity": "transitive"
+    },
+    {
+      "id": "it:coincidere:verb",
+      "language": "it",
+      "level": "B1",
+      "form": "verb",
+      "transitivity": "prepositional"
+    },
+    {
+      "id": "it:corrispondere:verb",
+      "language": "it",
+      "level": "B1",
+      "form": "verb",
+      "transitivity": "prepositional"
     },
     {
       "id": "it:appellarsi:verb",
@@ -4414,13 +4414,6 @@
       "transitivity": "transitive"
     },
     {
-      "id": "pt:compreender:verb",
-      "language": "pt",
-      "level": "A1",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
       "id": "pt:procurar:verb",
       "language": "pt",
       "level": "A1",
@@ -4435,16 +4428,16 @@
       "transitivity": "transitive"
     },
     {
-      "id": "pt:observar:verb",
+      "id": "pt:compreender:verb",
       "language": "pt",
-      "level": "A2",
+      "level": "A1",
       "form": "verb",
       "transitivity": "transitive"
     },
     {
-      "id": "ru:izuchat:verb",
-      "language": "ru",
-      "level": "A1",
+      "id": "pt:observar:verb",
+      "language": "pt",
+      "level": "A2",
       "form": "verb",
       "transitivity": "transitive"
     },
@@ -4793,6 +4786,13 @@
     },
     {
       "id": "ru:zakhotet:verb",
+      "language": "ru",
+      "level": "A1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "ru:izuchat:verb",
       "language": "ru",
       "level": "A1",
       "form": "verb",
@@ -5450,20 +5450,6 @@
       "transitivity": "transitive"
     },
     {
-      "id": "ru:predpolagat:verb",
-      "language": "ru",
-      "level": "B2",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
-      "id": "ru:predusmatrivat:verb",
-      "language": "ru",
-      "level": "B2",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
       "id": "ru:pochuyat:verb",
       "language": "ru",
       "level": "B2",
@@ -5493,6 +5479,20 @@
     },
     {
       "id": "ru:predusmotret:verb",
+      "language": "ru",
+      "level": "B2",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "ru:predpolagat:verb",
+      "language": "ru",
+      "level": "B2",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "ru:predusmatrivat:verb",
       "language": "ru",
       "level": "B2",
       "form": "verb",

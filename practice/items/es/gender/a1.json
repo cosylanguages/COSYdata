@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.gender",
   "level": "A1",
-  "count": 427,
+  "count": 449,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -111,8 +111,8 @@
         "text": "abril",
         "emoji": "🗓️",
         "transcription": "/aˈβril/",
-        "definition": "El cuarto mes del año.",
-        "example": "En abril llueve con frecuencia."
+        "definition": "el mes después de marzo y antes de mayo",
+        "example": "A menudo llueve en abril."
       },
       "options": [
         {
@@ -129,11 +129,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« abril » is masculine. Example: En abril llueve con frecuencia.",
+      "explain": "« abril » is masculine. Example: A menudo llueve en abril.",
       "source": {
         "entry": "es:abril:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=abril",
@@ -295,8 +295,8 @@
         "text": "agosto",
         "emoji": "🗓️",
         "transcription": "/aˈɣos.to/",
-        "definition": "El octavo mes del año.",
-        "example": "Agosto es un mes de vacaciones."
+        "definition": "el mes después de julio y antes de septiembre",
+        "example": "La gente toma vacaciones en agosto."
       },
       "options": [
         {
@@ -313,11 +313,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« agosto » is masculine. Example: Agosto es un mes de vacaciones.",
+      "explain": "« agosto » is masculine. Example: La gente toma vacaciones en agosto.",
       "source": {
         "entry": "es:agosto:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=agosto",
@@ -790,6 +790,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:apartamento:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "apartamento",
+        "emoji": "🏢",
+        "transcription": "/apartaˈmento/",
+        "definition": "vivienda en un edificio",
+        "example": "Vivo en un apartamento pequeño."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« apartamento » is masculine. Example: Vivo en un apartamento pequeño.",
+      "source": {
+        "entry": "es:apartamento:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=apartamento",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:arana:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -1016,6 +1062,52 @@
       "tags": [
         "arts",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:aseo:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "aseo",
+        "emoji": "🚻",
+        "transcription": "/aˈseo/",
+        "definition": "habitación con inodoro",
+        "example": "El aseo está al final del pasillo."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« aseo » is masculine. Example: El aseo está al final del pasillo.",
+      "source": {
+        "entry": "es:aseo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=aseo",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -2764,6 +2856,52 @@
       "tags": [
         "housing",
         "home_fixtures"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:calendario:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "calendario",
+        "emoji": "🗓️",
+        "transcription": "/kalenˈdaɾjo/",
+        "definition": "Los días y los meses del año.",
+        "example": "Miro el calendario para ver las vacaciones."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« calendario » is masculine. Example: Miro el calendario para ver las vacaciones.",
+      "source": {
+        "entry": "es:calendario:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=calendario",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -5159,6 +5297,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:dia-laborable:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "día laborable",
+        "emoji": "📅",
+        "transcription": "/ˈdi.a la.βoˈɾa.βle/",
+        "definition": "día de lunes a viernes",
+        "example": "El lunes es un día laborable."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« día laborable » is masculine. Example: El lunes es un día laborable.",
+      "source": {
+        "entry": "es:dia-laborable:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=d%C3%ADa%20laborable",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:dia:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -5192,7 +5376,7 @@
       "source": {
         "entry": "es:dia:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=d%C3%ADa",
@@ -5200,7 +5384,7 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -5216,8 +5400,8 @@
         "text": "diciembre",
         "emoji": "🗓️",
         "transcription": "/diˈθjem.bre/",
-        "definition": "El duodécimo mes del año.",
-        "example": "En diciembre celebramos las fiestas."
+        "definition": "el mes después de noviembre y antes de enero",
+        "example": "Nieva en diciembre."
       },
       "options": [
         {
@@ -5234,11 +5418,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« diciembre » is masculine. Example: En diciembre celebramos las fiestas.",
+      "explain": "« diciembre » is masculine. Example: Nieva en diciembre.",
       "source": {
         "entry": "es:diciembre:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=diciembre",
@@ -5400,8 +5584,8 @@
         "text": "domingo",
         "emoji": "🗓️",
         "transcription": "/doˈmiŋ.ɡo/",
-        "definition": "El séptimo día de la semana.",
-        "example": "El domingo paseo por el parque."
+        "definition": "el día después del sábado y antes del lunes",
+        "example": "El domingo descanso en casa."
       },
       "options": [
         {
@@ -5418,11 +5602,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« domingo » is masculine. Example: El domingo paseo por el parque.",
+      "explain": "« domingo » is masculine. Example: El domingo descanso en casa.",
       "source": {
         "entry": "es:domingo:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=domingo",
@@ -5584,8 +5768,8 @@
         "text": "enero",
         "emoji": "🗓️",
         "transcription": "/eˈne.ro/",
-        "definition": "El primer mes del año.",
-        "example": "En enero hace frío en España."
+        "definition": "el mes después de diciembre y antes de febrero",
+        "example": "Hace mucho frío en enero."
       },
       "options": [
         {
@@ -5602,11 +5786,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« enero » is masculine. Example: En enero hace frío en España.",
+      "explain": "« enero » is masculine. Example: Hace mucho frío en enero.",
       "source": {
         "entry": "es:enero:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=enero",
@@ -6079,6 +6263,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:estacion-1:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "estación",
+        "emoji": "🌦️",
+        "transcription": "/estaˈθjon/",
+        "definition": "una de las cuatro partes del año con su propio tiempo",
+        "example": "La primavera es mi estación favorita."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« estación » is feminine (la estación). Example: La primavera es mi estación favorita.",
+      "source": {
+        "entry": "es:estacion-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=estaci%C3%B3n",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:estadounidense:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -6458,7 +6688,7 @@
         "text": "febrero",
         "emoji": "🗓️",
         "transcription": "/feˈβre.ro/",
-        "definition": "El segundo mes del año.",
+        "definition": "el mes después de enero y antes de marzo",
         "example": "Febrero es el mes más corto."
       },
       "options": [
@@ -6480,10 +6710,56 @@
       "source": {
         "entry": "es:febrero:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=febrero",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:fecha:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "fecha",
+        "emoji": "📅",
+        "transcription": "/ˈfetʃa/",
+        "definition": "El día, el mes y el año.",
+        "example": "¿Cuál es la fecha de hoy?"
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« fecha » is feminine (la fecha). Example: ¿Cuál es la fecha de hoy?",
+      "source": {
+        "entry": "es:fecha:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=fecha",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
       },
       "tags": [
@@ -6539,6 +6815,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:feriado:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "feriado",
+        "emoji": "📅",
+        "transcription": "/feˈɾjaðo/",
+        "definition": "Día festivo.",
+        "example": "El feriado es el lunes."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« feriado » is masculine. Example: El feriado es el lunes.",
+      "source": {
+        "entry": "es:feriado:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=feriado",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:festivo:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "festivo",
+        "emoji": "📅",
+        "transcription": "/fesˈtiβo/",
+        "definition": "Día en que no se trabaja por ley.",
+        "example": "El lunes es festivo."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« festivo » is masculine. Example: El lunes es festivo.",
+      "source": {
+        "entry": "es:festivo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=festivo",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:fiesta:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -6581,6 +6949,52 @@
       "tags": [
         "communication",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:fin-de-semana:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "fin de semana",
+        "emoji": "🏖️",
+        "transcription": "/fin de seˈmana/",
+        "definition": "los días de descanso, sábado y domingo",
+        "example": "El fin de semana descanso en casa."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« fin de semana » is masculine. Example: El fin de semana descanso en casa.",
+      "source": {
+        "entry": "es:fin-de-semana:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=fin%20de%20semana",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -7090,6 +7504,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:futuro:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "futuro",
+        "emoji": "🔮",
+        "transcription": "/fuˈtuɾo/",
+        "definition": "el tiempo que todavía no ha llegado",
+        "example": "Planeamos el futuro."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« futuro » is masculine. Example: Planeamos el futuro.",
+      "source": {
+        "entry": "es:futuro:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=futuro",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:galleta:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -7132,6 +7592,52 @@
       "tags": [
         "food",
         "snacks_sweets"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:garaje:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "garaje",
+        "emoji": "🚗",
+        "transcription": "/ɡaˈɾaxe/",
+        "definition": "El lugar donde se guarda un coche.",
+        "example": "El coche duerme en el garaje."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« garaje » is masculine. Example: El coche duerme en el garaje.",
+      "source": {
+        "entry": "es:garaje:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=garaje",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -8239,6 +8745,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:hora:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "hora",
+        "emoji": "🕐",
+        "transcription": "/ˈoɾa/",
+        "definition": "Un periodo de sesenta minutos.",
+        "example": "La clase dura una hora."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« hora » is feminine (la hora). Example: La clase dura una hora.",
+      "source": {
+        "entry": "es:hora:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=hora",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "frequency_duration"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:hormiga:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -8848,8 +9400,8 @@
         "text": "invierno",
         "emoji": "❄️",
         "transcription": "/imˈbjer.no/",
-        "definition": "La estación más fría del año.",
-        "example": "En invierno cae nieve en las montañas."
+        "definition": "la estación después del otoño y antes de la primavera",
+        "example": "Hace frío en invierno."
       },
       "options": [
         {
@@ -8866,11 +9418,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« invierno » is masculine. Example: En invierno cae nieve en las montañas.",
+      "explain": "« invierno » is masculine. Example: Hace frío en invierno.",
       "source": {
         "entry": "es:invierno:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=invierno",
@@ -9354,8 +9906,8 @@
         "text": "jueves",
         "emoji": "🗓️",
         "transcription": "/ˈxwe.βes/",
-        "definition": "El cuarto día de la semana.",
-        "example": "El jueves cenamos en el restaurante."
+        "definition": "el día después del miércoles y antes del viernes",
+        "example": "El jueves mi madre hace sopa."
       },
       "options": [
         {
@@ -9372,11 +9924,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« jueves » is masculine. Example: El jueves cenamos en el restaurante.",
+      "explain": "« jueves » is masculine. Example: El jueves mi madre hace sopa.",
       "source": {
         "entry": "es:jueves:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=jueves",
@@ -9538,8 +10090,8 @@
         "text": "julio",
         "emoji": "🗓️",
         "transcription": "/ˈxu.ljo/",
-        "definition": "El séptimo mes del año.",
-        "example": "En julio voy a la playa."
+        "definition": "el mes después de junio y antes de agosto",
+        "example": "Julio es normalmente muy caluroso."
       },
       "options": [
         {
@@ -9556,11 +10108,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« julio » is masculine. Example: En julio voy a la playa.",
+      "explain": "« julio » is masculine. Example: Julio es normalmente muy caluroso.",
       "source": {
         "entry": "es:julio:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=julio",
@@ -9584,8 +10136,8 @@
         "text": "junio",
         "emoji": "🗓️",
         "transcription": "/ˈxu.njo/",
-        "definition": "El sexto mes del año.",
-        "example": "En junio empieza el verano."
+        "definition": "el mes después de mayo y antes de julio",
+        "example": "El verano empieza en junio."
       },
       "options": [
         {
@@ -9602,11 +10154,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« junio » is masculine. Example: En junio empieza el verano.",
+      "explain": "« junio » is masculine. Example: El verano empieza en junio.",
       "source": {
         "entry": "es:junio:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=junio",
@@ -10457,8 +11009,8 @@
         "text": "lunes",
         "emoji": "📅",
         "transcription": "/ˈlu.nes/",
-        "definition": "El primer día de la semana laboral.",
-        "example": "El lunes empiezo a trabajar."
+        "definition": "el día después del domingo y antes del martes",
+        "example": "El lunes voy a la escuela."
       },
       "options": [
         {
@@ -10475,11 +11027,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« lunes » is masculine. Example: El lunes empiezo a trabajar.",
+      "explain": "« lunes » is masculine. Example: El lunes voy a la escuela.",
       "source": {
         "entry": "es:lunes:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=lunes",
@@ -11009,8 +11561,8 @@
         "text": "martes",
         "emoji": "🗓️",
         "transcription": "/ˈmar.tes/",
-        "definition": "El segundo día de la semana.",
-        "example": "Los martes tengo clase de español."
+        "definition": "el día después del lunes y antes del miércoles",
+        "example": "El martes tenemos clase de español."
       },
       "options": [
         {
@@ -11027,11 +11579,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« martes » is masculine. Example: Los martes tengo clase de español.",
+      "explain": "« martes » is masculine. Example: El martes tenemos clase de español.",
       "source": {
         "entry": "es:martes:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=martes",
@@ -11055,8 +11607,8 @@
         "text": "marzo",
         "emoji": "🗓️",
         "transcription": "/ˈmar.θo/",
-        "definition": "El tercer mes del año.",
-        "example": "En marzo empieza la primavera."
+        "definition": "el mes después de febrero y antes de abril",
+        "example": "La primavera empieza en marzo."
       },
       "options": [
         {
@@ -11073,11 +11625,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« marzo » is masculine. Example: En marzo empieza la primavera.",
+      "explain": "« marzo » is masculine. Example: La primavera empieza en marzo.",
       "source": {
         "entry": "es:marzo:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=marzo",
@@ -11101,8 +11653,8 @@
         "text": "mayo",
         "emoji": "🗓️",
         "transcription": "/ˈma.ʝo/",
-        "definition": "El quinto mes del año.",
-        "example": "Mayo es un mes hermoso y florido."
+        "definition": "el mes después de abril y antes de junio",
+        "example": "Los días son cálidos en mayo."
       },
       "options": [
         {
@@ -11119,11 +11671,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« mayo » is masculine. Example: Mayo es un mes hermoso y florido.",
+      "explain": "« mayo » is masculine. Example: Los días son cálidos en mayo.",
       "source": {
         "entry": "es:mayo:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=mayo",
@@ -11353,7 +11905,7 @@
       "source": {
         "entry": "es:mes:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=mes",
@@ -11361,7 +11913,7 @@
       },
       "tags": [
         "time",
-        "time_periods"
+        "days_months_seasons"
       ]
     },
     {
@@ -11498,6 +12050,52 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:metro:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "metro",
+        "emoji": "🚇",
+        "transcription": "/ˈmetɾo/",
+        "definition": "El tren que va bajo la ciudad.",
+        "example": "El metro llega pronto."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« metro » is masculine. Example: El metro llega pronto.",
+      "source": {
+        "entry": "es:metro:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/transport.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=metro",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "transport",
+        "general"
       ]
     },
     {
@@ -11697,8 +12295,8 @@
         "text": "miércoles",
         "emoji": "🗓️",
         "transcription": "/ˈmjer.ko.les/",
-        "definition": "El tercer día de la semana.",
-        "example": "El miércoles voy al gimnasio."
+        "definition": "el día después del martes y antes del jueves",
+        "example": "El miércoles ella trabaja en casa."
       },
       "options": [
         {
@@ -11715,11 +12313,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« miércoles » is masculine. Example: El miércoles voy al gimnasio.",
+      "explain": "« miércoles » is masculine. Example: El miércoles ella trabaja en casa.",
       "source": {
         "entry": "es:miercoles:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=mi%C3%A9rcoles",
@@ -11774,6 +12372,52 @@
       "tags": [
         "measurement",
         "units_scales"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:minuto:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "minuto",
+        "emoji": "⏱️",
+        "transcription": "/miˈnuto/",
+        "definition": "Un periodo de sesenta segundos.",
+        "example": "El tren llega en cinco minutos."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« minuto » is masculine. Example: El tren llega en cinco minutos.",
+      "source": {
+        "entry": "es:minuto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=minuto",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "frequency_duration"
       ]
     },
     {
@@ -12744,6 +13388,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:novia:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "novia",
+        "emoji": "💑",
+        "transcription": "/ˈnoβja/",
+        "definition": "Mujer con quien se mantiene una relación amorosa.",
+        "example": "Mi novia estudia medicina."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« novia » is feminine (la novia). Example: Mi novia estudia medicina.",
+      "source": {
+        "entry": "es:novia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=novia",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:noviembre:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -12755,8 +13445,8 @@
         "text": "noviembre",
         "emoji": "🗓️",
         "transcription": "/noˈβjem.bre/",
-        "definition": "El undécimo mes del año.",
-        "example": "En noviembre hace más viento."
+        "definition": "el mes después de octubre y antes de diciembre",
+        "example": "Hace frío en noviembre."
       },
       "options": [
         {
@@ -12773,11 +13463,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« noviembre » is masculine. Example: En noviembre hace más viento.",
+      "explain": "« noviembre » is masculine. Example: Hace frío en noviembre.",
       "source": {
         "entry": "es:noviembre:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=noviembre",
@@ -12786,6 +13476,52 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:novio:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "novio",
+        "emoji": "💑",
+        "transcription": "/ˈnoβjo/",
+        "definition": "Hombre con quien se mantiene una relación amorosa.",
+        "example": "Su novio la espera fuera."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« novio » is masculine. Example: Su novio la espera fuera.",
+      "source": {
+        "entry": "es:novio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=novio",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -12847,8 +13583,8 @@
         "text": "octubre",
         "emoji": "🗓️",
         "transcription": "/okˈtu.βre/",
-        "definition": "El décimo mes del año.",
-        "example": "En octubre las hojas cambian de color."
+        "definition": "el mes después de septiembre y antes de noviembre",
+        "example": "A menudo llueve en octubre."
       },
       "options": [
         {
@@ -12865,11 +13601,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« octubre » is masculine. Example: En octubre las hojas cambian de color.",
+      "explain": "« octubre » is masculine. Example: A menudo llueve en octubre.",
       "source": {
         "entry": "es:octubre:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=octubre",
@@ -12970,6 +13706,52 @@
       "tags": [
         "navigation",
         "cardinal_directions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:oficina:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "oficina",
+        "emoji": "🏢",
+        "transcription": "/ofiˈθina/",
+        "definition": "El lugar donde se trabaja con papeles y ordenadores.",
+        "example": "Mi oficina está en el tercer piso."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« oficina » is feminine (la oficina). Example: Mi oficina está en el tercer piso.",
+      "source": {
+        "entry": "es:oficina:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=oficina",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "work",
+        "office_business"
       ]
     },
     {
@@ -13169,8 +13951,8 @@
         "text": "otoño",
         "emoji": "🍂",
         "transcription": "/oˈto.ɲo/",
-        "definition": "La estación entre el verano y el invierno.",
-        "example": "En otoño se caen las hojas."
+        "definition": "la estación después del verano y antes del invierno",
+        "example": "Las hojas caen en otoño."
       },
       "options": [
         {
@@ -13187,11 +13969,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« otoño » is masculine. Example: En otoño se caen las hojas.",
+      "explain": "« otoño » is masculine. Example: Las hojas caen en otoño.",
       "source": {
         "entry": "es:otono:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=oto%C3%B1o",
@@ -13936,6 +14718,52 @@
       "tags": [
         "sports",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:pasado:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "pasado",
+        "emoji": "⌛",
+        "transcription": "/paˈsaðo/",
+        "definition": "el tiempo que ya ocurrió",
+        "example": "Aprendemos del pasado."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« pasado » is masculine. Example: Aprendemos del pasado.",
+      "source": {
+        "entry": "es:pasado:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=pasado",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -15412,6 +16240,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:presente:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "presente",
+        "emoji": "⌛",
+        "transcription": "/pɾeˈsente/",
+        "definition": "el tiempo que ocurre ahora",
+        "example": "Vivimos en el presente."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« presente » is masculine. Example: Vivimos en el presente.",
+      "source": {
+        "entry": "es:presente:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=presente",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:prima:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -15469,8 +16343,8 @@
         "text": "primavera",
         "emoji": "🌱",
         "transcription": "/pri.maˈβe.ra/",
-        "definition": "La estación entre el invierno y el verano.",
-        "example": "En primavera crecen las flores."
+        "definition": "la estación después del invierno y antes del verano",
+        "example": "Las flores crecen en primavera."
       },
       "options": [
         {
@@ -15487,11 +16361,11 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« primavera » is feminine (la primavera). Example: En primavera crecen las flores.",
+      "explain": "« primavera » is feminine (la primavera). Example: Las flores crecen en primavera.",
       "source": {
         "entry": "es:primavera:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=primavera",
@@ -15822,6 +16696,52 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:recibidor:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "recibidor",
+        "emoji": "🚪",
+        "transcription": "/reθiβiˈðoɾ/",
+        "definition": "habitación de entrada",
+        "example": "Dejamos los abrigos en el recibidor."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« recibidor » is masculine. Example: Dejamos los abrigos en el recibidor.",
+      "source": {
+        "entry": "es:recibidor:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=recibidor",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -16435,8 +17355,8 @@
         "text": "sábado",
         "emoji": "🗓️",
         "transcription": "/ˈsa.βa.ðo/",
-        "definition": "El sexto día de la semana, fin de semana.",
-        "example": "El sábado me gusta descansar."
+        "definition": "el día después del viernes y antes del domingo",
+        "example": "El sábado duermo hasta tarde."
       },
       "options": [
         {
@@ -16453,11 +17373,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« sábado » is masculine. Example: El sábado me gusta descansar.",
+      "explain": "« sábado » is masculine. Example: El sábado duermo hasta tarde.",
       "source": {
         "entry": "es:sabado:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=s%C3%A1bado",
@@ -16792,6 +17712,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:segundo:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "segundo",
+        "emoji": "⏱️",
+        "transcription": "/seˈɣundo/",
+        "definition": "una unidad de tiempo muy pequeña",
+        "example": "Espera un segundo."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« segundo » is masculine. Example: Espera un segundo.",
+      "source": {
+        "entry": "es:segundo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=segundo",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:semana:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -16825,7 +17791,7 @@
       "source": {
         "entry": "es:semana:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=semana",
@@ -16833,7 +17799,7 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -16849,8 +17815,8 @@
         "text": "septiembre",
         "emoji": "🗓️",
         "transcription": "/sepˈtjem.bre/",
-        "definition": "El noveno mes del año.",
-        "example": "En septiembre las clases comienzan."
+        "definition": "el mes después de agosto y antes de octubre",
+        "example": "La escuela empieza en septiembre."
       },
       "options": [
         {
@@ -16867,11 +17833,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« septiembre » is masculine. Example: En septiembre las clases comienzan.",
+      "explain": "« septiembre » is masculine. Example: La escuela empieza en septiembre.",
       "source": {
         "entry": "es:septiembre:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=septiembre",
@@ -18067,7 +19033,7 @@
       "source": {
         "entry": "es:tiempo:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=tiempo",
@@ -18075,7 +19041,7 @@
       },
       "tags": [
         "time",
-        "time_periods"
+        "days_months_seasons"
       ]
     },
     {
@@ -19000,6 +19966,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:vacaciones:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "vacaciones",
+        "emoji": "🏖️",
+        "transcription": "/bakaˈθjones/",
+        "definition": "El periodo de descanso del trabajo.",
+        "example": "Las vacaciones empiezan en agosto."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« vacaciones » is feminine. Example: Las vacaciones empiezan en agosto.",
+      "source": {
+        "entry": "es:vacaciones:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=vacaciones",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "work",
+        "office_business"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:vaso:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -19195,8 +20207,8 @@
         "text": "verano",
         "emoji": "☀️",
         "transcription": "/beˈra.no/",
-        "definition": "La estación más cálida del año.",
-        "example": "En verano vamos a la playa."
+        "definition": "la estación después de la primavera y antes del otoño",
+        "example": "Hace calor en verano."
       },
       "options": [
         {
@@ -19213,11 +20225,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« verano » is masculine. Example: En verano vamos a la playa.",
+      "explain": "« verano » is masculine. Example: Hace calor en verano.",
       "source": {
         "entry": "es:verano:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=verano",
@@ -19471,8 +20483,8 @@
         "text": "viernes",
         "emoji": "🗓️",
         "transcription": "/ˈbjer.nes/",
-        "definition": "El quinto día de la semana.",
-        "example": "El viernes salimos con amigos."
+        "definition": "el día después del jueves y antes del sábado",
+        "example": "El viernes termino el trabajo temprano."
       },
       "options": [
         {
@@ -19489,11 +20501,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« viernes » is masculine. Example: El viernes salimos con amigos.",
+      "explain": "« viernes » is masculine. Example: El viernes termino el trabajo temprano.",
       "source": {
         "entry": "es:viernes:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/es/a1/time.json"
+        "path": "vocabulary/es/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=viernes",

@@ -4,8 +4,48 @@
   "lang": "fr",
   "facet": "word.article.partitive",
   "level": "C1",
-  "count": 39,
+  "count": 42,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:bureaucratie:noun#article:partitive",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.partitive",
+      "format": "choice",
+      "prompt": "Choose the partitive article.",
+      "stimulus": {
+        "text": "___ bureaucratie",
+        "emoji": "🏛️",
+        "transcription": "/byʁɔkʁasi/",
+        "definition": "ensemble excessif de règles et de procédures officielles"
+      },
+      "options": [
+        {
+          "value": "du",
+          "label": "du"
+        },
+        {
+          "value": "de la",
+          "label": "de la"
+        }
+      ],
+      "answer": "de la",
+      "explain": "« bureaucratie » is feminine and uncountable, so « de la bureaucratie ». Example: Créer une entreprise dans ce pays implique une énorme bureaucratie.",
+      "source": {
+        "entry": "fr:bureaucratie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/administration.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=bureaucratie"
+      },
+      "tags": [
+        "Administration",
+        "Documents officiels"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "fr:caducite:noun#article:partitive",
@@ -792,6 +832,46 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:legislation:noun#article:partitive",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.partitive",
+      "format": "choice",
+      "prompt": "Choose the partitive article.",
+      "stimulus": {
+        "text": "___ législation",
+        "emoji": "📜",
+        "transcription": "/leʒislasjɔ̃/",
+        "definition": "ensemble des lois; processus d’élaboration des lois"
+      },
+      "options": [
+        {
+          "value": "du",
+          "label": "du"
+        },
+        {
+          "value": "de la",
+          "label": "de la"
+        }
+      ],
+      "answer": "de la",
+      "explain": "« législation » is feminine and uncountable, so « de la législation ». Example: Une nouvelle législation sur la protection des données entre en vigueur le mois prochain.",
+      "source": {
+        "entry": "fr:legislation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/droit--justice.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=l%C3%A9gislation"
+      },
+      "tags": [
+        "Droit & Justice",
+        "Système juridique"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:menopause:noun#article:partitive",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1296,6 +1376,46 @@
       "tags": [
         "Médias",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:serendipite:noun#article:partitive",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.partitive",
+      "format": "choice",
+      "prompt": "Choose the partitive article.",
+      "stimulus": {
+        "text": "___ sérendipité",
+        "emoji": "🍀",
+        "transcription": "/seʁɑ̃dipite/",
+        "definition": "fait de trouver quelque chose de bon par hasard"
+      },
+      "options": [
+        {
+          "value": "du",
+          "label": "du"
+        },
+        {
+          "value": "de la",
+          "label": "de la"
+        }
+      ],
+      "answer": "de la",
+      "explain": "« sérendipité » is feminine and uncountable, so « de la sérendipité ». Example: Rencontrer mon cofondateur lors d’une conférence aléatoire a été une pure sérendipité.",
+      "source": {
+        "entry": "fr:serendipite:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/vocabulaire-general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=s%C3%A9rendipit%C3%A9"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
       ]
     },
     {

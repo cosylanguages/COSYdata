@@ -4,8 +4,56 @@
   "lang": "fr",
   "facet": "word.plural",
   "level": "C1",
-  "count": 48,
+  "count": 72,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:acquisition:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "acquisition",
+        "emoji": "🏷️",
+        "transcription": "/akizisjɔ̃/",
+        "definition": "processus d’obtention de quelque chose; achat d’une entreprise"
+      },
+      "options": [
+        {
+          "value": "paradigmes",
+          "label": "paradigmes"
+        },
+        {
+          "value": "divulgations",
+          "label": "divulgations"
+        },
+        {
+          "value": "inférences",
+          "label": "inférences"
+        },
+        {
+          "value": "acquisitions",
+          "label": "acquisitions"
+        }
+      ],
+      "answer": "acquisitions",
+      "explain": "The plural of « acquisition » is « acquisitions ». Example: L’acquisition de la start-up a coûté 4,2 milliards de dollars.",
+      "source": {
+        "entry": "fr:acquisition:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/affaires--commerce.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=acquisition"
+      },
+      "tags": [
+        "Affaires & Commerce",
+        "Général"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "fr:agent-conversationnel:noun#plural",
@@ -27,16 +75,16 @@
           "label": "agents conversationnels"
         },
         {
-          "value": "épiphanies",
-          "label": "épiphanies"
+          "value": "extraits",
+          "label": "extraits"
         },
         {
-          "value": "spéculateurs",
-          "label": "spéculateurs"
+          "value": "lobbies",
+          "label": "lobbies"
         },
         {
-          "value": "antinomies",
-          "label": "antinomies"
+          "value": "débâcles",
+          "label": "débâcles"
         }
       ],
       "answer": "agents conversationnels",
@@ -52,6 +100,54 @@
       "tags": [
         "Technologie & Médias",
         "Intelligence artificielle"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:agregat:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "agrégat",
+        "emoji": "➕",
+        "transcription": "/aɡʁeɡa/",
+        "definition": "total ou montant combiné"
+      },
+      "options": [
+        {
+          "value": "itinéraires",
+          "label": "itinéraires"
+        },
+        {
+          "value": "anecdotes",
+          "label": "anecdotes"
+        },
+        {
+          "value": "endémies",
+          "label": "endémies"
+        },
+        {
+          "value": "agrégats",
+          "label": "agrégats"
+        }
+      ],
+      "answer": "agrégats",
+      "explain": "The plural of « agrégat » is « agrégats ». Example: L’agrégat des scores détermine votre classement final.",
+      "source": {
+        "entry": "fr:agregat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=agr%C3%A9gat"
+      },
+      "tags": [
+        "Science",
+        "Général"
       ]
     },
     {
@@ -75,16 +171,16 @@
           "label": "algorithmes"
         },
         {
-          "value": "invites",
-          "label": "invites"
+          "value": "infrastructures",
+          "label": "infrastructures"
         },
         {
-          "value": "faïences",
-          "label": "faïences"
+          "value": "épiphanies",
+          "label": "épiphanies"
         },
         {
-          "value": "endémies",
-          "label": "endémies"
+          "value": "agents conversationnels",
+          "label": "agents conversationnels"
         }
       ],
       "answer": "algorithmes",
@@ -100,6 +196,150 @@
       "tags": [
         "Technologie & Médias",
         "Intelligence artificielle"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:allegation:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "allégation",
+        "emoji": "🗣️",
+        "transcription": "/aleɡasjɔ̃/",
+        "definition": "affirmation selon laquelle quelqu’un a fait quelque chose de mal, sans preuve"
+      },
+      "options": [
+        {
+          "value": "dialectiques",
+          "label": "dialectiques"
+        },
+        {
+          "value": "agents conversationnels",
+          "label": "agents conversationnels"
+        },
+        {
+          "value": "allégations",
+          "label": "allégations"
+        },
+        {
+          "value": "hypophyses",
+          "label": "hypophyses"
+        }
+      ],
+      "answer": "allégations",
+      "explain": "The plural of « allégation » is « allégations ». Example: Le ministre a nié toutes les allégations de corruption.",
+      "source": {
+        "entry": "fr:allegation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/droit--justice.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=all%C3%A9gation"
+      },
+      "tags": [
+        "Droit & Justice",
+        "Système juridique"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:anecdote:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "anecdote",
+        "emoji": "💬",
+        "transcription": "/anɛkdɔt/",
+        "definition": "courte histoire personnelle intéressante"
+      },
+      "options": [
+        {
+          "value": "acquisitions",
+          "label": "acquisitions"
+        },
+        {
+          "value": "restructurations",
+          "label": "restructurations"
+        },
+        {
+          "value": "connotations",
+          "label": "connotations"
+        },
+        {
+          "value": "anecdotes",
+          "label": "anecdotes"
+        }
+      ],
+      "answer": "anecdotes",
+      "explain": "The plural of « anecdote » is « anecdotes ». Example: Il a commencé la présentation par une anecdote sur son premier jour dans l’entreprise.",
+      "source": {
+        "entry": "fr:anecdote:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=anecdote"
+      },
+      "tags": [
+        "Communication",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:anomalie:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "anomalie",
+        "emoji": "📊",
+        "transcription": "/anɔmali/",
+        "definition": "chose différente de ce qui est normal ou attendu"
+      },
+      "options": [
+        {
+          "value": "algorithmes",
+          "label": "algorithmes"
+        },
+        {
+          "value": "arbitrages",
+          "label": "arbitrages"
+        },
+        {
+          "value": "anomalies",
+          "label": "anomalies"
+        },
+        {
+          "value": "divergences",
+          "label": "divergences"
+        }
+      ],
+      "answer": "anomalies",
+      "explain": "The plural of « anomalie » is « anomalies ». Example: Le pic de température en février était une anomalie statistique.",
+      "source": {
+        "entry": "fr:anomalie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=anomalie"
+      },
+      "tags": [
+        "Science",
+        "Général"
       ]
     },
     {
@@ -122,16 +362,16 @@
           "label": "cognées"
         },
         {
-          "value": "carences",
-          "label": "carences"
+          "value": "niaiseries",
+          "label": "niaiseries"
         },
         {
           "value": "antinomies",
           "label": "antinomies"
         },
         {
-          "value": "intrusions",
-          "label": "intrusions"
+          "value": "débâcles",
+          "label": "débâcles"
         }
       ],
       "answer": "antinomies",
@@ -165,16 +405,16 @@
       },
       "options": [
         {
-          "value": "argumentations",
-          "label": "argumentations"
+          "value": "paradigmes",
+          "label": "paradigmes"
         },
         {
-          "value": "agents conversationnels",
-          "label": "agents conversationnels"
+          "value": "faïences",
+          "label": "faïences"
         },
         {
-          "value": "rouages",
-          "label": "rouages"
+          "value": "défenseurs",
+          "label": "défenseurs"
         },
         {
           "value": "arbitrages",
@@ -212,20 +452,20 @@
       },
       "options": [
         {
-          "value": "vestiges",
-          "label": "vestiges"
+          "value": "anecdotes",
+          "label": "anecdotes"
         },
         {
-          "value": "itinéraires",
-          "label": "itinéraires"
+          "value": "antinomies",
+          "label": "antinomies"
         },
         {
           "value": "argumentations",
           "label": "argumentations"
         },
         {
-          "value": "hypophyses",
-          "label": "hypophyses"
+          "value": "algorithmes",
+          "label": "algorithmes"
         }
       ],
       "answer": "argumentations",
@@ -259,16 +499,16 @@
       },
       "options": [
         {
-          "value": "argumentations",
-          "label": "argumentations"
+          "value": "dispositions",
+          "label": "dispositions"
         },
         {
-          "value": "cognées",
-          "label": "cognées"
+          "value": "connotations",
+          "label": "connotations"
         },
         {
-          "value": "antinomies",
-          "label": "antinomies"
+          "value": "prérogatives",
+          "label": "prérogatives"
         },
         {
           "value": "artifices",
@@ -306,16 +546,16 @@
       },
       "options": [
         {
-          "value": "rouages",
-          "label": "rouages"
+          "value": "créanciers",
+          "label": "créanciers"
         },
         {
-          "value": "incompatibilités",
-          "label": "incompatibilités"
+          "value": "réalités virtuelles",
+          "label": "réalités virtuelles"
         },
         {
-          "value": "avaricies",
-          "label": "avaricies"
+          "value": "restructurations",
+          "label": "restructurations"
         },
         {
           "value": "assauts",
@@ -353,16 +593,16 @@
       },
       "options": [
         {
-          "value": "hypophyses",
-          "label": "hypophyses"
-        },
-        {
-          "value": "assauts",
-          "label": "assauts"
+          "value": "agrégats",
+          "label": "agrégats"
         },
         {
           "value": "blizzards",
           "label": "blizzards"
+        },
+        {
+          "value": "algorithmes",
+          "label": "algorithmes"
         },
         {
           "value": "avaricies",
@@ -400,20 +640,20 @@
       },
       "options": [
         {
-          "value": "vestiges",
-          "label": "vestiges"
-        },
-        {
           "value": "avaricies",
           "label": "avaricies"
+        },
+        {
+          "value": "allégations",
+          "label": "allégations"
         },
         {
           "value": "blizzards",
           "label": "blizzards"
         },
         {
-          "value": "divergences",
-          "label": "divergences"
+          "value": "créanciers",
+          "label": "créanciers"
         }
       ],
       "answer": "blizzards",
@@ -433,6 +673,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:bouleversement:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "bouleversement",
+        "emoji": "🌪️",
+        "transcription": "/bulvɛʁsəmɑ̃/",
+        "definition": "changement ou perturbation violente ou soudaine"
+      },
+      "options": [
+        {
+          "value": "bouleversements",
+          "label": "bouleversements"
+        },
+        {
+          "value": "anecdotes",
+          "label": "anecdotes"
+        },
+        {
+          "value": "spéculateurs",
+          "label": "spéculateurs"
+        },
+        {
+          "value": "itinéraires",
+          "label": "itinéraires"
+        }
+      ],
+      "answer": "bouleversements",
+      "explain": "The plural of « bouleversement » is « bouleversements ». Example: Le bouleversement politique a conduit à des mois d’instabilité.",
+      "source": {
+        "entry": "fr:bouleversement:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/societe--politique.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=bouleversement"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:calumet:noun#plural",
       "owner": "COSYdata",
       "lang": "fr",
@@ -447,16 +735,16 @@
       },
       "options": [
         {
-          "value": "argumentations",
-          "label": "argumentations"
+          "value": "agrégats",
+          "label": "agrégats"
         },
         {
-          "value": "assauts",
-          "label": "assauts"
+          "value": "catalyseurs",
+          "label": "catalyseurs"
         },
         {
-          "value": "divergences",
-          "label": "divergences"
+          "value": "leviers",
+          "label": "leviers"
         },
         {
           "value": "calumets",
@@ -494,20 +782,20 @@
       },
       "options": [
         {
-          "value": "hypophyses",
-          "label": "hypophyses"
+          "value": "agrégats",
+          "label": "agrégats"
         },
         {
           "value": "carences",
           "label": "carences"
         },
         {
-          "value": "cognées",
-          "label": "cognées"
+          "value": "allégations",
+          "label": "allégations"
         },
         {
-          "value": "divergences",
-          "label": "divergences"
+          "value": "anomalies",
+          "label": "anomalies"
         }
       ],
       "answer": "carences",
@@ -519,6 +807,54 @@
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=carence"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:catalyseur:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "catalyseur",
+        "emoji": "⚡",
+        "transcription": "/katalizœʁ/",
+        "definition": "élément qui provoque un changement important"
+      },
+      "options": [
+        {
+          "value": "dichotomies",
+          "label": "dichotomies"
+        },
+        {
+          "value": "catalyseurs",
+          "label": "catalyseurs"
+        },
+        {
+          "value": "agrégats",
+          "label": "agrégats"
+        },
+        {
+          "value": "sophismes",
+          "label": "sophismes"
+        }
+      ],
+      "answer": "catalyseurs",
+      "explain": "The plural of « catalyseur » is « catalyseurs ». Example: La crise économique a été un catalyseur de réforme politique.",
+      "source": {
+        "entry": "fr:catalyseur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/vocabulaire-general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=catalyseur"
       },
       "tags": [
         "Vocabulaire général",
@@ -541,16 +877,16 @@
       },
       "options": [
         {
-          "value": "blizzards",
-          "label": "blizzards"
+          "value": "agrégats",
+          "label": "agrégats"
         },
         {
-          "value": "divergences",
-          "label": "divergences"
+          "value": "bouleversements",
+          "label": "bouleversements"
         },
         {
-          "value": "arbitrages",
-          "label": "arbitrages"
+          "value": "itinéraires",
+          "label": "itinéraires"
         },
         {
           "value": "cognées",
@@ -574,6 +910,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:connotation:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "connotation",
+        "transcription": "/kɔ.nɔ.ta.sjɔ̃/",
+        "definition": "Le sens secondaire attaché à un mot."
+      },
+      "options": [
+        {
+          "value": "connotations",
+          "label": "connotations"
+        },
+        {
+          "value": "délimitations",
+          "label": "délimitations"
+        },
+        {
+          "value": "faïences",
+          "label": "faïences"
+        },
+        {
+          "value": "bouleversements",
+          "label": "bouleversements"
+        }
+      ],
+      "answer": "connotations",
+      "explain": "The plural of « connotation » is « connotations ». Example: La connotation politique du terme varie.",
+      "source": {
+        "entry": "fr:connotation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/philosophie.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=connotation"
+      },
+      "tags": [
+        "Philosophie",
+        "Logique"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:convenance:noun#plural",
       "owner": "COSYdata",
       "lang": "fr",
@@ -592,16 +975,16 @@
           "label": "convenances"
         },
         {
-          "value": "algorithmes",
-          "label": "algorithmes"
-        },
-        {
           "value": "pèlerins",
           "label": "pèlerins"
         },
         {
-          "value": "arbitrages",
-          "label": "arbitrages"
+          "value": "anecdotes",
+          "label": "anecdotes"
+        },
+        {
+          "value": "incompatibilités",
+          "label": "incompatibilités"
         }
       ],
       "answer": "convenances",
@@ -639,16 +1022,16 @@
           "label": "créanciers"
         },
         {
-          "value": "assauts",
-          "label": "assauts"
+          "value": "blizzards",
+          "label": "blizzards"
         },
         {
-          "value": "tiédeurs",
-          "label": "tiédeurs"
+          "value": "délimitations",
+          "label": "délimitations"
         },
         {
-          "value": "déficiences",
-          "label": "déficiences"
+          "value": "homologues",
+          "label": "homologues"
         }
       ],
       "answer": "créanciers",
@@ -668,6 +1051,102 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:debacle:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "débâcle",
+        "emoji": "💥",
+        "transcription": "/debɑkl/",
+        "definition": "désastre ou échec soudain et complet"
+      },
+      "options": [
+        {
+          "value": "argumentations",
+          "label": "argumentations"
+        },
+        {
+          "value": "allégations",
+          "label": "allégations"
+        },
+        {
+          "value": "débâcles",
+          "label": "débâcles"
+        },
+        {
+          "value": "assauts",
+          "label": "assauts"
+        }
+      ],
+      "answer": "débâcles",
+      "explain": "The plural of « débâcle » is « débâcles ». Example: Le lancement du produit a été une débâcle — rien ne fonctionnait comme prévu.",
+      "source": {
+        "entry": "fr:debacle:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/affaires--commerce.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=d%C3%A9b%C3%A2cle"
+      },
+      "tags": [
+        "Affaires & Commerce",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:defenseur:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "défenseur",
+        "emoji": "📢",
+        "transcription": "/defɑ̃sœʁ/",
+        "definition": "personne qui soutient une cause"
+      },
+      "options": [
+        {
+          "value": "homologues",
+          "label": "homologues"
+        },
+        {
+          "value": "convenances",
+          "label": "convenances"
+        },
+        {
+          "value": "prérogatives",
+          "label": "prérogatives"
+        },
+        {
+          "value": "défenseurs",
+          "label": "défenseurs"
+        }
+      ],
+      "answer": "défenseurs",
+      "explain": "The plural of « défenseur » is « défenseurs ». Example: Les défenseurs de la nouvelle loi affirment qu’elle réduira les inégalités.",
+      "source": {
+        "entry": "fr:defenseur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=d%C3%A9fenseur"
+      },
+      "tags": [
+        "politics",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:deficience:noun#plural",
       "owner": "COSYdata",
       "lang": "fr",
@@ -682,16 +1161,16 @@
       },
       "options": [
         {
-          "value": "faïences",
-          "label": "faïences"
+          "value": "algorithmes",
+          "label": "algorithmes"
         },
         {
-          "value": "agents conversationnels",
-          "label": "agents conversationnels"
+          "value": "agrégats",
+          "label": "agrégats"
         },
         {
-          "value": "divergences",
-          "label": "divergences"
+          "value": "anomalies",
+          "label": "anomalies"
         },
         {
           "value": "déficiences",
@@ -729,20 +1208,20 @@
       },
       "options": [
         {
-          "value": "carences",
-          "label": "carences"
+          "value": "pèlerins",
+          "label": "pèlerins"
         },
         {
           "value": "délimitations",
           "label": "délimitations"
         },
         {
-          "value": "antinomies",
-          "label": "antinomies"
+          "value": "griefs",
+          "label": "griefs"
         },
         {
-          "value": "divergences",
-          "label": "divergences"
+          "value": "agrégats",
+          "label": "agrégats"
         }
       ],
       "answer": "délimitations",
@@ -777,20 +1256,20 @@
       },
       "options": [
         {
-          "value": "hypophyses",
-          "label": "hypophyses"
+          "value": "convenances",
+          "label": "convenances"
         },
         {
-          "value": "cognées",
-          "label": "cognées"
+          "value": "agents conversationnels",
+          "label": "agents conversationnels"
         },
         {
           "value": "dialectiques",
           "label": "dialectiques"
         },
         {
-          "value": "artifices",
-          "label": "artifices"
+          "value": "catalyseurs",
+          "label": "catalyseurs"
         }
       ],
       "answer": "dialectiques",
@@ -824,16 +1303,16 @@
       },
       "options": [
         {
-          "value": "agents conversationnels",
-          "label": "agents conversationnels"
+          "value": "leviers",
+          "label": "leviers"
         },
         {
-          "value": "péniches",
-          "label": "péniches"
+          "value": "anomalies",
+          "label": "anomalies"
         },
         {
-          "value": "divergences",
-          "label": "divergences"
+          "value": "épiphanies",
+          "label": "épiphanies"
         },
         {
           "value": "dichotomies",
@@ -875,16 +1354,16 @@
           "label": "différenciations"
         },
         {
-          "value": "égards",
-          "label": "égards"
+          "value": "rouages",
+          "label": "rouages"
         },
         {
-          "value": "péniches",
-          "label": "péniches"
+          "value": "algorithmes",
+          "label": "algorithmes"
         },
         {
-          "value": "avaricies",
-          "label": "avaricies"
+          "value": "agents conversationnels",
+          "label": "agents conversationnels"
         }
       ],
       "answer": "différenciations",
@@ -900,6 +1379,54 @@
       "tags": [
         "Vocabulaire général",
         "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:disposition:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "disposition",
+        "emoji": "🙂",
+        "transcription": "/dispozisjɔ̃/",
+        "definition": "caractère naturel ou tendance d’une personne"
+      },
+      "options": [
+        {
+          "value": "acquisitions",
+          "label": "acquisitions"
+        },
+        {
+          "value": "pèlerins",
+          "label": "pèlerins"
+        },
+        {
+          "value": "allégations",
+          "label": "allégations"
+        },
+        {
+          "value": "dispositions",
+          "label": "dispositions"
+        }
+      ],
+      "answer": "dispositions",
+      "explain": "The plural of « disposition » is « dispositions ». Example: Elle a une disposition joyeuse qui met tout le monde à l’aise.",
+      "source": {
+        "entry": "fr:disposition:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/personnalite.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=disposition"
+      },
+      "tags": [
+        "Personnalité",
+        "Traits de personnalité"
       ]
     },
     {
@@ -922,16 +1449,16 @@
           "label": "divergences"
         },
         {
-          "value": "avaricies",
-          "label": "avaricies"
+          "value": "égards",
+          "label": "égards"
         },
         {
-          "value": "pèlerins",
-          "label": "pèlerins"
+          "value": "calumets",
+          "label": "calumets"
         },
         {
-          "value": "vestiges",
-          "label": "vestiges"
+          "value": "antinomies",
+          "label": "antinomies"
         }
       ],
       "answer": "divergences",
@@ -969,16 +1496,16 @@
           "label": "divulgations"
         },
         {
-          "value": "calumets",
-          "label": "calumets"
+          "value": "restructurations",
+          "label": "restructurations"
         },
         {
-          "value": "algorithmes",
-          "label": "algorithmes"
+          "value": "niaiseries",
+          "label": "niaiseries"
         },
         {
-          "value": "rouages",
-          "label": "rouages"
+          "value": "extraits",
+          "label": "extraits"
         }
       ],
       "answer": "divulgations",
@@ -1016,16 +1543,16 @@
           "label": "dragées"
         },
         {
-          "value": "dialectiques",
-          "label": "dialectiques"
+          "value": "différenciations",
+          "label": "différenciations"
         },
         {
-          "value": "logiciels malveillants",
-          "label": "logiciels malveillants"
+          "value": "incidences",
+          "label": "incidences"
         },
         {
-          "value": "créanciers",
-          "label": "créanciers"
+          "value": "pulsions",
+          "label": "pulsions"
         }
       ],
       "answer": "dragées",
@@ -1059,20 +1586,20 @@
       },
       "options": [
         {
-          "value": "différenciations",
-          "label": "différenciations"
+          "value": "restructurations",
+          "label": "restructurations"
         },
         {
           "value": "égards",
           "label": "égards"
         },
         {
-          "value": "divulgations",
-          "label": "divulgations"
+          "value": "avaricies",
+          "label": "avaricies"
         },
         {
-          "value": "dialectiques",
-          "label": "dialectiques"
+          "value": "agrégats",
+          "label": "agrégats"
         }
       ],
       "answer": "égards",
@@ -1106,20 +1633,20 @@
       },
       "options": [
         {
-          "value": "différenciations",
-          "label": "différenciations"
+          "value": "agrégats",
+          "label": "agrégats"
         },
         {
           "value": "endémies",
           "label": "endémies"
         },
         {
-          "value": "dialectiques",
-          "label": "dialectiques"
+          "value": "carences",
+          "label": "carences"
         },
         {
-          "value": "algorithmes",
-          "label": "algorithmes"
+          "value": "agents conversationnels",
+          "label": "agents conversationnels"
         }
       ],
       "answer": "endémies",
@@ -1153,20 +1680,20 @@
       },
       "options": [
         {
-          "value": "argumentations",
-          "label": "argumentations"
+          "value": "acquisitions",
+          "label": "acquisitions"
         },
         {
           "value": "épiphanies",
           "label": "épiphanies"
         },
         {
-          "value": "algorithmes",
-          "label": "algorithmes"
+          "value": "arbitrages",
+          "label": "arbitrages"
         },
         {
-          "value": "antinomies",
-          "label": "antinomies"
+          "value": "dragées",
+          "label": "dragées"
         }
       ],
       "answer": "épiphanies",
@@ -1186,6 +1713,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:extrait:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "extrait",
+        "emoji": "📑",
+        "transcription": "/ɛkstʁɛ/",
+        "definition": "court passage tiré d’un texte, d’un film ou d’une musique"
+      },
+      "options": [
+        {
+          "value": "incidences",
+          "label": "incidences"
+        },
+        {
+          "value": "paradigmes",
+          "label": "paradigmes"
+        },
+        {
+          "value": "anomalies",
+          "label": "anomalies"
+        },
+        {
+          "value": "extraits",
+          "label": "extraits"
+        }
+      ],
+      "answer": "extraits",
+      "explain": "The plural of « extrait » is « extraits ». Example: L’article comprend un extrait du discours du premier ministre.",
+      "source": {
+        "entry": "fr:extrait:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/medias.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=extrait"
+      },
+      "tags": [
+        "Médias",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:faience:noun#plural",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1200,16 +1775,16 @@
       },
       "options": [
         {
-          "value": "agents conversationnels",
-          "label": "agents conversationnels"
+          "value": "acquisitions",
+          "label": "acquisitions"
         },
         {
-          "value": "épiphanies",
-          "label": "épiphanies"
+          "value": "leviers",
+          "label": "leviers"
         },
         {
-          "value": "péniches",
-          "label": "péniches"
+          "value": "cognées",
+          "label": "cognées"
         },
         {
           "value": "faïences",
@@ -1247,16 +1822,16 @@
       },
       "options": [
         {
-          "value": "intrusions",
-          "label": "intrusions"
+          "value": "paradigmes",
+          "label": "paradigmes"
         },
         {
-          "value": "blizzards",
-          "label": "blizzards"
+          "value": "prérogatives",
+          "label": "prérogatives"
         },
         {
-          "value": "antinomies",
-          "label": "antinomies"
+          "value": "avaricies",
+          "label": "avaricies"
         },
         {
           "value": "fratries",
@@ -1280,6 +1855,150 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:grief:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "grief",
+        "emoji": "📢",
+        "transcription": "/ɡʁijɛf/",
+        "definition": "tort réel ou perçu qui justifie une plainte"
+      },
+      "options": [
+        {
+          "value": "acquisitions",
+          "label": "acquisitions"
+        },
+        {
+          "value": "homologues",
+          "label": "homologues"
+        },
+        {
+          "value": "artifices",
+          "label": "artifices"
+        },
+        {
+          "value": "griefs",
+          "label": "griefs"
+        }
+      ],
+      "answer": "griefs",
+      "explain": "The plural of « grief » is « griefs ». Example: Les travailleurs ont déposé un grief officiel concernant des conditions dangereuses.",
+      "source": {
+        "entry": "fr:grief:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/travail--professions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=grief"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:hierarchie:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "hiérarchie",
+        "emoji": "🏢",
+        "transcription": "/jeʁaʁʃi/",
+        "definition": "système classé par statut ou autorité"
+      },
+      "options": [
+        {
+          "value": "hiérarchies",
+          "label": "hiérarchies"
+        },
+        {
+          "value": "algorithmes",
+          "label": "algorithmes"
+        },
+        {
+          "value": "délimitations",
+          "label": "délimitations"
+        },
+        {
+          "value": "sophismes",
+          "label": "sophismes"
+        }
+      ],
+      "answer": "hiérarchies",
+      "explain": "The plural of « hiérarchie » is « hiérarchies ». Example: Dans la hiérarchie de l’entreprise, elle rend directement compte au PDG.",
+      "source": {
+        "entry": "fr:hierarchie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/travail--professions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=hi%C3%A9rarchie"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:homologue:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "homologue",
+        "emoji": "🤝",
+        "transcription": "/ɔmɔlɔɡ/",
+        "definition": "personne ou chose qui correspond à une autre"
+      },
+      "options": [
+        {
+          "value": "agrégats",
+          "label": "agrégats"
+        },
+        {
+          "value": "prérogatives",
+          "label": "prérogatives"
+        },
+        {
+          "value": "artifices",
+          "label": "artifices"
+        },
+        {
+          "value": "homologues",
+          "label": "homologues"
+        }
+      ],
+      "answer": "homologues",
+      "explain": "The plural of « homologue » is « homologues ». Example: Le premier ministre britannique a rencontré son homologue français à Paris.",
+      "source": {
+        "entry": "fr:homologue:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/travail--professions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=homologue"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:hypophyse:noun#plural",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1294,20 +2013,20 @@
       },
       "options": [
         {
-          "value": "agents conversationnels",
-          "label": "agents conversationnels"
+          "value": "vestiges",
+          "label": "vestiges"
         },
         {
           "value": "hypophyses",
           "label": "hypophyses"
         },
         {
-          "value": "itinéraires",
-          "label": "itinéraires"
+          "value": "agrégats",
+          "label": "agrégats"
         },
         {
-          "value": "algorithmes",
-          "label": "algorithmes"
+          "value": "proues",
+          "label": "proues"
         }
       ],
       "answer": "hypophyses",
@@ -1345,16 +2064,16 @@
           "label": "incidences"
         },
         {
-          "value": "convenances",
-          "label": "convenances"
+          "value": "paradigmes",
+          "label": "paradigmes"
         },
         {
-          "value": "faïences",
-          "label": "faïences"
+          "value": "algorithmes",
+          "label": "algorithmes"
         },
         {
-          "value": "cognées",
-          "label": "cognées"
+          "value": "dichotomies",
+          "label": "dichotomies"
         }
       ],
       "answer": "incidences",
@@ -1388,20 +2107,20 @@
       },
       "options": [
         {
-          "value": "incidences",
-          "label": "incidences"
+          "value": "allégations",
+          "label": "allégations"
         },
         {
           "value": "incompatibilités",
           "label": "incompatibilités"
         },
         {
-          "value": "déficiences",
-          "label": "déficiences"
+          "value": "bouleversements",
+          "label": "bouleversements"
         },
         {
-          "value": "argumentations",
-          "label": "argumentations"
+          "value": "faïences",
+          "label": "faïences"
         }
       ],
       "answer": "incompatibilités",
@@ -1421,6 +2140,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:inference:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "inférence",
+        "transcription": "/ɛ̃.fe.ʁɑ̃s/",
+        "definition": "Une conclusion tirée de prémisses."
+      },
+      "options": [
+        {
+          "value": "agrégats",
+          "label": "agrégats"
+        },
+        {
+          "value": "acquisitions",
+          "label": "acquisitions"
+        },
+        {
+          "value": "déficiences",
+          "label": "déficiences"
+        },
+        {
+          "value": "inférences",
+          "label": "inférences"
+        }
+      ],
+      "answer": "inférences",
+      "explain": "The plural of « inférence » is « inférences ». Example: L'inférence repose sur deux indices.",
+      "source": {
+        "entry": "fr:inference:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/philosophie.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=inf%C3%A9rence"
+      },
+      "tags": [
+        "Philosophie",
+        "Logique"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:infrastructure:noun#plural",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1436,20 +2202,20 @@
       },
       "options": [
         {
-          "value": "rouages",
-          "label": "rouages"
+          "value": "allégations",
+          "label": "allégations"
         },
         {
-          "value": "péniches",
-          "label": "péniches"
+          "value": "avaricies",
+          "label": "avaricies"
         },
         {
           "value": "infrastructures",
           "label": "infrastructures"
         },
         {
-          "value": "niaiseries",
-          "label": "niaiseries"
+          "value": "agents conversationnels",
+          "label": "agents conversationnels"
         }
       ],
       "answer": "infrastructures",
@@ -1483,20 +2249,20 @@
       },
       "options": [
         {
-          "value": "argumentations",
-          "label": "argumentations"
+          "value": "allégations",
+          "label": "allégations"
         },
         {
           "value": "intrusions",
           "label": "intrusions"
         },
         {
-          "value": "différenciations",
-          "label": "différenciations"
+          "value": "hypophyses",
+          "label": "hypophyses"
         },
         {
-          "value": "infrastructures",
-          "label": "infrastructures"
+          "value": "agrégats",
+          "label": "agrégats"
         }
       ],
       "answer": "intrusions",
@@ -1535,16 +2301,16 @@
           "label": "invites"
         },
         {
-          "value": "artifices",
-          "label": "artifices"
+          "value": "agents conversationnels",
+          "label": "agents conversationnels"
         },
         {
-          "value": "rouages",
-          "label": "rouages"
+          "value": "épiphanies",
+          "label": "épiphanies"
         },
         {
-          "value": "calumets",
-          "label": "calumets"
+          "value": "justifications",
+          "label": "justifications"
         }
       ],
       "answer": "invites",
@@ -1579,20 +2345,20 @@
       },
       "options": [
         {
-          "value": "incidences",
-          "label": "incidences"
+          "value": "algorithmes",
+          "label": "algorithmes"
         },
         {
-          "value": "avaricies",
-          "label": "avaricies"
+          "value": "convenances",
+          "label": "convenances"
         },
         {
           "value": "itinéraires",
           "label": "itinéraires"
         },
         {
-          "value": "convenances",
-          "label": "convenances"
+          "value": "inférences",
+          "label": "inférences"
         }
       ],
       "answer": "itinéraires",
@@ -1607,6 +2373,150 @@
       },
       "tags": [
         "Voyages & Transport",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:justification:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "justification",
+        "emoji": "🧾",
+        "transcription": "/ʒystifikasjɔ̃/",
+        "definition": "raison qui explique une décision"
+      },
+      "options": [
+        {
+          "value": "itinéraires",
+          "label": "itinéraires"
+        },
+        {
+          "value": "intrusions",
+          "label": "intrusions"
+        },
+        {
+          "value": "justifications",
+          "label": "justifications"
+        },
+        {
+          "value": "agrégats",
+          "label": "agrégats"
+        }
+      ],
+      "answer": "justifications",
+      "explain": "The plural of « justification » is « justifications ». Example: La justification de la décision a été publiée sur le site.",
+      "source": {
+        "entry": "fr:justification:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=justification"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:levier:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "levier",
+        "emoji": "🪝",
+        "transcription": "/ləvje/",
+        "definition": "moyen d’action ou d’influence"
+      },
+      "options": [
+        {
+          "value": "débâcles",
+          "label": "débâcles"
+        },
+        {
+          "value": "dragées",
+          "label": "dragées"
+        },
+        {
+          "value": "allégations",
+          "label": "allégations"
+        },
+        {
+          "value": "leviers",
+          "label": "leviers"
+        }
+      ],
+      "answer": "leviers",
+      "explain": "The plural of « levier » is « leviers ». Example: Les petites entreprises peuvent utiliser les réseaux sociaux comme levier pour atteindre un public mondial.",
+      "source": {
+        "entry": "fr:levier:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/affaires--commerce.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=levier"
+      },
+      "tags": [
+        "Affaires & Commerce",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:lobby:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "lobby",
+        "emoji": "🏛️",
+        "transcription": "/lɔbi/",
+        "definition": "groupe qui cherche à influencer les politiciens"
+      },
+      "options": [
+        {
+          "value": "paradigmes",
+          "label": "paradigmes"
+        },
+        {
+          "value": "niaiseries",
+          "label": "niaiseries"
+        },
+        {
+          "value": "lobbies",
+          "label": "lobbies"
+        },
+        {
+          "value": "probabilités",
+          "label": "probabilités"
+        }
+      ],
+      "answer": "lobbies",
+      "explain": "The plural of « lobby » is « lobbies ». Example: Le lobby technologique s’est fortement opposé à la nouvelle réglementation.",
+      "source": {
+        "entry": "fr:lobby:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/politique.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=lobby"
+      },
+      "tags": [
+        "Politique",
         "Général"
       ]
     },
@@ -1631,16 +2541,16 @@
           "label": "logiciels malveillants"
         },
         {
-          "value": "divergences",
-          "label": "divergences"
-        },
-        {
-          "value": "épiphanies",
-          "label": "épiphanies"
+          "value": "dragées",
+          "label": "dragées"
         },
         {
           "value": "égards",
           "label": "égards"
+        },
+        {
+          "value": "agents conversationnels",
+          "label": "agents conversationnels"
         }
       ],
       "answer": "logiciels malveillants",
@@ -1674,20 +2584,20 @@
       },
       "options": [
         {
-          "value": "carences",
-          "label": "carences"
+          "value": "convenances",
+          "label": "convenances"
         },
         {
-          "value": "déficiences",
-          "label": "déficiences"
+          "value": "hiérarchies",
+          "label": "hiérarchies"
         },
         {
           "value": "niaiseries",
           "label": "niaiseries"
         },
         {
-          "value": "égards",
-          "label": "égards"
+          "value": "catalyseurs",
+          "label": "catalyseurs"
         }
       ],
       "answer": "niaiseries",
@@ -1707,6 +2617,101 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:paradigme:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "paradigme",
+        "transcription": "/pa.ʁa.diɡm/",
+        "definition": "Un modèle théorique qui structure une recherche."
+      },
+      "options": [
+        {
+          "value": "paradigmes",
+          "label": "paradigmes"
+        },
+        {
+          "value": "arbitrages",
+          "label": "arbitrages"
+        },
+        {
+          "value": "fratries",
+          "label": "fratries"
+        },
+        {
+          "value": "agents conversationnels",
+          "label": "agents conversationnels"
+        }
+      ],
+      "answer": "paradigmes",
+      "explain": "The plural of « paradigme » is « paradigmes ». Example: Le paradigme dominant oriente les questions.",
+      "source": {
+        "entry": "fr:paradigme:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/philosophie.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=paradigme"
+      },
+      "tags": [
+        "Philosophie",
+        "Épistémologie"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:partisan:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "partisan",
+        "emoji": "📢",
+        "transcription": "/paʁtizɑ̃/",
+        "definition": "personne qui défend une cause"
+      },
+      "options": [
+        {
+          "value": "déficiences",
+          "label": "déficiences"
+        },
+        {
+          "value": "algorithmes",
+          "label": "algorithmes"
+        },
+        {
+          "value": "partisans",
+          "label": "partisans"
+        },
+        {
+          "value": "agents conversationnels",
+          "label": "agents conversationnels"
+        }
+      ],
+      "answer": "partisans",
+      "explain": "The plural of « partisan » is « partisans ». Example: Les partisans de la nouvelle loi affirment qu’elle réduira les inégalités.",
+      "source": {
+        "entry": "fr:partisan:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/societe--politique.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=partisan"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:pelerin:noun#plural",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1721,20 +2726,20 @@
       },
       "options": [
         {
-          "value": "antinomies",
-          "label": "antinomies"
+          "value": "convenances",
+          "label": "convenances"
         },
         {
           "value": "pèlerins",
           "label": "pèlerins"
         },
         {
-          "value": "carences",
-          "label": "carences"
+          "value": "endémies",
+          "label": "endémies"
         },
         {
-          "value": "infrastructures",
-          "label": "infrastructures"
+          "value": "avaricies",
+          "label": "avaricies"
         }
       ],
       "answer": "pèlerins",
@@ -1772,16 +2777,16 @@
           "label": "péniches"
         },
         {
-          "value": "incompatibilités",
-          "label": "incompatibilités"
+          "value": "prérogatives",
+          "label": "prérogatives"
         },
         {
-          "value": "niaiseries",
-          "label": "niaiseries"
+          "value": "justifications",
+          "label": "justifications"
         },
         {
-          "value": "incidences",
-          "label": "incidences"
+          "value": "extraits",
+          "label": "extraits"
         }
       ],
       "answer": "péniches",
@@ -1801,6 +2806,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:prerogative:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "prérogative",
+        "emoji": "👑",
+        "transcription": "/pʁeʁɔɡativ/",
+        "definition": "droit ou privilège exclusif"
+      },
+      "options": [
+        {
+          "value": "prérogatives",
+          "label": "prérogatives"
+        },
+        {
+          "value": "algorithmes",
+          "label": "algorithmes"
+        },
+        {
+          "value": "argumentations",
+          "label": "argumentations"
+        },
+        {
+          "value": "hiérarchies",
+          "label": "hiérarchies"
+        }
+      ],
+      "answer": "prérogatives",
+      "explain": "The plural of « prérogative » is « prérogatives ». Example: C’est la prérogative du directeur d’approuver ou de refuser les demandes de congé.",
+      "source": {
+        "entry": "fr:prerogative:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/travail--professions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=pr%C3%A9rogative"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:probabilite:noun#plural",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1815,16 +2868,16 @@
       },
       "options": [
         {
-          "value": "carences",
-          "label": "carences"
+          "value": "différenciations",
+          "label": "différenciations"
         },
         {
-          "value": "rouages",
-          "label": "rouages"
+          "value": "allégations",
+          "label": "allégations"
         },
         {
-          "value": "proues",
-          "label": "proues"
+          "value": "bouleversements",
+          "label": "bouleversements"
         },
         {
           "value": "probabilités",
@@ -1862,20 +2915,20 @@
       },
       "options": [
         {
-          "value": "infrastructures",
-          "label": "infrastructures"
+          "value": "anomalies",
+          "label": "anomalies"
         },
         {
-          "value": "argumentations",
-          "label": "argumentations"
+          "value": "carences",
+          "label": "carences"
         },
         {
           "value": "proues",
           "label": "proues"
         },
         {
-          "value": "antinomies",
-          "label": "antinomies"
+          "value": "égards",
+          "label": "égards"
         }
       ],
       "answer": "proues",
@@ -1913,16 +2966,16 @@
           "label": "pulsions"
         },
         {
-          "value": "fratries",
-          "label": "fratries"
+          "value": "calumets",
+          "label": "calumets"
         },
         {
-          "value": "probabilités",
-          "label": "probabilités"
+          "value": "convenances",
+          "label": "convenances"
         },
         {
-          "value": "invites",
-          "label": "invites"
+          "value": "logiciels malveillants",
+          "label": "logiciels malveillants"
         }
       ],
       "answer": "pulsions",
@@ -1957,20 +3010,20 @@
       },
       "options": [
         {
-          "value": "antinomies",
-          "label": "antinomies"
+          "value": "anecdotes",
+          "label": "anecdotes"
         },
         {
           "value": "réalités virtuelles",
           "label": "réalités virtuelles"
         },
         {
-          "value": "agents conversationnels",
-          "label": "agents conversationnels"
+          "value": "acquisitions",
+          "label": "acquisitions"
         },
         {
-          "value": "assauts",
-          "label": "assauts"
+          "value": "allégations",
+          "label": "allégations"
         }
       ],
       "answer": "réalités virtuelles",
@@ -1986,6 +3039,54 @@
       "tags": [
         "Vocabulaire général",
         "Divers"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:repercussion:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "répercussion",
+        "emoji": "🌊",
+        "transcription": "/ʁepɛʁkysjɔ̃/",
+        "definition": "conséquence inattendue d’une action"
+      },
+      "options": [
+        {
+          "value": "répercussions",
+          "label": "répercussions"
+        },
+        {
+          "value": "faïences",
+          "label": "faïences"
+        },
+        {
+          "value": "extraits",
+          "label": "extraits"
+        },
+        {
+          "value": "dispositions",
+          "label": "dispositions"
+        }
+      ],
+      "answer": "répercussions",
+      "explain": "The plural of « répercussion » is « répercussions ». Example: La décision a eu de graves répercussions sur toute l’industrie.",
+      "source": {
+        "entry": "fr:repercussion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/vocabulaire-general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=r%C3%A9percussion"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
       ]
     },
     {
@@ -2008,16 +3109,16 @@
           "label": "restructurations"
         },
         {
-          "value": "arbitrages",
-          "label": "arbitrages"
+          "value": "péniches",
+          "label": "péniches"
         },
         {
-          "value": "agents conversationnels",
-          "label": "agents conversationnels"
+          "value": "anecdotes",
+          "label": "anecdotes"
         },
         {
-          "value": "déficiences",
-          "label": "déficiences"
+          "value": "hypophyses",
+          "label": "hypophyses"
         }
       ],
       "answer": "restructurations",
@@ -2051,16 +3152,16 @@
       },
       "options": [
         {
-          "value": "assauts",
-          "label": "assauts"
+          "value": "anomalies",
+          "label": "anomalies"
         },
         {
-          "value": "carences",
-          "label": "carences"
+          "value": "agrégats",
+          "label": "agrégats"
         },
         {
-          "value": "incidences",
-          "label": "incidences"
+          "value": "endémies",
+          "label": "endémies"
         },
         {
           "value": "rouages",
@@ -2103,16 +3204,16 @@
           "label": "sophismes"
         },
         {
-          "value": "calumets",
-          "label": "calumets"
+          "value": "déficiences",
+          "label": "déficiences"
         },
         {
-          "value": "arbitrages",
-          "label": "arbitrages"
+          "value": "divulgations",
+          "label": "divulgations"
         },
         {
-          "value": "épiphanies",
-          "label": "épiphanies"
+          "value": "hypophyses",
+          "label": "hypophyses"
         }
       ],
       "answer": "sophismes",
@@ -2146,20 +3247,20 @@
       },
       "options": [
         {
-          "value": "dialectiques",
-          "label": "dialectiques"
+          "value": "acquisitions",
+          "label": "acquisitions"
         },
         {
           "value": "spéculateurs",
           "label": "spéculateurs"
         },
         {
-          "value": "carences",
-          "label": "carences"
+          "value": "agents conversationnels",
+          "label": "agents conversationnels"
         },
         {
-          "value": "infrastructures",
-          "label": "infrastructures"
+          "value": "justifications",
+          "label": "justifications"
         }
       ],
       "answer": "spéculateurs",
@@ -2197,16 +3298,16 @@
           "label": "tiédeurs"
         },
         {
-          "value": "dragées",
-          "label": "dragées"
+          "value": "leviers",
+          "label": "leviers"
         },
         {
-          "value": "artifices",
-          "label": "artifices"
+          "value": "cognées",
+          "label": "cognées"
         },
         {
-          "value": "calumets",
-          "label": "calumets"
+          "value": "trajectoires",
+          "label": "trajectoires"
         }
       ],
       "answer": "tiédeurs",
@@ -2226,6 +3327,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:trajectoire:noun#plural",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "trajectoire",
+        "emoji": "📈",
+        "transcription": "/tʁaʒɛktwaʁ/",
+        "definition": "chemin suivi par un objet en mouvement; direction du développement"
+      },
+      "options": [
+        {
+          "value": "créanciers",
+          "label": "créanciers"
+        },
+        {
+          "value": "défenseurs",
+          "label": "défenseurs"
+        },
+        {
+          "value": "trajectoires",
+          "label": "trajectoires"
+        },
+        {
+          "value": "connotations",
+          "label": "connotations"
+        }
+      ],
+      "answer": "trajectoires",
+      "explain": "The plural of « trajectoire » is « trajectoires ». Example: La trajectoire de croissance de l’entreprise suggère qu’elle doublera de taille d’ici 2028.",
+      "source": {
+        "entry": "fr:trajectoire:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/vocabulaire-general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=trajectoire"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:vestige:noun#plural",
       "owner": "COSYdata",
       "lang": "fr",
@@ -2240,20 +3389,20 @@
       },
       "options": [
         {
-          "value": "blizzards",
-          "label": "blizzards"
+          "value": "dialectiques",
+          "label": "dialectiques"
         },
         {
           "value": "vestiges",
           "label": "vestiges"
         },
         {
-          "value": "carences",
-          "label": "carences"
+          "value": "fratries",
+          "label": "fratries"
         },
         {
-          "value": "calumets",
-          "label": "calumets"
+          "value": "cognées",
+          "label": "cognées"
         }
       ],
       "answer": "vestiges",

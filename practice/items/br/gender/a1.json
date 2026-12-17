@@ -4,7 +4,7 @@
   "lang": "br",
   "facet": "word.gender",
   "level": "A1",
-  "count": 106,
+  "count": 138,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -100,6 +100,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:amzer-vreman:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "amzer-vremañ",
+        "emoji": "⌛",
+        "transcription": "/ˈãmzɛr ˈvremːã/",
+        "definition": "an amzer a vevomp bremañ",
+        "example": "Bevomp en amzer-vremañ."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "common",
+      "explain": "« amzer-vremañ » is common. Example: Bevomp en amzer-vremañ.",
+      "source": {
+        "entry": "br:amzer-vreman:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=amzer-vrema%C3%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:amzer:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -133,7 +179,7 @@
       "source": {
         "entry": "br:amzer:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=amzer",
@@ -141,7 +187,7 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -468,6 +514,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:bloaz:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "bloaz",
+        "emoji": "📆",
+        "transcription": "/ˈblwɑːs/",
+        "definition": "un prantad a zaouzek miz",
+        "example": "Bep bloaz ez an d'ar menez."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« bloaz » is masculine. Example: Bep bloaz ez an d'ar menez.",
+      "source": {
+        "entry": "br:bloaz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=bloaz",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:botez:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -744,6 +836,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:burev:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "burev",
+        "emoji": "🏢",
+        "transcription": "/ˈbyːrɛw/",
+        "definition": "lec’h evit labourat",
+        "example": "Emañ va burev er greizenn."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« burev » is masculine. Example: Emañ va burev er greizenn.",
+      "source": {
+        "entry": "br:burev:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=burev",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "work",
+        "office_business"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:bus:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "bus",
+        "emoji": "🚌",
+        "transcription": "/bys/",
+        "definition": "karbed bras evit an dud",
+        "example": "Kemer a ran ar bus bep mintin."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« bus » is masculine. Example: Kemer a ran ar bus bep mintin.",
+      "source": {
+        "entry": "br:bus:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=bus",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "transport",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:c-hoar-1:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -790,6 +974,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:dazont:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "dazont",
+        "emoji": "🔮",
+        "transcription": "/ˈdɑːzɔnt/",
+        "definition": "an amzer a zeuio",
+        "example": "Steuñviñ a reomp an dazont."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« dazont » is masculine. Example: Steuñviñ a reomp an dazont.",
+      "source": {
+        "entry": "br:dazont:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=dazont",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:deiz-ha-bloaz:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "deiz-ha-bloaz",
+        "emoji": "🎂",
+        "transcription": "/dɛjz a ˈblwɑːs/",
+        "definition": "deiz ma c’haner un den",
+        "example": "Laouen deiz-ha-bloaz!"
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« deiz-ha-bloaz » is masculine. Example: Laouen deiz-ha-bloaz!",
+      "source": {
+        "entry": "br:deiz-ha-bloaz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=deiz-ha-bloaz",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:deiz:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -823,7 +1099,7 @@
       "source": {
         "entry": "br:deiz:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=deiz",
@@ -831,7 +1107,99 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:deiziad:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "deiziad",
+        "emoji": "📅",
+        "transcription": "/ˈdɛjzjat/",
+        "definition": "un deiz resis eus ar miz pe ar bloaz",
+        "example": "Petra eo deiziad hiziv?"
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« deiziad » is masculine. Example: Petra eo deiziad hiziv?",
+      "source": {
+        "entry": "br:deiziad:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=deiziad",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:deiziadur:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "deiziadur",
+        "emoji": "📅",
+        "transcription": "/dɛjˈzjɑːdyr/",
+        "definition": "ul levr a ziskouez deizioù ha mizioù ar bloaz",
+        "example": "Sell ouzh an deiziadur."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« deiziadur » is masculine. Example: Sell ouzh an deiziadur.",
+      "source": {
+        "entry": "br:deiziadur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=deiziadur",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -878,6 +1246,98 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:devezh-labour:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "devezh labour",
+        "emoji": "📅",
+        "transcription": "/ˈdeːves ˈlaːbur/",
+        "definition": "un devezh eus al Lun da ar Gwener",
+        "example": "Al Lun a zo un devezh labour."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« devezh labour » is masculine. Example: Al Lun a zo un devezh labour.",
+      "source": {
+        "entry": "br:devezh-labour:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=devezh%20labour",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:dibenn-sizhun:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "dibenn-sizhun",
+        "emoji": "🏖️",
+        "transcription": "/ˈdiːbɛn ˈsiːzun/",
+        "definition": "an daou zevezh sadorn ha sul",
+        "example": "Dibenn-sizhun e tiskuizhan er gêr."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« dibenn-sizhun » is masculine. Example: Dibenn-sizhun e tiskuizhan er gêr.",
+      "source": {
+        "entry": "br:dibenn-sizhun:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=dibenn-sizhun",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -969,6 +1429,144 @@
       },
       "tags": [
         "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:eilenn:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "eilenn",
+        "emoji": "⏱️",
+        "transcription": "/ˈɛjlɛn/",
+        "definition": "un unanenn amzer verr-tre",
+        "example": "Gortoz un eilenn."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« eilenn » is feminine. Example: Gortoz un eilenn.",
+      "source": {
+        "entry": "br:eilenn:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=eilenn",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:endervezh:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "endervezh",
+        "emoji": "🌤️",
+        "transcription": "/ɛnˈdɛrvɛs/",
+        "definition": "lodenn an deiz goude merenn",
+        "example": "D’an endervezh ez an d’ar gêr."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« endervezh » is masculine. Example: D’an endervezh ez an d’ar gêr.",
+      "source": {
+        "entry": "br:endervezh:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=endervezh",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:eur:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "eur",
+        "emoji": "⏰",
+        "transcription": "/ˈøːr/",
+        "definition": "un unanenn amzer a dri-ugent munutenn",
+        "example": "Gortoz un eur."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« eur » is feminine. Example: Gortoz un eur.",
+      "source": {
+        "entry": "br:eur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=eur",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
         "general"
       ]
     },
@@ -1386,6 +1984,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:garaj:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "garaj",
+        "emoji": "🚗",
+        "transcription": "/ˈɡaːraʃ/",
+        "definition": "lec’h evit parkañ ur c’harr",
+        "example": "Ar c’harr a zo er garaj."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« garaj » is masculine. Example: Ar c’harr a zo er garaj.",
+      "source": {
+        "entry": "br:garaj:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=garaj",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:genou:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -1520,6 +2164,52 @@
       "tags": [
         "weather",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:gouel:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "gouel",
+        "emoji": "🎉",
+        "transcription": "/ˈɡwɛl/",
+        "definition": "deiz ma ne labourer ket",
+        "example": "Ar 1añ a viz Mae a zo ur gouel."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« gouel » is masculine. Example: Ar 1añ a viz Mae a zo ur gouel.",
+      "source": {
+        "entry": "br:gouel:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=gouel",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -1938,6 +2628,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:kambr-gwele:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "kambr-gwele",
+        "emoji": "🛏️",
+        "transcription": "/kãmbrˈɡweːle/",
+        "definition": "kambr evit kousket",
+        "example": "Ar gambr-gwele a zo didrouz."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« kambr-gwele » is feminine. Example: Ar gambr-gwele a zo didrouz.",
+      "source": {
+        "entry": "br:kambr-gwele:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=kambr-gwele",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:kambr:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "kambr",
+        "emoji": "🚪",
+        "transcription": "/ˈkãmbr/",
+        "definition": "lodenn eus ur savadur",
+        "example": "Ar gambr a zo vras."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« kambr » is feminine. Example: Ar gambr a zo vras.",
+      "source": {
+        "entry": "br:kambr:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=kambr",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:kaoz-1:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -2118,6 +2900,52 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:kegin:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "kegin",
+        "emoji": "🍳",
+        "transcription": "/ˈkeːɡĩn/",
+        "definition": "kambr evit aozañ boued",
+        "example": "Emañ ar gegin e-kichen ar saloñs."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« kegin » is feminine. Example: Emañ ar gegin e-kichen ar saloñs.",
+      "source": {
+        "entry": "br:kegin:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=kegin",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -2394,6 +3222,52 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:korzenn:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "korzenn",
+        "emoji": "🚪",
+        "transcription": "/ˈkɔrzɛn/",
+        "definition": "trepas etre ar c’hambroù",
+        "example": "Ar gorzenn a gas d’ar gegin."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« korzenn » is feminine. Example: Ar gorzenn a gas d’ar gegin.",
+      "source": {
+        "entry": "br:korzenn:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=korzenn",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -3178,6 +4052,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:marc-h-houarn:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "marc’h-houarn",
+        "emoji": "🚲",
+        "transcription": "/marxˈhwarn/",
+        "definition": "karbed gant div rod",
+        "example": "Mont a ran d’ar skol gant va marc’h-houarn."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« marc’h-houarn » is masculine. Example: Mont a ran d’ar skol gant va marc’h-houarn.",
+      "source": {
+        "entry": "br:marc-h-houarn:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=marc%E2%80%99h-houarn",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "transport",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:mare:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "mare",
+        "emoji": "🌦️",
+        "transcription": "/ˈmɑːre/",
+        "definition": "un eus ar pevar prantad eus ar bloaz gant e amzer",
+        "example": "An nevez-amzer eo ma mare muiañ-karet."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« mare » is masculine. Example: An nevez-amzer eo ma mare muiañ-karet.",
+      "source": {
+        "entry": "br:mare:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=mare",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:medisin:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -3316,6 +4282,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:metro:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "metro",
+        "emoji": "🚇",
+        "transcription": "/ˈmetro/",
+        "definition": "tren dindan an douar",
+        "example": "Kemer a ran ar metro e Pariz."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« metro » is masculine. Example: Kemer a ran ar metro e Pariz.",
+      "source": {
+        "entry": "br:metro:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=metro",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "transport",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:mignon:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -3358,6 +4370,52 @@
       "tags": [
         "family",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:mignonez:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "mignonez",
+        "emoji": "👩",
+        "transcription": "/mĩˈɡɔ̃ːnes/",
+        "definition": "plac’h gant un darempred karantez",
+        "example": "E vignonez a zo e Brest."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« mignonez » is feminine. Example: E vignonez a zo e Brest.",
+      "source": {
+        "entry": "br:mignonez:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=mignonez",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -3408,6 +4466,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:miz:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "miz",
+        "emoji": "📅",
+        "transcription": "/ˈmiːs/",
+        "definition": "unan eus daouzek lodenn ar bloaz",
+        "example": "Miz Mae a zo tomm."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« miz » is masculine. Example: Miz Mae a zo tomm.",
+      "source": {
+        "entry": "br:miz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=miz",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:mor-1:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -3449,6 +4553,52 @@
       },
       "tags": [
         "weather",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:munutenn:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "munutenn",
+        "emoji": "⏱️",
+        "transcription": "/myˈnytɛn/",
+        "definition": "un unanenn amzer a dri-ugent eilenn",
+        "example": "Gortoz ur vunutenn."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« munutenn » is feminine. Example: Gortoz ur vunutenn.",
+      "source": {
+        "entry": "br:munutenn:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=munutenn",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
         "general"
       ]
     },
@@ -3822,6 +4972,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:ranndi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ranndi",
+        "emoji": "🏢",
+        "transcription": "/ˈrãndi/",
+        "definition": "lojeiz e-barzh ur savadur",
+        "example": "Emañ o chom en ur ranndi bihan."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« ranndi » is masculine. Example: Emañ o chom en ur ranndi bihan.",
+      "source": {
+        "entry": "br:ranndi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/homes.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=ranndi",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "housing",
+        "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:roched-1:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -3960,6 +5156,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:sal-dour:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "sal-dour",
+        "emoji": "🛁",
+        "transcription": "/salˈduːr/",
+        "definition": "kambr evit en em walc’hiñ",
+        "example": "Ar sal-dour a zo e-kichen ar gambr."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« sal-dour » is feminine. Example: Ar sal-dour a zo e-kichen ar gambr.",
+      "source": {
+        "entry": "br:sal-dour:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=sal-dour",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:salons:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "saloñs",
+        "emoji": "🛋️",
+        "transcription": "/ˈsalɔ̃s/",
+        "definition": "kambr evit degemer an dud",
+        "example": "Emañ an tele er saloñs."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« saloñs » is masculine. Example: Emañ an tele er saloñs.",
+      "source": {
+        "entry": "br:salons:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=salo%C3%B1s",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:sizhun:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -3993,7 +5281,7 @@
       "source": {
         "entry": "br:sizhun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=sizhun",
@@ -4001,7 +5289,7 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -4282,6 +5570,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:straed:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "straed",
+        "emoji": "🛣️",
+        "transcription": "/ˈstrɛːt/",
+        "definition": "hent e-barzh ur gêr",
+        "example": "Va straed a zo sioul."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« straed » is feminine. Example: Va straed a zo sioul.",
+      "source": {
+        "entry": "br:straed:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/geography.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=straed",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "geography",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:t-shirt:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -4369,6 +5703,52 @@
       },
       "tags": [
         "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:taksi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "taksi",
+        "emoji": "🚕",
+        "transcription": "/ˈtaksi/",
+        "definition": "karr gant ur blenier evit an dud",
+        "example": "Kemer a ran an taksi da vont d’an aerborzh."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« taksi » is masculine. Example: Kemer a ran an taksi da vont d’an aerborzh.",
+      "source": {
+        "entry": "br:taksi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=taksi",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "transport",
         "general"
       ]
     },
@@ -4558,6 +5938,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:ti-gar:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ti-gar",
+        "emoji": "🚉",
+        "transcription": "/tiˈɡaːr/",
+        "definition": "lec’h evit an trenioù",
+        "example": "An ti-gar a zo e-kreiz ar gêr."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« ti-gar » is masculine. Example: An ti-gar a zo e-kreiz ar gêr.",
+      "source": {
+        "entry": "br:ti-gar:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=ti-gar",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "transport",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:tog:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -4600,6 +6026,52 @@
       "tags": [
         "clothing",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:tremened:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "tremened",
+        "emoji": "⌛",
+        "transcription": "/treˈmeːnɛt/",
+        "definition": "an amzer a zo aet hebiou",
+        "example": "Deskiñ a reomp eus an tremened."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« tremened » is masculine. Example: Deskiñ a reomp eus an tremened.",
+      "source": {
+        "entry": "br:tremened:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=tremened",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {

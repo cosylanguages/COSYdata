@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.plural",
   "level": "B2",
-  "count": 17,
+  "count": 69,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -27,16 +27,16 @@
           "label": "Analysen"
         },
         {
-          "value": "Beobachtungen",
-          "label": "Beobachtungen"
+          "value": "Bemühungen",
+          "label": "Bemühungen"
         },
         {
-          "value": "Auswirkungen",
-          "label": "Auswirkungen"
+          "value": "Forschungen",
+          "label": "Forschungen"
         },
         {
-          "value": "Anerkennungen",
-          "label": "Anerkennungen"
+          "value": "Transformationen",
+          "label": "Transformationen"
         }
       ],
       "answer": "Analysen",
@@ -56,6 +56,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:anekdote:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Anekdote",
+        "emoji": "💬",
+        "transcription": "/anɛkˈdoːtə/",
+        "definition": "kurze persönliche Geschichte"
+      },
+      "options": [
+        {
+          "value": "Anreize",
+          "label": "Anreize"
+        },
+        {
+          "value": "Emissionen",
+          "label": "Emissionen"
+        },
+        {
+          "value": "Anekdoten",
+          "label": "Anekdoten"
+        },
+        {
+          "value": "Ungleichheiten",
+          "label": "Ungleichheiten"
+        }
+      ],
+      "answer": "Anekdoten",
+      "explain": "The plural of « Anekdote » is « Anekdoten ». Example: Er begann die Präsentation mit einer Anekdote über seinen ersten Arbeitstag.",
+      "source": {
+        "entry": "de:anekdote:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Anekdote"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:anerkennung:noun#plural",
       "owner": "COSYdata",
       "lang": "de",
@@ -71,16 +119,16 @@
       },
       "options": [
         {
-          "value": "Herausforderungen",
-          "label": "Herausforderungen"
+          "value": "Perspektiven",
+          "label": "Perspektiven"
         },
         {
-          "value": "Forschungen",
-          "label": "Forschungen"
+          "value": "Anomalien",
+          "label": "Anomalien"
         },
         {
-          "value": "Bewertungen",
-          "label": "Bewertungen"
+          "value": "Anekdoten",
+          "label": "Anekdoten"
         },
         {
           "value": "Anerkennungen",
@@ -104,6 +152,198 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:annahme:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Annahme",
+        "emoji": "💭",
+        "transcription": "/ˈannaːmə/",
+        "definition": "eine Idee, die ohne Beweis akzeptiert wird"
+      },
+      "options": [
+        {
+          "value": "Beobachtungen",
+          "label": "Beobachtungen"
+        },
+        {
+          "value": "Anomalien",
+          "label": "Anomalien"
+        },
+        {
+          "value": "Investitionen",
+          "label": "Investitionen"
+        },
+        {
+          "value": "Annahmen",
+          "label": "Annahmen"
+        }
+      ],
+      "answer": "Annahmen",
+      "explain": "The plural of « Annahme » is « Annahmen ». Example: Die Annahme war falsch.",
+      "source": {
+        "entry": "de:annahme:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Annahme"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:anomalie:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Anomalie",
+        "emoji": "📊",
+        "transcription": "/anomaˈliː/",
+        "definition": "etwas, das von der Norm abweicht"
+      },
+      "options": [
+        {
+          "value": "Anreize",
+          "label": "Anreize"
+        },
+        {
+          "value": "Nachwirkungen",
+          "label": "Nachwirkungen"
+        },
+        {
+          "value": "Mehrdeutigkeiten",
+          "label": "Mehrdeutigkeiten"
+        },
+        {
+          "value": "Anomalien",
+          "label": "Anomalien"
+        }
+      ],
+      "answer": "Anomalien",
+      "explain": "The plural of « Anomalie » is « Anomalien ». Example: Der Temperaturanstieg im Februar war eine statistische Anomalie.",
+      "source": {
+        "entry": "de:anomalie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Anomalie"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:anpassung:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Anpassung",
+        "emoji": "🔄",
+        "transcription": "/ˈanpasʊŋ/",
+        "definition": "das Anpassen an eine neue Situation"
+      },
+      "options": [
+        {
+          "value": "Investitionen",
+          "label": "Investitionen"
+        },
+        {
+          "value": "Beiträge",
+          "label": "Beiträge"
+        },
+        {
+          "value": "Anpassungen",
+          "label": "Anpassungen"
+        },
+        {
+          "value": "Anreize",
+          "label": "Anreize"
+        }
+      ],
+      "answer": "Anpassungen",
+      "explain": "The plural of « Anpassung » is « Anpassungen ». Example: Die Anpassung war schwierig.",
+      "source": {
+        "entry": "de:anpassung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Anpassung"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:anreiz:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Anreiz",
+        "emoji": "🎁",
+        "transcription": "/ˈanʁaɪ̯ts/",
+        "definition": "etwas, das eine Handlung fördert"
+      },
+      "options": [
+        {
+          "value": "Bemühungen",
+          "label": "Bemühungen"
+        },
+        {
+          "value": "Koalitionen",
+          "label": "Koalitionen"
+        },
+        {
+          "value": "Anreize",
+          "label": "Anreize"
+        },
+        {
+          "value": "Investitionen",
+          "label": "Investitionen"
+        }
+      ],
+      "answer": "Anreize",
+      "explain": "The plural of « Anreiz » is « Anreize ». Example: Die Regierung schuf steuerliche Anreize für grüne Unternehmen.",
+      "source": {
+        "entry": "de:anreiz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Anreiz"
+      },
+      "tags": [
+        "business",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:anspruch:noun#plural",
       "owner": "COSYdata",
       "lang": "de",
@@ -119,20 +359,20 @@
       },
       "options": [
         {
-          "value": "Fähigkeiten",
-          "label": "Fähigkeiten"
+          "value": "Erklärungen",
+          "label": "Erklärungen"
         },
         {
           "value": "Ansprüche",
           "label": "Ansprüche"
         },
         {
-          "value": "Beiträge",
-          "label": "Beiträge"
+          "value": "Sanktionen",
+          "label": "Sanktionen"
         },
         {
-          "value": "Beobachtungen",
-          "label": "Beobachtungen"
+          "value": "Wartungen",
+          "label": "Wartungen"
         }
       ],
       "answer": "Ansprüche",
@@ -167,16 +407,16 @@
       },
       "options": [
         {
-          "value": "Ansprüche",
-          "label": "Ansprüche"
+          "value": "Förderungen",
+          "label": "Förderungen"
         },
         {
-          "value": "Debatten",
-          "label": "Debatten"
+          "value": "Anekdoten",
+          "label": "Anekdoten"
         },
         {
-          "value": "Beiträge",
-          "label": "Beiträge"
+          "value": "Konsense",
+          "label": "Konsense"
         },
         {
           "value": "Auswirkungen",
@@ -200,6 +440,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:auszug:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Auszug",
+        "emoji": "📑",
+        "transcription": "/ˈaʊ̯stsuːk/",
+        "definition": "kurzer Teil eines Textes, Films oder Liedes"
+      },
+      "options": [
+        {
+          "value": "Auszüge",
+          "label": "Auszüge"
+        },
+        {
+          "value": "Fähigkeiten",
+          "label": "Fähigkeiten"
+        },
+        {
+          "value": "Nuancen",
+          "label": "Nuancen"
+        },
+        {
+          "value": "Transformationen",
+          "label": "Transformationen"
+        }
+      ],
+      "answer": "Auszüge",
+      "explain": "The plural of « Auszug » is « Auszüge ». Example: Der Artikel enthält einen Auszug aus der Rede des Premierministers.",
+      "source": {
+        "entry": "de:auszug:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/media.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Auszug"
+      },
+      "tags": [
+        "media",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:beitrag:noun#plural",
       "owner": "COSYdata",
       "lang": "de",
@@ -215,16 +503,16 @@
       },
       "options": [
         {
-          "value": "Beobachtungen",
-          "label": "Beobachtungen"
+          "value": "Verhandlungen",
+          "label": "Verhandlungen"
         },
         {
           "value": "Beiträge",
           "label": "Beiträge"
         },
         {
-          "value": "Anerkennungen",
-          "label": "Anerkennungen"
+          "value": "Innovationen",
+          "label": "Innovationen"
         },
         {
           "value": "Förderungen",
@@ -248,6 +536,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:bemuehung:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Bemühung",
+        "emoji": "💪",
+        "transcription": "/bəˈmyːʊŋ/",
+        "definition": "Anstrengung, etwas zu erreichen"
+      },
+      "options": [
+        {
+          "value": "Implikationen",
+          "label": "Implikationen"
+        },
+        {
+          "value": "Fähigkeiten",
+          "label": "Fähigkeiten"
+        },
+        {
+          "value": "Bemühungen",
+          "label": "Bemühungen"
+        },
+        {
+          "value": "Annahmen",
+          "label": "Annahmen"
+        }
+      ],
+      "answer": "Bemühungen",
+      "explain": "The plural of « Bemühung » is « Bemühungen ». Example: Das Projekt erforderte eine große Bemühung des gesamten Teams.",
+      "source": {
+        "entry": "de:bemuehung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Bem%C3%BChung"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:beobachtung:noun#plural",
       "owner": "COSYdata",
       "lang": "de",
@@ -263,16 +599,16 @@
       },
       "options": [
         {
-          "value": "Diskussionen",
-          "label": "Diskussionen"
+          "value": "Bemühungen",
+          "label": "Bemühungen"
         },
         {
-          "value": "Anerkennungen",
-          "label": "Anerkennungen"
+          "value": "Herausforderungen",
+          "label": "Herausforderungen"
         },
         {
-          "value": "Forschungen",
-          "label": "Forschungen"
+          "value": "Beschwerden",
+          "label": "Beschwerden"
         },
         {
           "value": "Beobachtungen",
@@ -296,6 +632,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:beschwerde:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Beschwerde",
+        "emoji": "😞",
+        "transcription": "/bəˈʃveːɐ̯də/",
+        "definition": "Erklärung der Unzufriedenheit"
+      },
+      "options": [
+        {
+          "value": "Annahmen",
+          "label": "Annahmen"
+        },
+        {
+          "value": "Beschwerden",
+          "label": "Beschwerden"
+        },
+        {
+          "value": "Gegenstücke",
+          "label": "Gegenstücke"
+        },
+        {
+          "value": "Anpassungen",
+          "label": "Anpassungen"
+        }
+      ],
+      "answer": "Beschwerden",
+      "explain": "The plural of « Beschwerde » is « Beschwerden ». Example: Sie reichte eine förmliche Beschwerde über den Service ein.",
+      "source": {
+        "entry": "de:beschwerde:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Beschwerde"
+      },
+      "tags": [
+        "emotions",
+        "negative_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:bewertung:noun#plural",
       "owner": "COSYdata",
       "lang": "de",
@@ -315,16 +699,16 @@
           "label": "Bewertungen"
         },
         {
-          "value": "Beiträge",
-          "label": "Beiträge"
+          "value": "Diskrepanzen",
+          "label": "Diskrepanzen"
         },
         {
-          "value": "Debatten",
-          "label": "Debatten"
+          "value": "Anerkennungen",
+          "label": "Anerkennungen"
         },
         {
-          "value": "Entwicklungen",
-          "label": "Entwicklungen"
+          "value": "Verhältnisse",
+          "label": "Verhältnisse"
         }
       ],
       "answer": "Bewertungen",
@@ -359,20 +743,20 @@
       },
       "options": [
         {
-          "value": "Bewertungen",
-          "label": "Bewertungen"
+          "value": "Präzedenzfälle",
+          "label": "Präzedenzfälle"
         },
         {
-          "value": "Analysen",
-          "label": "Analysen"
+          "value": "Paradoxa",
+          "label": "Paradoxa"
         },
         {
           "value": "Debatten",
           "label": "Debatten"
         },
         {
-          "value": "Entwicklungen",
-          "label": "Entwicklungen"
+          "value": "Beiträge",
+          "label": "Beiträge"
         }
       ],
       "answer": "Debatten",
@@ -392,6 +776,102 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:dilemma:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Dilemma",
+        "emoji": "⚖️",
+        "transcription": "/diˈlɛma/",
+        "definition": "schwierige Wahl zwischen zwei Möglichkeiten"
+      },
+      "options": [
+        {
+          "value": "Anerkennungen",
+          "label": "Anerkennungen"
+        },
+        {
+          "value": "Analysen",
+          "label": "Analysen"
+        },
+        {
+          "value": "Dilemmata",
+          "label": "Dilemmata"
+        },
+        {
+          "value": "Anreize",
+          "label": "Anreize"
+        }
+      ],
+      "answer": "Dilemmata",
+      "explain": "The plural of « Dilemma » is « Dilemmata ». Example: Er steht vor einem Dilemma: den Job annehmen oder bei der Familie bleiben.",
+      "source": {
+        "entry": "de:dilemma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Dilemma"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:diskrepanz:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Diskrepanz",
+        "emoji": "📊",
+        "transcription": "/dɪskʁeˈpants/",
+        "definition": "Unterschied oder Unstimmigkeit zwischen zwei Dingen"
+      },
+      "options": [
+        {
+          "value": "Prämissen",
+          "label": "Prämissen"
+        },
+        {
+          "value": "Ungleichheiten",
+          "label": "Ungleichheiten"
+        },
+        {
+          "value": "Diskrepanzen",
+          "label": "Diskrepanzen"
+        },
+        {
+          "value": "Anreize",
+          "label": "Anreize"
+        }
+      ],
+      "answer": "Diskrepanzen",
+      "explain": "The plural of « Diskrepanz » is « Diskrepanzen ». Example: Es gibt eine Diskrepanz zwischen den Berichtsdaten und den offiziellen Zahlen.",
+      "source": {
+        "entry": "de:diskrepanz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Diskrepanz"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:diskussion:noun#plural",
       "owner": "COSYdata",
       "lang": "de",
@@ -407,16 +887,16 @@
       },
       "options": [
         {
-          "value": "Ansprüche",
-          "label": "Ansprüche"
+          "value": "Anekdoten",
+          "label": "Anekdoten"
         },
         {
-          "value": "Erwartungen",
-          "label": "Erwartungen"
+          "value": "Methodiken",
+          "label": "Methodiken"
         },
         {
-          "value": "Bewertungen",
-          "label": "Bewertungen"
+          "value": "Ungleichheiten",
+          "label": "Ungleichheiten"
         },
         {
           "value": "Diskussionen",
@@ -440,6 +920,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:emission:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Emission",
+        "emoji": "🏭",
+        "transcription": "/emɪˈsi̯oːn/",
+        "definition": "Gas, das in die Luft gelangt"
+      },
+      "options": [
+        {
+          "value": "Emissionen",
+          "label": "Emissionen"
+        },
+        {
+          "value": "Auswirkungen",
+          "label": "Auswirkungen"
+        },
+        {
+          "value": "Ansprüche",
+          "label": "Ansprüche"
+        },
+        {
+          "value": "Anerkennungen",
+          "label": "Anerkennungen"
+        }
+      ],
+      "answer": "Emissionen",
+      "explain": "The plural of « Emission » is « Emissionen ». Example: Die Emissionen sind gesunken.",
+      "source": {
+        "entry": "de:emission:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/environment.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Emission"
+      },
+      "tags": [
+        "environment",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:entwicklung:noun#plural",
       "owner": "COSYdata",
       "lang": "de",
@@ -455,20 +983,20 @@
       },
       "options": [
         {
-          "value": "Auswirkungen",
-          "label": "Auswirkungen"
+          "value": "Widersprüche",
+          "label": "Widersprüche"
         },
         {
-          "value": "Beiträge",
-          "label": "Beiträge"
+          "value": "Diskussionen",
+          "label": "Diskussionen"
         },
         {
           "value": "Entwicklungen",
           "label": "Entwicklungen"
         },
         {
-          "value": "Ansprüche",
-          "label": "Ansprüche"
+          "value": "Anreize",
+          "label": "Anreize"
         }
       ],
       "answer": "Entwicklungen",
@@ -503,16 +1031,16 @@
       },
       "options": [
         {
-          "value": "Investitionen",
-          "label": "Investitionen"
+          "value": "Mandate",
+          "label": "Mandate"
         },
         {
-          "value": "Beobachtungen",
-          "label": "Beobachtungen"
+          "value": "Erwartungen",
+          "label": "Erwartungen"
         },
         {
-          "value": "Auswirkungen",
-          "label": "Auswirkungen"
+          "value": "Präzedenzfälle",
+          "label": "Präzedenzfälle"
         },
         {
           "value": "Erklärungen",
@@ -555,16 +1083,16 @@
           "label": "Erwartungen"
         },
         {
-          "value": "Fähigkeiten",
-          "label": "Fähigkeiten"
+          "value": "Verhältnisse",
+          "label": "Verhältnisse"
         },
         {
-          "value": "Herausforderungen",
-          "label": "Herausforderungen"
+          "value": "Transformationen",
+          "label": "Transformationen"
         },
         {
-          "value": "Diskussionen",
-          "label": "Diskussionen"
+          "value": "Anerkennungen",
+          "label": "Anerkennungen"
         }
       ],
       "answer": "Erwartungen",
@@ -576,6 +1104,54 @@
       },
       "links": {
         "entry": "vocabulary/de/index.html?word=Erwartung"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:eventualitaet:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Eventualität",
+        "emoji": "🎲",
+        "transcription": "/evɛntualiˈtɛːt/",
+        "definition": "unvorhergesehene oder mögliche Umstände"
+      },
+      "options": [
+        {
+          "value": "Eventualitäten",
+          "label": "Eventualitäten"
+        },
+        {
+          "value": "Wartungen",
+          "label": "Wartungen"
+        },
+        {
+          "value": "Anerkennungen",
+          "label": "Anerkennungen"
+        },
+        {
+          "value": "glückliche Zufälle",
+          "label": "glückliche Zufälle"
+        }
+      ],
+      "answer": "Eventualitäten",
+      "explain": "The plural of « Eventualität » is « Eventualitäten ». Example: Der Plan sieht einen Fonds für jede Eventualität vor.",
+      "source": {
+        "entry": "de:eventualitaet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Eventualit%C3%A4t"
       },
       "tags": [
         "general",
@@ -603,16 +1179,16 @@
           "label": "Fähigkeiten"
         },
         {
-          "value": "Analysen",
-          "label": "Analysen"
+          "value": "Implikationen",
+          "label": "Implikationen"
         },
         {
-          "value": "Beiträge",
-          "label": "Beiträge"
+          "value": "Vorrechte",
+          "label": "Vorrechte"
         },
         {
-          "value": "Forschungen",
-          "label": "Forschungen"
+          "value": "Anerkennungen",
+          "label": "Anerkennungen"
         }
       ],
       "answer": "Fähigkeiten",
@@ -627,6 +1203,54 @@
       },
       "tags": [
         "education",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:flugbahn:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Flugbahn",
+        "emoji": "📈",
+        "transcription": "/ˈfluːkbaːn/",
+        "definition": "Weg eines bewegten Objekts; Entwicklungsrichtung"
+      },
+      "options": [
+        {
+          "value": "Flugbahnen",
+          "label": "Flugbahnen"
+        },
+        {
+          "value": "Mehrdeutigkeiten",
+          "label": "Mehrdeutigkeiten"
+        },
+        {
+          "value": "Anerkennungen",
+          "label": "Anerkennungen"
+        },
+        {
+          "value": "Paradigmen",
+          "label": "Paradigmen"
+        }
+      ],
+      "answer": "Flugbahnen",
+      "explain": "The plural of « Flugbahn » is « Flugbahnen ». Example: Die Flugbahn des Unternehmenswachstums deutet auf eine Verdopplung bis 2028 hin.",
+      "source": {
+        "entry": "de:flugbahn:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Flugbahn"
+      },
+      "tags": [
+        "science",
         "general"
       ]
     },
@@ -651,16 +1275,16 @@
           "label": "Förderungen"
         },
         {
-          "value": "Anerkennungen",
-          "label": "Anerkennungen"
+          "value": "Fähigkeiten",
+          "label": "Fähigkeiten"
         },
         {
-          "value": "Ansprüche",
-          "label": "Ansprüche"
+          "value": "glückliche Zufälle",
+          "label": "glückliche Zufälle"
         },
         {
-          "value": "Analysen",
-          "label": "Analysen"
+          "value": "Auswirkungen",
+          "label": "Auswirkungen"
         }
       ],
       "answer": "Förderungen",
@@ -699,16 +1323,16 @@
           "label": "Forschungen"
         },
         {
-          "value": "Anerkennungen",
-          "label": "Anerkennungen"
+          "value": "Übernahmen",
+          "label": "Übernahmen"
         },
         {
-          "value": "Diskussionen",
-          "label": "Diskussionen"
+          "value": "Analysen",
+          "label": "Analysen"
         },
         {
-          "value": "Beiträge",
-          "label": "Beiträge"
+          "value": "Lobbys",
+          "label": "Lobbys"
         }
       ],
       "answer": "Forschungen",
@@ -728,6 +1352,102 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:gegenstueck:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Gegenstück",
+        "emoji": "🤝",
+        "transcription": "/ˈɡeːɡn̩ˌʃtʏk/",
+        "definition": "Person oder Sache, die einer anderen entspricht"
+      },
+      "options": [
+        {
+          "value": "Gegenstücke",
+          "label": "Gegenstücke"
+        },
+        {
+          "value": "Beobachtungen",
+          "label": "Beobachtungen"
+        },
+        {
+          "value": "Ungleichheiten",
+          "label": "Ungleichheiten"
+        },
+        {
+          "value": "Fähigkeiten",
+          "label": "Fähigkeiten"
+        }
+      ],
+      "answer": "Gegenstücke",
+      "explain": "The plural of « Gegenstück » is « Gegenstücke ». Example: Der britische Premierminister traf sein französisches Gegenstück in Paris.",
+      "source": {
+        "entry": "de:gegenstueck:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Gegenst%C3%BCck"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:gluecklicherzufall:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "glücklicher Zufall",
+        "emoji": "🍀",
+        "transcription": "/ˈɡlʏklɪçɐ ˈtsuːfal/",
+        "definition": "zufällige glückliche Entdeckung"
+      },
+      "options": [
+        {
+          "value": "Anekdoten",
+          "label": "Anekdoten"
+        },
+        {
+          "value": "Konsense",
+          "label": "Konsense"
+        },
+        {
+          "value": "Paradigmen",
+          "label": "Paradigmen"
+        },
+        {
+          "value": "glückliche Zufälle",
+          "label": "glückliche Zufälle"
+        }
+      ],
+      "answer": "glückliche Zufälle",
+      "explain": "The plural of « glücklicher Zufall » is « glückliche Zufälle ». Example: Meinen Mitgründer auf einer Konferenz zu treffen war ein glücklicher Zufall.",
+      "source": {
+        "entry": "de:gluecklicherzufall:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=gl%C3%BCcklicher%20Zufall"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:herausforderung:noun#plural",
       "owner": "COSYdata",
       "lang": "de",
@@ -743,16 +1463,16 @@
       },
       "options": [
         {
-          "value": "Ansprüche",
-          "label": "Ansprüche"
-        },
-        {
-          "value": "Diskussionen",
-          "label": "Diskussionen"
+          "value": "Beschwerden",
+          "label": "Beschwerden"
         },
         {
           "value": "Beobachtungen",
           "label": "Beobachtungen"
+        },
+        {
+          "value": "Emissionen",
+          "label": "Emissionen"
         },
         {
           "value": "Herausforderungen",
@@ -776,6 +1496,198 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:hierarchie:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Hierarchie",
+        "emoji": "🏢",
+        "transcription": "/hi̯eʁaʁˈçiː/",
+        "definition": "nach Rang oder Autorität geordnetes System"
+      },
+      "options": [
+        {
+          "value": "Ungleichheiten",
+          "label": "Ungleichheiten"
+        },
+        {
+          "value": "Hierarchien",
+          "label": "Hierarchien"
+        },
+        {
+          "value": "Trugschlüsse",
+          "label": "Trugschlüsse"
+        },
+        {
+          "value": "glückliche Zufälle",
+          "label": "glückliche Zufälle"
+        }
+      ],
+      "answer": "Hierarchien",
+      "explain": "The plural of « Hierarchie » is « Hierarchien ». Example: In der Unternehmenshierarchie berichtet er direkt an den Generaldirektor.",
+      "source": {
+        "entry": "de:hierarchie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Hierarchie"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:hypothese:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Hypothese",
+        "emoji": "💡",
+        "transcription": "/hypoˈteːzə/",
+        "definition": "wahrscheinliche, noch unbestätigte Erklärung"
+      },
+      "options": [
+        {
+          "value": "Hypothesen",
+          "label": "Hypothesen"
+        },
+        {
+          "value": "Fähigkeiten",
+          "label": "Fähigkeiten"
+        },
+        {
+          "value": "Übernahmen",
+          "label": "Übernahmen"
+        },
+        {
+          "value": "Erwartungen",
+          "label": "Erwartungen"
+        }
+      ],
+      "answer": "Hypothesen",
+      "explain": "The plural of « Hypothese » is « Hypothesen ». Example: Die Hypothese wird in neuen Experimenten geprüft.",
+      "source": {
+        "entry": "de:hypothese:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Hypothese"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:implikation:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Implikation",
+        "emoji": "🔗",
+        "transcription": "/ɪmplikaˈtsi̯oːn/",
+        "definition": "eine mögliche Folge"
+      },
+      "options": [
+        {
+          "value": "Förderungen",
+          "label": "Förderungen"
+        },
+        {
+          "value": "Anreize",
+          "label": "Anreize"
+        },
+        {
+          "value": "Implikationen",
+          "label": "Implikationen"
+        },
+        {
+          "value": "Sanktionen",
+          "label": "Sanktionen"
+        }
+      ],
+      "answer": "Implikationen",
+      "explain": "The plural of « Implikation » is « Implikationen ». Example: Die Implikation ist klar.",
+      "source": {
+        "entry": "de:implikation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Implikation"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:innovation:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Innovation",
+        "emoji": "💡",
+        "transcription": "/ɪnovaˈtsi̯oːn/",
+        "definition": "eine neue nützliche Idee oder Methode"
+      },
+      "options": [
+        {
+          "value": "Innovationen",
+          "label": "Innovationen"
+        },
+        {
+          "value": "Verhältnisse",
+          "label": "Verhältnisse"
+        },
+        {
+          "value": "Vorrechte",
+          "label": "Vorrechte"
+        },
+        {
+          "value": "Analysen",
+          "label": "Analysen"
+        }
+      ],
+      "answer": "Innovationen",
+      "explain": "The plural of « Innovation » is « Innovationen ». Example: Die Innovation hat den Markt verändert.",
+      "source": {
+        "entry": "de:innovation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Innovation"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:investition:noun#plural",
       "owner": "COSYdata",
       "lang": "de",
@@ -791,20 +1703,20 @@
       },
       "options": [
         {
-          "value": "Beobachtungen",
-          "label": "Beobachtungen"
+          "value": "Mehrdeutigkeiten",
+          "label": "Mehrdeutigkeiten"
         },
         {
           "value": "Investitionen",
           "label": "Investitionen"
         },
         {
-          "value": "Auswirkungen",
-          "label": "Auswirkungen"
+          "value": "Konnotationen",
+          "label": "Konnotationen"
         },
         {
-          "value": "Erklärungen",
-          "label": "Erklärungen"
+          "value": "Flugbahnen",
+          "label": "Flugbahnen"
         }
       ],
       "answer": "Investitionen",
@@ -819,6 +1731,1590 @@
       },
       "tags": [
         "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:katalysator:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Katalysator",
+        "emoji": "⚡",
+        "transcription": "/katalyˈzaːtoːɐ̯/",
+        "definition": "Faktor, der eine wichtige Veränderung auslöst"
+      },
+      "options": [
+        {
+          "value": "Erwartungen",
+          "label": "Erwartungen"
+        },
+        {
+          "value": "Wartungen",
+          "label": "Wartungen"
+        },
+        {
+          "value": "Katalysatoren",
+          "label": "Katalysatoren"
+        },
+        {
+          "value": "Koalitionen",
+          "label": "Koalitionen"
+        }
+      ],
+      "answer": "Katalysatoren",
+      "explain": "The plural of « Katalysator » is « Katalysatoren ». Example: Die Wirtschaftskrise war ein Katalysator für politische Reformen.",
+      "source": {
+        "entry": "de:katalysator:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Katalysator"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:koalition:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Koalition",
+        "emoji": "🤝",
+        "transcription": "/koaliˈtsi̯oːn/",
+        "definition": "zeitweilige Allianz von Gruppen oder Parteien"
+      },
+      "options": [
+        {
+          "value": "Verhältnisse",
+          "label": "Verhältnisse"
+        },
+        {
+          "value": "Implikationen",
+          "label": "Implikationen"
+        },
+        {
+          "value": "Anerkennungen",
+          "label": "Anerkennungen"
+        },
+        {
+          "value": "Koalitionen",
+          "label": "Koalitionen"
+        }
+      ],
+      "answer": "Koalitionen",
+      "explain": "The plural of « Koalition » is « Koalitionen ». Example: Die Regierungskoalition umfasst drei Parteien.",
+      "source": {
+        "entry": "de:koalition:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Koalition"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:konnotation:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Konnotation",
+        "emoji": "💬",
+        "transcription": "/kɔnotaˈtsi̯oːn/",
+        "definition": "zusätzliche Bedeutung oder Nebenton eines Wortes"
+      },
+      "options": [
+        {
+          "value": "Anekdoten",
+          "label": "Anekdoten"
+        },
+        {
+          "value": "Konnotationen",
+          "label": "Konnotationen"
+        },
+        {
+          "value": "Vorrechte",
+          "label": "Vorrechte"
+        },
+        {
+          "value": "Hypothesen",
+          "label": "Hypothesen"
+        }
+      ],
+      "answer": "Konnotationen",
+      "explain": "The plural of « Konnotation » is « Konnotationen ». Example: Das Wort „Haus“ hat eine starke emotionale Konnotation.",
+      "source": {
+        "entry": "de:konnotation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Konnotation"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:konsens:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Konsens",
+        "emoji": "🤝",
+        "transcription": "/kɔnˈzɛns/",
+        "definition": "allgemeine Übereinstimmung einer Gruppe"
+      },
+      "options": [
+        {
+          "value": "Konsense",
+          "label": "Konsense"
+        },
+        {
+          "value": "Auswirkungen",
+          "label": "Auswirkungen"
+        },
+        {
+          "value": "Transformationen",
+          "label": "Transformationen"
+        },
+        {
+          "value": "Analysen",
+          "label": "Analysen"
+        }
+      ],
+      "answer": "Konsense",
+      "explain": "The plural of « Konsens » is « Konsense ». Example: Der wissenschaftliche Konsens zum Klima ist klar.",
+      "source": {
+        "entry": "de:konsens:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Konsens"
+      },
+      "tags": [
+        "politics",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:kriterium:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Kriterium",
+        "emoji": "📋",
+        "transcription": "/kʁiˈteːʁiʊm/",
+        "definition": "Maßstab zur Bewertung oder Entscheidung"
+      },
+      "options": [
+        {
+          "value": "Anpassungen",
+          "label": "Anpassungen"
+        },
+        {
+          "value": "Hypothesen",
+          "label": "Hypothesen"
+        },
+        {
+          "value": "Sanktionen",
+          "label": "Sanktionen"
+        },
+        {
+          "value": "Kriterien",
+          "label": "Kriterien"
+        }
+      ],
+      "answer": "Kriterien",
+      "explain": "The plural of « Kriterium » is « Kriterien ». Example: Qualität ist das wichtigste Kriterium bei der Auswahl.",
+      "source": {
+        "entry": "de:kriterium:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Kriterium"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:lobby:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Lobby",
+        "emoji": "🏛️",
+        "transcription": "/ˈlɔbi/",
+        "definition": "Gruppe, die Politiker beeinflussen will"
+      },
+      "options": [
+        {
+          "value": "Debatten",
+          "label": "Debatten"
+        },
+        {
+          "value": "Vorrechte",
+          "label": "Vorrechte"
+        },
+        {
+          "value": "Perspektiven",
+          "label": "Perspektiven"
+        },
+        {
+          "value": "Lobbys",
+          "label": "Lobbys"
+        }
+      ],
+      "answer": "Lobbys",
+      "explain": "The plural of « Lobby » is « Lobbys ». Example: Die Tech-Lobby widersetzte sich der neuen Regulierung.",
+      "source": {
+        "entry": "de:lobby:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Lobby"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:mandat:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Mandat",
+        "emoji": "📜",
+        "transcription": "/manˈdaːt/",
+        "definition": "offizielle Vollmacht oder Auftrag"
+      },
+      "options": [
+        {
+          "value": "Anekdoten",
+          "label": "Anekdoten"
+        },
+        {
+          "value": "Transformationen",
+          "label": "Transformationen"
+        },
+        {
+          "value": "Mandate",
+          "label": "Mandate"
+        },
+        {
+          "value": "Beobachtungen",
+          "label": "Beobachtungen"
+        }
+      ],
+      "answer": "Mandate",
+      "explain": "The plural of « Mandat » is « Mandate ». Example: Die Regierung erhielt ein klares Mandat von den Wählern.",
+      "source": {
+        "entry": "de:mandat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Mandat"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:mangel:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Mangel",
+        "emoji": "📉",
+        "transcription": "/ˈmaŋl̩/",
+        "definition": "Fehlen oder Unzulänglichkeit von etwas"
+      },
+      "options": [
+        {
+          "value": "Auszüge",
+          "label": "Auszüge"
+        },
+        {
+          "value": "Präzedenzfälle",
+          "label": "Präzedenzfälle"
+        },
+        {
+          "value": "Koalitionen",
+          "label": "Koalitionen"
+        },
+        {
+          "value": "Mängel",
+          "label": "Mängel"
+        }
+      ],
+      "answer": "Mängel",
+      "explain": "The plural of « Mangel » is « Mängel ». Example: Der Mangel an ausgebildeten Pflegekräften besorgt die Region.",
+      "source": {
+        "entry": "de:mangel:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Mangel"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:massstab:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Maßstab",
+        "emoji": "📏",
+        "transcription": "/ˈmaːsˌʃtaːp/",
+        "definition": "Vergleichsgröße oder Richtschnur"
+      },
+      "options": [
+        {
+          "value": "Anreize",
+          "label": "Anreize"
+        },
+        {
+          "value": "Emissionen",
+          "label": "Emissionen"
+        },
+        {
+          "value": "Annahmen",
+          "label": "Annahmen"
+        },
+        {
+          "value": "Maßstäbe",
+          "label": "Maßstäbe"
+        }
+      ],
+      "answer": "Maßstäbe",
+      "explain": "The plural of « Maßstab » is « Maßstäbe ». Example: Die Ergebnisse sind ein Maßstab für künftige Studien.",
+      "source": {
+        "entry": "de:massstab:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Ma%C3%9Fstab"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:mehrdeutigkeit:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Mehrdeutigkeit",
+        "emoji": "🌫️",
+        "transcription": "/ˈmeːɐ̯dɔɪ̯tɪçkaɪ̯t/",
+        "definition": "fehlende Eindeutigkeit oder doppelte Deutung"
+      },
+      "options": [
+        {
+          "value": "Annahmen",
+          "label": "Annahmen"
+        },
+        {
+          "value": "Auswirkungen",
+          "label": "Auswirkungen"
+        },
+        {
+          "value": "Mehrdeutigkeiten",
+          "label": "Mehrdeutigkeiten"
+        },
+        {
+          "value": "Analysen",
+          "label": "Analysen"
+        }
+      ],
+      "answer": "Mehrdeutigkeiten",
+      "explain": "The plural of « Mehrdeutigkeit » is « Mehrdeutigkeiten ». Example: Die Mehrdeutigkeit der Formulierung führte zu Verwirrung.",
+      "source": {
+        "entry": "de:mehrdeutigkeit:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Mehrdeutigkeit"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:methodik:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Methodik",
+        "emoji": "📚",
+        "transcription": "/meˈtoːdɪk/",
+        "definition": "System von Forschungsmethoden"
+      },
+      "options": [
+        {
+          "value": "Methodiken",
+          "label": "Methodiken"
+        },
+        {
+          "value": "Analysen",
+          "label": "Analysen"
+        },
+        {
+          "value": "Anomalien",
+          "label": "Anomalien"
+        },
+        {
+          "value": "Verhältnisse",
+          "label": "Verhältnisse"
+        }
+      ],
+      "answer": "Methodiken",
+      "explain": "The plural of « Methodik » is « Methodiken ». Example: Die Methodik der Studie wird im ersten Kapitel beschrieben.",
+      "source": {
+        "entry": "de:methodik:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Methodik"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:nachwirkung:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Nachwirkung",
+        "emoji": "🌊",
+        "transcription": "/ˈnaːxvɪʁkʊŋ/",
+        "definition": "indirekte Folge einer Handlung"
+      },
+      "options": [
+        {
+          "value": "Nachwirkungen",
+          "label": "Nachwirkungen"
+        },
+        {
+          "value": "Analysen",
+          "label": "Analysen"
+        },
+        {
+          "value": "Erwartungen",
+          "label": "Erwartungen"
+        },
+        {
+          "value": "Mandate",
+          "label": "Mandate"
+        }
+      ],
+      "answer": "Nachwirkungen",
+      "explain": "The plural of « Nachwirkung » is « Nachwirkungen ». Example: Die Entscheidung hatte schwere Nachwirkungen für die gesamte Branche.",
+      "source": {
+        "entry": "de:nachwirkung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Nachwirkung"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:neigung:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Neigung",
+        "emoji": "🧭",
+        "transcription": "/ˈnaɪ̯ɡʊŋ/",
+        "definition": "natürliche Tendenz oder Vorliebe"
+      },
+      "options": [
+        {
+          "value": "Neigungen",
+          "label": "Neigungen"
+        },
+        {
+          "value": "Anerkennungen",
+          "label": "Anerkennungen"
+        },
+        {
+          "value": "Erwartungen",
+          "label": "Erwartungen"
+        },
+        {
+          "value": "Beobachtungen",
+          "label": "Beobachtungen"
+        }
+      ],
+      "answer": "Neigungen",
+      "explain": "The plural of « Neigung » is « Neigungen ». Example: Sie hat eine Neigung zu den Naturwissenschaften.",
+      "source": {
+        "entry": "de:neigung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/descriptors.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Neigung"
+      },
+      "tags": [
+        "descriptors",
+        "personality_traits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:nuance:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Nuance",
+        "emoji": "🎨",
+        "transcription": "/nyˈãːsə/",
+        "definition": "kleiner Bedeutungs- oder Farbunterschied"
+      },
+      "options": [
+        {
+          "value": "Übernahmen",
+          "label": "Übernahmen"
+        },
+        {
+          "value": "Nuancen",
+          "label": "Nuancen"
+        },
+        {
+          "value": "Entwicklungen",
+          "label": "Entwicklungen"
+        },
+        {
+          "value": "Debatten",
+          "label": "Debatten"
+        }
+      ],
+      "answer": "Nuancen",
+      "explain": "The plural of « Nuance » is « Nuancen ». Example: Die Übersetzung verlor einige Nuancen des Originaltextes.",
+      "source": {
+        "entry": "de:nuance:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Nuance"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:paradigma:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Paradigma",
+        "emoji": "🧩",
+        "transcription": "/paʁaˈdiːɡma/",
+        "definition": "Modell oder typisches Beispiel"
+      },
+      "options": [
+        {
+          "value": "Bewertungen",
+          "label": "Bewertungen"
+        },
+        {
+          "value": "glückliche Zufälle",
+          "label": "glückliche Zufälle"
+        },
+        {
+          "value": "Anekdoten",
+          "label": "Anekdoten"
+        },
+        {
+          "value": "Paradigmen",
+          "label": "Paradigmen"
+        }
+      ],
+      "answer": "Paradigmen",
+      "explain": "The plural of « Paradigma » is « Paradigmen ». Example: Die Entdeckung veränderte das Paradigma der medizinischen Forschung.",
+      "source": {
+        "entry": "de:paradigma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Paradigma"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:paradoxon:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Paradoxon",
+        "emoji": "🔄",
+        "transcription": "/paʁaˈdɔksɔn/",
+        "definition": "Aussage, die widersprüchlich erscheint, aber wahr sein kann"
+      },
+      "options": [
+        {
+          "value": "Auszüge",
+          "label": "Auszüge"
+        },
+        {
+          "value": "Schlussfolgerungen",
+          "label": "Schlussfolgerungen"
+        },
+        {
+          "value": "Diskussionen",
+          "label": "Diskussionen"
+        },
+        {
+          "value": "Paradoxa",
+          "label": "Paradoxa"
+        }
+      ],
+      "answer": "Paradoxa",
+      "explain": "The plural of « Paradoxon » is « Paradoxa ». Example: Es ist ein Paradoxon, dass Menschen mit weniger Zeit mehr schaffen.",
+      "source": {
+        "entry": "de:paradoxon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Paradoxon"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:perspektive:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Perspektive",
+        "emoji": "👁️",
+        "transcription": "/pɛʁspɛkˈtiːvə/",
+        "definition": "eine bestimmte Art, etwas zu sehen"
+      },
+      "options": [
+        {
+          "value": "Annahmen",
+          "label": "Annahmen"
+        },
+        {
+          "value": "Perspektiven",
+          "label": "Perspektiven"
+        },
+        {
+          "value": "Wartungen",
+          "label": "Wartungen"
+        },
+        {
+          "value": "Widersprüche",
+          "label": "Widersprüche"
+        }
+      ],
+      "answer": "Perspektiven",
+      "explain": "The plural of « Perspektive » is « Perspektiven ». Example: Aus meiner Perspektive ist das richtig.",
+      "source": {
+        "entry": "de:perspektive:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Perspektive"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:praemisse:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Prämisse",
+        "emoji": "🧱",
+        "transcription": "/pʁɛˈmɪsə/",
+        "definition": "Idee, die einem Denken zugrunde liegt"
+      },
+      "options": [
+        {
+          "value": "Prämissen",
+          "label": "Prämissen"
+        },
+        {
+          "value": "Katalysatoren",
+          "label": "Katalysatoren"
+        },
+        {
+          "value": "Diskussionen",
+          "label": "Diskussionen"
+        },
+        {
+          "value": "Dilemmata",
+          "label": "Dilemmata"
+        }
+      ],
+      "answer": "Prämissen",
+      "explain": "The plural of « Prämisse » is « Prämissen ». Example: Die Prämisse des Arguments ist, dass die Nachfrage steigen wird.",
+      "source": {
+        "entry": "de:praemisse:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Pr%C3%A4misse"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:praezedenzfall:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Präzedenzfall",
+        "emoji": "📚",
+        "transcription": "/pʁɛtseˈdɛntsˌfal/",
+        "definition": "Handlung oder Entscheidung, die als Beispiel dient"
+      },
+      "options": [
+        {
+          "value": "Präzedenzfälle",
+          "label": "Präzedenzfälle"
+        },
+        {
+          "value": "Katalysatoren",
+          "label": "Katalysatoren"
+        },
+        {
+          "value": "Anerkennungen",
+          "label": "Anerkennungen"
+        },
+        {
+          "value": "Diskussionen",
+          "label": "Diskussionen"
+        }
+      ],
+      "answer": "Präzedenzfälle",
+      "explain": "The plural of « Präzedenzfall » is « Präzedenzfälle ». Example: Die Entscheidung schuf einen Präzedenzfall für ähnliche Fälle.",
+      "source": {
+        "entry": "de:praezedenzfall:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Pr%C3%A4zedenzfall"
+      },
+      "tags": [
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:sanktion:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Sanktion",
+        "emoji": "⚖️",
+        "transcription": "/zaŋkˈtsi̯oːn/",
+        "definition": "Strafe oder Zwangsmaßnahme"
+      },
+      "options": [
+        {
+          "value": "Sanktionen",
+          "label": "Sanktionen"
+        },
+        {
+          "value": "Anreize",
+          "label": "Anreize"
+        },
+        {
+          "value": "Fähigkeiten",
+          "label": "Fähigkeiten"
+        },
+        {
+          "value": "Auszüge",
+          "label": "Auszüge"
+        }
+      ],
+      "answer": "Sanktionen",
+      "explain": "The plural of « Sanktion » is « Sanktionen ». Example: Die Europäische Union verhängte Wirtschaftssanktionen gegen das Land.",
+      "source": {
+        "entry": "de:sanktion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Sanktion"
+      },
+      "tags": [
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:schlussfolgerung:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Schlussfolgerung",
+        "emoji": "🧠",
+        "transcription": "/ˈʃlʊsˌfɔlɡəʁʊŋ/",
+        "definition": "durch Denken gewonnene Folgerung"
+      },
+      "options": [
+        {
+          "value": "Anreize",
+          "label": "Anreize"
+        },
+        {
+          "value": "Schlussfolgerungen",
+          "label": "Schlussfolgerungen"
+        },
+        {
+          "value": "Annahmen",
+          "label": "Annahmen"
+        },
+        {
+          "value": "Analysen",
+          "label": "Analysen"
+        }
+      ],
+      "answer": "Schlussfolgerungen",
+      "explain": "The plural of « Schlussfolgerung » is « Schlussfolgerungen ». Example: Die Schlussfolgerung der Forscher beruht auf unvollständigen Daten.",
+      "source": {
+        "entry": "de:schlussfolgerung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Schlussfolgerung"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:transformation:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Transformation",
+        "emoji": "🔁",
+        "transcription": "/tʁansfɔʁmaˈtsi̯oːn/",
+        "definition": "eine völlige Veränderung"
+      },
+      "options": [
+        {
+          "value": "Transformationen",
+          "label": "Transformationen"
+        },
+        {
+          "value": "Paradigmen",
+          "label": "Paradigmen"
+        },
+        {
+          "value": "Perspektiven",
+          "label": "Perspektiven"
+        },
+        {
+          "value": "Präzedenzfälle",
+          "label": "Präzedenzfälle"
+        }
+      ],
+      "answer": "Transformationen",
+      "explain": "The plural of « Transformation » is « Transformationen ». Example: Die Transformation dauert Jahre.",
+      "source": {
+        "entry": "de:transformation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Transformation"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:trugschluss:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Trugschluss",
+        "emoji": "❌",
+        "transcription": "/ˈtʁuːkˌʃlʊs/",
+        "definition": "falsche Überzeugung oder falsches Denken"
+      },
+      "options": [
+        {
+          "value": "Trugschlüsse",
+          "label": "Trugschlüsse"
+        },
+        {
+          "value": "Anekdoten",
+          "label": "Anekdoten"
+        },
+        {
+          "value": "Innovationen",
+          "label": "Innovationen"
+        },
+        {
+          "value": "Gegenstücke",
+          "label": "Gegenstücke"
+        }
+      ],
+      "answer": "Trugschlüsse",
+      "explain": "The plural of « Trugschluss » is « Trugschlüsse ». Example: Die Idee, dass Geld Glück bringt, ist ein verbreiteter Trugschluss.",
+      "source": {
+        "entry": "de:trugschluss:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Trugschluss"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:uebernahme:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Übernahme",
+        "emoji": "🏷️",
+        "transcription": "/ˈyːbɐˌnaːmə/",
+        "definition": "Erwerb von etwas; Kauf eines Unternehmens"
+      },
+      "options": [
+        {
+          "value": "Erklärungen",
+          "label": "Erklärungen"
+        },
+        {
+          "value": "Implikationen",
+          "label": "Implikationen"
+        },
+        {
+          "value": "Diskussionen",
+          "label": "Diskussionen"
+        },
+        {
+          "value": "Übernahmen",
+          "label": "Übernahmen"
+        }
+      ],
+      "answer": "Übernahmen",
+      "explain": "The plural of « Übernahme » is « Übernahmen ». Example: Die Übernahme des Start-ups kostete 4,2 Milliarden Dollar.",
+      "source": {
+        "entry": "de:uebernahme:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=%C3%9Cbernahme"
+      },
+      "tags": [
+        "business",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:umbruch:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Umbruch",
+        "emoji": "🌪️",
+        "transcription": "/ˈʊmbʁʊx/",
+        "definition": "plötzliche und tiefgreifende Veränderung"
+      },
+      "options": [
+        {
+          "value": "Annahmen",
+          "label": "Annahmen"
+        },
+        {
+          "value": "Auswirkungen",
+          "label": "Auswirkungen"
+        },
+        {
+          "value": "Umbrüche",
+          "label": "Umbrüche"
+        },
+        {
+          "value": "Auszüge",
+          "label": "Auszüge"
+        }
+      ],
+      "answer": "Umbrüche",
+      "explain": "The plural of « Umbruch » is « Umbrüche ». Example: Der politische Umbruch brachte Monate der Instabilität.",
+      "source": {
+        "entry": "de:umbruch:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Umbruch"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:ungleichheit:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Ungleichheit",
+        "emoji": "⚖️",
+        "transcription": "/ˈʊnɡlaɪ̯çhaɪ̯t/",
+        "definition": "unfaire Unterschiede zwischen Gruppen"
+      },
+      "options": [
+        {
+          "value": "Ungleichheiten",
+          "label": "Ungleichheiten"
+        },
+        {
+          "value": "Konnotationen",
+          "label": "Konnotationen"
+        },
+        {
+          "value": "Neigungen",
+          "label": "Neigungen"
+        },
+        {
+          "value": "Entwicklungen",
+          "label": "Entwicklungen"
+        }
+      ],
+      "answer": "Ungleichheiten",
+      "explain": "The plural of « Ungleichheit » is « Ungleichheiten ». Example: Die Ungleichheit ist ein Problem.",
+      "source": {
+        "entry": "de:ungleichheit:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Ungleichheit"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:variable:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Variable",
+        "emoji": "📈",
+        "transcription": "/vaʁiˈaːblə/",
+        "definition": "Faktor, der sich ändern oder gemessen werden kann"
+      },
+      "options": [
+        {
+          "value": "Perspektiven",
+          "label": "Perspektiven"
+        },
+        {
+          "value": "Wartungen",
+          "label": "Wartungen"
+        },
+        {
+          "value": "Diskrepanzen",
+          "label": "Diskrepanzen"
+        },
+        {
+          "value": "Variablen",
+          "label": "Variablen"
+        }
+      ],
+      "answer": "Variablen",
+      "explain": "The plural of « Variable » is « Variablen ». Example: Die Zeit ist eine wichtige Variable im Experiment.",
+      "source": {
+        "entry": "de:variable:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Variable"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:verhaeltnis:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Verhältnis",
+        "emoji": "🤝",
+        "transcription": "/fɛɐ̯ˈhɛltnɪs/",
+        "definition": "Beziehung oder Verbindung zwischen Personen"
+      },
+      "options": [
+        {
+          "value": "Verhältnisse",
+          "label": "Verhältnisse"
+        },
+        {
+          "value": "Perspektiven",
+          "label": "Perspektiven"
+        },
+        {
+          "value": "Fähigkeiten",
+          "label": "Fähigkeiten"
+        },
+        {
+          "value": "Lobbys",
+          "label": "Lobbys"
+        }
+      ],
+      "answer": "Verhältnisse",
+      "explain": "The plural of « Verhältnis » is « Verhältnisse ». Example: Zwischen den beiden Abteilungen besteht ein gutes Verhältnis.",
+      "source": {
+        "entry": "de:verhaeltnis:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Verh%C3%A4ltnis"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:verhandlung:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Verhandlung",
+        "emoji": "🤝",
+        "transcription": "/fɛɐ̯ˈhandlʊŋ/",
+        "definition": "Gespräch, um eine Einigung zu erreichen"
+      },
+      "options": [
+        {
+          "value": "Paradoxa",
+          "label": "Paradoxa"
+        },
+        {
+          "value": "Herausforderungen",
+          "label": "Herausforderungen"
+        },
+        {
+          "value": "Anekdoten",
+          "label": "Anekdoten"
+        },
+        {
+          "value": "Verhandlungen",
+          "label": "Verhandlungen"
+        }
+      ],
+      "answer": "Verhandlungen",
+      "explain": "The plural of « Verhandlung » is « Verhandlungen ». Example: Die Verhandlung war erfolgreich.",
+      "source": {
+        "entry": "de:verhandlung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Verhandlung"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:vorrecht:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Vorrecht",
+        "emoji": "👑",
+        "transcription": "/ˈfoːɐ̯ʁɛçt/",
+        "definition": "ausschließliches Recht oder Privileg"
+      },
+      "options": [
+        {
+          "value": "Vorrechte",
+          "label": "Vorrechte"
+        },
+        {
+          "value": "Konnotationen",
+          "label": "Konnotationen"
+        },
+        {
+          "value": "Anomalien",
+          "label": "Anomalien"
+        },
+        {
+          "value": "Trugschlüsse",
+          "label": "Trugschlüsse"
+        }
+      ],
+      "answer": "Vorrechte",
+      "explain": "The plural of « Vorrecht » is « Vorrechte ». Example: Die Genehmigung von Urlaub ist ein Vorrecht des Direktors.",
+      "source": {
+        "entry": "de:vorrecht:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Vorrecht"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:vorwurf:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Vorwurf",
+        "emoji": "⚖️",
+        "transcription": "/ˈfoːɐ̯vʊʁf/",
+        "definition": "Aussage, dass jemand schuld sei"
+      },
+      "options": [
+        {
+          "value": "Beobachtungen",
+          "label": "Beobachtungen"
+        },
+        {
+          "value": "Verhandlungen",
+          "label": "Verhandlungen"
+        },
+        {
+          "value": "Vorwürfe",
+          "label": "Vorwürfe"
+        },
+        {
+          "value": "Herausforderungen",
+          "label": "Herausforderungen"
+        }
+      ],
+      "answer": "Vorwürfe",
+      "explain": "The plural of « Vorwurf » is « Vorwürfe ». Example: Der Staatsanwalt erhob einen schweren Vorwurf gegen das Unternehmen.",
+      "source": {
+        "entry": "de:vorwurf:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Vorwurf"
+      },
+      "tags": [
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:wartung:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Wartung",
+        "emoji": "🔧",
+        "transcription": "/ˈvaʁtʊŋ/",
+        "definition": "das Prüfen und Pflegen eines Geräts"
+      },
+      "options": [
+        {
+          "value": "Bemühungen",
+          "label": "Bemühungen"
+        },
+        {
+          "value": "Wartungen",
+          "label": "Wartungen"
+        },
+        {
+          "value": "Verhandlungen",
+          "label": "Verhandlungen"
+        },
+        {
+          "value": "Anpassungen",
+          "label": "Anpassungen"
+        }
+      ],
+      "answer": "Wartungen",
+      "explain": "The plural of « Wartung » is « Wartungen ». Example: Die Wartung ist wichtig.",
+      "source": {
+        "entry": "de:wartung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Wartung"
+      },
+      "tags": [
+        "technology",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:widerspruch:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Widerspruch",
+        "emoji": "✋",
+        "transcription": "/ˈviːdɐˌʃpʁʊx/",
+        "definition": "Ablehnung einer Meinung oder eines Regimes"
+      },
+      "options": [
+        {
+          "value": "Wartungen",
+          "label": "Wartungen"
+        },
+        {
+          "value": "Forschungen",
+          "label": "Forschungen"
+        },
+        {
+          "value": "Widersprüche",
+          "label": "Widersprüche"
+        },
+        {
+          "value": "Dilemmata",
+          "label": "Dilemmata"
+        }
+      ],
+      "answer": "Widersprüche",
+      "explain": "The plural of « Widerspruch » is « Widersprüche ». Example: Der interne Widerspruch wurde unterdrückt.",
+      "source": {
+        "entry": "de:widerspruch:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Widerspruch"
+      },
+      "tags": [
+        "politics",
         "general"
       ]
     }

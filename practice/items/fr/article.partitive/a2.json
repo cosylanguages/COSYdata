@@ -875,6 +875,45 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:lumiere-du-jour:noun#article:partitive",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A2",
+      "facet": "word.article.partitive",
+      "format": "choice",
+      "prompt": "Choose the partitive article.",
+      "stimulus": {
+        "text": "___ lumière du jour",
+        "transcription": "/ly.mjɛʁ dy ʒuʁ/",
+        "definition": "clarté naturelle pendant la journée"
+      },
+      "options": [
+        {
+          "value": "du",
+          "label": "du"
+        },
+        {
+          "value": "de la",
+          "label": "de la"
+        }
+      ],
+      "answer": "de la",
+      "explain": "« lumière du jour » is feminine and uncountable, so « de la lumière du jour ». Example: La pièce a beaucoup de lumière du jour.",
+      "source": {
+        "entry": "fr:lumiere-du-jour:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=lumi%C3%A8re%20du%20jour"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:magnetisme:noun#article:partitive",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1146,45 +1185,6 @@
       },
       "tags": [
         "Science",
-        "Général"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:present:noun#article:partitive",
-      "owner": "COSYdata",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.article.partitive",
-      "format": "choice",
-      "prompt": "Choose the partitive article.",
-      "stimulus": {
-        "text": "___ présent",
-        "transcription": "/pʁe.zɑ̃/",
-        "definition": "Le moment actuel."
-      },
-      "options": [
-        {
-          "value": "du",
-          "label": "du"
-        },
-        {
-          "value": "de la",
-          "label": "de la"
-        }
-      ],
-      "answer": "du",
-      "explain": "« présent » is masculine and uncountable, so « du présent ». Example: Il vit dans le présent.",
-      "source": {
-        "entry": "fr:present:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/fr/a2/general.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=pr%C3%A9sent"
-      },
-      "tags": [
-        "Temps & Calendrier",
         "Général"
       ]
     },

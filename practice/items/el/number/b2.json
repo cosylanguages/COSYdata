@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "B2",
-  "count": 237,
+  "count": 238,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -8592,6 +8592,53 @@
       "tags": [
         "education",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:prooptiki:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "προοπτική",
+        "emoji": "🔭",
+        "definition": "Η άποψη από την οποία βλέπουμε κάτι ή η μελλοντική εξέλιξη."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« προοπτική » has a singular and a plural: « προοπτικές ». Example: Η προοπτική της οικονομίας είναι θετική.",
+      "source": {
+        "entry": "el:prooptiki:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CF%81%CE%BF%CE%BF%CF%80%CF%84%CE%B9%CE%BA%CE%AE"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {

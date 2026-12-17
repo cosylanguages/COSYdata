@@ -10181,63 +10181,6 @@
     "sense_group": "en:contextualise:verb"
   },
   {
-    "id": "en:convey:verb",
-    "word": "convey",
-    "language": "en",
-    "form": "verb",
-    "level": "C1",
-    "introduced_at": "C1",
-    "theme": "communication",
-    "cefr_views": {
-      "C1": {
-        "definitions": [
-          "To communicate or make known a message or idea."
-        ],
-        "examples": [
-          "The email failed to convey the urgency of the situation."
-        ]
-      }
-    },
-    "transcription": "/kənˈveɪ/",
-    "emoji": "✉️",
-    "no_antonym": true,
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "derivatives": [
-      {
-        "term": "conveyable",
-        "form": "adjective"
-      },
-      {
-        "term": "conveyance",
-        "form": "noun"
-      },
-      {
-        "term": "conveyer",
-        "form": "noun"
-      },
-      {
-        "term": "conveying",
-        "form": "noun"
-      },
-      {
-        "term": "conveyor",
-        "form": "noun"
-      }
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "collocations": [
-      "convey information",
-      "convey meaning",
-      "convey a message"
-    ],
-    "pos": "verb",
-    "sense_group": "en:convey:verb"
-  },
-  {
     "id": "en:counter-the-impact:phrase",
     "word": "counter the impact",
     "language": "en",
@@ -11268,7 +11211,8 @@
     ],
     "unresolved_antonyms": [
       "ineloquent"
-    ]
+    ],
+    "replaces": "persuasive"
   },
   {
     "id": "en:embrace:verb",
@@ -16363,7 +16307,8 @@
     ],
     "unresolved_antonyms": [
       "wordy"
-    ]
+    ],
+    "replaces": "brief"
   },
   {
     "id": "en:summative-assessment:noun",
@@ -20157,5 +20102,182 @@
     "introduced_at": "C1",
     "pos": "noun",
     "sense_group": "en:quip:noun"
+  },
+  {
+    "id": "en:excerpt:noun",
+    "word": "excerpt",
+    "language": "en",
+    "level": "C1",
+    "introduced_at": "C1",
+    "cefr_views": {
+      "C1": {
+        "definitions": [
+          "a short extract from a text, film, or piece of music"
+        ],
+        "examples": [
+          "The article includes an excerpt from the prime minister’s speech."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:excerpt:noun",
+    "transcription": "/ˈeksɜːpt/",
+    "emoji": "📄",
+    "replaces": "extract",
+    "updated": "2026-12-17",
+    "no_antonym": true,
+    "form": "noun",
+    "countability": "countable"
+  },
+  {
+    "id": "en:underscore:verb",
+    "word": "underscore",
+    "language": "en",
+    "level": "C1",
+    "introduced_at": "C1",
+    "cefr_views": {
+      "C1": {
+        "definitions": [
+          "emphasize"
+        ],
+        "examples": [
+          "The report underscores the urgent need for healthcare reform."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "general",
+    "pos": "verb",
+    "sense_group": "en:underscore:verb",
+    "transcription": "/ˌʌndəˈskɔː/",
+    "emoji": "📌",
+    "replaces": "emphasize",
+    "updated": "2026-12-17",
+    "no_antonym": true,
+    "form": "verb"
+  },
+  {
+    "id": "en:anecdote:noun",
+    "word": "anecdote",
+    "language": "en",
+    "level": "C1",
+    "introduced_at": "C1",
+    "cefr_views": {
+      "C1": {
+        "definitions": [
+          "a short, interesting personal story"
+        ],
+        "examples": [
+          "He started the presentation with an anecdote about his first day at the company."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "en:anecdote:noun",
+    "transcription": "/ˈænɪkdəʊt/",
+    "emoji": "💬",
+    "replaces": "story",
+    "updated": "2026-12-17",
+    "no_antonym": true,
+    "form": "noun",
+    "countability": "countable"
+  },
+  {
+    "id": "en:predicate:verb",
+    "word": "predicate",
+    "language": "en",
+    "form": "verb",
+    "level": "C1",
+    "introduced_at": "C1",
+    "theme": "communication",
+    "cefr_views": {
+      "C1": {
+        "definitions": [
+          "To base a statement or action on a particular condition; to assert."
+        ],
+        "examples": [
+          "Her argument predicates a level of institutional trust that no longer exists."
+        ]
+      }
+    },
+    "transcription": "/ˈpredɪkeɪt/",
+    "emoji": "🏗️",
+    "no_antonym": true,
+    "past_tense": "predicated",
+    "past_participle": "predicated",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "derivatives": [
+      {
+        "term": "predication",
+        "form": "noun"
+      },
+      {
+        "term": "predicative",
+        "form": "adjective"
+      },
+      {
+        "term": "predicator",
+        "form": "noun"
+      }
+    ],
+    "transitivity": "complex_transitive",
+    "valency": [
+      "sth",
+      "sth on sth"
+    ],
+    "pos": "verb",
+    "sense_group": "en:predicate:verb",
+    "synonym_ids": [
+      "en:demonstrate:verb",
+      "en:exemplify:verb",
+      "en:manifest:verb"
+    ],
+    "replaces": "base"
+  },
+  {
+    "id": "en:contingency:noun",
+    "word": "contingency",
+    "language": "en",
+    "form": "noun",
+    "level": "C1",
+    "introduced_at": "C1",
+    "theme": "communication",
+    "cefr_views": {
+      "C1": {
+        "definitions": [
+          "The quality of being possible but not certain; dependent on circumstances."
+        ],
+        "examples": [
+          "History is full of contingency — it could always have gone otherwise."
+        ]
+      }
+    },
+    "transcription": "/kənˈtɪndʒənsi/",
+    "emoji": "🎲",
+    "no_antonym": true,
+    "countability": "countable",
+    "sub_theme": "general",
+    "updated": "2026-12-11",
+    "derivatives": [
+      {
+        "term": "contingent",
+        "form": "adjective"
+      }
+    ],
+    "pos": "noun",
+    "sense_group": "en:contingency:noun",
+    "synonym_ids": [
+      "en:manifestation:noun",
+      "en:representation:noun"
+    ],
+    "unresolved_synonyms": [
+      "embodiment"
+    ],
+    "replaces": "possibility"
   }
 ]

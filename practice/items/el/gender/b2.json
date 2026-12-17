@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "B2",
-  "count": 237,
+  "count": 238,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -8960,6 +8960,55 @@
       "tags": [
         "education",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:prooptiki:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "προοπτική",
+        "emoji": "🔭",
+        "definition": "Η άποψη από την οποία βλέπουμε κάτι ή η μελλοντική εξέλιξη.",
+        "example": "Η προοπτική της οικονομίας είναι θετική."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« προοπτική » is feminine. Example: Η προοπτική της οικονομίας είναι θετική.",
+      "source": {
+        "entry": "el:prooptiki:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CF%81%CE%BF%CE%BF%CF%80%CF%84%CE%B9%CE%BA%CE%AE",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {

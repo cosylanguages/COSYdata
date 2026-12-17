@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "A1",
-  "count": 505,
+  "count": 516,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -346,7 +346,7 @@
       "stimulus": {
         "text": "апрель",
         "emoji": "🗓️",
-        "definition": "Четвёртый месяц года, весенний месяц."
+        "definition": "месяц после марта и перед маем"
       },
       "options": [
         {
@@ -367,11 +367,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« апрель » has a singular and a plural: « апрели ». Example: В апреле прилетают первые птицы.",
+      "explain": "« апрель » has a singular and a plural: « апрели ». Example: Апрель — тёплый месяц.",
       "source": {
         "entry": "ru:aprel:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8C"
@@ -487,7 +487,7 @@
       "stimulus": {
         "text": "август",
         "emoji": "🗓️",
-        "definition": "Восьмой месяц года, последний месяц лета."
+        "definition": "месяц после июля и перед сентябрём"
       },
       "options": [
         {
@@ -508,11 +508,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« август » has a singular and a plural: « августы ». Example: В августе созревают яблоки.",
+      "explain": "« август » has a singular and a plural: « августы ». Example: Август — последний летний месяц.",
       "source": {
         "entry": "ru:avgust:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82"
@@ -1695,6 +1695,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:budushchee:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "будущее",
+        "emoji": "🔮",
+        "definition": "время, которое ещё не наступило"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« будущее » is uncountable, so it is used in the singular only. Example: Мы планируем будущее.",
+      "source": {
+        "entry": "ru:budushchee:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B5%D0%B5"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:bukva:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -2127,7 +2174,7 @@
       "stimulus": {
         "text": "четверг",
         "emoji": "🗓️",
-        "definition": "Четвёртый день недели, перед пятницей."
+        "definition": "день после среды и перед пятницей"
       },
       "options": [
         {
@@ -2148,11 +2195,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« четверг » has a singular and a plural: « четверги ». Example: В четверг мы читаем книги в библиотеке.",
+      "explain": "« четверг » has a singular and a plural: « четверги ». Example: Четверг — хороший день для прогулки.",
       "source": {
         "entry": "ru:chetverg:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%87%D0%B5%D1%82%D0%B2%D0%B5%D1%80%D0%B3"
@@ -2253,6 +2300,53 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:data:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "дата",
+        "emoji": "📅",
+        "definition": "конкретный день месяца или года"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« дата » has a singular and a plural: « даты ». Example: Какая сегодня дата?",
+      "source": {
+        "entry": "ru:data:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B0%D1%82%D0%B0"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -2408,7 +2502,7 @@
       "stimulus": {
         "text": "декабрь",
         "emoji": "🗓️",
-        "definition": "Двенадцатый месяц года, первый месяц зимы."
+        "definition": "месяц после ноября и перед январём"
       },
       "options": [
         {
@@ -2429,11 +2523,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« декабрь » has a singular and a plural: « декабри ». Example: В декабре выпадает первый белый снег.",
+      "explain": "« декабрь » has a singular and a plural: « декабри ». Example: Декабрь — первый зимний месяц.",
       "source": {
         "entry": "ru:dekabr:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8C"
@@ -2573,14 +2667,14 @@
       "source": {
         "entry": "ru:den:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B5%D0%BD%D1%8C"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -2816,6 +2910,53 @@
       "tags": [
         "family",
         "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:devushka:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "девушка",
+        "emoji": "👩",
+        "definition": "близкая знакомая, с которой есть романтические отношения"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« девушка » has a singular and a plural: « девушки ». Example: Его девушка живёт в Москве.",
+      "source": {
+        "entry": "ru:devushka:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -3425,6 +3566,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:eda:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "еда",
+        "emoji": "🍲",
+        "definition": "Всё, что человек ест."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« еда » is uncountable, so it is used in the singular only. Example: В холодильнике нет еды.",
+      "source": {
+        "entry": "ru:eda:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/food.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B5%D0%B4%D0%B0"
+      },
+      "tags": [
+        "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:ekskursiya:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -3623,7 +3811,7 @@
       "stimulus": {
         "text": "февраль",
         "emoji": "🗓️",
-        "definition": "Второй месяц года, самый короткий месяц."
+        "definition": "месяц после января и перед мартом"
       },
       "options": [
         {
@@ -3644,11 +3832,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« февраль » has a singular and a plural: « феврали ». Example: В феврале часто бывают сильные морозы.",
+      "explain": "« февраль » has a singular and a plural: « феврали ». Example: Февраль — самый короткий месяц.",
       "source": {
         "entry": "ru:fevral:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8C"
@@ -5357,7 +5545,7 @@
       "stimulus": {
         "text": "июль",
         "emoji": "🗓️",
-        "definition": "Седьмой месяц года, самый жаркий месяц."
+        "definition": "месяц после июня и перед августом"
       },
       "options": [
         {
@@ -5378,11 +5566,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« июль » has a singular and a plural: « июли ». Example: В июле мы часто ездим на реку.",
+      "explain": "« июль » has a singular and a plural: « июли ». Example: Июль — самый жаркий месяц.",
       "source": {
         "entry": "ru:iyul:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B8%D1%8E%D0%BB%D1%8C"
@@ -5404,7 +5592,7 @@
       "stimulus": {
         "text": "июнь",
         "emoji": "🗓️",
-        "definition": "Шестой месяц года, первый месяц лета."
+        "definition": "месяц после мая и перед июлем"
       },
       "options": [
         {
@@ -5425,14 +5613,61 @@
         }
       ],
       "answer": "both",
-      "explain": "« июнь » has a singular and a plural: « июни ». Example: В июне начинаются летние каникулы.",
+      "explain": "« июнь » has a singular and a plural: « июни ». Example: Июнь — первый летний месяц.",
       "source": {
         "entry": "ru:iyun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B8%D1%8E%D0%BD%D1%8C"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:kalendar:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "календарь",
+        "emoji": "📅",
+        "definition": "таблица или книга с днями, неделями и месяцами года"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« календарь » has a singular and a plural: « календари ». Example: Я пишу встречи в календарь.",
+      "source": {
+        "entry": "ru:kalendar:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C"
       },
       "tags": [
         "time",
@@ -7832,7 +8067,7 @@
       "stimulus": {
         "text": "лето",
         "emoji": "☀️",
-        "definition": "Самое тёплое время года между весной и осенью."
+        "definition": "время года после весны и перед осенью"
       },
       "options": [
         {
@@ -7853,11 +8088,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« лето » has a singular and a plural: « лета ». Example: Летом дети отдыхают на море.",
+      "explain": "« лето » has a singular and a plural: « лета ». Example: Лето — самое жаркое время года.",
       "source": {
         "entry": "ru:leto:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BB%D0%B5%D1%82%D0%BE"
@@ -8395,7 +8630,7 @@
       "stimulus": {
         "text": "май",
         "emoji": "🗓️",
-        "definition": "Пятый месяц года, последний месяц весны."
+        "definition": "месяц после апреля и перед июнем"
       },
       "options": [
         {
@@ -8416,11 +8651,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« май » has a singular and a plural: « маи ». Example: В мае цветут деревья в саду.",
+      "explain": "« май » has a singular and a plural: « маи ». Example: Май — тёплый месяц.",
       "source": {
         "entry": "ru:mai:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BC%D0%B0%D0%B9"
@@ -8583,7 +8818,7 @@
       "stimulus": {
         "text": "март",
         "emoji": "🗓️",
-        "definition": "Третий месяц года, первый месяц весны."
+        "definition": "месяц после февраля и перед апрелем"
       },
       "options": [
         {
@@ -8604,11 +8839,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« март » has a singular and a plural: « марты ». Example: В марте начинает таять снег.",
+      "explain": "« март » has a singular and a plural: « марты ». Example: Март — первый весенний месяц.",
       "source": {
         "entry": "ru:mart:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BC%D0%B0%D1%80%D1%82"
@@ -9170,14 +9405,14 @@
       "source": {
         "entry": "ru:mesyats:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BC%D0%B5%D1%81%D1%8F%D1%86"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -10303,6 +10538,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:nastoyashchee:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "настоящее",
+        "emoji": "⌛",
+        "definition": "время, которое происходит сейчас"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« настоящее » is uncountable, so it is used in the singular only. Example: Мы живём настоящим.",
+      "source": {
+        "entry": "ru:nastoyashchee:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%B0%D1%81%D1%82%D0%BE%D1%8F%D1%89%D0%B5%D0%B5"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:natsionalnost:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -10478,14 +10760,14 @@
       "source": {
         "entry": "ru:nedelya:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8F"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -11204,7 +11486,7 @@
       "stimulus": {
         "text": "ноябрь",
         "emoji": "🗓️",
-        "definition": "Одиннадцатый месяц года, последний месяц осени."
+        "definition": "месяц после октября и перед декабрём"
       },
       "options": [
         {
@@ -11225,11 +11507,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« ноябрь » has a singular and a plural: « ноябри ». Example: В ноябре становится очень холодно.",
+      "explain": "« ноябрь » has a singular and a plural: « ноябри ». Example: Ноябрь — холодный месяц.",
       "source": {
         "entry": "ru:noyabr:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C"
@@ -11859,7 +12141,7 @@
       "stimulus": {
         "text": "октябрь",
         "emoji": "🗓️",
-        "definition": "Десятый месяц года, осенний месяц."
+        "definition": "месяц после сентября и перед ноябрём"
       },
       "options": [
         {
@@ -11880,11 +12162,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« октябрь » has a singular and a plural: « октябри ». Example: В октябре с деревьев падают жёлтые листья.",
+      "explain": "« октябрь » has a singular and a plural: « октябри ». Example: Октябрь — дождливый месяц.",
       "source": {
         "entry": "ru:oktyabr:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C"
@@ -12000,7 +12282,7 @@
       "stimulus": {
         "text": "осень",
         "emoji": "🍂",
-        "definition": "Время года между летом и зимой."
+        "definition": "время года после лета и перед зимой"
       },
       "options": [
         {
@@ -12021,11 +12303,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« осень » has a singular and a plural: « осени ». Example: Осенью часто идёт холодный дождь.",
+      "explain": "« осень » has a singular and a plural: « осени ». Example: Осень — дождливое время года.",
       "source": {
         "entry": "ru:osen:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BE%D1%81%D0%B5%D0%BD%D1%8C"
@@ -12597,6 +12879,53 @@
       "tags": [
         "family",
         "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:paren:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "парень",
+        "emoji": "👨",
+        "definition": "близкий знакомый, с которым есть романтические отношения"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« парень » has a singular and a plural: « парни ». Example: Её парень работает в банке.",
+      "source": {
+        "entry": "ru:paren:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%B0%D1%80%D0%B5%D0%BD%D1%8C"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -14156,7 +14485,7 @@
       "stimulus": {
         "text": "понедельник",
         "emoji": "📅",
-        "definition": "Первый день недели, который идёт за воскресеньем."
+        "definition": "день после воскресенья и перед вторником"
       },
       "options": [
         {
@@ -14177,11 +14506,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« понедельник » has a singular and a plural: « понедельники ». Example: Понедельник — это первый день недели.",
+      "explain": "« понедельник » has a singular and a plural: « понедельники ». Example: Понедельник — первый день недели.",
       "source": {
         "entry": "ru:ponedelnik:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%BE%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA"
@@ -15129,6 +15458,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:proshloe:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "прошлое",
+        "emoji": "⌛",
+        "definition": "время, которое уже прошло"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« прошлое » is uncountable, so it is used in the singular only. Example: Мы учимся у прошлого.",
+      "source": {
+        "entry": "ru:proshloe:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D1%80%D0%BE%D1%88%D0%BB%D0%BE%D0%B5"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:prozhivanie:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -15326,7 +15702,7 @@
       "stimulus": {
         "text": "пятница",
         "emoji": "🗓️",
-        "definition": "Пятый день недели, последний рабочий день."
+        "definition": "день после четверга и перед субботой"
       },
       "options": [
         {
@@ -15347,11 +15723,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« пятница » has a singular and a plural: « пятницы ». Example: В пятницу вечером мы отдыхаем.",
+      "explain": "« пятница » has a singular and a plural: « пятницы ». Example: Пятница — мой любимый день.",
       "source": {
         "entry": "ru:pyatnitsa:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BF%D1%8F%D1%82%D0%BD%D0%B8%D1%86%D0%B0"
@@ -16772,6 +17148,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:sekunda:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "секунда",
+        "emoji": "⏱️",
+        "definition": "очень маленькая единица времени"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« секунда » has a singular and a plural: « секунды ». Example: Подожди одну секунду.",
+      "source": {
+        "entry": "ru:sekunda:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D0%B5%D0%BA%D1%83%D0%BD%D0%B4%D0%B0"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:semya:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -16829,7 +17252,7 @@
       "stimulus": {
         "text": "сентябрь",
         "emoji": "🗓️",
-        "definition": "Девятый месяц года, первый месяц осени."
+        "definition": "месяц после августа и перед октябрём"
       },
       "options": [
         {
@@ -16850,11 +17273,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« сентябрь » has a singular and a plural: « сентябри ». Example: Первого сентября дети идут в школу.",
+      "explain": "« сентябрь » has a singular and a plural: « сентябри ». Example: Сентябрь — первый осенний месяц.",
       "source": {
         "entry": "ru:sentyabr:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8C"
@@ -17003,6 +17426,53 @@
       "tags": [
         "navigation",
         "asking_giving_directions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:sezon:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "сезон",
+        "emoji": "🌦️",
+        "definition": "одна из четырёх частей года со своей погодой"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« сезон » has a singular and a plural: « сезоны ». Example: Весна — мой любимый сезон.",
+      "source": {
+        "entry": "ru:sezon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D0%B5%D0%B7%D0%BE%D0%BD"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -18420,7 +18890,7 @@
       "stimulus": {
         "text": "среда",
         "emoji": "🗓️",
-        "definition": "Третий день недели, середина рабочей недели."
+        "definition": "день после вторника и перед четвергом"
       },
       "options": [
         {
@@ -18441,11 +18911,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« среда » has a singular and a plural: « среды ». Example: В среду я обычно хожу в бассейн.",
+      "explain": "« среда » has a singular and a plural: « среды ». Example: Среда — середина недели.",
       "source": {
         "entry": "ru:sreda:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%81%D1%80%D0%B5%D0%B4%D0%B0"
@@ -19120,7 +19590,7 @@
       "stimulus": {
         "text": "суббота",
         "emoji": "☀️",
-        "definition": "Шестой день недели, первый выходной."
+        "definition": "день после пятницы и перед воскресеньем"
       },
       "options": [
         {
@@ -19141,11 +19611,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« суббота » has a singular and a plural: « субботы ». Example: В субботу мы гуляем в городском парке.",
+      "explain": "« суббота » has a singular and a plural: « субботы ». Example: Суббота — свободный день.",
       "source": {
         "entry": "ru:subbota:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%81%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D0%B0"
@@ -21029,6 +21499,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:vannaya:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ванная",
+        "emoji": "🛁",
+        "definition": "комната для мытья"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ванная » has a singular and a plural: « ванные ». Example: Ванная находится рядом со спальней.",
+      "source": {
+        "entry": "ru:vannaya:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:vecher:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -21273,7 +21790,7 @@
       "stimulus": {
         "text": "весна",
         "emoji": "🌱",
-        "definition": "Время года между зимой и летом."
+        "definition": "время года после зимы и перед летом"
       },
       "options": [
         {
@@ -21294,11 +21811,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« весна » has a singular and a plural: « вёсны ». Example: Весна — это красивое время года.",
+      "explain": "« весна » has a singular and a plural: « вёсны ». Example: Весна — тёплое время года.",
       "source": {
         "entry": "ru:vesna:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%B5%D1%81%D0%BD%D0%B0"
@@ -21789,7 +22306,7 @@
       "stimulus": {
         "text": "воскресенье",
         "emoji": "🗓️",
-        "definition": "Седьмой день недели, выходной день."
+        "definition": "день после субботы и перед понедельником"
       },
       "options": [
         {
@@ -21810,11 +22327,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« воскресенье » has a singular and a plural: « воскресенья ». Example: Воскресенье — день отдыха для всей семьи.",
+      "explain": "« воскресенье » has a singular and a plural: « воскресенья ». Example: Воскресенье — последний день недели.",
       "source": {
         "entry": "ru:voskresenye:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D0%B5%D0%BD%D1%8C%D0%B5"
@@ -22142,14 +22659,14 @@
       "source": {
         "entry": "ru:vremya:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B2%D1%80%D0%B5%D0%BC%D1%8F"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -22164,7 +22681,7 @@
       "stimulus": {
         "text": "вторник",
         "emoji": "🗓️",
-        "definition": "Второй день недели, который идёт за понедельником."
+        "definition": "день после понедельника и перед средой"
       },
       "options": [
         {
@@ -22185,11 +22702,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« вторник » has a singular and a plural: « вторники ». Example: Во вторник у нас будет важный урок.",
+      "explain": "« вторник » has a singular and a plural: « вторники ». Example: Вторник — второй день недели.",
       "source": {
         "entry": "ru:vtornik:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%B8%D0%BA"
@@ -22282,14 +22799,14 @@
       "source": {
         "entry": "ru:vykhodnye:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/activities.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B2%D1%8B%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5"
       },
       "tags": [
-        "activities",
-        "daily_life"
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -22398,7 +22915,7 @@
       "stimulus": {
         "text": "январь",
         "emoji": "🗓️",
-        "definition": "Первый месяц года, зимний месяц."
+        "definition": "месяц после декабря и перед февралём"
       },
       "options": [
         {
@@ -22419,11 +22936,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« январь » has a singular and a plural: « январи ». Example: Январь — это первый месяц года.",
+      "explain": "« январь » has a singular and a plural: « январи ». Example: Январь — первый месяц года.",
       "source": {
         "entry": "ru:yanvar:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8C"
@@ -23428,7 +23945,7 @@
       "stimulus": {
         "text": "зима",
         "emoji": "❄️",
-        "definition": "Самое холодное время года между осенью и весной."
+        "definition": "время года после осени и перед весной"
       },
       "options": [
         {
@@ -23449,11 +23966,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« зима » has a singular and a plural: « зимы ». Example: Зимой на улице лежит белый снег.",
+      "explain": "« зима » has a singular and a plural: « зимы ». Example: Зима — самое холодное время года.",
       "source": {
         "entry": "ru:zima:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B7%D0%B8%D0%BC%D0%B0"

@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "C1",
-  "count": 64,
+  "count": 106,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -55,6 +55,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:ainigma:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "αίνιγμα",
+        "emoji": "❓",
+        "definition": "κάτι δύσκολο να κατανοηθεί"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« αίνιγμα » has a singular and a plural: « αινίγματα ». Example: Η εξαφάνιση του εγγράφου παραμένει αίνιγμα.",
+      "source": {
+        "entry": "el:ainigma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%AF%CE%BD%CE%B9%CE%B3%CE%BC%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:aisthitiki:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -97,6 +144,53 @@
       },
       "tags": [
         "arts",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:aitiologisi:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "αιτιολόγηση",
+        "emoji": "🧾",
+        "definition": "εξήγηση των λόγων για μια απόφαση"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« αιτιολόγηση » has a singular and a plural: « αιτιολογήσεις ». Example: Η αιτιολόγηση της απόφασης δημοσιεύθηκε στην ιστοσελίδα.",
+      "source": {
+        "entry": "el:aitiologisi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%B9%CF%84%CE%B9%CE%BF%CE%BB%CF%8C%CE%B3%CE%B7%CF%83%CE%B7"
+      },
+      "tags": [
+        "communication",
         "general"
       ]
     },
@@ -289,6 +383,194 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:anatarachi:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "αναταραχή",
+        "emoji": "🌪️",
+        "definition": "βίαιη ή ξαφνική αναστάτωση"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« αναταραχή » has a singular and a plural: « αναταραχές ». Example: Η πολιτική αναταραχή έφερε μήνες αστάθειας.",
+      "source": {
+        "entry": "el:anatarachi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B1%CF%84%CE%B1%CF%81%CE%B1%CF%87%CE%AE"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anekdoto:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ανέκδοτο",
+        "emoji": "💬",
+        "definition": "σύντομη προσωπική ιστορία"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ανέκδοτο » has a singular and a plural: « ανέκδοτα ». Example: Ξεκίνησε την παρουσίαση με ένα ανέκδοτο από την πρώτη του μέρα στη δουλειά.",
+      "source": {
+        "entry": "el:anekdoto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%AD%CE%BA%CE%B4%CE%BF%CF%84%CE%BF"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:aneparkeia:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ανεπάρκεια",
+        "emoji": "📉",
+        "definition": "έλλειψη ή ανεπαρκής ποσότητα"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ανεπάρκεια » has a singular and a plural: « ανεπάρκειες ». Example: Η ανεπάρκεια εκπαιδευμένων νοσηλευτών ανησυχεί την περιοχή.",
+      "source": {
+        "entry": "el:aneparkeia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B5%CF%80%CE%AC%CF%81%CE%BA%CE%B5%CE%B9%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anomalia:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ανωμαλία",
+        "emoji": "📊",
+        "definition": "κάτι που διαφέρει από το κανονικό"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ανωμαλία » has a singular and a plural: « ανωμαλίες ». Example: Η άνοδος της θερμοκρασίας τον Φεβρουάριο ήταν στατιστική ανωμαλία.",
+      "source": {
+        "entry": "el:anomalia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CF%89%CE%BC%CE%B1%CE%BB%CE%AF%CE%B1"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:antagonistikotita:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -430,6 +712,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:antixootita:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "αντιξοότητα",
+        "emoji": "🌧️",
+        "definition": "δύσκολη ή δυσμενής κατάσταση"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« αντιξοότητα » is uncountable, so it is used in the singular only. Example: Έδειξε αξιοσημείωτη δύναμη μπροστά στην αντιξοότητα.",
+      "source": {
+        "entry": "el:antixootita:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CF%84%CE%B9%CE%BE%CE%BF%CF%8C%CF%84%CE%B7%CF%84%CE%B1"
+      },
+      "tags": [
+        "emotions",
+        "negative_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:apochrosi:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "απόχρωση",
+        "emoji": "🎨",
+        "definition": "μικρή διαφορά σημασίας ή χρώματος"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« απόχρωση » has a singular and a plural: « αποχρώσεις ». Example: Η μετάφραση έχασε ορισμένες αποχρώσεις του πρωτότυπου.",
+      "source": {
+        "entry": "el:apochrosi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CF%8C%CF%87%CF%81%CF%89%CF%83%CE%B7"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:apodotikotita:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -524,6 +900,241 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:apoktisi:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "απόκτηση",
+        "emoji": "🏷️",
+        "definition": "διαδικασία απόκτησης κάτι· εξαγορά εταιρείας"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« απόκτηση » has a singular and a plural: « αποκτήσεις ». Example: Η απόκτηση της νεοφυούς επιχείρησης κόστισε 4,2 δισεκατομμύρια δολάρια.",
+      "source": {
+        "entry": "el:apoktisi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CF%8C%CE%BA%CF%84%CE%B7%CF%83%CE%B7"
+      },
+      "tags": [
+        "business",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:apospasma:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "απόσπασμα",
+        "emoji": "📑",
+        "definition": "σύντομο μέρος ενός κειμένου, ταινίας ή μουσικής"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« απόσπασμα » has a singular and a plural: « αποσπάσματα ». Example: Το άρθρο περιλαμβάνει απόσπασμα από την ομιλία του πρωθυπουργού.",
+      "source": {
+        "entry": "el:apospasma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/media.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CF%8C%CF%83%CF%80%CE%B1%CF%83%CE%BC%CE%B1"
+      },
+      "tags": [
+        "media",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:asafeia:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ασάφεια",
+        "emoji": "🌫️",
+        "definition": "έλλειψη σαφήνειας"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ασάφεια » is uncountable, so it is used in the singular only. Example: Η ασάφεια της διατύπωσης προκάλεσε σύγχυση.",
+      "source": {
+        "entry": "el:asafeia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%83%CE%AC%CF%86%CE%B5%CE%B9%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:asylo:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "άσυλο",
+        "emoji": "🛡️",
+        "definition": "προστασία που παρέχεται σε πρόσφυγα"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« άσυλο » has a singular and a plural: « άσυλα ». Example: Η χώρα του χορήγησε πολιτικό άσυλο.",
+      "source": {
+        "entry": "el:asylo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%AC%CF%83%CF%85%CE%BB%CE%BF"
+      },
+      "tags": [
+        "politics",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:asymfonia:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ασυμφωνία",
+        "emoji": "📊",
+        "definition": "διαφορά ή ασυνέπεια μεταξύ δύο πραγμάτων"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ασυμφωνία » has a singular and a plural: « ασυμφωνίες ». Example: Υπάρχει ασυμφωνία ανάμεσα στα δεδομένα της έκθεσης και στα επίσημα στοιχεία.",
+      "source": {
+        "entry": "el:asymfonia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%83%CF%85%CE%BC%CF%86%CF%89%CE%BD%CE%AF%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:avtomatopoiisi:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -613,6 +1224,53 @@
       },
       "tags": [
         "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:cheirafetisi:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "χειραφέτηση",
+        "emoji": "🕊️",
+        "definition": "διαδικασία απελευθέρωσης από περιορισμούς"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« χειραφέτηση » is uncountable, so it is used in the singular only. Example: Η χειραφέτηση των γυναικών άλλαξε την αγορά εργασίας.",
+      "source": {
+        "entry": "el:cheirafetisi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%87%CE%B5%CE%B9%CF%81%CE%B1%CF%86%CE%AD%CF%84%CE%B7%CF%83%CE%B7"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -899,6 +1557,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:dilimma:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "δίλημμα",
+        "emoji": "⚖️",
+        "definition": "δύσκολη επιλογή ανάμεσα σε δύο δυνατότητες"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« δίλημμα » has a singular and a plural: « διλήμματα ». Example: Πρέπει να αντιμετωπίσει ένα δίλημμα: να δεχτεί τη δουλειά ή να μείνει κοντά στην οικογένεια.",
+      "source": {
+        "entry": "el:dilimma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%AF%CE%BB%CE%B7%CE%BC%CE%BC%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:dimosios-logos:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -1087,6 +1792,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:endechomeno:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ενδεχόμενο",
+        "emoji": "🎲",
+        "definition": "πιθανή ή απρόβλεπτη περίσταση"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ενδεχόμενο » has a singular and a plural: « ενδεχόμενα ». Example: Το σχέδιο προβλέπει κεφάλαιο για κάθε ενδεχόμενο.",
+      "source": {
+        "entry": "el:endechomeno:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%BD%CE%B4%CE%B5%CF%87%CF%8C%CE%BC%CE%B5%CE%BD%CE%BF"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:engytita:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "εγγύτητα",
+        "emoji": "📍",
+        "definition": "κοντινή απόσταση στον χώρο ή τον χρόνο"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« εγγύτητα » is uncountable, so it is used in the singular only. Example: Η εγγύτητα του σταθμού κάνει το διαμέρισμα περιζήτητο.",
+      "source": {
+        "entry": "el:engytita:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%B3%CE%B3%CF%8D%CF%84%CE%B7%CF%84%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:ensynaisthisi:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -1228,6 +2027,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:entoli:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "εντολή",
+        "emoji": "📜",
+        "definition": "επίσημη εξουσία ή ανάθεση"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« εντολή » has a singular and a plural: « εντολές ». Example: Η κυβέρνηση έλαβε σαφή εντολή από τους ψηφοφόρους.",
+      "source": {
+        "entry": "el:entoli:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%BD%CF%84%CE%BF%CE%BB%CE%AE"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:epistimologia:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -1270,6 +2116,53 @@
       "tags": [
         "philosophy",
         "epistemology"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:evgnomosyni:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ευγνωμοσύνη",
+        "emoji": "🙏",
+        "definition": "αίσθημα ευχαριστίας"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ευγνωμοσύνη » is uncountable, so it is used in the singular only. Example: Εξέφρασε την ευγνωμοσύνη της σε όλους όσους βοήθησαν.",
+      "source": {
+        "entry": "el:evgnomosyni:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%85%CE%B3%CE%BD%CF%89%CE%BC%CE%BF%CF%83%CF%8D%CE%BD%CE%B7"
+      },
+      "tags": [
+        "emotions",
+        "positive_feelings"
       ]
     },
     {
@@ -1414,6 +2307,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:grafeiokratia:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "γραφειοκρατία",
+        "emoji": "🏛️",
+        "definition": "υπερβολικό σύνολο κανόνων και διαδικασιών"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« γραφειοκρατία » is uncountable, so it is used in the singular only. Example: Το άνοιγμα επιχείρησης απαιτεί τεράστια γραφειοκρατία.",
+      "source": {
+        "entry": "el:grafeiokratia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B3%CF%81%CE%B1%CF%86%CE%B5%CE%B9%CE%BF%CE%BA%CF%81%CE%B1%CF%84%CE%AF%CE%B1"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ierarchia:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ιεραρχία",
+        "emoji": "🏢",
+        "definition": "σύστημα οργανωμένο κατά βαθμό ή εξουσία"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ιεραρχία » has a singular and a plural: « ιεραρχίες ». Example: Στην εταιρική ιεραρχία αναφέρεται απευθείας στον γενικό διευθυντή.",
+      "source": {
+        "entry": "el:ierarchia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B9%CE%B5%CF%81%CE%B1%CF%81%CF%87%CE%AF%CE%B1"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:ilektroniko-psarema:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -1461,6 +2448,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:isorropia:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ισορροπία",
+        "emoji": "⚖️",
+        "definition": "κατάσταση σταθερότητας ανάμεσα σε αντίθετες δυνάμεις"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ισορροπία » is uncountable, so it is used in the singular only. Example: Η ισορροπία μεταξύ εργασίας και προσωπικής ζωής είναι δύσκολη.",
+      "source": {
+        "entry": "el:isorropia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B9%CF%83%CE%BF%CF%81%CF%81%CE%BF%CF%80%CE%AF%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:kakovoulo-logismiko:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -1504,6 +2538,53 @@
       "tags": [
         "technology",
         "cybersecurity"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:katalytis:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "καταλύτης",
+        "emoji": "⚡",
+        "definition": "στοιχείο που προκαλεί σημαντική αλλαγή"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« καταλύτης » has a singular and a plural: « καταλύτες ». Example: Η οικονομική κρίση ήταν καταλύτης για πολιτικές μεταρρυθμίσεις.",
+      "source": {
+        "entry": "el:katalytis:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CF%84%CE%B1%CE%BB%CF%8D%CF%84%CE%B7%CF%82"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {
@@ -1602,6 +2683,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:kyrosi:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "κύρωση",
+        "emoji": "⚖️",
+        "definition": "τιμωρία ή κυρωτικό μέτρο"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« κύρωση » has a singular and a plural: « κυρώσεις ». Example: Η Ευρωπαϊκή Ένωση επέβαλε οικονομικές κυρώσεις στη χώρα.",
+      "source": {
+        "entry": "el:kyrosi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CF%8D%CF%81%CF%89%CF%83%CE%B7"
+      },
+      "tags": [
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:logiki-plani:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -1645,6 +2773,53 @@
       "tags": [
         "philosophy",
         "logic"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:lompi:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "λόμπι",
+        "emoji": "🏛️",
+        "definition": "ομάδα που πιέζει πολιτικούς"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« λόμπι » has the same form in the singular and the plural. Example: Το τεχνολογικό λόμπι αντιτάχθηκε στη νέα ρύθμιση.",
+      "source": {
+        "entry": "el:lompi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BB%CF%8C%CE%BC%CF%80%CE%B9"
+      },
+      "tags": [
+        "politics",
+        "government"
       ]
     },
     {
@@ -1785,6 +2960,53 @@
       },
       "tags": [
         "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:metavliti:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "μεταβλητή",
+        "emoji": "📈",
+        "definition": "παράγοντας που μπορεί να αλλάξει ή να μετρηθεί"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« μεταβλητή » has a singular and a plural: « μεταβλητές ». Example: Ο χρόνος είναι σημαντική μεταβλητή στο πείραμα.",
+      "source": {
+        "entry": "el:metavliti:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CE%B5%CF%84%CE%B1%CE%B2%CE%BB%CE%B7%CF%84%CE%AE"
+      },
+      "tags": [
+        "science",
         "general"
       ]
     },
@@ -2025,6 +3247,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:omologos:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ομόλογος",
+        "emoji": "🤝",
+        "definition": "πρόσωπο ή πράγμα που αντιστοιχεί σε άλλο"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ομόλογος » has a singular and a plural: « ομόλογοι ». Example: Ο Βρετανός πρωθυπουργός συνάντησε τον Γάλλο ομόλογό του στο Παρίσι.",
+      "source": {
+        "entry": "el:omologos:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BF%CE%BC%CF%8C%CE%BB%CE%BF%CE%B3%CE%BF%CF%82"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:ontologia:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -2068,6 +3337,100 @@
       "tags": [
         "philosophy",
         "ontology"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:panolethria:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "πανωλεθρία",
+        "emoji": "💥",
+        "definition": "ξαφνική και σοβαρή καταστροφή"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« πανωλεθρία » has a singular and a plural: « πανωλεθρίες ». Example: Η κυκλοφορία του προϊόντος ήταν πανωλεθρία: τίποτα δεν λειτουργούσε.",
+      "source": {
+        "entry": "el:panolethria:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CE%BD%CF%89%CE%BB%CE%B5%CE%B8%CF%81%CE%AF%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:paradeigma:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "παράδειγμα",
+        "emoji": "🧩",
+        "definition": "τυπικό μοντέλο ή υπόδειγμα"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« παράδειγμα » has a singular and a plural: « παραδείγματα ». Example: Η ανακάλυψη άλλαξε το παράδειγμα της ιατρικής έρευνας.",
+      "source": {
+        "entry": "el:paradeigma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CF%81%CE%AC%CE%B4%CE%B5%CE%B9%CE%B3%CE%BC%CE%B1"
+      },
+      "tags": [
+        "science",
+        "general"
       ]
     },
     {
@@ -2162,6 +3525,147 @@
       "tags": [
         "law",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:parapono:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "παράπονο",
+        "emoji": "😞",
+        "definition": "δήλωση δυσαρέσκειας"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« παράπονο » has a singular and a plural: « παράπονα ». Example: Κατέθεσε επίσημο παράπονο για την εξυπηρέτηση.",
+      "source": {
+        "entry": "el:parapono:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CF%81%CE%AC%CF%80%CE%BF%CE%BD%CE%BF"
+      },
+      "tags": [
+        "emotions",
+        "negative_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:perifronisi:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "περιφρόνηση",
+        "emoji": "😠",
+        "definition": "αίσθημα ανωτερότητας και έλλειψης σεβασμού"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« περιφρόνηση » is uncountable, so it is used in the singular only. Example: Κοίταξε την πρόταση με περιφρόνηση.",
+      "source": {
+        "entry": "el:perifronisi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B5%CF%81%CE%B9%CF%86%CF%81%CF%8C%CE%BD%CE%B7%CF%83%CE%B7"
+      },
+      "tags": [
+        "emotions",
+        "negative_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:plani:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "πλάνη",
+        "emoji": "❌",
+        "definition": "λανθασμένη πεποίθηση ή συλλογισμός"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« πλάνη » has a singular and a plural: « πλάνες ». Example: Η ιδέα ότι τα χρήματα φέρνουν την ευτυχία είναι κοινή πλάνη.",
+      "source": {
+        "entry": "el:plani:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%BB%CE%AC%CE%BD%CE%B7"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {
@@ -2307,7 +3811,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "el:prooptiki:noun#number",
+      "id": "el:proigoumeno:noun#number",
       "owner": "COSYdata",
       "lang": "el",
       "level": "C1",
@@ -2315,9 +3819,9 @@
       "format": "choice",
       "prompt": "Which number does this noun have?",
       "stimulus": {
-        "text": "προοπτική",
-        "emoji": "🔭",
-        "definition": "Η άποψη από την οποία βλέπουμε κάτι ή η μελλοντική εξέλιξη."
+        "text": "προηγούμενο",
+        "emoji": "📚",
+        "definition": "πράξη ή απόφαση που χρησιμεύει ως παράδειγμα"
       },
       "options": [
         {
@@ -2338,18 +3842,65 @@
         }
       ],
       "answer": "both",
-      "explain": "« προοπτική » has a singular and a plural: « προοπτικές ». Example: Η προοπτική της οικονομίας είναι θετική.",
+      "explain": "« προηγούμενο » has a singular and a plural: « προηγούμενα ». Example: Η απόφαση δημιούργησε νομικό προηγούμενο για παρόμοιες υποθέσεις.",
       "source": {
-        "entry": "el:prooptiki:noun",
+        "entry": "el:proigoumeno:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/c1/general.json"
+        "path": "vocabulary/el/c1/law.json"
       },
       "links": {
-        "entry": "vocabulary/el/index.html?word=%CF%80%CF%81%CE%BF%CE%BF%CF%80%CF%84%CE%B9%CE%BA%CE%AE"
+        "entry": "vocabulary/el/index.html?word=%CF%80%CF%81%CE%BF%CE%B7%CE%B3%CE%BF%CF%8D%CE%BC%CE%B5%CE%BD%CE%BF"
       },
       "tags": [
-        "general",
-        "abstract_concepts"
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:pronomio:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "προνόμιο",
+        "emoji": "👑",
+        "definition": "αποκλειστικό δικαίωμα ή πλεονέκτημα"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« προνόμιο » has a singular and a plural: « προνόμια ». Example: Είναι προνόμιο του διευθυντή να εγκρίνει τις άδειες.",
+      "source": {
+        "entry": "el:pronomio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CF%81%CE%BF%CE%BD%CF%8C%CE%BC%CE%B9%CE%BF"
+      },
+      "tags": [
+        "work",
+        "general"
       ]
     },
     {
@@ -2542,6 +4093,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:ritoriki:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ρητορική",
+        "emoji": "🎤",
+        "definition": "τέχνη της πειθούς με τον λόγο"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ρητορική » is uncountable, so it is used in the singular only. Example: Η ομιλία ήταν γεμάτη ρητορική αλλά χωρίς συγκεκριμένες προτάσεις.",
+      "source": {
+        "entry": "el:ritoriki:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%81%CE%B7%CF%84%CE%BF%CF%81%CE%B9%CE%BA%CE%AE"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:rompot-synomilias:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -2636,6 +4234,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:simeioanaforas:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "σημείο αναφοράς",
+        "emoji": "📏",
+        "definition": "πρότυπο σύγκρισης"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« σημείο αναφοράς » has a singular and a plural: « σημεία αναφοράς ». Example: Τα αποτελέσματα αποτελούν σημείο αναφοράς για μελλοντικές μελέτες.",
+      "source": {
+        "entry": "el:simeioanaforas:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CE%B7%CE%BC%CE%B5%CE%AF%CE%BF%20%CE%B1%CE%BD%CE%B1%CF%86%CE%BF%CF%81%CE%AC%CF%82"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:symmorfosi:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "συμμόρφωση",
+        "emoji": "✅",
+        "definition": "τήρηση κανόνων ή προτύπων"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« συμμόρφωση » is uncountable, so it is used in the singular only. Example: Η συμμόρφωση με τους νέους κανονισμούς είναι υποχρεωτική.",
+      "source": {
+        "entry": "el:symmorfosi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%BC%CE%BC%CF%8C%CF%81%CF%86%CF%89%CF%83%CE%B7"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:synaisthimatiki-noimosyni:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -2683,6 +4375,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:synolo:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "σύνολο",
+        "emoji": "➕",
+        "definition": "συνολικό ή συνδυασμένο ποσό"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« σύνολο » has a singular and a plural: « σύνολα ». Example: Το σύνολο των βαθμών καθορίζει την τελική σου θέση.",
+      "source": {
+        "entry": "el:synolo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%8D%CE%BD%CE%BF%CE%BB%CE%BF"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:synthesi:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -2726,6 +4465,100 @@
       "tags": [
         "science",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:synypodilosi:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "συνυποδήλωση",
+        "emoji": "💬",
+        "definition": "πρόσθετη σημασία ή χροιά μιας λέξης"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« συνυποδήλωση » has a singular and a plural: « συνυποδηλώσεις ». Example: Η λέξη «σπίτι» έχει έντονη συναισθηματική συνυποδήλωση.",
+      "source": {
+        "entry": "el:synypodilosi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%BD%CF%85%CF%80%CE%BF%CE%B4%CE%AE%CE%BB%CF%89%CF%83%CE%B7"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:tapeinotita:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ταπεινότητα",
+        "emoji": "🙇",
+        "definition": "ιδιότητα του να έχει κανείς μετριοπαθή γνώμη για τον εαυτό του"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ταπεινότητα » is uncountable, so it is used in the singular only. Example: Παρά την επιτυχία, μιλά πάντα με ταπεινότητα.",
+      "source": {
+        "entry": "el:tapeinotita:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/descriptors.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CE%B1%CF%80%CE%B5%CE%B9%CE%BD%CF%8C%CF%84%CE%B7%CF%84%CE%B1"
+      },
+      "tags": [
+        "descriptors",
+        "personality_traits"
       ]
     },
     {
@@ -2918,6 +4751,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:trochia:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "τροχιά",
+        "emoji": "📈",
+        "definition": "πορεία κινούμενου αντικειμένου· κατεύθυνση εξέλιξης"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« τροχιά » has a singular and a plural: « τροχιές ». Example: Η τροχιά ανάπτυξης της εταιρείας δείχνει διπλασιασμό έως το 2028.",
+      "source": {
+        "entry": "el:trochia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CF%81%CE%BF%CF%87%CE%B9%CE%AC"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:tychaiaevnoia:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "τυχαία εύνοια",
+        "emoji": "🍀",
+        "definition": "τυχερή ανακάλυψη που συμβαίνει κατά τύχη"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« τυχαία εύνοια » is uncountable, so it is used in the singular only. Example: Η συνάντηση του συνιδρυτή μου σε ένα συνέδριο ήταν τυχαία εύνοια.",
+      "source": {
+        "entry": "el:tychaiaevnoia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CF%85%CF%87%CE%B1%CE%AF%CE%B1%20%CE%B5%CF%8D%CE%BD%CE%BF%CE%B9%CE%B1"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:viosimi-anaptyxi:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -3008,6 +4935,53 @@
       "tags": [
         "philosophy",
         "existentialism"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ypostiriktis:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "υποστηρικτής",
+        "emoji": "📢",
+        "definition": "πρόσωπο που υπερασπίζεται έναν σκοπό"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« υποστηρικτής » has a singular and a plural: « υποστηρικτές ». Example: Οι υποστηρικτές του νέου νόμου λένε ότι θα μειώσει τις ανισότητες.",
+      "source": {
+        "entry": "el:ypostiriktis:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%85%CF%80%CE%BF%CF%83%CF%84%CE%B7%CF%81%CE%B9%CE%BA%CF%84%CE%AE%CF%82"
+      },
+      "tags": [
+        "politics",
+        "general"
       ]
     }
   ]

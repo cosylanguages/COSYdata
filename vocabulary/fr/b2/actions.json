@@ -610,44 +610,6 @@
     "sense_group": "fr:entretenir:verb"
   },
   {
-    "id": "fr:envisager:verb",
-    "word": "envisager",
-    "language": "fr",
-    "form": "verb",
-    "level": "B2",
-    "introduced_at": "B2",
-    "pos": "verb",
-    "transitivity": "transitive",
-    "transcription": "/ɑ̃.vi.za.ʒe/",
-    "cefr_views": {
-      "B2": {
-        "definitions": [
-          "Considérer comme possible pour l'avenir."
-        ],
-        "examples": [
-          "Nous envisageons un voyage en Italie."
-        ]
-      }
-    },
-    "theme": "Actions & Verbes",
-    "sub_theme": "Général",
-    "updated": "2026-12-13",
-    "related_forms": [
-      "COSYtools:fr-conjugeur:envisager"
-    ],
-    "no_emoji": true,
-    "derivatives": [
-      {
-        "term": "envisageable",
-        "form": "adjective"
-      }
-    ],
-    "sense_group": "fr:envisager:verb",
-    "unresolved_antonyms": [
-      "écarter"
-    ]
-  },
-  {
     "id": "fr:falsifier:verb",
     "word": "falsifier",
     "language": "fr",
@@ -1193,48 +1155,6 @@
       "COSYtools:fr-conjugeur:prescrire"
     ],
     "sense_group": "fr:prescrire:verb"
-  },
-  {
-    "id": "fr:prevaloir:verb",
-    "word": "prévaloir",
-    "language": "fr",
-    "form": "verb",
-    "level": "B2",
-    "introduced_at": "B2",
-    "pos": "verb",
-    "transcription": "/pʁe.va.lwaʁ/",
-    "cefr_views": {
-      "B2": {
-        "definitions": [
-          "L'emporter en force, en valeur ou en autorité sur une autre chose."
-        ],
-        "examples": [
-          "L'intérêt général doit toujours prévaloir sur les intérêts particuliers.",
-          "Le bon sens a prévalu."
-        ]
-      }
-    },
-    "theme": "Actions & Verbes",
-    "sub_theme": "Général",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "no_antonym": true,
-    "related_forms": [
-      "COSYtools:fr-regime:prévaloir"
-    ],
-    "unit_type": "word",
-    "transitivity": "prepositional",
-    "derivatives": [
-      {
-        "term": "prévalence",
-        "form": "noun"
-      },
-      {
-        "term": "prévalent",
-        "form": "adjective"
-      }
-    ],
-    "sense_group": "fr:prévaloir:verb"
   },
   {
     "id": "fr:recouvrir:verb",
@@ -2835,7 +2755,8 @@
     "related_forms": [
       "COSYtools:fr-conjugeur:susciter"
     ],
-    "sense_group": "fr:susciter:verb"
+    "sense_group": "fr:susciter:verb",
+    "replaces": "susciter"
   },
   {
     "id": "fr:suspendre:verb",
@@ -3073,5 +2994,31 @@
     "unit_type": "compound",
     "transitivity": "prepositional",
     "sense_group": "fr:veiller-à:verb"
+  },
+  {
+    "id": "fr:transformer:verb",
+    "word": "transformer",
+    "language": "fr",
+    "level": "B2",
+    "introduced_at": "B2",
+    "cefr_views": {
+      "B2": {
+        "definitions": [
+          "changer complètement"
+        ],
+        "examples": [
+          "La chaleur transforme la glace."
+        ]
+      }
+    },
+    "theme": "actions",
+    "sub_theme": "general",
+    "pos": "verb",
+    "sense_group": "fr:transformer:verb",
+    "status": "needs_review",
+    "updated": "2026-12-17",
+    "form": "verb",
+    "transcription": "/tʁɑ̃s.fɔʁ.me/",
+    "emoji": "🔁"
   }
 ]

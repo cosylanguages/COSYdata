@@ -4,8 +4,238 @@
   "lang": "cv",
   "facet": "word.number",
   "level": "A2",
-  "count": 1,
+  "count": 6,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:cer-kayake:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ҫӗр кайӑкӗ",
+        "definition": "ҫӗрле ҫывӑрмасан ҫӳрекен ҫын"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ҫӗр кайӑкӗ » has a singular and a plural: « ҫӗр кайӑкӗсем ». Example: Вӑл — ҫӗр кайӑкӗ.",
+      "source": {
+        "entry": "cv:cer-kayake:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D2%AB%D3%97%D1%80%20%D0%BA%D0%B0%D0%B9%D3%91%D0%BA%D3%97"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:cer-vakhache:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ҫӗр вӑхӑчӗ",
+        "definition": "тӗттӗм вӑхӑт"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ҫӗр вӑхӑчӗ » is uncountable, so it is used in the singular only. Example: Ҫӗр вӑхӑчӗнче ҫывӑратӑп.",
+      "source": {
+        "entry": "cv:cer-vakhache:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D2%AB%D3%97%D1%80%20%D0%B2%D3%91%D1%85%D3%91%D1%87%D3%97"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:irterekh-tarakan:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "иртӗрех тӑракан",
+        "definition": "иртӗ тӑрать"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« иртӗрех тӑракан » has a singular and a plural: « иртӗрех тӑракансем ». Example: Вӑл — иртӗрех тӑракан.",
+      "source": {
+        "entry": "cv:irterekh-tarakan:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B8%D1%80%D1%82%D3%97%D1%80%D0%B5%D1%85%20%D1%82%D3%91%D1%80%D0%B0%D0%BA%D0%B0%D0%BD"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:kun-suti:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "кун ҫути",
+        "definition": "ҫутӑ вӑхӑтри ҫутатни"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« кун ҫути » is uncountable, so it is used in the singular only. Example: Пӳлӗмре нумай кун ҫути.",
+      "source": {
+        "entry": "cv:kun-suti:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D1%83%D0%BD%20%D2%AB%D1%83%D1%82%D0%B8"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:kun-vakhache:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "кун вӑхӑчӗ",
+        "definition": "ҫутӑ вӑхӑт"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« кун вӑхӑчӗ » is uncountable, so it is used in the singular only. Example: Кун вӑхӑчӗнче ӗҫлетӗп.",
+      "source": {
+        "entry": "cv:kun-vakhache:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D1%83%D0%BD%20%D0%B2%D3%91%D1%85%D3%91%D1%87%D3%97"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "cv:pultaru:noun#number",

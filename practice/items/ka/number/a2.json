@@ -4,8 +4,54 @@
   "lang": "ka",
   "facet": "word.number",
   "level": "A2",
-  "count": 1124,
+  "count": 1121,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:adre-amdgari:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ადრე ამდგარი",
+        "definition": "ადამიანი, რომელიც დილით პირველი დგება"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ადრე ამდგარი » has a singular and a plural: « ადრე ამდგარები ». Example: ის ადრე ამდგარია.",
+      "source": {
+        "entry": "ka:adre-amdgari:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%90%E1%83%93%E1%83%A0%E1%83%94%20%E1%83%90%E1%83%9B%E1%83%93%E1%83%92%E1%83%90%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "ka:advokati:noun#number",
@@ -1880,53 +1926,6 @@
       "tags": [
         "actions",
         "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "ka:atsmqo:noun#number",
-      "owner": "COSYdata",
-      "lang": "ka",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "აწმყო",
-        "emoji": "🕰️",
-        "definition": "დრო, რომელიც ახლა მიმდინარეობს."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "singular",
-      "explain": "« აწმყო » is uncountable, so it is used in the singular only. Example: აწმყო წარსულსა და მომავალს შორისაა.",
-      "source": {
-        "entry": "ka:atsmqo:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/ka/a2/time.json"
-      },
-      "links": {
-        "entry": "vocabulary/ka/index.html?word=%E1%83%90%E1%83%AC%E1%83%9B%E1%83%A7%E1%83%9D"
-      },
-      "tags": [
-        "time",
-        "time_periods"
       ]
     },
     {
@@ -6717,6 +6716,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:dghis-shuki:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "დღის შუქი",
+        "definition": "ბუნებრივი განათება დღისით"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« დღის შუქი » is uncountable, so it is used in the singular only. Example: ოთახში ბევრი დღის შუქია.",
+      "source": {
+        "entry": "ka:dghis-shuki:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%93%E1%83%A6%E1%83%98%E1%83%A1%20%E1%83%A8%E1%83%A3%E1%83%A5%E1%83%98"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:dghis-tsesrigi:noun#number",
       "owner": "COSYdata",
       "lang": "ka",
@@ -11313,6 +11358,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:ghamis-prinveli:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ღამის ფრინველი",
+        "definition": "ადამიანი, რომელიც გვიან იძინებს"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ღამის ფრინველი » has a singular and a plural: « ღამის ფრინველები ». Example: ჩემი ძმა ღამის ფრინველია.",
+      "source": {
+        "entry": "ka:ghamis-prinveli:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A6%E1%83%90%E1%83%9B%E1%83%98%E1%83%A1%20%E1%83%A4%E1%83%A0%E1%83%98%E1%83%9C%E1%83%95%E1%83%94%E1%83%9A%E1%83%98"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:ghamis-tskhovreba:noun#number",
       "owner": "COSYdata",
       "lang": "ka",
@@ -14128,53 +14219,6 @@
       "tags": [
         "shopping",
         "stores_shops"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "ka:kalendari:noun#number",
-      "owner": "COSYdata",
-      "lang": "ka",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "კალენდარი",
-        "emoji": "📅",
-        "definition": "დღეების, კვირებისა და თვეების ცხრილი."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« კალენდარი » has a singular and a plural: « კალენდრები ». Example: კალენდარი კედელზე კიდია.",
-      "source": {
-        "entry": "ka:kalendari:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/ka/a2/time.json"
-      },
-      "links": {
-        "entry": "vocabulary/ka/index.html?word=%E1%83%99%E1%83%90%E1%83%9A%E1%83%94%E1%83%9C%E1%83%93%E1%83%90%E1%83%A0%E1%83%98"
-      },
-      "tags": [
-        "time",
-        "general"
       ]
     },
     {
@@ -21690,53 +21734,6 @@
       "tags": [
         "general",
         "abstract_concepts"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "ka:metro:noun#number",
-      "owner": "COSYdata",
-      "lang": "ka",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "მეტრო",
-        "emoji": "🚇",
-        "definition": "მიწისქვეშა სარკინიგზო ტრანსპორტი დიდ ქალაქებში."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« მეტრო » has a singular and a plural: « მეტროები ». Example: მეტრო ყოველ ხუთ წუთში მოდის.",
-      "source": {
-        "entry": "ka:metro:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/ka/a2/transport.json"
-      },
-      "links": {
-        "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%94%E1%83%A2%E1%83%A0%E1%83%9D"
-      },
-      "tags": [
-        "transport",
-        "general"
       ]
     },
     {
@@ -33664,53 +33661,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "ka:sadguri:noun#number",
-      "owner": "COSYdata",
-      "lang": "ka",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "სადგური",
-        "emoji": "🚉",
-        "definition": "ადგილი, სადაც მატარებლები ან ავტობუსები ჩერდებიან და მგზავრებს ემსახურებიან."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« სადგური » has a singular and a plural: « სადგურები ». Example: სადგური ქალაქის ცენტრშია.",
-      "source": {
-        "entry": "ka:sadguri:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/ka/a2/transport.json"
-      },
-      "links": {
-        "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%90%E1%83%93%E1%83%92%E1%83%A3%E1%83%A0%E1%83%98"
-      },
-      "tags": [
-        "transport",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "ka:saelcho:noun#number",
       "owner": "COSYdata",
       "lang": "ka",
@@ -40945,100 +40895,6 @@
       "tags": [
         "emotions",
         "negative_feelings"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "ka:sezoni:noun#number",
-      "owner": "COSYdata",
-      "lang": "ka",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "სეზონი",
-        "emoji": "🍂",
-        "definition": "წლის ერთი ნაწილი განსაკუთრებული ამინდით ან საქმიანობით."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« სეზონი » has a singular and a plural: « სეზონები ». Example: სეზონი გაზაფხულზე იწყება.",
-      "source": {
-        "entry": "ka:sezoni:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/ka/a2/time.json"
-      },
-      "links": {
-        "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%94%E1%83%96%E1%83%9D%E1%83%9C%E1%83%98"
-      },
-      "tags": [
-        "time",
-        "days_months_seasons"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "ka:shabat-kvira:noun#number",
-      "owner": "COSYdata",
-      "lang": "ka",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "შაბათ-კვირა",
-        "emoji": "🗓️",
-        "definition": "შაბათი და კვირა, სამუშაო კვირის დასვენების დღეები."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« შაბათ-კვირა » has a singular and a plural: « შაბათ-კვირები ». Example: შაბათ-კვირა ოჯახთან ერთად ვატარებ.",
-      "source": {
-        "entry": "ka:shabat-kvira:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/ka/a2/time.json"
-      },
-      "links": {
-        "entry": "vocabulary/ka/index.html?word=%E1%83%A8%E1%83%90%E1%83%91%E1%83%90%E1%83%97-%E1%83%99%E1%83%95%E1%83%98%E1%83%A0%E1%83%90"
-      },
-      "tags": [
-        "time",
-        "time_periods"
       ]
     },
     {

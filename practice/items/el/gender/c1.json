@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "C1",
-  "count": 64,
+  "count": 106,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -48,6 +48,55 @@
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B1%CF%85%CF%84%CE%BF%CE%B3%CE%BD%CF%89%CF%83%CE%AF%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ainigma:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "αίνιγμα",
+        "emoji": "❓",
+        "definition": "κάτι δύσκολο να κατανοηθεί",
+        "example": "Η εξαφάνιση του εγγράφου παραμένει αίνιγμα."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« αίνιγμα » is neuter. Example: Η εξαφάνιση του εγγράφου παραμένει αίνιγμα.",
+      "source": {
+        "entry": "el:ainigma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%AF%CE%BD%CE%B9%CE%B3%CE%BC%CE%B1",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
       },
       "tags": [
@@ -101,6 +150,55 @@
       },
       "tags": [
         "arts",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:aitiologisi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "αιτιολόγηση",
+        "emoji": "🧾",
+        "definition": "εξήγηση των λόγων για μια απόφαση",
+        "example": "Η αιτιολόγηση της απόφασης δημοσιεύθηκε στην ιστοσελίδα."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« αιτιολόγηση » is feminine. Example: Η αιτιολόγηση της απόφασης δημοσιεύθηκε στην ιστοσελίδα.",
+      "source": {
+        "entry": "el:aitiologisi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%B9%CF%84%CE%B9%CE%BF%CE%BB%CF%8C%CE%B3%CE%B7%CF%83%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "communication",
         "general"
       ]
     },
@@ -301,6 +399,202 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:anatarachi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "αναταραχή",
+        "emoji": "🌪️",
+        "definition": "βίαιη ή ξαφνική αναστάτωση",
+        "example": "Η πολιτική αναταραχή έφερε μήνες αστάθειας."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« αναταραχή » is feminine. Example: Η πολιτική αναταραχή έφερε μήνες αστάθειας.",
+      "source": {
+        "entry": "el:anatarachi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B1%CF%84%CE%B1%CF%81%CE%B1%CF%87%CE%AE",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anekdoto:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ανέκδοτο",
+        "emoji": "💬",
+        "definition": "σύντομη προσωπική ιστορία",
+        "example": "Ξεκίνησε την παρουσίαση με ένα ανέκδοτο από την πρώτη του μέρα στη δουλειά."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« ανέκδοτο » is neuter. Example: Ξεκίνησε την παρουσίαση με ένα ανέκδοτο από την πρώτη του μέρα στη δουλειά.",
+      "source": {
+        "entry": "el:anekdoto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%AD%CE%BA%CE%B4%CE%BF%CF%84%CE%BF",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:aneparkeia:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ανεπάρκεια",
+        "emoji": "📉",
+        "definition": "έλλειψη ή ανεπαρκής ποσότητα",
+        "example": "Η ανεπάρκεια εκπαιδευμένων νοσηλευτών ανησυχεί την περιοχή."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ανεπάρκεια » is feminine. Example: Η ανεπάρκεια εκπαιδευμένων νοσηλευτών ανησυχεί την περιοχή.",
+      "source": {
+        "entry": "el:aneparkeia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B5%CF%80%CE%AC%CF%81%CE%BA%CE%B5%CE%B9%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anomalia:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ανωμαλία",
+        "emoji": "📊",
+        "definition": "κάτι που διαφέρει από το κανονικό",
+        "example": "Η άνοδος της θερμοκρασίας τον Φεβρουάριο ήταν στατιστική ανωμαλία."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ανωμαλία » is feminine. Example: Η άνοδος της θερμοκρασίας τον Φεβρουάριο ήταν στατιστική ανωμαλία.",
+      "source": {
+        "entry": "el:anomalia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CF%89%CE%BC%CE%B1%CE%BB%CE%AF%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:antagonistikotita:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -448,6 +742,104 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:antixootita:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "αντιξοότητα",
+        "emoji": "🌧️",
+        "definition": "δύσκολη ή δυσμενής κατάσταση",
+        "example": "Έδειξε αξιοσημείωτη δύναμη μπροστά στην αντιξοότητα."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« αντιξοότητα » is feminine. Example: Έδειξε αξιοσημείωτη δύναμη μπροστά στην αντιξοότητα.",
+      "source": {
+        "entry": "el:antixootita:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CF%84%CE%B9%CE%BE%CE%BF%CF%8C%CF%84%CE%B7%CF%84%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "emotions",
+        "negative_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:apochrosi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "απόχρωση",
+        "emoji": "🎨",
+        "definition": "μικρή διαφορά σημασίας ή χρώματος",
+        "example": "Η μετάφραση έχασε ορισμένες αποχρώσεις του πρωτότυπου."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« απόχρωση » is feminine. Example: Η μετάφραση έχασε ορισμένες αποχρώσεις του πρωτότυπου.",
+      "source": {
+        "entry": "el:apochrosi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CF%8C%CF%87%CF%81%CF%89%CF%83%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:apodotikotita:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -546,6 +938,251 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:apoktisi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "απόκτηση",
+        "emoji": "🏷️",
+        "definition": "διαδικασία απόκτησης κάτι· εξαγορά εταιρείας",
+        "example": "Η απόκτηση της νεοφυούς επιχείρησης κόστισε 4,2 δισεκατομμύρια δολάρια."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« απόκτηση » is feminine. Example: Η απόκτηση της νεοφυούς επιχείρησης κόστισε 4,2 δισεκατομμύρια δολάρια.",
+      "source": {
+        "entry": "el:apoktisi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CF%8C%CE%BA%CF%84%CE%B7%CF%83%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "business",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:apospasma:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "απόσπασμα",
+        "emoji": "📑",
+        "definition": "σύντομο μέρος ενός κειμένου, ταινίας ή μουσικής",
+        "example": "Το άρθρο περιλαμβάνει απόσπασμα από την ομιλία του πρωθυπουργού."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« απόσπασμα » is neuter. Example: Το άρθρο περιλαμβάνει απόσπασμα από την ομιλία του πρωθυπουργού.",
+      "source": {
+        "entry": "el:apospasma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/media.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CF%8C%CF%83%CF%80%CE%B1%CF%83%CE%BC%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "media",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:asafeia:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ασάφεια",
+        "emoji": "🌫️",
+        "definition": "έλλειψη σαφήνειας",
+        "example": "Η ασάφεια της διατύπωσης προκάλεσε σύγχυση."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ασάφεια » is feminine. Example: Η ασάφεια της διατύπωσης προκάλεσε σύγχυση.",
+      "source": {
+        "entry": "el:asafeia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%83%CE%AC%CF%86%CE%B5%CE%B9%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:asylo:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "άσυλο",
+        "emoji": "🛡️",
+        "definition": "προστασία που παρέχεται σε πρόσφυγα",
+        "example": "Η χώρα του χορήγησε πολιτικό άσυλο."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« άσυλο » is neuter. Example: Η χώρα του χορήγησε πολιτικό άσυλο.",
+      "source": {
+        "entry": "el:asylo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%AC%CF%83%CF%85%CE%BB%CE%BF",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "politics",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:asymfonia:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ασυμφωνία",
+        "emoji": "📊",
+        "definition": "διαφορά ή ασυνέπεια μεταξύ δύο πραγμάτων",
+        "example": "Υπάρχει ασυμφωνία ανάμεσα στα δεδομένα της έκθεσης και στα επίσημα στοιχεία."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ασυμφωνία » is feminine. Example: Υπάρχει ασυμφωνία ανάμεσα στα δεδομένα της έκθεσης και στα επίσημα στοιχεία.",
+      "source": {
+        "entry": "el:asymfonia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%83%CF%85%CE%BC%CF%86%CF%89%CE%BD%CE%AF%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:avtomatopoiisi:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -639,6 +1276,55 @@
       },
       "tags": [
         "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:cheirafetisi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "χειραφέτηση",
+        "emoji": "🕊️",
+        "definition": "διαδικασία απελευθέρωσης από περιορισμούς",
+        "example": "Η χειραφέτηση των γυναικών άλλαξε την αγορά εργασίας."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« χειραφέτηση » is feminine. Example: Η χειραφέτηση των γυναικών άλλαξε την αγορά εργασίας.",
+      "source": {
+        "entry": "el:cheirafetisi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%87%CE%B5%CE%B9%CF%81%CE%B1%CF%86%CE%AD%CF%84%CE%B7%CF%83%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -937,6 +1623,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:dilimma:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "δίλημμα",
+        "emoji": "⚖️",
+        "definition": "δύσκολη επιλογή ανάμεσα σε δύο δυνατότητες",
+        "example": "Πρέπει να αντιμετωπίσει ένα δίλημμα: να δεχτεί τη δουλειά ή να μείνει κοντά στην οικογένεια."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« δίλημμα » is neuter. Example: Πρέπει να αντιμετωπίσει ένα δίλημμα: να δεχτεί τη δουλειά ή να μείνει κοντά στην οικογένεια.",
+      "source": {
+        "entry": "el:dilimma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%AF%CE%BB%CE%B7%CE%BC%CE%BC%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:dimosios-logos:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -1133,6 +1868,104 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:endechomeno:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ενδεχόμενο",
+        "emoji": "🎲",
+        "definition": "πιθανή ή απρόβλεπτη περίσταση",
+        "example": "Το σχέδιο προβλέπει κεφάλαιο για κάθε ενδεχόμενο."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« ενδεχόμενο » is neuter. Example: Το σχέδιο προβλέπει κεφάλαιο για κάθε ενδεχόμενο.",
+      "source": {
+        "entry": "el:endechomeno:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%BD%CE%B4%CE%B5%CF%87%CF%8C%CE%BC%CE%B5%CE%BD%CE%BF",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:engytita:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "εγγύτητα",
+        "emoji": "📍",
+        "definition": "κοντινή απόσταση στον χώρο ή τον χρόνο",
+        "example": "Η εγγύτητα του σταθμού κάνει το διαμέρισμα περιζήτητο."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« εγγύτητα » is feminine. Example: Η εγγύτητα του σταθμού κάνει το διαμέρισμα περιζήτητο.",
+      "source": {
+        "entry": "el:engytita:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%B3%CE%B3%CF%8D%CF%84%CE%B7%CF%84%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:ensynaisthisi:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -1280,6 +2113,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:entoli:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "εντολή",
+        "emoji": "📜",
+        "definition": "επίσημη εξουσία ή ανάθεση",
+        "example": "Η κυβέρνηση έλαβε σαφή εντολή από τους ψηφοφόρους."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« εντολή » is feminine. Example: Η κυβέρνηση έλαβε σαφή εντολή από τους ψηφοφόρους.",
+      "source": {
+        "entry": "el:entoli:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%BD%CF%84%CE%BF%CE%BB%CE%AE",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:epistimologia:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -1324,6 +2206,55 @@
       "tags": [
         "philosophy",
         "epistemology"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:evgnomosyni:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ευγνωμοσύνη",
+        "emoji": "🙏",
+        "definition": "αίσθημα ευχαριστίας",
+        "example": "Εξέφρασε την ευγνωμοσύνη της σε όλους όσους βοήθησαν."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ευγνωμοσύνη » is feminine. Example: Εξέφρασε την ευγνωμοσύνη της σε όλους όσους βοήθησαν.",
+      "source": {
+        "entry": "el:evgnomosyni:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%85%CE%B3%CE%BD%CF%89%CE%BC%CE%BF%CF%83%CF%8D%CE%BD%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "emotions",
+        "positive_feelings"
       ]
     },
     {
@@ -1474,6 +2405,104 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:grafeiokratia:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "γραφειοκρατία",
+        "emoji": "🏛️",
+        "definition": "υπερβολικό σύνολο κανόνων και διαδικασιών",
+        "example": "Το άνοιγμα επιχείρησης απαιτεί τεράστια γραφειοκρατία."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« γραφειοκρατία » is feminine. Example: Το άνοιγμα επιχείρησης απαιτεί τεράστια γραφειοκρατία.",
+      "source": {
+        "entry": "el:grafeiokratia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B3%CF%81%CE%B1%CF%86%CE%B5%CE%B9%CE%BF%CE%BA%CF%81%CE%B1%CF%84%CE%AF%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ierarchia:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ιεραρχία",
+        "emoji": "🏢",
+        "definition": "σύστημα οργανωμένο κατά βαθμό ή εξουσία",
+        "example": "Στην εταιρική ιεραρχία αναφέρεται απευθείας στον γενικό διευθυντή."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ιεραρχία » is feminine. Example: Στην εταιρική ιεραρχία αναφέρεται απευθείας στον γενικό διευθυντή.",
+      "source": {
+        "entry": "el:ierarchia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B9%CE%B5%CF%81%CE%B1%CF%81%CF%87%CE%AF%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:ilektroniko-psarema:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -1523,6 +2552,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:isorropia:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ισορροπία",
+        "emoji": "⚖️",
+        "definition": "κατάσταση σταθερότητας ανάμεσα σε αντίθετες δυνάμεις",
+        "example": "Η ισορροπία μεταξύ εργασίας και προσωπικής ζωής είναι δύσκολη."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ισορροπία » is feminine. Example: Η ισορροπία μεταξύ εργασίας και προσωπικής ζωής είναι δύσκολη.",
+      "source": {
+        "entry": "el:isorropia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B9%CF%83%CE%BF%CF%81%CF%81%CE%BF%CF%80%CE%AF%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:kakovoulo-logismiko:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -1568,6 +2646,55 @@
       "tags": [
         "technology",
         "cybersecurity"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:katalytis:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "καταλύτης",
+        "emoji": "⚡",
+        "definition": "στοιχείο που προκαλεί σημαντική αλλαγή",
+        "example": "Η οικονομική κρίση ήταν καταλύτης για πολιτικές μεταρρυθμίσεις."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« καταλύτης » is masculine. Example: Η οικονομική κρίση ήταν καταλύτης για πολιτικές μεταρρυθμίσεις.",
+      "source": {
+        "entry": "el:katalytis:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CF%84%CE%B1%CE%BB%CF%8D%CF%84%CE%B7%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {
@@ -1670,6 +2797,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:kyrosi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "κύρωση",
+        "emoji": "⚖️",
+        "definition": "τιμωρία ή κυρωτικό μέτρο",
+        "example": "Η Ευρωπαϊκή Ένωση επέβαλε οικονομικές κυρώσεις στη χώρα."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« κύρωση » is feminine. Example: Η Ευρωπαϊκή Ένωση επέβαλε οικονομικές κυρώσεις στη χώρα.",
+      "source": {
+        "entry": "el:kyrosi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CF%8D%CF%81%CF%89%CF%83%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:logiki-plani:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -1715,6 +2891,55 @@
       "tags": [
         "philosophy",
         "logic"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:lompi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "λόμπι",
+        "emoji": "🏛️",
+        "definition": "ομάδα που πιέζει πολιτικούς",
+        "example": "Το τεχνολογικό λόμπι αντιτάχθηκε στη νέα ρύθμιση."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« λόμπι » is neuter. Example: Το τεχνολογικό λόμπι αντιτάχθηκε στη νέα ρύθμιση.",
+      "source": {
+        "entry": "el:lompi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BB%CF%8C%CE%BC%CF%80%CE%B9",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "politics",
+        "government"
       ]
     },
     {
@@ -1861,6 +3086,55 @@
       },
       "tags": [
         "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:metavliti:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "μεταβλητή",
+        "emoji": "📈",
+        "definition": "παράγοντας που μπορεί να αλλάξει ή να μετρηθεί",
+        "example": "Ο χρόνος είναι σημαντική μεταβλητή στο πείραμα."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« μεταβλητή » is feminine. Example: Ο χρόνος είναι σημαντική μεταβλητή στο πείραμα.",
+      "source": {
+        "entry": "el:metavliti:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CE%B5%CF%84%CE%B1%CE%B2%CE%BB%CE%B7%CF%84%CE%AE",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "science",
         "general"
       ]
     },
@@ -2111,6 +3385,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:omologos:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ομόλογος",
+        "emoji": "🤝",
+        "definition": "πρόσωπο ή πράγμα που αντιστοιχεί σε άλλο",
+        "example": "Ο Βρετανός πρωθυπουργός συνάντησε τον Γάλλο ομόλογό του στο Παρίσι."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« ομόλογος » is masculine. Example: Ο Βρετανός πρωθυπουργός συνάντησε τον Γάλλο ομόλογό του στο Παρίσι.",
+      "source": {
+        "entry": "el:omologos:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BF%CE%BC%CF%8C%CE%BB%CE%BF%CE%B3%CE%BF%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:ontologia:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -2156,6 +3479,104 @@
       "tags": [
         "philosophy",
         "ontology"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:panolethria:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "πανωλεθρία",
+        "emoji": "💥",
+        "definition": "ξαφνική και σοβαρή καταστροφή",
+        "example": "Η κυκλοφορία του προϊόντος ήταν πανωλεθρία: τίποτα δεν λειτουργούσε."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« πανωλεθρία » is feminine. Example: Η κυκλοφορία του προϊόντος ήταν πανωλεθρία: τίποτα δεν λειτουργούσε.",
+      "source": {
+        "entry": "el:panolethria:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CE%BD%CF%89%CE%BB%CE%B5%CE%B8%CF%81%CE%AF%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:paradeigma:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "παράδειγμα",
+        "emoji": "🧩",
+        "definition": "τυπικό μοντέλο ή υπόδειγμα",
+        "example": "Η ανακάλυψη άλλαξε το παράδειγμα της ιατρικής έρευνας."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« παράδειγμα » is neuter. Example: Η ανακάλυψη άλλαξε το παράδειγμα της ιατρικής έρευνας.",
+      "source": {
+        "entry": "el:paradeigma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CF%81%CE%AC%CE%B4%CE%B5%CE%B9%CE%B3%CE%BC%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
       ]
     },
     {
@@ -2254,6 +3675,153 @@
       "tags": [
         "law",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:parapono:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "παράπονο",
+        "emoji": "😞",
+        "definition": "δήλωση δυσαρέσκειας",
+        "example": "Κατέθεσε επίσημο παράπονο για την εξυπηρέτηση."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« παράπονο » is neuter. Example: Κατέθεσε επίσημο παράπονο για την εξυπηρέτηση.",
+      "source": {
+        "entry": "el:parapono:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CF%81%CE%AC%CF%80%CE%BF%CE%BD%CE%BF",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "emotions",
+        "negative_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:perifronisi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "περιφρόνηση",
+        "emoji": "😠",
+        "definition": "αίσθημα ανωτερότητας και έλλειψης σεβασμού",
+        "example": "Κοίταξε την πρόταση με περιφρόνηση."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« περιφρόνηση » is feminine. Example: Κοίταξε την πρόταση με περιφρόνηση.",
+      "source": {
+        "entry": "el:perifronisi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B5%CF%81%CE%B9%CF%86%CF%81%CF%8C%CE%BD%CE%B7%CF%83%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "emotions",
+        "negative_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:plani:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "πλάνη",
+        "emoji": "❌",
+        "definition": "λανθασμένη πεποίθηση ή συλλογισμός",
+        "example": "Η ιδέα ότι τα χρήματα φέρνουν την ευτυχία είναι κοινή πλάνη."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« πλάνη » is feminine. Example: Η ιδέα ότι τα χρήματα φέρνουν την ευτυχία είναι κοινή πλάνη.",
+      "source": {
+        "entry": "el:plani:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%BB%CE%AC%CE%BD%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {
@@ -2405,7 +3973,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "el:prooptiki:noun#gender",
+      "id": "el:proigoumeno:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
       "level": "C1",
@@ -2413,10 +3981,10 @@
       "format": "classify",
       "prompt": "Choose the gender.",
       "stimulus": {
-        "text": "προοπτική",
-        "emoji": "🔭",
-        "definition": "Η άποψη από την οποία βλέπουμε κάτι ή η μελλοντική εξέλιξη.",
-        "example": "Η προοπτική της οικονομίας είναι θετική."
+        "text": "προηγούμενο",
+        "emoji": "📚",
+        "definition": "πράξη ή απόφαση που χρησιμεύει ως παράδειγμα",
+        "example": "Η απόφαση δημιούργησε νομικό προηγούμενο για παρόμοιες υποθέσεις."
       },
       "options": [
         {
@@ -2436,20 +4004,69 @@
           "label": "Common"
         }
       ],
-      "answer": "feminine",
-      "explain": "« προοπτική » is feminine. Example: Η προοπτική της οικονομίας είναι θετική.",
+      "answer": "neuter",
+      "explain": "« προηγούμενο » is neuter. Example: Η απόφαση δημιούργησε νομικό προηγούμενο για παρόμοιες υποθέσεις.",
       "source": {
-        "entry": "el:prooptiki:noun",
+        "entry": "el:proigoumeno:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/c1/general.json"
+        "path": "vocabulary/el/c1/law.json"
       },
       "links": {
-        "entry": "vocabulary/el/index.html?word=%CF%80%CF%81%CE%BF%CE%BF%CF%80%CF%84%CE%B9%CE%BA%CE%AE",
+        "entry": "vocabulary/el/index.html?word=%CF%80%CF%81%CE%BF%CE%B7%CE%B3%CE%BF%CF%8D%CE%BC%CE%B5%CE%BD%CE%BF",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
       },
       "tags": [
-        "general",
-        "abstract_concepts"
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:pronomio:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "προνόμιο",
+        "emoji": "👑",
+        "definition": "αποκλειστικό δικαίωμα ή πλεονέκτημα",
+        "example": "Είναι προνόμιο του διευθυντή να εγκρίνει τις άδειες."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« προνόμιο » is neuter. Example: Είναι προνόμιο του διευθυντή να εγκρίνει τις άδειες.",
+      "source": {
+        "entry": "el:pronomio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CF%81%CE%BF%CE%BD%CF%8C%CE%BC%CE%B9%CE%BF",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "work",
+        "general"
       ]
     },
     {
@@ -2650,6 +4267,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:ritoriki:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ρητορική",
+        "emoji": "🎤",
+        "definition": "τέχνη της πειθούς με τον λόγο",
+        "example": "Η ομιλία ήταν γεμάτη ρητορική αλλά χωρίς συγκεκριμένες προτάσεις."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ρητορική » is feminine. Example: Η ομιλία ήταν γεμάτη ρητορική αλλά χωρίς συγκεκριμένες προτάσεις.",
+      "source": {
+        "entry": "el:ritoriki:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%81%CE%B7%CF%84%CE%BF%CF%81%CE%B9%CE%BA%CE%AE",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:rompot-synomilias:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -2748,6 +4414,104 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:simeioanaforas:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "σημείο αναφοράς",
+        "emoji": "📏",
+        "definition": "πρότυπο σύγκρισης",
+        "example": "Τα αποτελέσματα αποτελούν σημείο αναφοράς για μελλοντικές μελέτες."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« σημείο αναφοράς » is neuter. Example: Τα αποτελέσματα αποτελούν σημείο αναφοράς για μελλοντικές μελέτες.",
+      "source": {
+        "entry": "el:simeioanaforas:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CE%B7%CE%BC%CE%B5%CE%AF%CE%BF%20%CE%B1%CE%BD%CE%B1%CF%86%CE%BF%CF%81%CE%AC%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:symmorfosi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "συμμόρφωση",
+        "emoji": "✅",
+        "definition": "τήρηση κανόνων ή προτύπων",
+        "example": "Η συμμόρφωση με τους νέους κανονισμούς είναι υποχρεωτική."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« συμμόρφωση » is feminine. Example: Η συμμόρφωση με τους νέους κανονισμούς είναι υποχρεωτική.",
+      "source": {
+        "entry": "el:symmorfosi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%BC%CE%BC%CF%8C%CF%81%CF%86%CF%89%CF%83%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:synaisthimatiki-noimosyni:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -2797,6 +4561,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:synolo:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "σύνολο",
+        "emoji": "➕",
+        "definition": "συνολικό ή συνδυασμένο ποσό",
+        "example": "Το σύνολο των βαθμών καθορίζει την τελική σου θέση."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« σύνολο » is neuter. Example: Το σύνολο των βαθμών καθορίζει την τελική σου θέση.",
+      "source": {
+        "entry": "el:synolo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%8D%CE%BD%CE%BF%CE%BB%CE%BF",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:synthesi:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -2842,6 +4655,104 @@
       "tags": [
         "science",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:synypodilosi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "συνυποδήλωση",
+        "emoji": "💬",
+        "definition": "πρόσθετη σημασία ή χροιά μιας λέξης",
+        "example": "Η λέξη «σπίτι» έχει έντονη συναισθηματική συνυποδήλωση."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« συνυποδήλωση » is feminine. Example: Η λέξη «σπίτι» έχει έντονη συναισθηματική συνυποδήλωση.",
+      "source": {
+        "entry": "el:synypodilosi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%BD%CF%85%CF%80%CE%BF%CE%B4%CE%AE%CE%BB%CF%89%CF%83%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:tapeinotita:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ταπεινότητα",
+        "emoji": "🙇",
+        "definition": "ιδιότητα του να έχει κανείς μετριοπαθή γνώμη για τον εαυτό του",
+        "example": "Παρά την επιτυχία, μιλά πάντα με ταπεινότητα."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ταπεινότητα » is feminine. Example: Παρά την επιτυχία, μιλά πάντα με ταπεινότητα.",
+      "source": {
+        "entry": "el:tapeinotita:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/descriptors.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CE%B1%CF%80%CE%B5%CE%B9%CE%BD%CF%8C%CF%84%CE%B7%CF%84%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "descriptors",
+        "personality_traits"
       ]
     },
     {
@@ -3042,6 +4953,104 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:trochia:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "τροχιά",
+        "emoji": "📈",
+        "definition": "πορεία κινούμενου αντικειμένου· κατεύθυνση εξέλιξης",
+        "example": "Η τροχιά ανάπτυξης της εταιρείας δείχνει διπλασιασμό έως το 2028."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« τροχιά » is feminine. Example: Η τροχιά ανάπτυξης της εταιρείας δείχνει διπλασιασμό έως το 2028.",
+      "source": {
+        "entry": "el:trochia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CF%81%CE%BF%CF%87%CE%B9%CE%AC",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:tychaiaevnoia:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "τυχαία εύνοια",
+        "emoji": "🍀",
+        "definition": "τυχερή ανακάλυψη που συμβαίνει κατά τύχη",
+        "example": "Η συνάντηση του συνιδρυτή μου σε ένα συνέδριο ήταν τυχαία εύνοια."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« τυχαία εύνοια » is feminine. Example: Η συνάντηση του συνιδρυτή μου σε ένα συνέδριο ήταν τυχαία εύνοια.",
+      "source": {
+        "entry": "el:tychaiaevnoia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CF%85%CF%87%CE%B1%CE%AF%CE%B1%20%CE%B5%CF%8D%CE%BD%CE%BF%CE%B9%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:viosimi-anaptyxi:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -3136,6 +5145,55 @@
       "tags": [
         "philosophy",
         "existentialism"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ypostiriktis:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "υποστηρικτής",
+        "emoji": "📢",
+        "definition": "πρόσωπο που υπερασπίζεται έναν σκοπό",
+        "example": "Οι υποστηρικτές του νέου νόμου λένε ότι θα μειώσει τις ανισότητες."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« υποστηρικτής » is masculine. Example: Οι υποστηρικτές του νέου νόμου λένε ότι θα μειώσει τις ανισότητες.",
+      "source": {
+        "entry": "el:ypostiriktis:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%85%CF%80%CE%BF%CF%83%CF%84%CE%B7%CF%81%CE%B9%CE%BA%CF%84%CE%AE%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "politics",
+        "general"
       ]
     }
   ]

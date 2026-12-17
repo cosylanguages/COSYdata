@@ -4,8 +4,149 @@
   "lang": "br",
   "facet": "word.number",
   "level": "A2",
-  "count": 3,
+  "count": 6,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:abretaer:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "abretaer",
+        "transcription": "/abreˈtaɛr/",
+        "definition": "den a sav abred"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« abretaer » has a singular and a plural: « abretaerien ». Example: Hi a zo un abretaer.",
+      "source": {
+        "entry": "br:abretaer:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=abretaer"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:den-an-noz:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "den an noz",
+        "transcription": "/dɛn ãn ˈnoːs/",
+        "definition": "unan a chom dihun betek diwezhat"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« den an noz » has a singular and a plural: « tud an noz ». Example: Va breur a zo un den an noz.",
+      "source": {
+        "entry": "br:den-an-noz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=den%20an%20noz"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:goulou-deiz:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "gouloù-deiz",
+        "transcription": "/ˈɡuːlu ˈdɛjs/",
+        "definition": "sklêrijenn naturel e-kerzh ar mare sklaer"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« gouloù-deiz » is uncountable, so it is used in the singular only. Example: Ar gambr he deus kalz gouloù-deiz.",
+      "source": {
+        "entry": "br:goulou-deiz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=goulo%C3%B9-deiz"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "br:hin:noun#number",

@@ -85,33 +85,272 @@
     "sense_group": "de:zeitpunkt:noun"
   },
   {
-    "id": "de:vergangenheit:noun",
-    "word": "Vergangenheit",
+    "id": "de:jahrlich:adjective",
+    "word": "jährlich",
     "language": "de",
-    "form": "noun",
     "level": "A2",
     "introduced_at": "A2",
-    "transcription": "/fɛɐ̯ˈɡaŋənhaɪ̯t/",
-    "no_emoji": true,
     "cefr_views": {
       "A2": {
         "definitions": [
-          "Die Zeit vor heute."
+          "Einmal im Jahr stattfindend."
         ],
         "examples": [
-          "In der Vergangenheit war alles anders."
+          "Die Prüfung findet jährlich im Mai statt."
         ]
       }
     },
     "theme": "time",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-17",
+    "transcription": "/ˈjɛːɐ̯lɪç/",
+    "no_emoji": true,
     "no_antonym": true,
-    "countability": "countable",
-    "article": "die",
-    "gender": "feminine",
-    "plural_form": "Vergangenheiten",
+    "pos": "adjective",
+    "sense_group": "de:jährlich:adjective"
+  },
+  {
+    "id": "de:taeglich:adjective",
+    "word": "täglich",
+    "language": "de",
+    "form": "adjective",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "jeden Tag stattfindend"
+        ],
+        "examples": [
+          "Ich lese täglich die Zeitung."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "frequency_duration",
+    "pos": "adjective",
+    "sense_group": "de:täglich:adjective",
+    "updated": "2026-12-17",
+    "status": "needs_review",
+    "transcription": "/ˈtɛːklɪç/"
+  },
+  {
+    "id": "de:wochentlich:adjective",
+    "word": "wöchentlich",
+    "language": "de",
+    "form": "adjective",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "jede Woche stattfindend"
+        ],
+        "examples": [
+          "Wir treffen uns wöchentlich."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "frequency_duration",
+    "pos": "adjective",
+    "sense_group": "de:wöchentlich:adjective",
+    "updated": "2026-12-17",
+    "status": "needs_review",
+    "transcription": "/ˈvœçn̩tlɪç/"
+  },
+  {
+    "id": "de:monatlich:adjective",
+    "word": "monatlich",
+    "language": "de",
+    "form": "adjective",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "jeden Monat stattfindend"
+        ],
+        "examples": [
+          "Die Miete wird monatlich bezahlt."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "frequency_duration",
+    "pos": "adjective",
+    "sense_group": "de:monatlich:adjective",
+    "updated": "2026-12-17",
+    "status": "needs_review",
+    "transcription": "/ˈmoːnatlɪç/"
+  },
+  {
+    "id": "de:saisonal:adjective",
+    "word": "saisonal",
+    "language": "de",
+    "form": "adjective",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "von der Jahreszeit abhängig"
+        ],
+        "examples": [
+          "Das Hotel ist saisonal geöffnet."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "pos": "adjective",
+    "sense_group": "de:saisonal:adjective",
+    "updated": "2026-12-17",
+    "status": "needs_review",
+    "transcription": "/zɛˈzoːnaːl/"
+  },
+  {
+    "id": "de:tageslicht:noun",
+    "word": "Tageslicht",
+    "language": "de",
+    "form": "noun",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "natürliches Licht am Tag"
+        ],
+        "examples": [
+          "Das Zimmer hat viel Tageslicht."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "time_periods",
     "pos": "noun",
-    "sense_group": "de:vergangenheit:noun"
+    "sense_group": "de:tageslicht:noun",
+    "updated": "2026-12-17",
+    "status": "needs_review",
+    "gender": "neuter",
+    "article": "das",
+    "countability": "uncountable",
+    "transcription": "/ˈtaːɡəsˌlɪçt/"
+  },
+  {
+    "id": "de:tageszeit:noun",
+    "word": "Tageszeit",
+    "language": "de",
+    "form": "noun",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "die Zeit, in der es hell ist"
+        ],
+        "examples": [
+          "Zu dieser Tageszeit ist es ruhig."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "pos": "noun",
+    "sense_group": "de:tageszeit:noun",
+    "updated": "2026-12-17",
+    "status": "needs_review",
+    "gender": "feminine",
+    "article": "die",
+    "countability": "countable",
+    "plural_form": "Tageszeiten",
+    "transcription": "/ˈtaːɡəsˌtsaɪ̯t/"
+  },
+  {
+    "id": "de:nachtzeit:noun",
+    "word": "Nachtzeit",
+    "language": "de",
+    "form": "noun",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "die Zeit, in der es dunkel ist"
+        ],
+        "examples": [
+          "In der Nachtzeit schlafen die meisten Menschen."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "pos": "noun",
+    "sense_group": "de:nachtzeit:noun",
+    "updated": "2026-12-17",
+    "status": "needs_review",
+    "gender": "feminine",
+    "article": "die",
+    "countability": "countable",
+    "plural_form": "Nachtzeiten",
+    "transcription": "/ˈnaxtˌtsaɪ̯t/"
+  },
+  {
+    "id": "de:nachteule:noun",
+    "word": "Nachteule",
+    "language": "de",
+    "form": "noun",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Person, die gern spät aufbleibt"
+        ],
+        "examples": [
+          "Mein Bruder ist eine Nachteule."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "de:nachteule:noun",
+    "updated": "2026-12-17",
+    "status": "needs_review",
+    "gender": "feminine",
+    "article": "die",
+    "countability": "countable",
+    "plural_form": "Nachteulen",
+    "transcription": "/ˈnaxtˌʔɔɪ̯lə/"
+  },
+  {
+    "id": "de:fruehaufsteher:noun",
+    "word": "Frühaufsteher",
+    "language": "de",
+    "form": "noun",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Person, die früh aufsteht"
+        ],
+        "examples": [
+          "Sie ist ein Frühaufsteher."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "pos": "noun",
+    "sense_group": "de:frühaufsteher:noun",
+    "updated": "2026-12-17",
+    "status": "needs_review",
+    "gender": "masculine",
+    "article": "der",
+    "countability": "countable",
+    "plural_form": "Frühaufsteher",
+    "transcription": "/ˈfʁyːʔaʊ̯fˌʃteːɐ/"
   }
 ]
