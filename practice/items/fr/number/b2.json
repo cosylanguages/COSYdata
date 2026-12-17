@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "B2",
-  "count": 350,
+  "count": 351,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3122,6 +3122,54 @@
       "tags": [
         "Communication",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:contribution:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "contribution",
+        "emoji": "🤝",
+        "transcription": "/kɔ̃.tʁi.by.sjɔ̃/",
+        "definition": "ce que l’on apporte à un résultat"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« contribution » has a singular and a plural: « contributions ». Example: Sa contribution est importante.",
+      "source": {
+        "entry": "fr:contribution:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=contribution"
+      },
+      "tags": [
+        "work",
+        "general"
       ]
     },
     {

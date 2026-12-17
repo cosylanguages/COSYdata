@@ -21,6 +21,10 @@
       "type": "string",
       "description": "The target word or term"
     },
+    "replaces": {
+      "type": "string",
+      "description": "Simpler word or phrase at a lower CEFR level that this entry replaces"
+    },
     "language": {
       "type": "string",
       "pattern": "^[a-z]{2}$",

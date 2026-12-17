@@ -325,7 +325,8 @@
     "related_forms": [
       "COSYtools:fr-conjugeur:calibrer"
     ],
-    "sense_group": "fr:calibrer:verb"
+    "sense_group": "fr:calibrer:verb",
+    "replaces": "ajuster"
   },
   {
     "id": "fr:canaliser:verb",
@@ -442,7 +443,8 @@
     "related_forms": [
       "COSYtools:fr-conjugeur:corréler"
     ],
-    "sense_group": "fr:corréler:verb"
+    "sense_group": "fr:corréler:verb",
+    "replaces": "correspondre"
   },
   {
     "id": "fr:circadien:adjective",
@@ -764,35 +766,6 @@
     "sense_group": "fr:quantique:adjective"
   },
   {
-    "id": "fr:volatil:adjective",
-    "word": "volatil",
-    "language": "fr",
-    "level": "C1",
-    "pos": "adjective",
-    "transcription": "/vɔ.la.til/",
-    "feminine": "volatile",
-    "masculine_plural": "volatils",
-    "feminine_plural": "volatiles",
-    "domain": "Général",
-    "theme": "Science",
-    "sub_theme": "Général",
-    "updated": "2026-12-13",
-    "no_emoji": true,
-    "no_antonym": true,
-    "cefr_views": {
-      "C1": {
-        "definitions": [
-          "Qui s’évapore facilement."
-        ],
-        "examples": [
-          "C’est un produit volatil."
-        ]
-      }
-    },
-    "introduced_at": "C1",
-    "sense_group": "fr:volatil:adjective"
-  },
-  {
     "id": "fr:infrarouge:adjective",
     "word": "infrarouge",
     "language": "fr",
@@ -849,5 +822,65 @@
     },
     "introduced_at": "C1",
     "sense_group": "fr:comportemental:adjective"
+  },
+  {
+    "id": "fr:agregat:noun",
+    "word": "agrégat",
+    "language": "fr",
+    "level": "C1",
+    "introduced_at": "C1",
+    "cefr_views": {
+      "C1": {
+        "definitions": [
+          "total ou montant combiné"
+        ],
+        "examples": [
+          "L’agrégat des scores détermine votre classement final."
+        ]
+      }
+    },
+    "theme": "Science",
+    "sub_theme": "Général",
+    "pos": "noun",
+    "form": "noun",
+    "gender": "masculine",
+    "countability": "countable",
+    "sense_group": "fr:agrégat:noun",
+    "transcription": "/aɡʁeɡa/",
+    "emoji": "➕",
+    "replaces": "total",
+    "updated": "2026-12-17",
+    "no_antonym": true,
+    "plural_form": "agrégats"
+  },
+  {
+    "id": "fr:anomalie:noun",
+    "word": "anomalie",
+    "language": "fr",
+    "level": "C1",
+    "introduced_at": "C1",
+    "cefr_views": {
+      "C1": {
+        "definitions": [
+          "chose différente de ce qui est normal ou attendu"
+        ],
+        "examples": [
+          "Le pic de température en février était une anomalie statistique."
+        ]
+      }
+    },
+    "theme": "Science",
+    "sub_theme": "Général",
+    "pos": "noun",
+    "form": "noun",
+    "gender": "feminine",
+    "countability": "countable",
+    "sense_group": "fr:anomalie:noun",
+    "transcription": "/anɔmali/",
+    "emoji": "📊",
+    "replaces": "irrégularité",
+    "updated": "2026-12-17",
+    "no_antonym": true,
+    "plural_form": "anomalies"
   }
 ]

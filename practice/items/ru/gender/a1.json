@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.gender",
   "level": "A1",
-  "count": 495,
+  "count": 506,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -332,8 +332,8 @@
       "stimulus": {
         "text": "апрель",
         "emoji": "🗓️",
-        "definition": "Четвёртый месяц года, весенний месяц.",
-        "example": "В апреле прилетают первые птицы."
+        "definition": "месяц после марта и перед маем",
+        "example": "Апрель — тёплый месяц."
       },
       "options": [
         {
@@ -350,11 +350,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« апрель » is masculine. Example: В апреле прилетают первые птицы.",
+      "explain": "« апрель » is masculine. Example: Апрель — тёплый месяц.",
       "source": {
         "entry": "ru:aprel:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8C",
@@ -467,8 +467,8 @@
       "stimulus": {
         "text": "август",
         "emoji": "🗓️",
-        "definition": "Восьмой месяц года, последний месяц лета.",
-        "example": "В августе созревают яблоки."
+        "definition": "месяц после июля и перед сентябрём",
+        "example": "Август — последний летний месяц."
       },
       "options": [
         {
@@ -485,11 +485,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« август » is masculine. Example: В августе созревают яблоки.",
+      "explain": "« август » is masculine. Example: Август — последний летний месяц.",
       "source": {
         "entry": "ru:avgust:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82",
@@ -1489,6 +1489,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:budushchee:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "будущее",
+        "emoji": "🔮",
+        "definition": "время, которое ещё не наступило",
+        "example": "Мы планируем будущее."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« будущее » is neuter. Example: Мы планируем будущее.",
+      "source": {
+        "entry": "ru:budushchee:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B1%D1%83%D0%B4%D1%83%D1%89%D0%B5%D0%B5",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:bukva:noun#gender",
       "owner": "COSYdata",
       "lang": "ru",
@@ -1858,8 +1903,8 @@
       "stimulus": {
         "text": "четверг",
         "emoji": "🗓️",
-        "definition": "Четвёртый день недели, перед пятницей.",
-        "example": "В четверг мы читаем книги в библиотеке."
+        "definition": "день после среды и перед пятницей",
+        "example": "Четверг — хороший день для прогулки."
       },
       "options": [
         {
@@ -1876,11 +1921,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« четверг » is masculine. Example: В четверг мы читаем книги в библиотеке.",
+      "explain": "« четверг » is masculine. Example: Четверг — хороший день для прогулки.",
       "source": {
         "entry": "ru:chetverg:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%87%D0%B5%D1%82%D0%B2%D0%B5%D1%80%D0%B3",
@@ -1978,6 +2023,51 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:data:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "дата",
+        "emoji": "📅",
+        "definition": "конкретный день месяца или года",
+        "example": "Какая сегодня дата?"
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« дата » is feminine. Example: Какая сегодня дата?",
+      "source": {
+        "entry": "ru:data:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B0%D1%82%D0%B0",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -2127,8 +2217,8 @@
       "stimulus": {
         "text": "декабрь",
         "emoji": "🗓️",
-        "definition": "Двенадцатый месяц года, первый месяц зимы.",
-        "example": "В декабре выпадает первый белый снег."
+        "definition": "месяц после ноября и перед январём",
+        "example": "Декабрь — первый зимний месяц."
       },
       "options": [
         {
@@ -2145,11 +2235,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« декабрь » is masculine. Example: В декабре выпадает первый белый снег.",
+      "explain": "« декабрь » is masculine. Example: Декабрь — первый зимний месяц.",
       "source": {
         "entry": "ru:dekabr:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8C",
@@ -2283,7 +2373,7 @@
       "source": {
         "entry": "ru:den:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B5%D0%BD%D1%8C",
@@ -2291,7 +2381,7 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -2472,6 +2562,51 @@
       "tags": [
         "family",
         "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:devushka:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "девушка",
+        "emoji": "👩",
+        "definition": "близкая знакомая, с которой есть романтические отношения",
+        "example": "Его девушка живёт в Москве."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« девушка » is feminine. Example: Его девушка живёт в Москве.",
+      "source": {
+        "entry": "ru:devushka:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -3055,6 +3190,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:eda:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "еда",
+        "emoji": "🍲",
+        "definition": "Всё, что человек ест.",
+        "example": "В холодильнике нет еды."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« еда » is feminine. Example: В холодильнике нет еды.",
+      "source": {
+        "entry": "ru:eda:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/food.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B5%D0%B4%D0%B0",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:ekskursiya:noun#gender",
       "owner": "COSYdata",
       "lang": "ru",
@@ -3245,8 +3425,8 @@
       "stimulus": {
         "text": "февраль",
         "emoji": "🗓️",
-        "definition": "Второй месяц года, самый короткий месяц.",
-        "example": "В феврале часто бывают сильные морозы."
+        "definition": "месяц после января и перед мартом",
+        "example": "Февраль — самый короткий месяц."
       },
       "options": [
         {
@@ -3263,11 +3443,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« февраль » is masculine. Example: В феврале часто бывают сильные морозы.",
+      "explain": "« февраль » is masculine. Example: Февраль — самый короткий месяц.",
       "source": {
         "entry": "ru:fevral:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8C",
@@ -4905,8 +5085,8 @@
       "stimulus": {
         "text": "июль",
         "emoji": "🗓️",
-        "definition": "Седьмой месяц года, самый жаркий месяц.",
-        "example": "В июле мы часто ездим на реку."
+        "definition": "месяц после июня и перед августом",
+        "example": "Июль — самый жаркий месяц."
       },
       "options": [
         {
@@ -4923,11 +5103,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« июль » is masculine. Example: В июле мы часто ездим на реку.",
+      "explain": "« июль » is masculine. Example: Июль — самый жаркий месяц.",
       "source": {
         "entry": "ru:iyul:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B8%D1%8E%D0%BB%D1%8C",
@@ -4950,8 +5130,8 @@
       "stimulus": {
         "text": "июнь",
         "emoji": "🗓️",
-        "definition": "Шестой месяц года, первый месяц лета.",
-        "example": "В июне начинаются летние каникулы."
+        "definition": "месяц после мая и перед июлем",
+        "example": "Июнь — первый летний месяц."
       },
       "options": [
         {
@@ -4968,14 +5148,59 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« июнь » is masculine. Example: В июне начинаются летние каникулы.",
+      "explain": "« июнь » is masculine. Example: Июнь — первый летний месяц.",
       "source": {
         "entry": "ru:iyun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B8%D1%8E%D0%BD%D1%8C",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:kalendar:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "календарь",
+        "emoji": "📅",
+        "definition": "таблица или книга с днями, неделями и месяцами года",
+        "example": "Я пишу встречи в календарь."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« календарь » is masculine. Example: Я пишу встречи в календарь.",
+      "source": {
+        "entry": "ru:kalendar:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
       },
       "tags": [
@@ -7229,8 +7454,8 @@
       "stimulus": {
         "text": "лето",
         "emoji": "☀️",
-        "definition": "Самое тёплое время года между весной и осенью.",
-        "example": "Летом дети отдыхают на море."
+        "definition": "время года после весны и перед осенью",
+        "example": "Лето — самое жаркое время года."
       },
       "options": [
         {
@@ -7247,11 +7472,11 @@
         }
       ],
       "answer": "neuter",
-      "explain": "« лето » is neuter. Example: Летом дети отдыхают на море.",
+      "explain": "« лето » is neuter. Example: Лето — самое жаркое время года.",
       "source": {
         "entry": "ru:leto:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BB%D0%B5%D1%82%D0%BE",
@@ -7768,8 +7993,8 @@
       "stimulus": {
         "text": "май",
         "emoji": "🗓️",
-        "definition": "Пятый месяц года, последний месяц весны.",
-        "example": "В мае цветут деревья в саду."
+        "definition": "месяц после апреля и перед июнем",
+        "example": "Май — тёплый месяц."
       },
       "options": [
         {
@@ -7786,11 +8011,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« май » is masculine. Example: В мае цветут деревья в саду.",
+      "explain": "« май » is masculine. Example: Май — тёплый месяц.",
       "source": {
         "entry": "ru:mai:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BC%D0%B0%D0%B9",
@@ -7903,8 +8128,8 @@
       "stimulus": {
         "text": "март",
         "emoji": "🗓️",
-        "definition": "Третий месяц года, первый месяц весны.",
-        "example": "В марте начинает таять снег."
+        "definition": "месяц после февраля и перед апрелем",
+        "example": "Март — первый весенний месяц."
       },
       "options": [
         {
@@ -7921,11 +8146,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« март » is masculine. Example: В марте начинает таять снег.",
+      "explain": "« март » is masculine. Example: Март — первый весенний месяц.",
       "source": {
         "entry": "ru:mart:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BC%D0%B0%D1%80%D1%82",
@@ -8463,7 +8688,7 @@
       "source": {
         "entry": "ru:mesyats:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BC%D0%B5%D1%81%D1%8F%D1%86",
@@ -8471,7 +8696,7 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -9549,6 +9774,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:nastoyashchee:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "настоящее",
+        "emoji": "⌛",
+        "definition": "время, которое происходит сейчас",
+        "example": "Мы живём настоящим."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« настоящее » is neuter. Example: Мы живём настоящим.",
+      "source": {
+        "entry": "ru:nastoyashchee:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%B0%D1%81%D1%82%D0%BE%D1%8F%D1%89%D0%B5%D0%B5",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:natsionalnost:noun#gender",
       "owner": "COSYdata",
       "lang": "ru",
@@ -9715,7 +9985,7 @@
       "source": {
         "entry": "ru:nedelya:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8F",
@@ -9723,7 +9993,7 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -10367,8 +10637,8 @@
       "stimulus": {
         "text": "ноябрь",
         "emoji": "🗓️",
-        "definition": "Одиннадцатый месяц года, последний месяц осени.",
-        "example": "В ноябре становится очень холодно."
+        "definition": "месяц после октября и перед декабрём",
+        "example": "Ноябрь — холодный месяц."
       },
       "options": [
         {
@@ -10385,11 +10655,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« ноябрь » is masculine. Example: В ноябре становится очень холодно.",
+      "explain": "« ноябрь » is masculine. Example: Ноябрь — холодный месяц.",
       "source": {
         "entry": "ru:noyabr:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C",
@@ -10950,8 +11220,8 @@
       "stimulus": {
         "text": "октябрь",
         "emoji": "🗓️",
-        "definition": "Десятый месяц года, осенний месяц.",
-        "example": "В октябре с деревьев падают жёлтые листья."
+        "definition": "месяц после сентября и перед ноябрём",
+        "example": "Октябрь — дождливый месяц."
       },
       "options": [
         {
@@ -10968,11 +11238,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« октябрь » is masculine. Example: В октябре с деревьев падают жёлтые листья.",
+      "explain": "« октябрь » is masculine. Example: Октябрь — дождливый месяц.",
       "source": {
         "entry": "ru:oktyabr:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C",
@@ -11085,8 +11355,8 @@
       "stimulus": {
         "text": "осень",
         "emoji": "🍂",
-        "definition": "Время года между летом и зимой.",
-        "example": "Осенью часто идёт холодный дождь."
+        "definition": "время года после лета и перед зимой",
+        "example": "Осень — дождливое время года."
       },
       "options": [
         {
@@ -11103,11 +11373,11 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« осень » is feminine. Example: Осенью часто идёт холодный дождь.",
+      "explain": "« осень » is feminine. Example: Осень — дождливое время года.",
       "source": {
         "entry": "ru:osen:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BE%D1%81%D0%B5%D0%BD%D1%8C",
@@ -11656,6 +11926,51 @@
       "tags": [
         "family",
         "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:paren:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "парень",
+        "emoji": "👨",
+        "definition": "близкий знакомый, с которым есть романтические отношения",
+        "example": "Её парень работает в банке."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« парень » is masculine. Example: Её парень работает в банке.",
+      "source": {
+        "entry": "ru:paren:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%B0%D1%80%D0%B5%D0%BD%D1%8C",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -13149,8 +13464,8 @@
       "stimulus": {
         "text": "понедельник",
         "emoji": "📅",
-        "definition": "Первый день недели, который идёт за воскресеньем.",
-        "example": "Понедельник — это первый день недели."
+        "definition": "день после воскресенья и перед вторником",
+        "example": "Понедельник — первый день недели."
       },
       "options": [
         {
@@ -13167,11 +13482,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« понедельник » is masculine. Example: Понедельник — это первый день недели.",
+      "explain": "« понедельник » is masculine. Example: Понедельник — первый день недели.",
       "source": {
         "entry": "ru:ponedelnik:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%BE%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA",
@@ -14080,6 +14395,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:proshloe:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "прошлое",
+        "emoji": "⌛",
+        "definition": "время, которое уже прошло",
+        "example": "Мы учимся у прошлого."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« прошлое » is neuter. Example: Мы учимся у прошлого.",
+      "source": {
+        "entry": "ru:proshloe:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D1%80%D0%BE%D1%88%D0%BB%D0%BE%D0%B5",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:prozhivanie:noun#gender",
       "owner": "COSYdata",
       "lang": "ru",
@@ -14269,8 +14629,8 @@
       "stimulus": {
         "text": "пятница",
         "emoji": "🗓️",
-        "definition": "Пятый день недели, последний рабочий день.",
-        "example": "В пятницу вечером мы отдыхаем."
+        "definition": "день после четверга и перед субботой",
+        "example": "Пятница — мой любимый день."
       },
       "options": [
         {
@@ -14287,11 +14647,11 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« пятница » is feminine. Example: В пятницу вечером мы отдыхаем.",
+      "explain": "« пятница » is feminine. Example: Пятница — мой любимый день.",
       "source": {
         "entry": "ru:pyatnitsa:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%BF%D1%8F%D1%82%D0%BD%D0%B8%D1%86%D0%B0",
@@ -15653,6 +16013,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:sekunda:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "секунда",
+        "emoji": "⏱️",
+        "definition": "очень маленькая единица времени",
+        "example": "Подожди одну секунду."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« секунда » is feminine. Example: Подожди одну секунду.",
+      "source": {
+        "entry": "ru:sekunda:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D0%B5%D0%BA%D1%83%D0%BD%D0%B4%D0%B0",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:semya:noun#gender",
       "owner": "COSYdata",
       "lang": "ru",
@@ -15708,8 +16113,8 @@
       "stimulus": {
         "text": "сентябрь",
         "emoji": "🗓️",
-        "definition": "Девятый месяц года, первый месяц осени.",
-        "example": "Первого сентября дети идут в школу."
+        "definition": "месяц после августа и перед октябрём",
+        "example": "Сентябрь — первый осенний месяц."
       },
       "options": [
         {
@@ -15726,11 +16131,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« сентябрь » is masculine. Example: Первого сентября дети идут в школу.",
+      "explain": "« сентябрь » is masculine. Example: Сентябрь — первый осенний месяц.",
       "source": {
         "entry": "ru:sentyabr:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8C",
@@ -15874,6 +16279,51 @@
       "tags": [
         "navigation",
         "asking_giving_directions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:sezon:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "сезон",
+        "emoji": "🌦️",
+        "definition": "одна из четырёх частей года со своей погодой",
+        "example": "Весна — мой любимый сезон."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« сезон » is masculine. Example: Весна — мой любимый сезон.",
+      "source": {
+        "entry": "ru:sezon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D0%B5%D0%B7%D0%BE%D0%BD",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -17231,8 +17681,8 @@
       "stimulus": {
         "text": "среда",
         "emoji": "🗓️",
-        "definition": "Третий день недели, середина рабочей недели.",
-        "example": "В среду я обычно хожу в бассейн."
+        "definition": "день после вторника и перед четвергом",
+        "example": "Среда — середина недели."
       },
       "options": [
         {
@@ -17249,11 +17699,11 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« среда » is feminine. Example: В среду я обычно хожу в бассейн.",
+      "explain": "« среда » is feminine. Example: Среда — середина недели.",
       "source": {
         "entry": "ru:sreda:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%81%D1%80%D0%B5%D0%B4%D0%B0",
@@ -17901,8 +18351,8 @@
       "stimulus": {
         "text": "суббота",
         "emoji": "☀️",
-        "definition": "Шестой день недели, первый выходной.",
-        "example": "В субботу мы гуляем в городском парке."
+        "definition": "день после пятницы и перед воскресеньем",
+        "example": "Суббота — свободный день."
       },
       "options": [
         {
@@ -17919,11 +18369,11 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« суббота » is feminine. Example: В субботу мы гуляем в городском парке.",
+      "explain": "« суббота » is feminine. Example: Суббота — свободный день.",
       "source": {
         "entry": "ru:subbota:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%81%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D0%B0",
@@ -19728,6 +20178,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:vannaya:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ванная",
+        "emoji": "🛁",
+        "definition": "комната для мытья",
+        "example": "Ванная находится рядом со спальней."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ванная » is feminine. Example: Ванная находится рядом со спальней.",
+      "source": {
+        "entry": "ru:vannaya:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:vecher:noun#gender",
       "owner": "COSYdata",
       "lang": "ru",
@@ -19962,8 +20457,8 @@
       "stimulus": {
         "text": "весна",
         "emoji": "🌱",
-        "definition": "Время года между зимой и летом.",
-        "example": "Весна — это красивое время года."
+        "definition": "время года после зимы и перед летом",
+        "example": "Весна — тёплое время года."
       },
       "options": [
         {
@@ -19980,11 +20475,11 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« весна » is feminine. Example: Весна — это красивое время года.",
+      "explain": "« весна » is feminine. Example: Весна — тёплое время года.",
       "source": {
         "entry": "ru:vesna:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%B5%D1%81%D0%BD%D0%B0",
@@ -20456,8 +20951,8 @@
       "stimulus": {
         "text": "воскресенье",
         "emoji": "🗓️",
-        "definition": "Седьмой день недели, выходной день.",
-        "example": "Воскресенье — день отдыха для всей семьи."
+        "definition": "день после субботы и перед понедельником",
+        "example": "Воскресенье — последний день недели."
       },
       "options": [
         {
@@ -20474,11 +20969,11 @@
         }
       ],
       "answer": "neuter",
-      "explain": "« воскресенье » is neuter. Example: Воскресенье — день отдыха для всей семьи.",
+      "explain": "« воскресенье » is neuter. Example: Воскресенье — последний день недели.",
       "source": {
         "entry": "ru:voskresenye:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D0%B5%D0%BD%D1%8C%D0%B5",
@@ -20792,7 +21287,7 @@
       "source": {
         "entry": "ru:vremya:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B2%D1%80%D0%B5%D0%BC%D1%8F",
@@ -20800,7 +21295,7 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -20815,8 +21310,8 @@
       "stimulus": {
         "text": "вторник",
         "emoji": "🗓️",
-        "definition": "Второй день недели, который идёт за понедельником.",
-        "example": "Во вторник у нас будет важный урок."
+        "definition": "день после понедельника и перед средой",
+        "example": "Вторник — второй день недели."
       },
       "options": [
         {
@@ -20833,11 +21328,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« вторник » is masculine. Example: Во вторник у нас будет важный урок.",
+      "explain": "« вторник » is masculine. Example: Вторник — второй день недели.",
       "source": {
         "entry": "ru:vtornik:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%B8%D0%BA",
@@ -20994,8 +21489,8 @@
       "stimulus": {
         "text": "январь",
         "emoji": "🗓️",
-        "definition": "Первый месяц года, зимний месяц.",
-        "example": "Январь — это первый месяц года."
+        "definition": "месяц после декабря и перед февралём",
+        "example": "Январь — первый месяц года."
       },
       "options": [
         {
@@ -21012,11 +21507,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« январь » is masculine. Example: Январь — это первый месяц года.",
+      "explain": "« январь » is masculine. Example: Январь — первый месяц года.",
       "source": {
         "entry": "ru:yanvar:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8C",
@@ -21980,8 +22475,8 @@
       "stimulus": {
         "text": "зима",
         "emoji": "❄️",
-        "definition": "Самое холодное время года между осенью и весной.",
-        "example": "Зимой на улице лежит белый снег."
+        "definition": "время года после осени и перед весной",
+        "example": "Зима — самое холодное время года."
       },
       "options": [
         {
@@ -21998,11 +22493,11 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« зима » is feminine. Example: Зимой на улице лежит белый снег.",
+      "explain": "« зима » is feminine. Example: Зима — самое холодное время года.",
       "source": {
         "entry": "ru:zima:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/ru/a1/time.json"
+        "path": "vocabulary/ru/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D0%B7%D0%B8%D0%BC%D0%B0",

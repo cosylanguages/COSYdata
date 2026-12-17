@@ -8,16 +8,16 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 55408 |
-| Entries with `pos` | 55408 |
+| Entries scanned | 56996 |
+| Entries with `pos` | 56996 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 17481 |
-| Multiword entries missing `unit_type` | 0 |
+| Entries with `unit_type` | 17542 |
+| Multiword entries missing `unit_type` | 90 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) missing `transitivity` | 0 |
-| Russian nouns at A1-B2 missing `animacy` | 0 |
+| Verbs (and verb idioms) missing `transitivity` | 421 |
+| Russian nouns at A1-B2 missing `animacy` | 8 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
@@ -31,40 +31,40 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2174 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
-| br | 607 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| cv | 677 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 2962 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
-| el | 3465 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 0 |
-| en | 18392 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 |
-| es | 2505 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 7660 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 0 |
-| hy | 1416 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| it | 4495 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 0 |
-| ka | 2856 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
-| pt | 2349 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| ru | 3677 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 0 |
-| tt | 2173 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
+| ba | 2218 | 0 | 15 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
+| br | 665 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| cv | 703 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| de | 3203 | 0 | 3 | 73 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
+| el | 3614 | 0 | 2 | 41 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 0 |
+| en | 18464 | 0 | 0 | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 |
+| es | 2729 | 0 | 5 | 71 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
+| fr | 7778 | 0 | 8 | 43 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 0 |
+| hy | 1452 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
+| it | 4666 | 0 | 4 | 54 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 0 |
+| ka | 2878 | 0 | 6 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
+| pt | 2575 | 0 | 9 | 77 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
+| ru | 3851 | 0 | 5 | 47 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 0 |
+| tt | 2200 | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 27665 |
-| verb | 8205 |
-| adjective | 8016 |
+| noun | 28232 |
+| verb | 8626 |
+| adjective | 8495 |
 | idiom | 3657 |
-| phrase | 2451 |
+| phrase | 2511 |
 | numeral | 1604 |
-| adverb | 1101 |
+| adverb | 1146 |
 | determiner | 633 |
 | phrasal_verb | 571 |
-| pronoun | 349 |
-| preposition | 278 |
+| pronoun | 354 |
+| preposition | 283 |
 | interjection | 215 |
 | particle | 210 |
 | clause | 164 |
-| conjunction | 145 |
+| conjunction | 151 |
 | postposition | 144 |
 
 ## Findings
@@ -77,7 +77,46 @@ None.
 
 ### 2. `unit_type` missing on multiword units
 
-None.
+- `ba:esh-kone:noun` (noun, A1)
+- `ba:bogon-kis:phrase` (phrase, A1)
+- `ba:kyz-dus:noun` (noun, A1)
+- `ba:yegit-dus:noun` (noun, A1)
+- `ba:toshko-ash:noun` (noun, A1)
+- `ba:ni-oson:adverb` (undefined, A1)
+- `ba:vanna-bulmahe:noun` (noun, A1)
+- `ba:yoko-bulmahe:noun` (noun, A1)
+- `ba:kunak-bulmahe:noun` (noun, A1)
+- `ba:ash-bulmahe:noun` (noun, A1)
+- `ba:kon-yaktyhy:noun` (noun, A2)
+- `ba:kon-vakyty:noun` (noun, A2)
+- `ba:ton-vakyty:noun` (noun, A2)
+- `ba:ton-kosho:noun` (noun, A2)
+- `ba:irta-toros:noun` (noun, A2)
+- `br:devezh-labour:noun` (noun, A1)
+- `br:leun-a-energiezh:adjective` (undefined, A1)
+- `br:e-pad-an-deiz:phrase` (phrase, A2)
+- `br:e-pad-an-noz:phrase` (phrase, A2)
+- `br:den-an-noz:noun` (noun, A2)
+- `cv:esh-kune:noun` (noun, A1)
+- `cv:shuralna-kun:noun` (noun, A1)
+- `cv:payan-kas:phrase` (phrase, A1)
+- `cv:kun-suti:noun` (noun, A2)
+- `cv:kun-vakhache:noun` (noun, A2)
+- `cv:cer-vakhache:noun` (noun, A2)
+- `cv:cer-kayake:noun` (noun, A2)
+- `cv:irterekh-tarakan:noun` (noun, A2)
+- `de:heute-abend:phrase` (phrase, A1)
+- `de:schwer-fassbar:adjective` (undefined, B2)
+- `de:sich-verschlechtern:verb` (verb, B2)
+- `el:fos-tis-imeras:noun` (noun, A2)
+- `el:proinos-typos:noun` (noun, A2)
+- `es:dia-laborable:noun` (noun, A1)
+- `es:esta-noche:phrase` (phrase, A1)
+- `es:lleno-de-energia:adjective` (adjective, A1)
+- `es:horas-de-luz:noun` (noun, A2)
+- `es:horas-nocturnas:noun` (noun, A2)
+- `fr:jour-de-semaine:noun` (noun, A1)
+- `fr:plein-d-energie:adjective` (adjective, A1)
 
 ### 3. `pos` / `form` mismatch on single tokens
 
@@ -97,11 +136,57 @@ None.
 
 ### 5. `transitivity` missing on verbs and verb idioms
 
-None.
+- `ba:nafratlaneu:verb` (A1)
+- `de:aufrechterhalten:verb` (B2)
+- `de:erhalten:verb` (B2)
+- `de:analysieren:verb` (B2)
+- `de:transformieren:verb` (B2)
+- `de:lindern:verb` (B2)
+- `de:artikulieren:verb` (B2)
+- `de:feststellen:verb` (B2)
+- `de:behaupten:verb` (B2)
+- `de:zuschreiben:verb` (B2)
+- `de:zusammenfallen:verb` (B2)
+- `de:umfassen:verb` (B2)
+- `de:konzipieren:verb` (B2)
+- `de:festigen:verb` (B2)
+- `de:einschraenken:verb` (B2)
+- `de:erwaegen:verb` (B2)
+- `de:vermitteln:verb` (B2)
+- `de:entsprechen:verb` (B2)
+- `de:kultivieren:verb` (B2)
+- `de:ableiten:verb` (B2)
+- `de:sich-verschlechtern:verb` (B2)
+- `de:offenlegen:verb` (B2)
+- `de:verschaerfen:verb` (B2)
+- `de:veranschaulichen:verb` (B2)
+- `de:ausbeuten:verb` (B2)
+- `de:erleichtern:verb` (B2)
+- `de:behindern:verb` (B2)
+- `de:implizieren:verb` (B2)
+- `de:erleiden:verb` (B2)
+- `de:hemmen:verb` (B2)
+- `de:ausloesen:verb` (B2)
+- `de:berufen:verb` (B2)
+- `de:mildern:verb` (B2)
+- `de:erfordern:verb` (B2)
+- `de:negieren:verb` (B2)
+- `de:verpflichten:verb` (B2)
+- `de:fortbestehen:verb` (B2)
+- `de:postulieren:verb` (B2)
+- `de:vorausgehen:verb` (B2)
+- `de:vorherrschen:verb` (B2)
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
-None.
+- `ru:devushka:noun` (A1)
+- `ru:paren:noun` (A1)
+- `ru:vannaya:noun` (A1)
+- `ru:dnevnoy-svet:noun` (A2)
+- `ru:dnevnoe-vremya:noun` (A2)
+- `ru:nochnoe-vremya:noun` (A2)
+- `ru:sova:noun` (A2)
+- `ru:zhavoronok:noun` (A2)
 
 ### 7. `sense_label` missing when `sense` is present
 
@@ -133,7 +218,8 @@ None.
 
 ## Recommended order
 
-1. No gated unit-model gaps remain. Continue the report-only valency backfill with `npm run audit:valency`.
+1. Fill `transitivity` for the 421 verb(s) listed above.
+2. Fill `animacy` for the 8 Russian noun(s) at A1-B2 listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 

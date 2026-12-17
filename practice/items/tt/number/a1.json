@@ -4,7 +4,7 @@
   "lang": "tt",
   "facet": "word.number",
   "level": "A1",
-  "count": 447,
+  "count": 468,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -333,6 +333,53 @@
       "tags": [
         "weather",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:ai-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ай",
+        "emoji": "📅",
+        "definition": "елның ун ике өлешеннән берсе"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ай » has a singular and a plural: « айлар ». Example: Май ае җылы.",
+      "source": {
+        "entry": "tt:ai-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B0%D0%B9"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -817,7 +864,7 @@
       "stimulus": {
         "text": "апрель",
         "emoji": "🗓️",
-        "definition": "Елның дүртенче ае."
+        "definition": "Март белән май арасындагы ай."
       },
       "options": [
         {
@@ -842,7 +889,7 @@
       "source": {
         "entry": "tt:aprel:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8C"
@@ -944,6 +991,53 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:ash-bulmase:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "аш бүлмәсе",
+        "emoji": "🍳",
+        "definition": "аш пешерү бүлмәсе"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« аш бүлмәсе » has a singular and a plural: « аш бүлмәләре ». Example: Аш бүлмәсе кечкенә.",
+      "source": {
+        "entry": "tt:ash-bulmase:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B0%D1%88%20%D0%B1%D2%AF%D0%BB%D0%BC%D3%99%D1%81%D0%B5"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -1136,6 +1230,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "tt:ata-ana:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ата-ана",
+        "emoji": "👨‍👩‍👧",
+        "definition": "баласы булган кеше"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ата-ана » has a singular and a plural: « ата-аналар ». Example: Ата-ана баланы мәктәпкә алып бара.",
+      "source": {
+        "entry": "tt:ata-ana:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B0%D1%82%D0%B0-%D0%B0%D0%BD%D0%B0"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "tt:ata:noun#number",
       "owner": "COSYdata",
       "lang": "tt",
@@ -1312,14 +1453,14 @@
       "source": {
         "entry": "tt:atna:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%B0%D1%82%D0%BD%D0%B0"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -1334,7 +1475,7 @@
       "stimulus": {
         "text": "август",
         "emoji": "🗓️",
-        "definition": "Елның сигезенче ае."
+        "definition": "Июль белән сентябрь арасындагы ай."
       },
       "options": [
         {
@@ -1359,7 +1500,7 @@
       "source": {
         "entry": "tt:avgust:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82"
@@ -2589,6 +2730,53 @@
       "tags": [
         "shopping",
         "stores_shops"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:bedraf:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "бәдрәф",
+        "emoji": "🚻",
+        "definition": "кул йыю урыны"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« бәдрәф » has a singular and a plural: « бәдрәфләр ». Example: Бәдрәф коридор ахырында.",
+      "source": {
+        "entry": "tt:bedraf:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B1%D3%99%D0%B4%D1%80%D3%99%D1%84"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -3872,7 +4060,7 @@
       "stimulus": {
         "text": "чәршәмбе",
         "emoji": "🗓️",
-        "definition": "Атнаның өченче көне."
+        "definition": "Сишәмбе белән пәнҗешәмбе арасындагы көн."
       },
       "options": [
         {
@@ -3897,7 +4085,7 @@
       "source": {
         "entry": "tt:charshambe:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D1%87%D3%99%D1%80%D1%88%D3%99%D0%BC%D0%B1%D0%B5"
@@ -4473,6 +4661,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "tt:data:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "дата",
+        "emoji": "📅",
+        "definition": "айның яки елның билгеле бер көне"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« дата » has a singular and a plural: « даталар ». Example: Бүген нинди дата?",
+      "source": {
+        "entry": "tt:data:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B4%D0%B0%D1%82%D0%B0"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "tt:davyl:noun#number",
       "owner": "COSYdata",
       "lang": "tt",
@@ -4530,7 +4765,7 @@
       "stimulus": {
         "text": "декабрь",
         "emoji": "🗓️",
-        "definition": "Елның уникенче ае."
+        "definition": "Ноябрь белән гыйнвар арасындагы ай."
       },
       "options": [
         {
@@ -4555,7 +4790,7 @@
       "source": {
         "entry": "tt:dekabr:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8C"
@@ -4859,7 +5094,7 @@
       "stimulus": {
         "text": "дүшәмбе",
         "emoji": "🗓️",
-        "definition": "Атнаның беренче көне."
+        "definition": "Якшәмбе белән сишәмбе арасындагы көн."
       },
       "options": [
         {
@@ -4884,7 +5119,7 @@
       "source": {
         "entry": "tt:dushambe:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%B4%D2%AF%D1%88%D3%99%D0%BC%D0%B1%D0%B5"
@@ -5225,6 +5460,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "tt:esh-kone:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "эш көне",
+        "emoji": "📅",
+        "definition": "дүшәмбедән җомгага кадәр көн"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« эш көне » has a singular and a plural: « эш көннәре ». Example: Дүшәмбе — эш көне.",
+      "source": {
+        "entry": "tt:esh-kone:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D1%8D%D1%88%20%D0%BA%D3%A9%D0%BD%D0%B5"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "tt:esh:noun#number",
       "owner": "COSYdata",
       "lang": "tt",
@@ -5366,6 +5648,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "tt:fasyl:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "фасыл",
+        "emoji": "🍂",
+        "definition": "Елның дүрт өлешенең берсе."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« фасыл » has a singular and a plural: « фасыллар ». Example: Яз — матур фасыл.",
+      "source": {
+        "entry": "tt:fasyl:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D1%84%D0%B0%D1%81%D1%8B%D0%BB"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:fatir:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "фатир",
+        "emoji": "🏠",
+        "definition": "Күп катлы йорттагы торак."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« фатир » has a singular and a plural: « фатирлар ». Example: Бу фатир бик якты.",
+      "source": {
+        "entry": "tt:fatir:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D1%84%D0%B0%D1%82%D0%B8%D1%80"
+      },
+      "tags": [
+        "housing",
+        "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "tt:fevral:noun#number",
       "owner": "COSYdata",
       "lang": "tt",
@@ -5376,7 +5752,7 @@
       "stimulus": {
         "text": "февраль",
         "emoji": "🗓️",
-        "definition": "Елның икенче ае."
+        "definition": "Гыйнвар белән март арасындагы ай."
       },
       "options": [
         {
@@ -5401,7 +5777,7 @@
       "source": {
         "entry": "tt:fevral:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8C"
@@ -5987,7 +6363,7 @@
       "stimulus": {
         "text": "гыйнвар",
         "emoji": "🗓️",
-        "definition": "Елның беренче ае."
+        "definition": "Декабрь белән февраль арасындагы ай."
       },
       "options": [
         {
@@ -6012,7 +6388,7 @@
       "source": {
         "entry": "tt:gyynvar:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%B3%D1%8B%D0%B9%D0%BD%D0%B2%D0%B0%D1%80"
@@ -6880,7 +7256,7 @@
       "stimulus": {
         "text": "июль",
         "emoji": "🗓️",
-        "definition": "Елның җиденче ае."
+        "definition": "Июнь белән август арасындагы ай."
       },
       "options": [
         {
@@ -6905,7 +7281,7 @@
       "source": {
         "entry": "tt:iyul:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%B8%D1%8E%D0%BB%D1%8C"
@@ -6927,7 +7303,7 @@
       "stimulus": {
         "text": "июнь",
         "emoji": "🗓️",
-        "definition": "Елның алтынчы ае."
+        "definition": "Май белән июль арасындагы ай."
       },
       "options": [
         {
@@ -6952,7 +7328,7 @@
       "source": {
         "entry": "tt:iyun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%B8%D1%8E%D0%BD%D1%8C"
@@ -7336,6 +7712,53 @@
       "tags": [
         "education",
         "classroom_objects"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:kalendar:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "календарь",
+        "emoji": "📅",
+        "definition": "елның көннәрен, атналарын һәм айларын күрсәткән китап яки таблица"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« календарь » has a singular and a plural: « календарьлар ». Example: Мин очрашуларны календарьга язам.",
+      "source": {
+        "entry": "tt:kalendar:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -8703,6 +9126,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "tt:khazerge-zaman:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "хәзерге заман",
+        "emoji": "⌛",
+        "definition": "хәзер булып торган вакыт"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« хәзерге заман » is uncountable, so it is used in the singular only. Example: Без хәзерге заманда яшибез.",
+      "source": {
+        "entry": "tt:khazerge-zaman:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D1%85%D3%99%D0%B7%D0%B5%D1%80%D0%B3%D0%B5%20%D0%B7%D0%B0%D0%BC%D0%B0%D0%BD"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "tt:khikaya:noun#number",
       "owner": "COSYdata",
       "lang": "tt",
@@ -8981,6 +9451,53 @@
       "tags": [
         "clothing",
         "everyday_wear"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:kilachak:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "киләчәк",
+        "emoji": "🔮",
+        "definition": "әле килмәгән вакыт"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« киләчәк » is uncountable, so it is used in the singular only. Example: Без киләчәкне планлаштырабыз.",
+      "source": {
+        "entry": "tt:kilachak:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BA%D0%B8%D0%BB%D3%99%D1%87%D3%99%D0%BA"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -9537,14 +10054,14 @@
       "source": {
         "entry": "tt:kon:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%BA%D3%A9%D0%BD"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -9733,6 +10250,53 @@
       "tags": [
         "navigation",
         "cardinal_directions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:koridor:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "коридор",
+        "emoji": "🚪",
+        "definition": "бүлмәләрне тоташтыручы урын"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« коридор » has a singular and a plural: « коридорлар ». Example: Коридор аш бүлмәсенә алып бара.",
+      "source": {
+        "entry": "tt:koridor:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BA%D0%BE%D1%80%D0%B8%D0%B4%D0%BE%D1%80"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -9982,7 +10546,7 @@
       "stimulus": {
         "text": "көз",
         "emoji": "🍂",
-        "definition": "Җәйдән соң килә торган ел вакыты."
+        "definition": "Җәй белән кыш арасындагы ел вакыты."
       },
       "options": [
         {
@@ -10007,7 +10571,7 @@
       "source": {
         "entry": "tt:koz:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%BA%D3%A9%D0%B7"
@@ -10677,6 +11241,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "tt:kunak-bulmase:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "кунак бүлмәсе",
+        "emoji": "🛋️",
+        "definition": "кунаклар кабул итү бүлмәсе"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« кунак бүлмәсе » has a singular and a plural: « кунак бүлмәләре ». Example: Без кунак бүлмәсендә утырабыз.",
+      "source": {
+        "entry": "tt:kunak-bulmase:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BA%D1%83%D0%BD%D0%B0%D0%BA%20%D0%B1%D2%AF%D0%BB%D0%BC%D3%99%D1%81%D0%B5"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "tt:kunak:noun#number",
       "owner": "COSYdata",
       "lang": "tt",
@@ -11298,7 +11909,7 @@
       "stimulus": {
         "text": "кыш",
         "emoji": "❄️",
-        "definition": "Елның иң салкын фасылы."
+        "definition": "Көз белән яз арасындагы ел вакыты."
       },
       "options": [
         {
@@ -11323,7 +11934,7 @@
       "source": {
         "entry": "tt:kysh:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%BA%D1%8B%D1%88"
@@ -11425,6 +12036,53 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:kyz-dus:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "кыз дус",
+        "emoji": "👩",
+        "definition": "мәхәббәт мөнәсәбәте булган кыз"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« кыз дус » has a singular and a plural: « кыз дуслар ». Example: Аның кыз дусты Казанда яши.",
+      "source": {
+        "entry": "tt:kyz-dus:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BA%D1%8B%D0%B7%20%D0%B4%D1%83%D1%81"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -11956,7 +12614,7 @@
       "stimulus": {
         "text": "март",
         "emoji": "🗓️",
-        "definition": "Елның өченче ае."
+        "definition": "Февраль белән апрель арасындагы ай."
       },
       "options": [
         {
@@ -11981,7 +12639,7 @@
       "source": {
         "entry": "tt:mart:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%BC%D0%B0%D1%80%D1%82"
@@ -12097,7 +12755,7 @@
       "stimulus": {
         "text": "май",
         "emoji": "🗓️",
-        "definition": "Елның бишенче ае."
+        "definition": "Апрель белән июнь арасындагы ай."
       },
       "options": [
         {
@@ -12122,7 +12780,7 @@
       "source": {
         "entry": "tt:may:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%BC%D0%B0%D0%B9"
@@ -12849,7 +13507,7 @@
       "stimulus": {
         "text": "ноябрь",
         "emoji": "🗓️",
-        "definition": "Елның унберенче ае."
+        "definition": "Октябрь белән декабрь арасындагы ай."
       },
       "options": [
         {
@@ -12874,7 +13532,7 @@
       "source": {
         "entry": "tt:noyabr:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C"
@@ -12929,6 +13587,53 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:ofis:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "офис",
+        "emoji": "🏢",
+        "definition": "Эш кәгазьләре белән эшләү өчен бүлмә."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« офис » has a singular and a plural: « офислар ». Example: Офис бик заманча.",
+      "source": {
+        "entry": "tt:ofis:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BE%D1%84%D0%B8%D1%81"
+      },
+      "tags": [
+        "work",
+        "office_business"
       ]
     },
     {
@@ -12990,7 +13695,7 @@
       "stimulus": {
         "text": "октябрь",
         "emoji": "🗓️",
-        "definition": "Елның унынчы ае."
+        "definition": "Сентябрь белән ноябрь арасындагы ай."
       },
       "options": [
         {
@@ -13015,7 +13720,7 @@
       "source": {
         "entry": "tt:oktyabr:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C"
@@ -13225,7 +13930,7 @@
       "stimulus": {
         "text": "пәнҗешәмбе",
         "emoji": "🗓️",
-        "definition": "Атнаның дүртенче көне."
+        "definition": "Чәршәмбе белән җомга арасындагы көн."
       },
       "options": [
         {
@@ -13250,7 +13955,7 @@
       "source": {
         "entry": "tt:panjeshambe:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%BF%D3%99%D0%BD%D2%97%D0%B5%D1%88%D3%99%D0%BC%D0%B1%D0%B5"
@@ -15011,7 +15716,7 @@
       "stimulus": {
         "text": "сентябрь",
         "emoji": "🗓️",
-        "definition": "Елның тугызынчы ае."
+        "definition": "Август белән октябрь арасындагы ай."
       },
       "options": [
         {
@@ -15036,7 +15741,7 @@
       "source": {
         "entry": "tt:sentyabr:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8C"
@@ -15246,7 +15951,7 @@
       "stimulus": {
         "text": "шимбә",
         "emoji": "🗓️",
-        "definition": "Атнаның алтынчы көне, ял көне."
+        "definition": "Җомга белән якшәмбе арасындагы көн."
       },
       "options": [
         {
@@ -15271,7 +15976,7 @@
       "source": {
         "entry": "tt:shimba:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D1%88%D0%B8%D0%BC%D0%B1%D3%99"
@@ -15528,7 +16233,7 @@
       "stimulus": {
         "text": "сишәмбе",
         "emoji": "🗓️",
-        "definition": "Атнаның икенче көне."
+        "definition": "Дүшәмбе белән чәршәмбе арасындагы көн."
       },
       "options": [
         {
@@ -15553,7 +16258,7 @@
       "source": {
         "entry": "tt:sishambe:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D1%81%D0%B8%D1%88%D3%99%D0%BC%D0%B1%D0%B5"
@@ -19325,6 +20030,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "tt:utkan-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "үткән",
+        "emoji": "⌛",
+        "definition": "элек булган вакыт"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« үткән » is uncountable, so it is used in the singular only. Example: Без үткәннән өйрәнәбез.",
+      "source": {
+        "entry": "tt:utkan-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D2%AF%D1%82%D0%BA%D3%99%D0%BD"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "tt:vakyt:noun#number",
       "owner": "COSYdata",
       "lang": "tt",
@@ -19360,14 +20112,61 @@
       "source": {
         "entry": "tt:vakyt:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D0%B2%D0%B0%D0%BA%D1%8B%D1%82"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:vanna-bulmase:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ванна бүлмәсе",
+        "emoji": "🛁",
+        "definition": "юыну өчен бүлмә"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ванна бүлмәсе » has a singular and a plural: « ванна бүлмәләре ». Example: Ванна бүлмәсе йокы бүлмәсе янында.",
+      "source": {
+        "entry": "tt:vanna-bulmase:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%20%D0%B1%D2%AF%D0%BB%D0%BC%D3%99%D1%81%D0%B5"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -19758,7 +20557,7 @@
       "stimulus": {
         "text": "якшәмбе",
         "emoji": "🗓️",
-        "definition": "Атнаның җиденче көне, ял көне."
+        "definition": "Шимбә белән дүшәмбе арасындагы көн."
       },
       "options": [
         {
@@ -19783,7 +20582,7 @@
       "source": {
         "entry": "tt:yakshambe:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D1%8F%D0%BA%D1%88%D3%99%D0%BC%D0%B1%D0%B5"
@@ -19791,6 +20590,100 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:yal-konnare:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ял көннәре",
+        "emoji": "🏖️",
+        "definition": "шимбә һәм якшәмбе, эшләмәү көннәре"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« ял көннәре » is plural only (pluralia tantum). Example: Ял көннәрендә мин өйдә ял итәм.",
+      "source": {
+        "entry": "tt:yal-konnare:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D1%8F%D0%BB%20%D0%BA%D3%A9%D0%BD%D0%BD%D3%99%D1%80%D0%B5"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:yal:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ял",
+        "emoji": "🛋️",
+        "definition": "Эштән соң тыныч вакыт."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ял » has a singular and a plural: « яллар ». Example: Ял көне бик күңелле.",
+      "source": {
+        "entry": "tt:yal:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D1%8F%D0%BB"
+      },
+      "tags": [
+        "time",
+        "general"
       ]
     },
     {
@@ -19993,7 +20886,7 @@
       "stimulus": {
         "text": "яз",
         "emoji": "🌱",
-        "definition": "Кыштан соң килә торган ел вакыты."
+        "definition": "Кыш белән җәй арасындагы ел вакыты."
       },
       "options": [
         {
@@ -20018,7 +20911,7 @@
       "source": {
         "entry": "tt:yaz:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D1%8F%D0%B7"
@@ -20026,6 +20919,53 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:yegit-dus:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "егет дус",
+        "emoji": "👨",
+        "definition": "мәхәббәт мөнәсәбәте булган егет"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« егет дус » has a singular and a plural: « егет дуслар ». Example: Аның егет дусты эштә.",
+      "source": {
+        "entry": "tt:yegit-dus:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B5%D0%B3%D0%B5%D1%82%20%D0%B4%D1%83%D1%81"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -20073,6 +21013,53 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:yoky-bulmase:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "йокы бүлмәсе",
+        "emoji": "🛏️",
+        "definition": "йоклау өчен бүлмә"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« йокы бүлмәсе » has a singular and a plural: « йокы бүлмәләре ». Example: Йокы бүлмәсе зур.",
+      "source": {
+        "entry": "tt:yoky-bulmase:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B9%D0%BE%D0%BA%D1%8B%20%D0%B1%D2%AF%D0%BB%D0%BC%D3%99%D1%81%D0%B5"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -20604,7 +21591,7 @@
       "stimulus": {
         "text": "җәй",
         "emoji": "☀️",
-        "definition": "Елның иң җылы фасылы."
+        "definition": "Яз белән көз арасындагы ел вакыты."
       },
       "options": [
         {
@@ -20629,7 +21616,7 @@
       "source": {
         "entry": "tt:zhay:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D2%97%D3%99%D0%B9"
@@ -20839,7 +21826,7 @@
       "stimulus": {
         "text": "җомга",
         "emoji": "🗓️",
-        "definition": "Атнаның бишенче көне."
+        "definition": "Пәнҗешәмбе белән шимбә арасындагы көн."
       },
       "options": [
         {
@@ -20864,7 +21851,7 @@
       "source": {
         "entry": "tt:zhomga:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/tt/a1/time.json"
+        "path": "vocabulary/tt/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/tt/index.html?word=%D2%97%D0%BE%D0%BC%D0%B3%D0%B0"

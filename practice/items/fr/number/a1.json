@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "A1",
-  "count": 837,
+  "count": 849,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1065,7 +1065,7 @@
         "text": "août",
         "emoji": "🗓️",
         "transcription": "/ut/",
-        "definition": "Le huitième mois de l'année."
+        "definition": "le mois après juillet et avant septembre"
       },
       "options": [
         {
@@ -1086,11 +1086,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« août » has a singular and a plural: « aoûts ». Example: Août est le mois le plus chaud de l'été.",
+      "explain": "« août » has a singular and a plural: « aoûts ». Example: Les gens prennent des vacances en août.",
       "source": {
         "entry": "fr:aout:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=ao%C3%BBt"
@@ -1828,7 +1828,7 @@
         "text": "automne",
         "emoji": "🍂",
         "transcription": "/o.tɔn/",
-        "definition": "La saison entre l'été et l'hiver."
+        "definition": "la saison après l'été et avant l'hiver"
       },
       "options": [
         {
@@ -1849,11 +1849,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« automne » has a singular and a plural: « automnes ». Example: En automne, le vent souffle et il pleut souvent.",
+      "explain": "« automne » has a singular and a plural: « automnes ». Example: Les feuilles tombent en automne.",
       "source": {
         "entry": "fr:automne:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=automne"
@@ -1908,6 +1908,54 @@
       "tags": [
         "Temps & Calendrier",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:avenir:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "avenir",
+        "emoji": "🔮",
+        "transcription": "/av.niʁ/",
+        "definition": "Le temps qui vient après."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« avenir » is uncountable, so it is used in the singular only. Example: L’avenir est incertain.",
+      "source": {
+        "entry": "fr:avenir:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=avenir"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -2019,7 +2067,7 @@
         "text": "avril",
         "emoji": "🗓️",
         "transcription": "/a.vʁil/",
-        "definition": "Le quatrième mois de l'année."
+        "definition": "le mois après mars et avant mai"
       },
       "options": [
         {
@@ -2040,11 +2088,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« avril » has a singular and a plural: « avrils ». Example: En avril, il pleut souvent.",
+      "explain": "« avril » has a singular and a plural: « avrils ». Example: Il pleut souvent en avril.",
       "source": {
         "entry": "fr:avril:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=avril"
@@ -4100,6 +4148,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:bureau-travail:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "bureau",
+        "emoji": "🏢",
+        "transcription": "/by.ʁo/",
+        "definition": "Pièce où travaillent les employés."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« bureau » has a singular and a plural: « bureaux ». Example: Mon bureau se trouve au deuxième étage.",
+      "source": {
+        "entry": "fr:bureau-travail:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=bureau"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Bureau et affaires"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:bureau:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -4715,6 +4811,54 @@
       "tags": [
         "Achats & Commerces",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:calendrier:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "calendrier",
+        "emoji": "📅",
+        "transcription": "/ka.lɑ̃.dʁi.je/",
+        "definition": "Tableau qui indique les jours, les semaines et les mois."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« calendrier » has a singular and a plural: « calendriers ». Example: J'ai noté la date sur le calendrier.",
+      "source": {
+        "entry": "fr:calendrier:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=calendrier"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -8899,6 +9043,102 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:copain:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "copain",
+        "emoji": "👨",
+        "transcription": "/kɔ.pɛ̃/",
+        "definition": "jeune homme avec qui on a une relation amoureuse"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« copain » has a singular and a plural: « copains ». Example: Son copain travaille à Paris.",
+      "source": {
+        "entry": "fr:copain:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=copain"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:copine:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "copine",
+        "emoji": "👩",
+        "transcription": "/kɔ.pin/",
+        "definition": "jeune femme avec qui on a une relation amoureuse"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« copine » has a singular and a plural: « copines ». Example: Sa copine habite à Lyon.",
+      "source": {
+        "entry": "fr:copine:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=copine"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:corps:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -9085,6 +9325,54 @@
       "tags": [
         "Vocabulaire général",
         "Objets courants"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:couloir:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "couloir",
+        "emoji": "🚪",
+        "transcription": "/ku.lwaʁ/",
+        "definition": "passage qui relie les pièces"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« couloir » has a singular and a plural: « couloirs ». Example: Le couloir mène à la chambre.",
+      "source": {
+        "entry": "fr:couloir:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=couloir"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -10038,7 +10326,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "fr:decembre:noun#number",
+      "id": "fr:date:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
       "level": "A1",
@@ -10046,10 +10334,10 @@
       "format": "choice",
       "prompt": "Which number does this noun have?",
       "stimulus": {
-        "text": "décembre",
-        "emoji": "🗓️",
-        "transcription": "/de.sɑ̃bʁ/",
-        "definition": "Le douzième et dernier mois de l'année."
+        "text": "date",
+        "emoji": "📅",
+        "transcription": "/dat/",
+        "definition": "Jour précis où se produit un événement."
       },
       "options": [
         {
@@ -10070,11 +10358,59 @@
         }
       ],
       "answer": "both",
-      "explain": "« décembre » has a singular and a plural: « décembres ». Example: En décembre, nous fêtons la fin de l'année.",
+      "explain": "« date » has a singular and a plural: « dates ». Example: Quelle est la date de ton anniversaire ?",
+      "source": {
+        "entry": "fr:date:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=date"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:decembre:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "décembre",
+        "emoji": "🗓️",
+        "transcription": "/de.sɑ̃bʁ/",
+        "definition": "le mois après novembre et avant janvier"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« décembre » has a singular and a plural: « décembres ». Example: Il neige en décembre.",
       "source": {
         "entry": "fr:decembre:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=d%C3%A9cembre"
@@ -10712,7 +11048,7 @@
         "text": "dimanche",
         "emoji": "🗓️",
         "transcription": "/di.mɑ̃ʃ/",
-        "definition": "Le septième et dernier jour de la semaine."
+        "definition": "le jour après le samedi et avant le lundi"
       },
       "options": [
         {
@@ -10733,11 +11069,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« dimanche » has a singular and a plural: « dimanches ». Example: Dimanche est un jour de calme pour la famille.",
+      "explain": "« dimanche » has a singular and a plural: « dimanches ». Example: Le dimanche, je me repose à la maison.",
       "source": {
         "entry": "fr:dimanche:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=dimanche"
@@ -11172,6 +11508,53 @@
       "tags": [
         "Santé & Corps",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:domicile:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "domicile",
+        "transcription": "/dɔ.mi.sil/",
+        "definition": "Lieu où une personne habite."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« domicile » has a singular and a plural: « domiciles ». Example: Il déclare son domicile à la mairie.",
+      "source": {
+        "entry": "fr:domicile:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=domicile"
+      },
+      "tags": [
+        "Administration",
+        "Documents officiels"
       ]
     },
     {
@@ -13086,7 +13469,7 @@
         "text": "été",
         "emoji": "☀️",
         "transcription": "/e.te/",
-        "definition": "La saison la plus chaude de l'année."
+        "definition": "la saison après le printemps et avant l'automne"
       },
       "options": [
         {
@@ -13107,11 +13490,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« été » has a singular and a plural: « étés ». Example: En été, nous allons nous baigner à la plage.",
+      "explain": "« été » has a singular and a plural: « étés ». Example: Il fait chaud en été.",
       "source": {
         "entry": "fr:ete:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=%C3%A9t%C3%A9"
@@ -14038,7 +14421,7 @@
         "text": "février",
         "emoji": "🗓️",
         "transcription": "/fe.vʁije/",
-        "definition": "Le deuxième mois de l'année."
+        "definition": "le mois après janvier et avant mars"
       },
       "options": [
         {
@@ -14059,11 +14442,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« février » has a singular and a plural: « févriers ». Example: Février est le mois le plus court de l'année.",
+      "explain": "« février » has a singular and a plural: « févriers ». Example: Février est le mois le plus court.",
       "source": {
         "entry": "fr:fevrier:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=f%C3%A9vrier"
@@ -16749,7 +17132,7 @@
         "text": "hiver",
         "emoji": "❄️",
         "transcription": "/i.vɛʁ/",
-        "definition": "La saison la plus froide de l'année."
+        "definition": "la saison après l'automne et avant le printemps"
       },
       "options": [
         {
@@ -16770,11 +17153,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« hiver » has a singular and a plural: « hivers ». Example: En hiver, la neige recouvre la montagne.",
+      "explain": "« hiver » has a singular and a plural: « hivers ». Example: Il fait froid en hiver.",
       "source": {
         "entry": "fr:hiver:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=hiver"
@@ -17843,7 +18226,7 @@
         "text": "janvier",
         "emoji": "🗓️",
         "transcription": "/ʒɑ̃.vje/",
-        "definition": "Le premier mois de l'année."
+        "definition": "le mois après décembre et avant février"
       },
       "options": [
         {
@@ -17864,11 +18247,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« janvier » has a singular and a plural: « janviers ». Example: En janvier, il fait souvent très froid.",
+      "explain": "« janvier » has a singular and a plural: « janviers ». Example: Il fait très froid en janvier.",
       "source": {
         "entry": "fr:janvier:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=janvier"
@@ -18034,7 +18417,7 @@
         "text": "jeudi",
         "emoji": "🗓️",
         "transcription": "/ʒø.di/",
-        "definition": "Le quatrième jour de la semaine."
+        "definition": "le jour après le mercredi et avant le vendredi"
       },
       "options": [
         {
@@ -18055,11 +18438,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« jeudi » has a singular and a plural: « jeudis ». Example: Jeudi soir, nous dînons en famille.",
+      "explain": "« jeudi » has a singular and a plural: « jeudis ». Example: Le jeudi, ma mère fait de la soupe.",
       "source": {
         "entry": "fr:jeudi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=jeudi"
@@ -18118,6 +18501,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:jour-de-semaine:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "jour de semaine",
+        "emoji": "📅",
+        "transcription": "/ʒuʁ də sə.mɛn/",
+        "definition": "jour du lundi au vendredi"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« jour de semaine » has a singular and a plural: « jours de semaine ». Example: Le lundi est un jour de semaine.",
+      "source": {
+        "entry": "fr:jour-de-semaine:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=jour%20de%20semaine"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:jour:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -18154,14 +18585,14 @@
       "source": {
         "entry": "fr:jour:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=jour"
       },
       "tags": [
-        "Temps & Calendrier",
-        "Général"
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -18365,7 +18796,7 @@
         "text": "juillet",
         "emoji": "🗓️",
         "transcription": "/ʒɥi.jɛ/",
-        "definition": "Le septième mois de l'année."
+        "definition": "le mois après juin et avant août"
       },
       "options": [
         {
@@ -18386,11 +18817,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« juillet » has a singular and a plural: « juillets ». Example: En juillet, beaucoup de gens partent en vacances.",
+      "explain": "« juillet » has a singular and a plural: « juillets ». Example: Juillet est généralement très chaud.",
       "source": {
         "entry": "fr:juillet:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=juillet"
@@ -18413,7 +18844,7 @@
         "text": "juin",
         "emoji": "🗓️",
         "transcription": "/ʒɥɛ̃/",
-        "definition": "Le sixième mois de l'année."
+        "definition": "le mois après mai et avant juillet"
       },
       "options": [
         {
@@ -18434,11 +18865,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« juin » has a singular and a plural: « juins ». Example: L'été commence au mois de juin.",
+      "explain": "« juin » has a singular and a plural: « juins ». Example: L'été commence en juin.",
       "source": {
         "entry": "fr:juin:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=juin"
@@ -19841,7 +20272,7 @@
         "text": "lundi",
         "emoji": "📅",
         "transcription": "/lœ̃.di/",
-        "definition": "Le premier jour de la semaine de travail."
+        "definition": "le jour après le dimanche et avant le mardi"
       },
       "options": [
         {
@@ -19866,7 +20297,7 @@
       "source": {
         "entry": "fr:lundi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=lundi"
@@ -20363,7 +20794,7 @@
         "text": "mai",
         "emoji": "🗓️",
         "transcription": "/mɛ/",
-        "definition": "Le cinquième mois de l'année."
+        "definition": "le mois après avril et avant juin"
       },
       "options": [
         {
@@ -20384,11 +20815,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« mai » has a singular and a plural: « mais ». Example: Le mois de mai est beau et chaud.",
+      "explain": "« mai » has a singular and a plural: « mais ». Example: Les jours sont chauds en mai.",
       "source": {
         "entry": "fr:mai:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=mai"
@@ -20790,7 +21221,7 @@
         "text": "mardi",
         "emoji": "🗓️",
         "transcription": "/maʁ.di/",
-        "definition": "Le deuxième jour de la semaine."
+        "definition": "le jour après le lundi et avant le mercredi"
       },
       "options": [
         {
@@ -20811,11 +21242,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« mardi » has a singular and a plural: « mardis ». Example: Mardi, j'ai un cours de français.",
+      "explain": "« mardi » has a singular and a plural: « mardis ». Example: Le mardi, nous avons un cours de français.",
       "source": {
         "entry": "fr:mardi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=mardi"
@@ -20933,7 +21364,7 @@
         "text": "mars",
         "emoji": "🗓️",
         "transcription": "/maʁs/",
-        "definition": "Le troisième mois de l'année."
+        "definition": "le mois après février et avant avril"
       },
       "options": [
         {
@@ -20954,11 +21385,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« mars » has the same form in the singular and the plural. Example: Le printemps commence au mois de mars.",
+      "explain": "« mars » has the same form in the singular and the plural. Example: Le printemps commence en mars.",
       "source": {
         "entry": "fr:mars:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=mars"
@@ -21599,7 +22030,7 @@
         "text": "mercredi",
         "emoji": "🗓️",
         "transcription": "/mɛʁ.kʁə.di/",
-        "definition": "Le troisième jour de la semaine."
+        "definition": "le jour après le mardi et avant le jeudi"
       },
       "options": [
         {
@@ -21620,11 +22051,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« mercredi » has a singular and a plural: « mercredis ». Example: Le mercredi après-midi, les enfants n'ont pas classe.",
+      "explain": "« mercredi » has a singular and a plural: « mercredis ». Example: Le mercredi, elle travaille à la maison.",
       "source": {
         "entry": "fr:mercredi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=mercredi"
@@ -22530,14 +22961,14 @@
       "source": {
         "entry": "fr:mois:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=mois"
       },
       "tags": [
-        "Temps & Calendrier",
-        "Général"
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -24170,7 +24601,7 @@
         "text": "novembre",
         "emoji": "🗓️",
         "transcription": "/nɔ.vɑ̃bʁ/",
-        "definition": "Le onzième mois de l'année."
+        "definition": "le mois après octobre et avant décembre"
       },
       "options": [
         {
@@ -24191,11 +24622,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« novembre » has a singular and a plural: « novembres ». Example: En novembre, les jours deviennent plus courts.",
+      "explain": "« novembre » has a singular and a plural: « novembres ». Example: Il fait froid en novembre.",
       "source": {
         "entry": "fr:novembre:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=novembre"
@@ -24549,7 +24980,7 @@
         "text": "octobre",
         "emoji": "🗓️",
         "transcription": "/ɔk.tɔbʁ/",
-        "definition": "Le dixième mois de l'année."
+        "definition": "le mois après septembre et avant novembre"
       },
       "options": [
         {
@@ -24570,11 +25001,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« octobre » has a singular and a plural: « octobres ». Example: En octobre, les feuilles des arbres tombent.",
+      "explain": "« octobre » has a singular and a plural: « octobres ». Example: Il pleut souvent en octobre.",
       "source": {
         "entry": "fr:octobre:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=octobre"
@@ -26488,6 +26919,54 @@
       "tags": [
         "Temps & Calendrier",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:passe:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "passé",
+        "emoji": "⌛",
+        "transcription": "/pɑ.se/",
+        "definition": "le temps qui est déjà arrivé"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« passé » is uncountable, so it is used in the singular only. Example: Nous apprenons du passé.",
+      "source": {
+        "entry": "fr:passe:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=pass%C3%A9"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -29626,6 +30105,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:present:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "présent",
+        "emoji": "⌛",
+        "transcription": "/pʁe.zɑ̃/",
+        "definition": "Le moment actuel."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« présent » is uncountable, so it is used in the singular only. Example: Il vit dans le présent.",
+      "source": {
+        "entry": "fr:present:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=pr%C3%A9sent"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:printemps:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -29637,7 +30164,7 @@
         "text": "printemps",
         "emoji": "🌱",
         "transcription": "/pʁɛ̃.tɑ̃/",
-        "definition": "La saison entre l'hiver et l'été."
+        "definition": "la saison après l'hiver et avant l'été"
       },
       "options": [
         {
@@ -29658,11 +30185,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« printemps » has the same form in the singular and the plural. Example: Au printemps, les fleurs poussent dans le jardin.",
+      "explain": "« printemps » has the same form in the singular and the plural. Example: Les fleurs poussent au printemps.",
       "source": {
         "entry": "fr:printemps:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=printemps"
@@ -32484,6 +33011,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:saison:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "saison",
+        "emoji": "🌦️",
+        "transcription": "/sɛ.zɔ̃/",
+        "definition": "Une partie de l’année."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« saison » has a singular and a plural: « saisons ». Example: L’été est une saison.",
+      "source": {
+        "entry": "fr:saison:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=saison"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:salade:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -32828,7 +33403,7 @@
         "text": "samedi",
         "emoji": "🗓️",
         "transcription": "/sam.di/",
-        "definition": "Le sixième jour de la semaine, premier jour du week-end."
+        "definition": "le jour après le vendredi et avant le dimanche"
       },
       "options": [
         {
@@ -32849,11 +33424,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« samedi » has a singular and a plural: « samedis ». Example: Le samedi, nous faisons les courses au marché.",
+      "explain": "« samedi » has a singular and a plural: « samedis ». Example: Le samedi, je dors tard.",
       "source": {
         "entry": "fr:samedi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=samedi"
@@ -33425,14 +34000,14 @@
       "source": {
         "entry": "fr:semaine:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=semaine"
       },
       "tags": [
-        "Temps & Calendrier",
-        "Général"
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -33448,7 +34023,7 @@
         "text": "septembre",
         "emoji": "🗓️",
         "transcription": "/sɛp.tɑ̃bʁ/",
-        "definition": "Le neuvième mois de l'année."
+        "definition": "le mois après août et avant octobre"
       },
       "options": [
         {
@@ -33469,11 +34044,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« septembre » has a singular and a plural: « septembres ». Example: La rentrée scolaire a endroit en septembre.",
+      "explain": "« septembre » has a singular and a plural: « septembres ». Example: L'école commence en septembre.",
       "source": {
         "entry": "fr:septembre:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=septembre"
@@ -36375,14 +36950,14 @@
       "source": {
         "entry": "fr:temps:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=temps"
       },
       "tags": [
-        "Temps & Calendrier",
-        "Général"
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -38300,7 +38875,7 @@
         "text": "vendredi",
         "emoji": "🗓️",
         "transcription": "/vɑ̃.dʁə.di/",
-        "definition": "Le cinquième jour de la semaine."
+        "definition": "le jour après le jeudi et avant le samedi"
       },
       "options": [
         {
@@ -38321,11 +38896,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« vendredi » has a singular and a plural: « vendredis ». Example: Vendredi est le dernier jour de travail de la semaine.",
+      "explain": "« vendredi » has a singular and a plural: « vendredis ». Example: Le vendredi, je finis le travail tôt.",
       "source": {
         "entry": "fr:vendredi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=vendredi"
@@ -39709,14 +40284,14 @@
       "source": {
         "entry": "fr:week-end:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/housing.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=week-end"
       },
       "tags": [
-        "Logement & Maison",
-        "Pièces et espaces"
+        "time",
+        "days_months_seasons"
       ]
     },
     {

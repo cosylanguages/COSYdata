@@ -1,6 +1,6 @@
 # Valency audit
 
-Generated: 2026-12-14
+Generated: 2026-12-17
 
 Entries with `valency`: **6185**
 Entries with a complement-taking transitivity but no `valency`: **780** (report-only)
@@ -38,12 +38,12 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1505 |
-| A2 | 1492 |
+| A1 | 1506 |
+| A2 | 1489 |
 | B1 | 1039 |
-| B2 | 959 |
-| C1 | 606 |
-| C2 | 584 |
+| B2 | 960 |
+| C1 | 650 |
+| C2 | 541 |
 
 ## Pattern frequency
 
@@ -204,7 +204,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `de:respektieren:verb` | B1 | `verb` | `transitive` |
 | `de:auswahlen:verb` | B1 | `verb` | `transitive` |
 | `de:finanzieren:verb` | B1 | `verb` | `transitive` |
-| `de:wahrnehmen:verb` | B1 | `verb` | `transitive` |
 | `de:verzichten:verb` | B1 | `verb` | `prepositional` |
 | `de:vermeiden:verb` | B1 | `verb` | `transitive` |
 | `de:trennen:verb` | B1 | `verb` | `transitive` |
@@ -234,7 +233,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `de:akzeptieren:verb` | B1 | `verb` | `transitive` |
 | `de:anhaben:verb` | B1 | `verb` | `transitive` |
 | `de:anklicken:verb` | B1 | `verb` | `transitive` |
-| `de:annehmen:verb` | B1 | `verb` | `transitive` |
 | `de:angeben:verb` | B1 | `verb` | `transitive` |
 | `de:anzeigen:verb` | B1 | `verb` | `transitive` |
 | `de:anschliessen:verb` | B1 | `verb` | `transitive` |
@@ -252,6 +250,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `de:aussprechen:verb` | B1 | `verb` | `transitive` |
 | `de:ausstellen:verb` | B1 | `verb` | `transitive` |
 | `de:beantragen:verb` | B1 | `verb` | `transitive` |
+| `de:wahrnehmen:verb` | B1 | `verb` | `transitive` |
+| `de:annehmen:verb` | B1 | `verb` | `transitive` |
 | `el:afino:verb` | A1 | `verb` | `transitive` |
 | `el:chairomai:verb` | A1 | `verb` | `prepositional` |
 | `el:etoimazo:verb` | A1 | `verb` | `transitive` |
@@ -306,18 +306,18 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:diatiro:verb` | B1 | `verb` | `transitive` |
 | `el:dievthyno:verb` | B1 | `verb` | `transitive` |
 | `el:dioiko:verb` | B1 | `verb` | `transitive` |
-| `el:ekmetallevomai:verb` | B1 | `verb` | `transitive` |
 | `el:engyomai:verb` | B1 | `verb` | `transitive` |
 | `el:epidioko:verb` | B1 | `verb` | `transitive` |
 | `el:epifero:verb` | B1 | `verb` | `transitive` |
-| `el:epimeno:verb` | B1 | `verb` | `prepositional` |
 | `el:epivallo:verb` | B1 | `verb` | `transitive` |
 | `el:paramorfono:verb` | B1 | `verb` | `transitive` |
-| `el:prokalo:verb` | B1 | `verb` | `transitive` |
 | `el:stochevo:verb` | B1 | `verb` | `prepositional` |
 | `el:syntelo:verb` | B1 | `verb` | `prepositional` |
 | `el:syntiro:verb` | B1 | `verb` | `transitive` |
 | `el:vasanizo:verb` | B1 | `verb` | `transitive` |
+| `el:ekmetallevomai:verb` | B1 | `verb` | `transitive` |
+| `el:prokalo:verb` | B1 | `verb` | `transitive` |
+| `el:epimeno:verb` | B1 | `verb` | `prepositional` |
 | `el:analyo:verb` | B2 | `verb` | `transitive` |
 | `el:apoprosanatolizo:verb` | B2 | `verb` | `transitive` |
 | `el:aposyndeo:verb` | B2 | `verb` | `transitive` |
@@ -332,7 +332,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:enono:verb` | B2 | `verb` | `transitive` |
 | `el:epalithevo:verb` | B2 | `verb` | `transitive` |
 | `el:epexergazomai:verb` | B2 | `verb` | `transitive` |
-| `el:epikrato:verb` | B2 | `verb` | `prepositional` |
 | `el:exago:verb` | B2 | `verb` | `transitive` |
 | `el:exakoloutho:verb` | B2 | `verb` | `transitive` |
 | `el:igoumai:verb` | B2 | `verb` | `transitive` |
@@ -352,6 +351,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:yperaspizomai:verb` | B2 | `verb` | `transitive` |
 | `el:ypotassomai:verb` | B2 | `verb` | `prepositional` |
 | `el:ypotheto:verb` | B2 | `verb` | `complex_transitive` |
+| `el:epikrato:verb` | B2 | `verb` | `prepositional` |
 | `en:apologize-to:verb` | A2 | `verb` | `prepositional` |
 | `en:awake:verb` | A2 | `verb` | `transitive` |
 | `en:belong-in:verb` | A2 | `verb` | `prepositional` |
@@ -492,8 +492,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `en:have-a-whale-of-a-time:idiom` | C1 | `idiom` | `transitive` |
 | `en:keep-your-nose-to-the-grindstone:idiom` | C1 | `idiom` | `transitive` |
 | `es:buscar:verb` | A1 | `verb` | `transitive` |
-| `es:comprender:verb` | A1 | `verb` | `transitive` |
 | `es:detestar:verb` | A1 | `verb` | `transitive` |
+| `es:comprender:verb` | A1 | `verb` | `transitive` |
 | `es:fabricar:verb` | A2 | `verb` | `transitive` |
 | `es:convencer:verb` | B1 | `verb` | `transitive` |
 | `es:comprobar:verb` | B1 | `verb` | `transitive` |
@@ -504,15 +504,14 @@ Invalid patterns or transitivity conflicts: **0**
 | `es:compatibilizar:verb` | B1 | `verb` | `transitive` |
 | `es:enriquecer:verb` | B1 | `verb` | `transitive` |
 | `es:cubrir:verb` | B2 | `verb` | `transitive` |
-| `es:percibir:verb` | B2 | `verb` | `transitive` |
 | `es:diversificar:verb` | B2 | `verb` | `transitive` |
 | `es:frenar:verb` | B2 | `verb` | `transitive` |
+| `es:percibir:verb` | B2 | `verb` | `transitive` |
 | `fr:chauffer:verb` | A1 | `verb` | `transitive` |
 | `fr:embrasser:verb` | A1 | `verb` | `transitive` |
 | `fr:emmener:verb` | A1 | `verb` | `transitive` |
 | `fr:installer:verb` | A1 | `verb` | `transitive` |
 | `fr:telephoner:verb` | A1 | `verb` | `prepositional` |
-| `fr:avoir-besoin:verb` | A1 | `verb` | `prepositional` |
 | `fr:avoir-envie:verb` | A1 | `verb` | `prepositional` |
 | `fr:avoir-peur:verb` | A1 | `verb` | `prepositional` |
 | `fr:se-laver:verb` | A1 | `verb` | `transitive` |
@@ -528,14 +527,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:venir-de:verb` | A1 | `verb` | `prepositional` |
 | `fr:parler-a:verb` | A1 | `verb` | `prepositional` |
 | `fr:travailler-sur:verb` | A1 | `verb` | `prepositional` |
+| `fr:avoir-besoin:verb` | A1 | `verb` | `prepositional` |
 | `fr:accuser:verb` | A2 | `verb` | `transitive` |
 | `fr:admirer:verb` | A2 | `verb` | `transitive` |
 | `fr:agacer:verb` | A2 | `verb` | `transitive` |
-| `fr:approuver:verb` | A2 | `verb` | `transitive` |
 | `fr:batir:verb` | A2 | `verb` | `transitive` |
 | `fr:calmer:verb` | A2 | `verb` | `transitive` |
 | `fr:corriger:verb` | A2 | `verb` | `transitive` |
-| `fr:defendre:verb` | A2 | `verb` | `transitive` |
 | `fr:desirer:verb` | A2 | `verb` | `transitive` |
 | `fr:hair:verb` | A2 | `verb` | `transitive` |
 | `fr:imaginer:verb` | A2 | `verb` | `transitive` |
@@ -557,7 +555,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:sauver:verb` | A2 | `verb` | `transitive` |
 | `fr:signaler:verb` | A2 | `verb` | `transitive` |
 | `fr:etonner:verb` | A2 | `verb` | `transitive` |
-| `fr:interdire:verb` | A2 | `verb` | `transitive` |
 | `fr:redire:verb` | A2 | `verb` | `transitive` |
 | `fr:refaire:verb` | A2 | `verb` | `transitive` |
 | `fr:surprendre:verb` | A2 | `verb` | `transitive` |
@@ -586,6 +583,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:demander-a:verb` | A2 | `verb` | `prepositional` |
 | `fr:s-approcher:verb` | A2 | `verb` | `prepositional` |
 | `fr:desobeir:verb` | A2 | `verb` | `prepositional` |
+| `fr:defendre:verb` | A2 | `verb` | `transitive` |
+| `fr:approuver:verb` | A2 | `verb` | `transitive` |
+| `fr:interdire:verb` | A2 | `verb` | `transitive` |
 | `fr:mentionner:verb` | B1 | `verb` | `transitive` |
 | `fr:souligner:verb` | B1 | `verb` | `transitive` |
 | `fr:defaire:verb` | B1 | `verb` | `transitive` |
@@ -599,7 +599,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:relire:verb` | B1 | `verb` | `transitive` |
 | `fr:taire:verb` | B1 | `verb` | `transitive` |
 | `fr:acquerir:verb` | B1 | `verb` | `transitive` |
-| `fr:preceder:verb` | B1 | `verb` | `transitive` |
 | `fr:exceder:verb` | B1 | `verb` | `transitive` |
 | `fr:consister:verb` | B1 | `verb` | `prepositional` |
 | `fr:contribuer:verb` | B1 | `verb` | `prepositional` |
@@ -628,19 +627,18 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:mobiliser:verb` | B1 | `verb` | `transitive` |
 | `fr:relancer:verb` | B1 | `verb` | `transitive` |
 | `fr:clarifier:verb` | B1 | `verb` | `transitive` |
+| `fr:preceder:verb` | B1 | `verb` | `transitive` |
 | `fr:aspirer:verb` | B2 | `verb` | `prepositional` |
 | `fr:combattre:verb` | B2 | `verb` | `transitive` |
 | `fr:compromettre:verb` | B2 | `verb` | `transitive` |
 | `fr:conquerir:verb` | B2 | `verb` | `transitive` |
 | `fr:consister-en:verb` | B2 | `verb` | `prepositional` |
 | `fr:contrefaire:verb` | B2 | `verb` | `transitive` |
-| `fr:envisager:verb` | B2 | `verb` | `transitive` |
 | `fr:imputer:verb` | B2 | `verb` | `prepositional` |
 | `fr:inciter:verb` | B2 | `verb` | `prepositional` |
 | `fr:incomber:verb` | B2 | `verb` | `prepositional` |
 | `fr:maudire:verb` | B2 | `verb` | `transitive` |
 | `fr:parfaire:verb` | B2 | `verb` | `transitive` |
-| `fr:prevaloir:verb` | B2 | `verb` | `prepositional` |
 | `fr:s-abstenir:verb` | B2 | `verb` | `prepositional` |
 | `fr:s-abstenir-de:verb` | B2 | `verb` | `prepositional` |
 | `fr:s-adonner:verb` | B2 | `verb` | `prepositional` |
@@ -652,5 +650,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:s-estimer:verb` | B2 | `verb` | `complex_transitive` |
 | `fr:s-imposer:verb` | B2 | `verb` | `prepositional` |
 | `fr:s-ingerer:verb` | B2 | `verb` | `prepositional` |
+| `fr:s-insurger:verb` | B2 | `verb` | `prepositional` |
+| `fr:s-interroger:verb` | B2 | `verb` | `prepositional` |
 | … | | | 280 more |
 

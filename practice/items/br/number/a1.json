@@ -4,7 +4,7 @@
   "lang": "br",
   "facet": "word.number",
   "level": "A1",
-  "count": 129,
+  "count": 162,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -104,6 +104,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:amzer-vreman:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "amzer-vremañ",
+        "emoji": "⌛",
+        "transcription": "/ˈãmzɛr ˈvremːã/",
+        "definition": "an amzer a vevomp bremañ"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« amzer-vremañ » is uncountable, so it is used in the singular only. Example: Bevomp en amzer-vremañ.",
+      "source": {
+        "entry": "br:amzer-vreman:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=amzer-vrema%C3%B1"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:amzer:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -140,14 +188,14 @@
       "source": {
         "entry": "br:amzer:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=amzer"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -488,6 +536,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:bloaz:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "bloaz",
+        "emoji": "📆",
+        "transcription": "/ˈblwɑːs/",
+        "definition": "un prantad a zaouzek miz"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« bloaz » has a singular and a plural: « bloazioù ». Example: Bep bloaz ez an d'ar menez.",
+      "source": {
+        "entry": "br:bloaz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=bloaz"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:botez:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -776,6 +872,102 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:burev:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "burev",
+        "emoji": "🏢",
+        "transcription": "/ˈbyːrɛw/",
+        "definition": "lec’h evit labourat"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« burev » has a singular and a plural: « burevioù ». Example: Emañ va burev er greizenn.",
+      "source": {
+        "entry": "br:burev:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=burev"
+      },
+      "tags": [
+        "work",
+        "office_business"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:bus:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "bus",
+        "emoji": "🚌",
+        "transcription": "/bys/",
+        "definition": "karbed bras evit an dud"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« bus » has a singular and a plural: « busoù ». Example: Kemer a ran ar bus bep mintin.",
+      "source": {
+        "entry": "br:bus:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=bus"
+      },
+      "tags": [
+        "transport",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:c-hoar-1:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -835,7 +1027,7 @@
         "text": "c'hwevrer",
         "emoji": "🗓️",
         "transcription": "/ˈxwevrɛr/",
-        "definition": "Eil miz ar bloaz."
+        "definition": "Ar miz etre miz Genver ha miz Meurzh."
       },
       "options": [
         {
@@ -860,10 +1052,106 @@
       "source": {
         "entry": "br:chwevrer:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=c'hwevrer"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:dazont:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "dazont",
+        "emoji": "🔮",
+        "transcription": "/ˈdɑːzɔnt/",
+        "definition": "an amzer a zeuio"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« dazont » is uncountable, so it is used in the singular only. Example: Steuñviñ a reomp an dazont.",
+      "source": {
+        "entry": "br:dazont:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=dazont"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:deiz-ha-bloaz:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "deiz-ha-bloaz",
+        "emoji": "🎂",
+        "transcription": "/dɛjz a ˈblwɑːs/",
+        "definition": "deiz ma c’haner un den"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« deiz-ha-bloaz » has a singular and a plural: « deizioù-ha-bloaz ». Example: Laouen deiz-ha-bloaz!",
+      "source": {
+        "entry": "br:deiz-ha-bloaz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=deiz-ha-bloaz"
       },
       "tags": [
         "time",
@@ -908,14 +1196,110 @@
       "source": {
         "entry": "br:deiz:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=deiz"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:deiziad:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "deiziad",
+        "emoji": "📅",
+        "transcription": "/ˈdɛjzjat/",
+        "definition": "un deiz resis eus ar miz pe ar bloaz"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« deiziad » has a singular and a plural: « deiziadoù ». Example: Petra eo deiziad hiziv?",
+      "source": {
+        "entry": "br:deiziad:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=deiziad"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:deiziadur:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "deiziadur",
+        "emoji": "📅",
+        "transcription": "/dɛjˈzjɑːdyr/",
+        "definition": "ul levr a ziskouez deizioù ha mizioù ar bloaz"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« deiziadur » has a singular and a plural: « deiziadurioù ». Example: Sell ouzh an deiziadur.",
+      "source": {
+        "entry": "br:deiziadur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=deiziadur"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -968,6 +1352,102 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:devezh-labour:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "devezh labour",
+        "emoji": "📅",
+        "transcription": "/ˈdeːves ˈlaːbur/",
+        "definition": "un devezh eus al Lun da ar Gwener"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« devezh labour » has a singular and a plural: « devezhioù labour ». Example: Al Lun a zo un devezh labour.",
+      "source": {
+        "entry": "br:devezh-labour:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=devezh%20labour"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:dibenn-sizhun:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "dibenn-sizhun",
+        "emoji": "🏖️",
+        "transcription": "/ˈdiːbɛn ˈsiːzun/",
+        "definition": "an daou zevezh sadorn ha sul"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« dibenn-sizhun » has a singular and a plural: « dibennoù-sizhun ». Example: Dibenn-sizhun e tiskuizhan er gêr.",
+      "source": {
+        "entry": "br:dibenn-sizhun:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=dibenn-sizhun"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:diskar-amzer:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -1004,7 +1484,7 @@
       "source": {
         "entry": "br:diskar-amzer:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=diskar-amzer"
@@ -1123,7 +1603,7 @@
         "text": "du",
         "emoji": "🗓️",
         "transcription": "/ˈdyː/",
-        "definition": "Unnekvet miz ar bloaz."
+        "definition": "Ar miz etre miz Here ha miz Kerzu."
       },
       "options": [
         {
@@ -1148,7 +1628,7 @@
       "source": {
         "entry": "br:du:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=du"
@@ -1171,7 +1651,7 @@
         "text": "ebrel",
         "emoji": "🗓️",
         "transcription": "/ˈeːbrɛl/",
-        "definition": "Pevare miz ar bloaz."
+        "definition": "Ar miz etre miz Meurzh ha miz Mae."
       },
       "options": [
         {
@@ -1196,10 +1676,106 @@
       "source": {
         "entry": "br:ebrel:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=ebrel"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:eilenn:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "eilenn",
+        "emoji": "⏱️",
+        "transcription": "/ˈɛjlɛn/",
+        "definition": "un unanenn amzer verr-tre"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« eilenn » has a singular and a plural: « eilennoù ». Example: Gortoz un eilenn.",
+      "source": {
+        "entry": "br:eilenn:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=eilenn"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:endervezh:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "endervezh",
+        "emoji": "🌤️",
+        "transcription": "/ɛnˈdɛrvɛs/",
+        "definition": "lodenn an deiz goude merenn"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« endervezh » has a singular and a plural: « endervezhioù ». Example: D’an endervezh ez an d’ar gêr.",
+      "source": {
+        "entry": "br:endervezh:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=endervezh"
       },
       "tags": [
         "time",
@@ -1219,7 +1795,7 @@
         "text": "eost",
         "emoji": "🗓️",
         "transcription": "/ˈɛwst/",
-        "definition": "Eizhvet miz ar bloaz."
+        "definition": "Ar miz etre miz Gouere ha miz Gwengolo."
       },
       "options": [
         {
@@ -1244,7 +1820,7 @@
       "source": {
         "entry": "br:eost:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=eost"
@@ -1252,6 +1828,54 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:eur:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "eur",
+        "emoji": "⏰",
+        "transcription": "/ˈøːr/",
+        "definition": "un unanenn amzer a dri-ugent munutenn"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« eur » has a singular and a plural: « eurioù ». Example: Gortoz un eur.",
+      "source": {
+        "entry": "br:eur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=eur"
+      },
+      "tags": [
+        "time",
+        "general"
       ]
     },
     {
@@ -1686,6 +2310,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:garaj:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "garaj",
+        "emoji": "🚗",
+        "transcription": "/ˈɡaːraʃ/",
+        "definition": "lec’h evit parkañ ur c’harr"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« garaj » has a singular and a plural: « garajoù ». Example: Ar c’harr a zo er garaj.",
+      "source": {
+        "entry": "br:garaj:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=garaj"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:genou:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -1745,7 +2417,7 @@
         "text": "genver",
         "emoji": "🗓️",
         "transcription": "/ˈɡẽnvɛr/",
-        "definition": "Kentañ miz ar bloaz."
+        "definition": "Ar miz etre miz Kerzu ha miz C'hwevrer."
       },
       "options": [
         {
@@ -1770,7 +2442,7 @@
       "source": {
         "entry": "br:genver:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=genver"
@@ -1889,7 +2561,7 @@
         "text": "goañv",
         "emoji": "❄️",
         "transcription": "/ˈɡwãw/",
-        "definition": "Ar mare yenañ eus ar bloaz."
+        "definition": "Ar mare eus ar bloaz etre an diskar-amzer hag an nevez-amzer."
       },
       "options": [
         {
@@ -1914,10 +2586,58 @@
       "source": {
         "entry": "br:goanv:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=goa%C3%B1v"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:gouel:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "gouel",
+        "emoji": "🎉",
+        "transcription": "/ˈɡwɛl/",
+        "definition": "deiz ma ne labourer ket"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« gouel » has a singular and a plural: « gouelioù ». Example: Ar 1añ a viz Mae a zo ur gouel.",
+      "source": {
+        "entry": "br:gouel:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=gouel"
       },
       "tags": [
         "time",
@@ -1937,7 +2657,7 @@
         "text": "gouere",
         "emoji": "🗓️",
         "transcription": "/ˈɡweːrɛ/",
-        "definition": "Seizhvet miz ar bloaz."
+        "definition": "Ar miz etre miz Mehefin ha miz Eost."
       },
       "options": [
         {
@@ -1962,7 +2682,7 @@
       "source": {
         "entry": "br:gouere:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=gouere"
@@ -2081,7 +2801,7 @@
         "text": "gwener",
         "emoji": "🗓️",
         "transcription": "/ˈɡwɛ̃ːnɛr/",
-        "definition": "Pempvet devezh ar sizhun."
+        "definition": "An devezh etre ar Yaou hag ar Sadorn."
       },
       "options": [
         {
@@ -2102,11 +2822,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« gwener » has the same form in the singular and the plural. Example: D'ar gwener e vez echu ar sizhun laborat.",
+      "explain": "« gwener » has the same form in the singular and the plural. Example: D'ar gwener e vez echu ar sizhun labour.",
       "source": {
         "entry": "br:gwener:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=gwener"
@@ -2129,7 +2849,7 @@
         "text": "gwengolo",
         "emoji": "🗓️",
         "transcription": "/ɡwɛnˈɡoːlo/",
-        "definition": "Navvet miz ar bloaz."
+        "definition": "Ar miz etre miz Eost ha miz Here."
       },
       "options": [
         {
@@ -2154,7 +2874,7 @@
       "source": {
         "entry": "br:gwengolo:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=gwengolo"
@@ -2273,7 +2993,7 @@
         "text": "hañv",
         "emoji": "☀️",
         "transcription": "/ˈhãw/",
-        "definition": "Ar mare tommañ eus ar bloaz."
+        "definition": "Ar mare eus ar bloaz etre an nevez-amzer hag an diskar-amzer."
       },
       "options": [
         {
@@ -2298,7 +3018,7 @@
       "source": {
         "entry": "br:hanv:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=ha%C3%B1v"
@@ -2369,7 +3089,7 @@
         "text": "here",
         "emoji": "🗓️",
         "transcription": "/ˈheːre/",
-        "definition": "Dekvet miz ar bloaz."
+        "definition": "Ar miz etre miz Gwengolo ha miz Du."
       },
       "options": [
         {
@@ -2394,7 +3114,7 @@
       "source": {
         "entry": "br:here:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=here"
@@ -2598,6 +3318,102 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:kambr-gwele:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "kambr-gwele",
+        "emoji": "🛏️",
+        "transcription": "/kãmbrˈɡweːle/",
+        "definition": "kambr evit kousket"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« kambr-gwele » has a singular and a plural: « kambroù-gwele ». Example: Ar gambr-gwele a zo didrouz.",
+      "source": {
+        "entry": "br:kambr-gwele:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=kambr-gwele"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:kambr:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "kambr",
+        "emoji": "🚪",
+        "transcription": "/ˈkãmbr/",
+        "definition": "lodenn eus ur savadur"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« kambr » has a singular and a plural: « kambroù ». Example: Ar gambr a zo vras.",
+      "source": {
+        "entry": "br:kambr:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=kambr"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:kaoz-1:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -2786,6 +3602,54 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:kegin:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "kegin",
+        "emoji": "🍳",
+        "transcription": "/ˈkeːɡĩn/",
+        "definition": "kambr evit aozañ boued"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« kegin » has a singular and a plural: « keginoù ». Example: Emañ ar gegin e-kichen ar saloñs.",
+      "source": {
+        "entry": "br:kegin:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=kegin"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -2993,7 +3857,7 @@
         "text": "kerzu",
         "emoji": "🍂",
         "transcription": "/ˈkɛrzy/",
-        "definition": "Daouzekvet miz ar bloaz."
+        "definition": "Ar miz etre miz Du ha miz Genver."
       },
       "options": [
         {
@@ -3018,7 +3882,7 @@
       "source": {
         "entry": "br:kerzu:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=kerzu"
@@ -3122,6 +3986,54 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:korzenn:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "korzenn",
+        "emoji": "🚪",
+        "transcription": "/ˈkɔrzɛn/",
+        "definition": "trepas etre ar c’hambroù"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« korzenn » has a singular and a plural: « korzennoù ». Example: Ar gorzenn a gas d’ar gegin.",
+      "source": {
+        "entry": "br:korzenn:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=korzenn"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -3711,7 +4623,7 @@
         "text": "lun",
         "emoji": "📅",
         "transcription": "/ˈlỹːn/",
-        "definition": "Kentañ devezh ar sizhun."
+        "definition": "An devezh etre ar Sul hag ar Meurzh."
       },
       "options": [
         {
@@ -3732,11 +4644,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« lun » has the same form in the singular and the plural. Example: D'al lun e vezan o laborat.",
+      "explain": "« lun » has the same form in the singular and the plural. Example: D'al lun e vezan er skol.",
       "source": {
         "entry": "br:lun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=lun"
@@ -3807,7 +4719,7 @@
         "text": "mae",
         "emoji": "🗓️",
         "transcription": "/ˈmɛː/",
-        "definition": "Pempvet miz ar bloaz."
+        "definition": "Ar miz etre miz Ebrel ha miz Mehefin."
       },
       "options": [
         {
@@ -3832,7 +4744,7 @@
       "source": {
         "entry": "br:mae:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=mae"
@@ -4036,6 +4948,102 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:marc-h-houarn:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "marc’h-houarn",
+        "emoji": "🚲",
+        "transcription": "/marxˈhwarn/",
+        "definition": "karbed gant div rod"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« marc’h-houarn » has a singular and a plural: « marc’hoù-houarn ». Example: Mont a ran d’ar skol gant va marc’h-houarn.",
+      "source": {
+        "entry": "br:marc-h-houarn:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=marc%E2%80%99h-houarn"
+      },
+      "tags": [
+        "transport",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:mare:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "mare",
+        "emoji": "🌦️",
+        "transcription": "/ˈmɑːre/",
+        "definition": "un eus ar pevar prantad eus ar bloaz gant e amzer"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« mare » has a singular and a plural: « mareoù ». Example: An nevez-amzer eo ma mare muiañ-karet.",
+      "source": {
+        "entry": "br:mare:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=mare"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:medisin:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -4095,7 +5103,7 @@
         "text": "mehefin",
         "emoji": "🗓️",
         "transcription": "/mɛˈheːvĩn/",
-        "definition": "C'hwec'hvet miz ar bloaz."
+        "definition": "Ar miz etre miz Mae ha miz Gouere."
       },
       "options": [
         {
@@ -4120,7 +5128,7 @@
       "source": {
         "entry": "br:mehefin:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=mehefin"
@@ -4191,7 +5199,7 @@
         "text": "merc'her",
         "emoji": "🗓️",
         "transcription": "/ˈmɛrxɛr/",
-        "definition": "Trede devezh ar sizhun."
+        "definition": "An devezh etre ar Meurzh hag ar Yaou."
       },
       "options": [
         {
@@ -4216,7 +5224,7 @@
       "source": {
         "entry": "br:mercher:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=merc'her"
@@ -4276,6 +5284,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:metro:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "metro",
+        "emoji": "🚇",
+        "transcription": "/ˈmetro/",
+        "definition": "tren dindan an douar"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« metro » has a singular and a plural: « metroioù ». Example: Kemer a ran ar metro e Pariz.",
+      "source": {
+        "entry": "br:metro:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=metro"
+      },
+      "tags": [
+        "transport",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:meurzh-miz:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -4287,7 +5343,7 @@
         "text": "meurzh",
         "emoji": "🗓️",
         "transcription": "/ˈmœrs/",
-        "definition": "Trede miz ar bloaz."
+        "definition": "Ar miz etre miz C'hwevrer ha miz Ebrel."
       },
       "options": [
         {
@@ -4312,7 +5368,7 @@
       "source": {
         "entry": "br:meurzh-miz:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=meurzh"
@@ -4335,7 +5391,7 @@
         "text": "meurzh",
         "emoji": "🗓️",
         "transcription": "/ˈmœrs/",
-        "definition": "Eil devezh ar sizhun."
+        "definition": "An devezh etre al Lun hag ar Merc'her."
       },
       "options": [
         {
@@ -4360,7 +5416,7 @@
       "source": {
         "entry": "br:meurzh:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=meurzh"
@@ -4420,6 +5476,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:mignonez:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "mignonez",
+        "emoji": "👩",
+        "transcription": "/mĩˈɡɔ̃ːnes/",
+        "definition": "plac’h gant un darempred karantez"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« mignonez » has a singular and a plural: « mignonezed ». Example: E vignonez a zo e Brest.",
+      "source": {
+        "entry": "br:mignonez:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=mignonez"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:mintin:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -4464,6 +5568,54 @@
       "tags": [
         "time",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:miz:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "miz",
+        "emoji": "📅",
+        "transcription": "/ˈmiːs/",
+        "definition": "unan eus daouzek lodenn ar bloaz"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« miz » has a singular and a plural: « mizioù ». Example: Miz Mae a zo tomm.",
+      "source": {
+        "entry": "br:miz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=miz"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -4516,6 +5668,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:munutenn:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "munutenn",
+        "emoji": "⏱️",
+        "transcription": "/myˈnytɛn/",
+        "definition": "un unanenn amzer a dri-ugent eilenn"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« munutenn » has a singular and a plural: « munutennoù ». Example: Gortoz ur vunutenn.",
+      "source": {
+        "entry": "br:munutenn:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=munutenn"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:nevez-amzer:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -4552,7 +5752,7 @@
       "source": {
         "entry": "br:nevez-amzer:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=nevez-amzer"
@@ -4948,6 +6148,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:ranndi:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ranndi",
+        "emoji": "🏢",
+        "transcription": "/ˈrãndi/",
+        "definition": "lojeiz e-barzh ur savadur"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ranndi » has a singular and a plural: « ranndioù ». Example: Emañ o chom en ur ranndi bihan.",
+      "source": {
+        "entry": "br:ranndi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/homes.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=ranndi"
+      },
+      "tags": [
+        "housing",
+        "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:roched-1:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -5055,7 +6303,7 @@
         "text": "sadorn",
         "emoji": "🗓️",
         "transcription": "/ˈsɑːdɔrn/",
-        "definition": "C'hwec'hvet devezh ar sizhun."
+        "definition": "An devezh etre ar Gwener hag ar Sul."
       },
       "options": [
         {
@@ -5080,7 +6328,7 @@
       "source": {
         "entry": "br:sadorn:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=sadorn"
@@ -5140,6 +6388,102 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:sal-dour:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sal-dour",
+        "emoji": "🛁",
+        "transcription": "/salˈduːr/",
+        "definition": "kambr evit en em walc’hiñ"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sal-dour » has a singular and a plural: « salioù-dour ». Example: Ar sal-dour a zo e-kichen ar gambr.",
+      "source": {
+        "entry": "br:sal-dour:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=sal-dour"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:salons:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "saloñs",
+        "emoji": "🛋️",
+        "transcription": "/ˈsalɔ̃s/",
+        "definition": "kambr evit degemer an dud"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« saloñs » has a singular and a plural: « saloñsoù ». Example: Emañ an tele er saloñs.",
+      "source": {
+        "entry": "br:salons:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=salo%C3%B1s"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:sizhun:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -5176,14 +6520,14 @@
       "source": {
         "entry": "br:sizhun:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=sizhun"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -5476,6 +6820,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:straed:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "straed",
+        "emoji": "🛣️",
+        "transcription": "/ˈstrɛːt/",
+        "definition": "hent e-barzh ur gêr"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« straed » has a singular and a plural: « straedoù ». Example: Va straed a zo sioul.",
+      "source": {
+        "entry": "br:straed:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/geography.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=straed"
+      },
+      "tags": [
+        "geography",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:sul:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -5487,7 +6879,7 @@
         "text": "sul",
         "emoji": "☀️",
         "transcription": "/ˈsyːl/",
-        "definition": "Seizhvet devezh ar sizhun."
+        "definition": "An devezh etre ar Sadorn hag al Lun."
       },
       "options": [
         {
@@ -5512,7 +6904,7 @@
       "source": {
         "entry": "br:sul:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=sul"
@@ -5615,6 +7007,54 @@
       },
       "tags": [
         "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:taksi:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "taksi",
+        "emoji": "🚕",
+        "transcription": "/ˈtaksi/",
+        "definition": "karr gant ur blenier evit an dud"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« taksi » has a singular and a plural: « taksioù ». Example: Kemer a ran an taksi da vont d’an aerborzh.",
+      "source": {
+        "entry": "br:taksi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=taksi"
+      },
+      "tags": [
+        "transport",
         "general"
       ]
     },
@@ -5812,6 +7252,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:ti-gar:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ti-gar",
+        "emoji": "🚉",
+        "transcription": "/tiˈɡaːr/",
+        "definition": "lec’h evit an trenioù"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ti-gar » has a singular and a plural: « tier-gar ». Example: An ti-gar a zo e-kreiz ar gêr.",
+      "source": {
+        "entry": "br:ti-gar:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=ti-gar"
+      },
+      "tags": [
+        "transport",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:tog:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -5856,6 +7344,54 @@
       "tags": [
         "clothing",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:tremened:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "tremened",
+        "emoji": "⌛",
+        "transcription": "/treˈmeːnɛt/",
+        "definition": "an amzer a zo aet hebiou"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« tremened » is uncountable, so it is used in the singular only. Example: Deskiñ a reomp eus an tremened.",
+      "source": {
+        "entry": "br:tremened:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=tremened"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -6004,6 +7540,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:vakansou:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "vakañsoù",
+        "emoji": "🏖️",
+        "transcription": "/vaˈkãsu/",
+        "definition": "amzer ehan e-pad ar bloaz"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« vakañsoù » is plural only (pluralia tantum). Example: An hañv eo ar mare evit ar vakañsoù.",
+      "source": {
+        "entry": "br:vakansou:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=vaka%C3%B1so%C3%B9"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:vi:noun#number",
       "owner": "COSYdata",
       "lang": "br",
@@ -6063,7 +7647,7 @@
         "text": "yaou",
         "emoji": "🗓️",
         "transcription": "/ˈjɔw/",
-        "definition": "Pevare devezh ar sizhun."
+        "definition": "An devezh etre ar Merc'her hag ar Gwener."
       },
       "options": [
         {
@@ -6088,7 +7672,7 @@
       "source": {
         "entry": "br:yaou:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/br/a1/time.json"
+        "path": "vocabulary/br/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/br/index.html?word=yaou"

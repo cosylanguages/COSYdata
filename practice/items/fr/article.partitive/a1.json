@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.partitive",
   "level": "A1",
-  "count": 97,
+  "count": 99,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2137,6 +2137,46 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:passe:noun#article:partitive",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.article.partitive",
+      "format": "choice",
+      "prompt": "Choose the partitive article.",
+      "stimulus": {
+        "text": "___ passé",
+        "emoji": "⌛",
+        "transcription": "/pɑ.se/",
+        "definition": "le temps qui est déjà arrivé"
+      },
+      "options": [
+        {
+          "value": "du",
+          "label": "du"
+        },
+        {
+          "value": "de la",
+          "label": "de la"
+        }
+      ],
+      "answer": "du",
+      "explain": "« passé » is masculine and uncountable, so « du passé ». Example: Nous apprenons du passé.",
+      "source": {
+        "entry": "fr:passe:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=pass%C3%A9"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:peau:noun#article:partitive",
       "owner": "COSYdata",
       "lang": "fr",
@@ -2688,6 +2728,46 @@
       "tags": [
         "Temps & Calendrier",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:present:noun#article:partitive",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.article.partitive",
+      "format": "choice",
+      "prompt": "Choose the partitive article.",
+      "stimulus": {
+        "text": "___ présent",
+        "emoji": "⌛",
+        "transcription": "/pʁe.zɑ̃/",
+        "definition": "Le moment actuel."
+      },
+      "options": [
+        {
+          "value": "du",
+          "label": "du"
+        },
+        {
+          "value": "de la",
+          "label": "de la"
+        }
+      ],
+      "answer": "du",
+      "explain": "« présent » is masculine and uncountable, so « du présent ». Example: Il vit dans le présent.",
+      "source": {
+        "entry": "fr:present:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=pr%C3%A9sent"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -3273,14 +3353,14 @@
       "source": {
         "entry": "fr:temps:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/fr/a1/time.json"
+        "path": "vocabulary/fr/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=temps"
       },
       "tags": [
-        "Temps & Calendrier",
-        "Général"
+        "time",
+        "days_months_seasons"
       ]
     },
     {

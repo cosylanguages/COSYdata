@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A1",
-  "count": 647,
+  "count": 656,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -403,7 +403,7 @@
         "text": "agosto",
         "emoji": "🗓️",
         "transcription": "/aˈɡos.to/",
-        "definition": "L'ottavo mese dell'anno."
+        "definition": "il mese dopo luglio e prima di settembre"
       },
       "options": [
         {
@@ -424,11 +424,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« agosto » has the same form in the singular and the plural. Example: Agosto è il mese più caldo dell'estate.",
+      "explain": "« agosto » has the same form in the singular and the plural. Example: La gente va in vacanza ad agosto.",
       "source": {
         "entry": "it:agosto:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=agosto"
@@ -1361,7 +1361,7 @@
         "text": "aprile",
         "emoji": "🗓️",
         "transcription": "/aˈpri.le/",
-        "definition": "Il quarto mese dell'anno."
+        "definition": "il mese dopo marzo e prima di maggio"
       },
       "options": [
         {
@@ -1382,11 +1382,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« aprile » has the same form in the singular and the plural. Example: In aprile il tempo è molto variabile.",
+      "explain": "« aprile » has the same form in the singular and the plural. Example: Spesso piove ad aprile.",
       "source": {
         "entry": "it:aprile:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=aprile"
@@ -2031,7 +2031,7 @@
         "text": "autunno",
         "emoji": "🍂",
         "transcription": "/au̯ˈtun.no/",
-        "definition": "La stagione tra l'estate e l'inverno."
+        "definition": "la stagione dopo l'estate e prima dell'inverno"
       },
       "options": [
         {
@@ -2052,11 +2052,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« autunno » has a singular and a plural: « autunni ». Example: In autunno cadono le foglie dagli alberi.",
+      "explain": "« autunno » has a singular and a plural: « autunni ». Example: Le foglie cadono in autunno.",
       "source": {
         "entry": "it:autunno:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=autunno"
@@ -3982,6 +3982,54 @@
       "tags": [
         "sports",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:calendario:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "calendario",
+        "emoji": "🗓️",
+        "transcription": "/ka.len.ˈda.rjo/",
+        "definition": "I giorni e i mesi dell'anno."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« calendario » has a singular and a plural: « calendari ». Example: Guardo il calendario per le vacanze.",
+      "source": {
+        "entry": "it:calendario:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=calendario"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -7241,6 +7289,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:corridoio:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "corridoio",
+        "transcription": "/korriˈdojo/",
+        "definition": "Passaggio tra le stanze."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« corridoio » has a singular and a plural: « corridoi ». Example: Il bagno è in fondo al corridoio.",
+      "source": {
+        "entry": "it:corridoio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=corridoio"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:corsa:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -7862,6 +7957,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:data:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "data",
+        "emoji": "📅",
+        "transcription": "/ˈda.ta/",
+        "definition": "Il giorno, il mese e l'anno."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« data » has a singular and a plural: « date ». Example: Qual è la data di oggi?",
+      "source": {
+        "entry": "it:data:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=data"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:decollo:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -8113,7 +8256,7 @@
         "text": "dicembre",
         "emoji": "🗓️",
         "transcription": "/diˈtʃem.bre/",
-        "definition": "L'dodicesimo mese dell'anno."
+        "definition": "il mese dopo novembre e prima di gennaio"
       },
       "options": [
         {
@@ -8134,11 +8277,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« dicembre » has the same form in the singular and the plural. Example: In dicembre festeggiamo il Natale.",
+      "explain": "« dicembre » has the same form in the singular and the plural. Example: Nevica a dicembre.",
       "source": {
         "entry": "it:dicembre:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=dicembre"
@@ -8542,7 +8685,7 @@
         "text": "domenica",
         "emoji": "🗓️",
         "transcription": "/doˈme.ni.ka/",
-        "definition": "L'ultimo giorno della settimana."
+        "definition": "il giorno dopo il sabato e prima del lunedì"
       },
       "options": [
         {
@@ -8563,11 +8706,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« domenica » has a singular and a plural: « domeniche ». Example: La domenica passeggiamo nel parco.",
+      "explain": "« domenica » has a singular and a plural: « domeniche ». Example: La domenica riposo a casa.",
       "source": {
         "entry": "it:domenica:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=domenica"
@@ -9117,7 +9260,7 @@
         "text": "estate",
         "emoji": "🗓️",
         "transcription": "/esˈta.te/",
-        "definition": "La stagione più calda dell'anno."
+        "definition": "la stagione dopo la primavera e prima dell'autunno"
       },
       "options": [
         {
@@ -9138,11 +9281,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« estate » has a singular and a plural: « estati ». Example: L'estate è la mia stagione preferita.",
+      "explain": "« estate » has a singular and a plural: « estati ». Example: Fa caldo in estate.",
       "source": {
         "entry": "it:estate:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=estate"
@@ -9500,7 +9643,7 @@
         "text": "febbraio",
         "emoji": "🗓️",
         "transcription": "/febˈbra.jo/",
-        "definition": "Il secondo mese dell'anno."
+        "definition": "il mese dopo gennaio e prima di marzo"
       },
       "options": [
         {
@@ -9521,11 +9664,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« febbraio » has the same form in the singular and the plural. Example: A febbraio si festeggia il Carnevale.",
+      "explain": "« febbraio » has the same form in the singular and the plural. Example: Febbraio è il mese più corto.",
       "source": {
         "entry": "it:febbraio:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=febbraio"
@@ -10053,14 +10196,14 @@
       "source": {
         "entry": "it:fine-settimana:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/activities.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=fine%20settimana"
       },
       "tags": [
-        "activities",
-        "daily_life"
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -11020,6 +11163,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:futuro:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "futuro",
+        "emoji": "🔮",
+        "transcription": "/fuˈtu.ro/",
+        "definition": "tempo che deve ancora venire."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« futuro » has a singular and a plural: « futuri ». Example: Nessuno può prevedere con certezza cosa riserverà il futuro.",
+      "source": {
+        "entry": "it:futuro:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=futuro"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:gabinetto:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -11461,7 +11652,7 @@
         "text": "gennaio",
         "emoji": "🗓️",
         "transcription": "/dʒenˈna.jo/",
-        "definition": "Il primo mese dell'anno."
+        "definition": "il mese dopo dicembre e prima di febbraio"
       },
       "options": [
         {
@@ -11482,11 +11673,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« gennaio » has the same form in the singular and the plural. Example: Gennaio è un mese freddo in Italia.",
+      "explain": "« gennaio » has the same form in the singular and the plural. Example: Fa molto freddo a gennaio.",
       "source": {
         "entry": "it:gennaio:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=gennaio"
@@ -11882,6 +12073,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:giorno-feriale:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "giorno feriale",
+        "emoji": "📆",
+        "transcription": "/ˈdʒor.no feˈrjaː.le/",
+        "definition": "Giorno della settimana dedicato al lavoro ordinario."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« giorno feriale » has a singular and a plural: « giorni feriali ». Example: Dal lunedì al venerdì sono giorni feriali di lavoro.",
+      "source": {
+        "entry": "it:giorno-feriale:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=giorno%20feriale"
+      },
+      "tags": [
+        "activities",
+        "daily_life"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:giorno:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -11918,14 +12157,14 @@
       "source": {
         "entry": "it:giorno:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=giorno"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -11941,7 +12180,7 @@
         "text": "giovedì",
         "emoji": "🗓️",
         "transcription": "/dʒo.veˈdi/",
-        "definition": "Il quarto giorno della settimana."
+        "definition": "il giorno dopo il mercoledì e prima del venerdì"
       },
       "options": [
         {
@@ -11962,11 +12201,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« giovedì » has the same form in the singular and the plural. Example: Giovedì sera ceniamo al ristorante.",
+      "explain": "« giovedì » has the same form in the singular and the plural. Example: Il giovedì mia madre prepara la zuppa.",
       "source": {
         "entry": "it:giovedi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=gioved%C3%AC"
@@ -11989,7 +12228,7 @@
         "text": "giugno",
         "emoji": "🗓️",
         "transcription": "/ˈdʒuɲ.ɲo/",
-        "definition": "Il sesto mese dell'anno."
+        "definition": "il mese dopo maggio e prima di luglio"
       },
       "options": [
         {
@@ -12010,11 +12249,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« giugno » has the same form in the singular and the plural. Example: In giugno finisce la scuola.",
+      "explain": "« giugno » has the same form in the singular and the plural. Example: L'estate comincia a giugno.",
       "source": {
         "entry": "it:giugno:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=giugno"
@@ -12850,7 +13089,7 @@
         "text": "inverno",
         "emoji": "❄️",
         "transcription": "/inˈvɛr.no/",
-        "definition": "La stagione più fredda dell'anno."
+        "definition": "la stagione dopo l'autunno e prima della primavera"
       },
       "options": [
         {
@@ -12871,11 +13110,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« inverno » has a singular and a plural: « inverni ». Example: In inverno la neve copre le montagne.",
+      "explain": "« inverno » has a singular and a plural: « inverni ». Example: Fa freddo in inverno.",
       "source": {
         "entry": "it:inverno:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=inverno"
@@ -13806,7 +14045,7 @@
         "text": "luglio",
         "emoji": "🗓️",
         "transcription": "/ˈluʎ.ʎo/",
-        "definition": "Il settimo mese dell'anno."
+        "definition": "il mese dopo giugno e prima di agosto"
       },
       "options": [
         {
@@ -13827,11 +14066,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« luglio » has the same form in the singular and the plural. Example: A luglio andiamo al mare in vacanza.",
+      "explain": "« luglio » has the same form in the singular and the plural. Example: Luglio è di solito molto caldo.",
       "source": {
         "entry": "it:luglio:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=luglio"
@@ -13902,7 +14141,7 @@
         "text": "lunedì",
         "emoji": "📅",
         "transcription": "/lu.neˈdi/",
-        "definition": "Il primo giorno della settimana lavorativa."
+        "definition": "il giorno dopo la domenica e prima del martedì"
       },
       "options": [
         {
@@ -13923,11 +14162,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« lunedì » has the same form in the singular and the plural. Example: Il lunedì torno al lavoro con energia.",
+      "explain": "« lunedì » has the same form in the singular and the plural. Example: Il lunedì vado a scuola.",
       "source": {
         "entry": "it:lunedi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=luned%C3%AC"
@@ -14286,7 +14525,7 @@
         "text": "maggio",
         "emoji": "🗓️",
         "transcription": "/ˈmad.dʒo/",
-        "definition": "Il quinto mese dell'anno."
+        "definition": "il mese dopo aprile e prima di giugno"
       },
       "options": [
         {
@@ -14307,11 +14546,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« maggio » has the same form in the singular and the plural. Example: Maggio è un mese pieno di fiori.",
+      "explain": "« maggio » has the same form in the singular and the plural. Example: Le giornate sono calde a maggio.",
       "source": {
         "entry": "it:maggio:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=maggio"
@@ -14765,7 +15004,7 @@
         "text": "martedì",
         "emoji": "🗓️",
         "transcription": "/mar.teˈdi/",
-        "definition": "Il secondo giorno della settimana."
+        "definition": "il giorno dopo il lunedì e prima del mercoledì"
       },
       "options": [
         {
@@ -14786,11 +15025,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« martedì » has the same form in the singular and the plural. Example: Ogni martedì vado a nuotare in piscina.",
+      "explain": "« martedì » has the same form in the singular and the plural. Example: Il martedì abbiamo lezione di italiano.",
       "source": {
         "entry": "it:martedi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=marted%C3%AC"
@@ -14813,7 +15052,7 @@
         "text": "marzo",
         "emoji": "🗓️",
         "transcription": "/ˈmar.tso/",
-        "definition": "Il terzo mese dell'anno."
+        "definition": "il mese dopo febbraio e prima di aprile"
       },
       "options": [
         {
@@ -14838,7 +15077,7 @@
       "source": {
         "entry": "it:marzo:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=marzo"
@@ -15341,7 +15580,7 @@
         "text": "mercoledì",
         "emoji": "🗓️",
         "transcription": "/mer.ko.leˈdi/",
-        "definition": "Il terzo giorno della settimana."
+        "definition": "il giorno dopo il martedì e prima del giovedì"
       },
       "options": [
         {
@@ -15362,11 +15601,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« mercoledì » has the same form in the singular and the plural. Example: Mercoledì abbiamo una lezione d'italiano.",
+      "explain": "« mercoledì » has the same form in the singular and the plural. Example: Il mercoledì lei lavora a casa.",
       "source": {
         "entry": "it:mercoledi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=mercoled%C3%AC"
@@ -15462,14 +15701,14 @@
       "source": {
         "entry": "it:mese:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=mese"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -17258,7 +17497,7 @@
         "text": "novembre",
         "emoji": "🗓️",
         "transcription": "/noˈvem.bre/",
-        "definition": "L'undicesimo mese dell'anno."
+        "definition": "il mese dopo ottobre e prima di dicembre"
       },
       "options": [
         {
@@ -17279,11 +17518,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« novembre » has the same form in the singular and the plural. Example: Novembre è spesso un mese piovoso.",
+      "explain": "« novembre » has the same form in the singular and the plural. Example: Fa freddo a novembre.",
       "source": {
         "entry": "it:novembre:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=novembre"
@@ -18362,7 +18601,7 @@
         "text": "ottobre",
         "emoji": "🗓️",
         "transcription": "/otˈto.bre/",
-        "definition": "Il decimo mese dell'anno."
+        "definition": "il mese dopo settembre e prima di novembre"
       },
       "options": [
         {
@@ -18383,11 +18622,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« ottobre » has the same form in the singular and the plural. Example: In ottobre le foglie diventano gialle.",
+      "explain": "« ottobre » has the same form in the singular and the plural. Example: Spesso piove a ottobre.",
       "source": {
         "entry": "it:ottobre:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=ottobre"
@@ -19736,6 +19975,54 @@
       "tags": [
         "navigation",
         "asking_giving_directions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:passato:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "passato",
+        "emoji": "⌛",
+        "transcription": "/pasˈsato/",
+        "definition": "Tempo già trascorso; anche forma verbale che esprime un'azione conclusa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« passato » has a singular and a plural: « passati ». Example: Il passato della città è raccontato nel museo.",
+      "source": {
+        "entry": "it:passato:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=passato"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -21991,6 +22278,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:presente:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "presente",
+        "emoji": "⌛",
+        "transcription": "/preˈzɛn.te/",
+        "definition": "il momento che stiamo vivendo ora"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« presente » is uncountable, so it is used in the singular only. Example: Viviamo nel presente.",
+      "source": {
+        "entry": "it:presente:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=presente"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:prezzo-fisso:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -22098,7 +22433,7 @@
         "text": "primavera",
         "emoji": "🌱",
         "transcription": "/pri.maˈve.ra/",
-        "definition": "La stagione tra l'inverno e l'estate."
+        "definition": "la stagione dopo l'inverno e prima dell'estate"
       },
       "options": [
         {
@@ -22119,11 +22454,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« primavera » has a singular and a plural: « primavere ». Example: In primavera i prati si riempiono di fiori.",
+      "explain": "« primavera » has a singular and a plural: « primavere ». Example: I fiori crescono in primavera.",
       "source": {
         "entry": "it:primavera:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=primavera"
@@ -23295,7 +23630,7 @@
         "text": "sabato",
         "emoji": "🗓️",
         "transcription": "/ˈsa.ba.to/",
-        "definition": "Il sesto giorno della settimana."
+        "definition": "il giorno dopo il venerdì e prima della domenica"
       },
       "options": [
         {
@@ -23320,7 +23655,7 @@
       "source": {
         "entry": "it:sabato:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=sabato"
@@ -24872,7 +25207,7 @@
         "text": "settembre",
         "emoji": "🗓️",
         "transcription": "/setˈtem.bre/",
-        "definition": "Il nono mese dell'anno."
+        "definition": "il mese dopo agosto e prima di ottobre"
       },
       "options": [
         {
@@ -24893,11 +25228,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« settembre » has the same form in the singular and the plural. Example: A settembre riaprono le scuole.",
+      "explain": "« settembre » has the same form in the singular and the plural. Example: La scuola comincia a settembre.",
       "source": {
         "entry": "it:settembre:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=settembre"
@@ -24945,14 +25280,14 @@
       "source": {
         "entry": "it:settimana:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=settimana"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -26334,14 +26669,14 @@
       "source": {
         "entry": "it:stagione:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/geography.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=stagione"
       },
       "tags": [
-        "geography",
-        "general"
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -28116,6 +28451,102 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:telefono:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "telefono",
+        "emoji": "📞",
+        "transcription": "/teˈlɛfono/",
+        "definition": "apparecchio per parlare a distanza"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« telefono » has a singular and a plural: « telefoni ». Example: Il telefono è sul tavolo.",
+      "source": {
+        "entry": "it:telefono:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=telefono"
+      },
+      "tags": [
+        "technology",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:tempo-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "tempo",
+        "emoji": "⌛",
+        "transcription": "/ˈtɛm.po/",
+        "definition": "il passare delle ore, dei giorni e degli anni"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« tempo » is uncountable, so it is used in the singular only. Example: Non ho molto tempo oggi.",
+      "source": {
+        "entry": "it:tempo-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=tempo"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:tempo:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -29754,7 +30185,7 @@
         "text": "venerdì",
         "emoji": "🗓️",
         "transcription": "/ve.nerˈdi/",
-        "definition": "Il quinto giorno della settimana."
+        "definition": "il giorno dopo il giovedì e prima del sabato"
       },
       "options": [
         {
@@ -29775,11 +30206,11 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« venerdì » has the same form in the singular and the plural. Example: Venerdì è l'ultimo giorno di scuola.",
+      "explain": "« venerdì » has the same form in the singular and the plural. Example: Il venerdì finisco presto il lavoro.",
       "source": {
         "entry": "it:venerdi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/it/a1/time.json"
+        "path": "vocabulary/it/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=venerd%C3%AC"

@@ -419,6 +419,7 @@
     "br:laouen-1:adjective",
     "br:ledan-1:adjective",
     "br:leun-1:adjective",
+    "br:leun-a-energiezh:adjective",
     "br:leun-amzer-1:adjective",
     "br:lorc-hus-1:adjective",
     "br:marc-had-mat-1:adjective",
@@ -438,6 +439,7 @@
     "br:ret-1:adjective",
     "br:sammet-1:adjective",
     "br:serr-1:adjective",
+    "br:serret:adjective",
     "br:seven-1:adjective",
     "br:skanv-1:adjective",
     "br:skuizh-1:adjective",
@@ -505,6 +507,7 @@
     "br:laouen-1:adjective",
     "br:ledan-1:adjective",
     "br:leun-1:adjective",
+    "br:leun-a-energiezh:adjective",
     "br:leun-amzer-1:adjective",
     "br:lorc-hus-1:adjective",
     "br:marc-had-mat-1:adjective",
@@ -524,6 +527,7 @@
     "br:ret-1:adjective",
     "br:sammet-1:adjective",
     "br:serr-1:adjective",
+    "br:serret:adjective",
     "br:seven-1:adjective",
     "br:skanv-1:adjective",
     "br:skuizh-1:adjective",
@@ -611,6 +615,7 @@
     "br:mamm:noun",
     "br:merc-h-1:noun",
     "br:mignon:noun",
+    "br:mignonez:noun",
     "br:tad:noun"
   ],
   "family/general": [
@@ -625,6 +630,9 @@
     "br:merc-h-1:noun",
     "br:mignon:noun",
     "br:tad:noun"
+  ],
+  "family/relationships": [
+    "br:mignonez:noun"
   ],
   "food": [
     "br:amann-1:noun",
@@ -738,12 +746,16 @@
     "br:saoz-1:adjective",
     "br:spagn-1:noun",
     "br:stadou-unanet-1:noun",
+    "br:straed:noun",
     "br:svedad-1:noun",
     "br:svedat-1:adjective",
     "br:sveden-1:noun",
     "br:ukraina-1:noun",
     "br:ukrainad-1:noun",
     "br:ukrainat-1:adjective"
+  ],
+  "geography/general": [
+    "br:straed:noun"
   ],
   "geography/nationalities_languages": [
     "br:belgia-1:noun",
@@ -786,6 +798,7 @@
   ],
   "grammar": [
     "br:a:particle",
+    "br:abalamour:conjunction",
     "br:ar-1:determiner",
     "br:atav-1:adverb",
     "br:breman-1:adverb",
@@ -801,6 +814,7 @@
     "br:gant-1:preposition",
     "br:ha-1:conjunction",
     "br:he:determiner",
+    "br:hep:preposition",
     "br:ho:determiner",
     "br:holl:determiner",
     "br:hor:determiner",
@@ -816,14 +830,27 @@
     "br:o:determiner",
     "br:pe-1:conjunction",
     "br:pe:determiner",
+    "br:pegoulz:adverb",
+    "br:pelec-h:adverb",
+    "br:penaos:adverb",
     "br:pep:determiner",
+    "br:perak:adverb",
+    "br:petra:pronoun",
+    "br:piv:pronoun",
     "br:ra:particle",
     "br:rak-1:conjunction",
     "br:ur-1:determiner",
     "br:war-1:preposition",
     "br:ya:particle"
   ],
+  "grammar/adverbs": [
+    "br:pegoulz:adverb",
+    "br:pelec-h:adverb",
+    "br:penaos:adverb",
+    "br:perak:adverb"
+  ],
   "grammar/conjunctions_connectors": [
+    "br:abalamour:conjunction",
     "br:atav-1:adverb",
     "br:breman-1:adverb",
     "br:dec-h-1:adverb",
@@ -850,6 +877,7 @@
     "br:eus-1:preposition",
     "br:evit-1:preposition",
     "br:gant-1:preposition",
+    "br:hep:preposition",
     "br:war-1:preposition"
   ],
   "grammar/pronouns": [
@@ -866,6 +894,8 @@
     "br:o:determiner",
     "br:pe:determiner",
     "br:pep:determiner",
+    "br:petra:pronoun",
+    "br:piv:pronoun",
     "br:ur-1:determiner"
   ],
   "health": [
@@ -897,19 +927,30 @@
     "br:armel-1:noun",
     "br:bevan-1:verb",
     "br:dilec-hian-1:verb",
+    "br:garaj:noun",
     "br:ger:noun",
     "br:gwele:noun",
     "br:kador:noun",
+    "br:kambr-gwele:noun",
+    "br:kambr:noun",
+    "br:kegin:noun",
+    "br:korzenn:noun",
     "br:lakaat-1:verb",
     "br:liorzh:noun",
     "br:lous-1:adjective",
     "br:naet-1:adjective",
     "br:naetaat-1:verb",
     "br:pellgomz:noun",
+    "br:ranndi:noun",
     "br:ratrean-1:verb",
+    "br:sal-dour:noun",
+    "br:salons:noun",
     "br:stilo:noun",
     "br:taol:noun",
     "br:walc-hin-1:verb"
+  ],
+  "housing/building_types": [
+    "br:ranndi:noun"
   ],
   "housing/daily_life": [
     "br:bevan-1:verb"
@@ -932,13 +973,32 @@
     "br:walc-hin-1:verb"
   ],
   "housing/rooms_spaces": [
-    "br:liorzh:noun"
+    "br:garaj:noun",
+    "br:kambr-gwele:noun",
+    "br:kambr:noun",
+    "br:kegin:noun",
+    "br:korzenn:noun",
+    "br:liorzh:noun",
+    "br:sal-dour:noun",
+    "br:salons:noun"
   ],
   "media": [
     "br:arvestin-1:verb"
   ],
   "media/general": [
     "br:arvestin-1:verb"
+  ],
+  "navigation": [
+    "br:dehou:adverb",
+    "br:kleiz:adverb",
+    "br:pell:adverb",
+    "br:tost:adverb"
+  ],
+  "navigation/general": [
+    "br:dehou:adverb",
+    "br:kleiz:adverb",
+    "br:pell:adverb",
+    "br:tost:adverb"
   ],
   "numbers": [
     "br:chwech-ha-daou-ugent:number",
@@ -1183,47 +1243,87 @@
     "br:pobl:noun"
   ],
   "time": [
+    "br:abretaer:noun",
+    "br:amzer-vreman:noun",
     "br:amzer:noun",
+    "br:bloaz:noun",
+    "br:bloaziek:adjective",
     "br:chwevrer:noun",
+    "br:dazont:noun",
+    "br:deiz-ha-bloaz:noun",
     "br:deiz:noun",
+    "br:deiziad:noun",
+    "br:deiziadur:noun",
+    "br:den-an-noz:noun",
+    "br:devezh-labour:noun",
+    "br:dibenn-sizhun:noun",
     "br:diskar-amzer:noun",
     "br:du:noun",
+    "br:e-pad-an-deiz:phrase",
+    "br:e-pad-an-noz:phrase",
     "br:ebrel:noun",
+    "br:eilenn:noun",
+    "br:endervezh:noun",
     "br:eost:noun",
+    "br:eur:noun",
+    "br:fenoz:adverb",
     "br:genver:noun",
     "br:goanv:noun",
+    "br:gouel:noun",
     "br:gouere:noun",
+    "br:goulou-deiz:noun",
     "br:gwener:noun",
     "br:gwengolo:noun",
     "br:hanv:noun",
     "br:here:noun",
     "br:hiziv:adverb",
     "br:kerzu:noun",
+    "br:koulz-amzerel:adjective",
     "br:kousket-1:verb",
     "br:lun:noun",
     "br:mae:noun",
+    "br:mare:noun",
     "br:mehefin:noun",
     "br:mercher:noun",
     "br:meurzh-miz:noun",
     "br:meurzh:noun",
     "br:mintin:noun",
+    "br:miz:noun",
+    "br:miziek:adjective",
+    "br:munutenn:noun",
     "br:nevez-amzer:noun",
     "br:noz:noun",
+    "br:pemdeziek:adjective",
     "br:sadorn:noun",
     "br:sizhun:noun",
+    "br:sizhuniek:adjective",
     "br:sul:noun",
     "br:tenvalijenn:noun",
+    "br:tremened:noun",
+    "br:vakansou:noun",
     "br:warc-hoazh:adverb",
     "br:yaou:noun"
   ],
   "time/days_months_seasons": [
+    "br:amzer-vreman:noun",
+    "br:amzer:noun",
     "br:chwevrer:noun",
+    "br:dazont:noun",
+    "br:deiz-ha-bloaz:noun",
+    "br:deiz:noun",
+    "br:deiziad:noun",
+    "br:deiziadur:noun",
+    "br:devezh-labour:noun",
+    "br:dibenn-sizhun:noun",
     "br:diskar-amzer:noun",
     "br:du:noun",
     "br:ebrel:noun",
+    "br:endervezh:noun",
     "br:eost:noun",
+    "br:fenoz:adverb",
     "br:genver:noun",
     "br:goanv:noun",
+    "br:gouel:noun",
     "br:gouere:noun",
     "br:gwener:noun",
     "br:gwengolo:noun",
@@ -1232,25 +1332,59 @@
     "br:kerzu:noun",
     "br:lun:noun",
     "br:mae:noun",
+    "br:mare:noun",
     "br:mehefin:noun",
     "br:mercher:noun",
     "br:meurzh-miz:noun",
     "br:meurzh:noun",
+    "br:miz:noun",
     "br:nevez-amzer:noun",
     "br:sadorn:noun",
+    "br:sizhun:noun",
     "br:sul:noun",
+    "br:tremened:noun",
+    "br:vakansou:noun",
     "br:yaou:noun"
   ],
+  "time/frequency_duration": [
+    "br:bloaziek:adjective",
+    "br:miziek:adjective",
+    "br:pemdeziek:adjective",
+    "br:sizhuniek:adjective"
+  ],
   "time/general": [
-    "br:amzer:noun",
-    "br:deiz:noun",
+    "br:abretaer:noun",
+    "br:den-an-noz:noun",
+    "br:eilenn:noun",
+    "br:eur:noun",
     "br:hiziv:adverb",
     "br:kousket-1:verb",
     "br:mintin:noun",
+    "br:munutenn:noun",
     "br:noz:noun",
-    "br:sizhun:noun",
     "br:tenvalijenn:noun",
     "br:warc-hoazh:adverb"
+  ],
+  "time/time_periods": [
+    "br:bloaz:noun",
+    "br:e-pad-an-deiz:phrase",
+    "br:e-pad-an-noz:phrase",
+    "br:goulou-deiz:noun",
+    "br:koulz-amzerel:adjective"
+  ],
+  "transport": [
+    "br:bus:noun",
+    "br:marc-h-houarn:noun",
+    "br:metro:noun",
+    "br:taksi:noun",
+    "br:ti-gar:noun"
+  ],
+  "transport/general": [
+    "br:bus:noun",
+    "br:marc-h-houarn:noun",
+    "br:metro:noun",
+    "br:taksi:noun",
+    "br:ti-gar:noun"
   ],
   "travel": [
     "br:alamagn:noun",
@@ -1324,6 +1458,7 @@
   "work": [
     "br:arc-hant:noun",
     "br:bizskrivan-1:verb",
+    "br:burev:noun",
     "br:keginer-1:noun",
     "br:kelenner:noun",
     "br:labour:noun",
@@ -1340,7 +1475,8 @@
     "br:medisin:noun"
   ],
   "work/office_business": [
-    "br:bizskrivan-1:verb"
+    "br:bizskrivan-1:verb",
+    "br:burev:noun"
   ],
   "work/professions_jobs": [
     "br:micher:noun"

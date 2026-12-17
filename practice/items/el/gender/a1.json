@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "A1",
-  "count": 531,
+  "count": 545,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1336,8 +1336,8 @@
       "stimulus": {
         "text": "άνοιξη",
         "emoji": "🌱",
-        "definition": "η εποχή μετά τον χειμώνα",
-        "example": "Η άνοιξη είναι όμορφη εποχή."
+        "definition": "η εποχή μετά τον χειμώνα και πριν το καλοκαίρι",
+        "example": "Την άνοιξη τα λουλούδια μεγαλώνουν."
       },
       "options": [
         {
@@ -1358,11 +1358,11 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« άνοιξη » is feminine. Example: Η άνοιξη είναι όμορφη εποχή.",
+      "explain": "« άνοιξη » is feminine. Example: Την άνοιξη τα λουλούδια μεγαλώνουν.",
       "source": {
         "entry": "el:anoixi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%AC%CE%BD%CE%BF%CE%B9%CE%BE%CE%B7",
@@ -2510,8 +2510,8 @@
       "stimulus": {
         "text": "χειμώνας",
         "emoji": "❄️",
-        "definition": "η πιο κρύα εποχή του έτους",
-        "example": "Το χειμώνα κάνει πολύ κρύο."
+        "definition": "η εποχή μετά το φθινόπωρο και πριν την άνοιξη",
+        "example": "Τον χειμώνα κάνει κρύο."
       },
       "options": [
         {
@@ -2532,11 +2532,11 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« χειμώνας » is masculine. Example: Το χειμώνα κάνει πολύ κρύο.",
+      "explain": "« χειμώνας » is masculine. Example: Τον χειμώνα κάνει κρύο.",
       "source": {
         "entry": "el:cheimonas:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CF%87%CE%B5%CE%B9%CE%BC%CF%8E%CE%BD%CE%B1%CF%82",
@@ -3221,7 +3221,7 @@
       "source": {
         "entry": "el:chronos:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CF%87%CF%81%CF%8C%CE%BD%CE%BF%CF%82",
@@ -3229,7 +3229,7 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -3767,6 +3767,55 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:diadromos:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "διάδρομος",
+        "emoji": "🚪",
+        "definition": "χώρος που συνδέει δωμάτια",
+        "example": "Ο διάδρομος οδηγεί στην κουζίνα."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« διάδρομος » is masculine. Example: Ο διάδρομος οδηγεί στην κουζίνα.",
+      "source": {
+        "entry": "el:diadromos:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%AC%CE%B4%CF%81%CE%BF%CE%BC%CE%BF%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -5197,8 +5246,8 @@
       "stimulus": {
         "text": "εποχή",
         "emoji": "🍂",
-        "definition": "Μια περίοδος του χρόνου, όπως το καλοκαίρι.",
-        "example": "Το φθινόπωρο είναι ωραία εποχή."
+        "definition": "μία από τις τέσσερις περιόδους του έτους",
+        "example": "Η άνοιξη είναι η αγαπημένη μου εποχή."
       },
       "options": [
         {
@@ -5219,11 +5268,11 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« εποχή » is feminine. Example: Το φθινόπωρο είναι ωραία εποχή.",
+      "explain": "« εποχή » is feminine. Example: Η άνοιξη είναι η αγαπημένη μου εποχή.",
       "source": {
         "entry": "el:epochi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time/time_periods.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CE%BF%CF%87%CE%AE",
@@ -5231,7 +5280,7 @@
       },
       "tags": [
         "time",
-        "time_periods"
+        "days_months_seasons"
       ]
     },
     {
@@ -5625,6 +5674,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:etos:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "έτος",
+        "definition": "Χρονικό διάστημα δώδεκα μηνών.",
+        "example": "Το νέο έτος αρχίζει τον Ιανουάριο."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« έτος » is neuter. Example: Το νέο έτος αρχίζει τον Ιανουάριο.",
+      "source": {
+        "entry": "el:etos:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%AD%CF%84%CE%BF%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:evdomada:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -5661,7 +5758,7 @@
       "source": {
         "entry": "el:evdomada:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B5%CE%B2%CE%B4%CE%BF%CE%BC%CE%AC%CE%B4%CE%B1",
@@ -5669,7 +5766,7 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -5915,6 +6012,54 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:filenada:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "φιλενάδα",
+        "definition": "φίλη κοπέλα",
+        "example": "Η φιλενάδα μου μένει εδώ."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« φιλενάδα » is feminine. Example: Η φιλενάδα μου μένει εδώ.",
+      "source": {
+        "entry": "el:filenada:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%86%CE%B9%CE%BB%CE%B5%CE%BD%CE%AC%CE%B4%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -6563,7 +6708,7 @@
       "stimulus": {
         "text": "φθινόπωρο",
         "emoji": "🍂",
-        "definition": "η εποχή μετά το καλοκαίρι",
+        "definition": "η εποχή μετά το καλοκαίρι και πριν τον χειμώνα",
         "example": "Το φθινόπωρο πέφτουν τα φύλλα."
       },
       "options": [
@@ -6589,7 +6734,7 @@
       "source": {
         "entry": "el:fthinoporo:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CF%86%CE%B8%CE%B9%CE%BD%CF%8C%CF%80%CF%89%CF%81%CE%BF",
@@ -7138,6 +7283,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:giorti:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "γιορτή",
+        "definition": "Εκδήλωση μεγάλης χαράς και ενθουσιασμού.",
+        "example": "Κάθε μέρα μαζί σου μοιάζει με αληθινή γιορτή."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« γιορτή » is feminine. Example: Κάθε μέρα μαζί σου μοιάζει με αληθινή γιορτή.",
+      "source": {
+        "entry": "el:giorti:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B3%CE%B9%CE%BF%CF%81%CF%84%CE%AE",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:gios:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -7523,6 +7716,55 @@
       "tags": [
         "health",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:goneas:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "γονέας",
+        "emoji": "👨‍👩‍👧",
+        "definition": "άτομο που έχει παιδί",
+        "example": "Ο γονέας φροντίζει το παιδί."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« γονέας » is masculine. Example: Ο γονέας φροντίζει το παιδί.",
+      "source": {
+        "entry": "el:goneas:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B3%CE%BF%CE%BD%CE%AD%CE%B1%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -8443,7 +8685,7 @@
       "source": {
         "entry": "el:imera:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B7%CE%BC%CE%AD%CF%81%CE%B1",
@@ -8451,7 +8693,105 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:imerologio:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ημερολόγιο",
+        "emoji": "🗓️",
+        "definition": "Τις ημέρες και τους μήνες του έτους.",
+        "example": "Κοιτάζω το ημερολόγιο για τις διακοπές."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« ημερολόγιο » is neuter. Example: Κοιτάζω το ημερολόγιο για τις διακοπές.",
+      "source": {
+        "entry": "el:imerologio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B7%CE%BC%CE%B5%CF%81%CE%BF%CE%BB%CF%8C%CE%B3%CE%B9%CE%BF",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:imerominia:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ημερομηνία",
+        "emoji": "📅",
+        "definition": "Την ημέρα, τον μήνα και το έτος.",
+        "example": "Ποια είναι η σημερινή ημερομηνία;"
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ημερομηνία » is feminine. Example: Ποια είναι η σημερινή ημερομηνία;",
+      "source": {
+        "entry": "el:imerominia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B7%CE%BC%CE%B5%CF%81%CE%BF%CE%BC%CE%B7%CE%BD%CE%AF%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -8954,8 +9294,8 @@
       "stimulus": {
         "text": "καλοκαίρι",
         "emoji": "☀️",
-        "definition": "η πιο θερμή εποχή του έτους",
-        "example": "Το καλοκαίρι πάμε στη θάλασσα."
+        "definition": "η εποχή μετά την άνοιξη και πριν το φθινόπωρο",
+        "example": "Το καλοκαίρι κάνει ζέστη."
       },
       "options": [
         {
@@ -8976,11 +9316,11 @@
         }
       ],
       "answer": "neuter",
-      "explain": "« καλοκαίρι » is neuter. Example: Το καλοκαίρι πάμε στη θάλασσα.",
+      "explain": "« καλοκαίρι » is neuter. Example: Το καλοκαίρι κάνει ζέστη.",
       "source": {
         "entry": "el:kalokairi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CE%BB%CE%BF%CE%BA%CE%B1%CE%AF%CF%81%CE%B9",
@@ -9719,6 +10059,55 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:kathimerini:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "καθημερινή",
+        "emoji": "📅",
+        "definition": "ημέρα από Δευτέρα έως Παρασκευή",
+        "example": "Η Δευτέρα είναι καθημερινή."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« καθημερινή » is feminine. Example: Η Δευτέρα είναι καθημερινή.",
+      "source": {
+        "entry": "el:kathimerini:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CE%B8%CE%B7%CE%BC%CE%B5%CF%81%CE%B9%CE%BD%CE%AE",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -11522,6 +11911,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:krevatokamara:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "κρεβατοκάμαρα",
+        "emoji": "🛏️",
+        "definition": "δωμάτιο για ύπνο",
+        "example": "Η κρεβατοκάμαρα είναι μεγάλη."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« κρεβατοκάμαρα » is feminine. Example: Η κρεβατοκάμαρα είναι μεγάλη.",
+      "source": {
+        "entry": "el:krevatokamara:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CF%81%CE%B5%CE%B2%CE%B1%CF%84%CE%BF%CE%BA%CE%AC%CE%BC%CE%B1%CF%81%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:kryo:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -12940,6 +13378,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:mellon:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "μέλλον",
+        "emoji": "🔮",
+        "definition": "ο χρόνος που έρχεται",
+        "example": "Το μέλλον είναι αβέβαιο."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« μέλλον » is neuter. Example: Το μέλλον είναι αβέβαιο.",
+      "source": {
+        "entry": "el:mellon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CE%AD%CE%BB%CE%BB%CE%BF%CE%BD",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:menoy:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -13658,7 +14145,7 @@
       "source": {
         "entry": "el:minas:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%BC%CE%AE%CE%BD%CE%B1%CF%82",
@@ -13666,7 +14153,7 @@
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -16892,6 +17379,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:parelthon:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "παρελθόν",
+        "emoji": "⌛",
+        "definition": "Ο χρόνος που έχει ήδη περάσει.",
+        "example": "Δεν θέλω να σκέφτομαι το παρελθόν."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« παρελθόν » is neuter. Example: Δεν θέλω να σκέφτομαι το παρελθόν.",
+      "source": {
+        "entry": "el:parelthon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CF%81%CE%B5%CE%BB%CE%B8%CF%8C%CE%BD",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:parko:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -16937,6 +17473,55 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:paron:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "παρόν",
+        "emoji": "⌛",
+        "definition": "ο χρόνος που ζούμε τώρα",
+        "example": "Ζούμε στο παρόν."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« παρόν » is neuter. Example: Ζούμε στο παρόν.",
+      "source": {
+        "entry": "el:paron:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CF%81%CF%8C%CE%BD",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -20645,6 +21230,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:savvatokyriako:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "σαββατοκύριακο",
+        "emoji": "📅",
+        "definition": "Το Σάββατο και η Κυριακή.",
+        "example": "Το σαββατοκύριακο ξεκουράζομαι."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« σαββατοκύριακο » is neuter. Example: Το σαββατοκύριακο ξεκουράζομαι.",
+      "source": {
+        "entry": "el:savvatokyriako:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CE%B1%CE%B2%CE%B2%CE%B1%CF%84%CE%BF%CE%BA%CF%8D%CF%81%CE%B9%CE%B1%CE%BA%CE%BF",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:schedio:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -23276,6 +23910,55 @@
       "tags": [
         "technology",
         "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:tilefono:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "τηλέφωνο",
+        "emoji": "☎️",
+        "definition": "Μια συσκευή για να μιλάς με κάποιον που είναι μακριά.",
+        "example": "Το τηλέφωνο χτυπάει."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« τηλέφωνο » is neuter. Example: Το τηλέφωνο χτυπάει.",
+      "source": {
+        "entry": "el:tilefono:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CE%B7%CE%BB%CE%AD%CF%86%CF%89%CE%BD%CE%BF",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
       ]
     },
     {

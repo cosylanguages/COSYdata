@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A1",
-  "count": 531,
+  "count": 545,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1282,7 +1282,7 @@
       "stimulus": {
         "text": "άνοιξη",
         "emoji": "🌱",
-        "definition": "η εποχή μετά τον χειμώνα"
+        "definition": "η εποχή μετά τον χειμώνα και πριν το καλοκαίρι"
       },
       "options": [
         {
@@ -1303,11 +1303,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« άνοιξη » has a singular and a plural: « ανοίξεις ». Example: Η άνοιξη είναι όμορφη εποχή.",
+      "explain": "« άνοιξη » has a singular and a plural: « ανοίξεις ». Example: Την άνοιξη τα λουλούδια μεγαλώνουν.",
       "source": {
         "entry": "el:anoixi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%AC%CE%BD%CE%BF%CE%B9%CE%BE%CE%B7"
@@ -2408,7 +2408,7 @@
       "stimulus": {
         "text": "χειμώνας",
         "emoji": "❄️",
-        "definition": "η πιο κρύα εποχή του έτους"
+        "definition": "η εποχή μετά το φθινόπωρο και πριν την άνοιξη"
       },
       "options": [
         {
@@ -2429,11 +2429,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« χειμώνας » has a singular and a plural: « χειμώνες ». Example: Το χειμώνα κάνει πολύ κρύο.",
+      "explain": "« χειμώνας » has a singular and a plural: « χειμώνες ». Example: Τον χειμώνα κάνει κρύο.",
       "source": {
         "entry": "el:cheimonas:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CF%87%CE%B5%CE%B9%CE%BC%CF%8E%CE%BD%CE%B1%CF%82"
@@ -3090,14 +3090,14 @@
       "source": {
         "entry": "el:chronos:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CF%87%CF%81%CF%8C%CE%BD%CE%BF%CF%82"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -3613,6 +3613,53 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:diadromos:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "διάδρομος",
+        "emoji": "🚪",
+        "definition": "χώρος που συνδέει δωμάτια"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« διάδρομος » has a singular and a plural: « διάδρομοι ». Example: Ο διάδρομος οδηγεί στην κουζίνα.",
+      "source": {
+        "entry": "el:diadromos:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%AC%CE%B4%CF%81%CE%BF%CE%BC%CE%BF%CF%82"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -4985,7 +5032,7 @@
       "stimulus": {
         "text": "εποχή",
         "emoji": "🍂",
-        "definition": "Μια περίοδος του χρόνου, όπως το καλοκαίρι."
+        "definition": "μία από τις τέσσερις περιόδους του έτους"
       },
       "options": [
         {
@@ -5006,18 +5053,18 @@
         }
       ],
       "answer": "both",
-      "explain": "« εποχή » has a singular and a plural: « εποχές ». Example: Το φθινόπωρο είναι ωραία εποχή.",
+      "explain": "« εποχή » has a singular and a plural: « εποχές ». Example: Η άνοιξη είναι η αγαπημένη μου εποχή.",
       "source": {
         "entry": "el:epochi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time/time_periods.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CE%BF%CF%87%CE%AE"
       },
       "tags": [
         "time",
-        "time_periods"
+        "days_months_seasons"
       ]
     },
     {
@@ -5395,6 +5442,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:etos:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "έτος",
+        "definition": "Χρονικό διάστημα δώδεκα μηνών."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« έτος » has a singular and a plural: « έτη ». Example: Το νέο έτος αρχίζει τον Ιανουάριο.",
+      "source": {
+        "entry": "el:etos:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%AD%CF%84%CE%BF%CF%82"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:evdomada:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -5430,14 +5523,14 @@
       "source": {
         "entry": "el:evdomada:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B5%CE%B2%CE%B4%CE%BF%CE%BC%CE%AC%CE%B4%CE%B1"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -5673,6 +5766,52 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:filenada:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "φιλενάδα",
+        "definition": "φίλη κοπέλα"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« φιλενάδα » has a singular and a plural: « φιλενάδες ». Example: Η φιλενάδα μου μένει εδώ.",
+      "source": {
+        "entry": "el:filenada:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%86%CE%B9%CE%BB%CE%B5%CE%BD%CE%AC%CE%B4%CE%B1"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -6295,7 +6434,7 @@
       "stimulus": {
         "text": "φθινόπωρο",
         "emoji": "🍂",
-        "definition": "η εποχή μετά το καλοκαίρι"
+        "definition": "η εποχή μετά το καλοκαίρι και πριν τον χειμώνα"
       },
       "options": [
         {
@@ -6320,7 +6459,7 @@
       "source": {
         "entry": "el:fthinoporo:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CF%86%CE%B8%CE%B9%CE%BD%CF%8C%CF%80%CF%89%CF%81%CE%BF"
@@ -6846,6 +6985,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:giorti:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "γιορτή",
+        "definition": "Εκδήλωση μεγάλης χαράς και ενθουσιασμού."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« γιορτή » has a singular and a plural: « γιορτές ». Example: Κάθε μέρα μαζί σου μοιάζει με αληθινή γιορτή.",
+      "source": {
+        "entry": "el:giorti:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B3%CE%B9%CE%BF%CF%81%CF%84%CE%AE"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:gios:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -7215,6 +7400,53 @@
       "tags": [
         "health",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:goneas:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "γονέας",
+        "emoji": "👨‍👩‍👧",
+        "definition": "άτομο που έχει παιδί"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« γονέας » has a singular and a plural: « γονείς ». Example: Ο γονέας φροντίζει το παιδί.",
+      "source": {
+        "entry": "el:goneas:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B3%CE%BF%CE%BD%CE%AD%CE%B1%CF%82"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -8098,14 +8330,108 @@
       "source": {
         "entry": "el:imera:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B7%CE%BC%CE%AD%CF%81%CE%B1"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:imerologio:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ημερολόγιο",
+        "emoji": "🗓️",
+        "definition": "Τις ημέρες και τους μήνες του έτους."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ημερολόγιο » has a singular and a plural: « ημερολόγια ». Example: Κοιτάζω το ημερολόγιο για τις διακοπές.",
+      "source": {
+        "entry": "el:imerologio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B7%CE%BC%CE%B5%CF%81%CE%BF%CE%BB%CF%8C%CE%B3%CE%B9%CE%BF"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:imerominia:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ημερομηνία",
+        "emoji": "📅",
+        "definition": "Την ημέρα, τον μήνα και το έτος."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ημερομηνία » has a singular and a plural: « ημερομηνίες ». Example: Ποια είναι η σημερινή ημερομηνία;",
+      "source": {
+        "entry": "el:imerominia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B7%CE%BC%CE%B5%CF%81%CE%BF%CE%BC%CE%B7%CE%BD%CE%AF%CE%B1"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -8588,7 +8914,7 @@
       "stimulus": {
         "text": "καλοκαίρι",
         "emoji": "☀️",
-        "definition": "η πιο θερμή εποχή του έτους"
+        "definition": "η εποχή μετά την άνοιξη και πριν το φθινόπωρο"
       },
       "options": [
         {
@@ -8609,11 +8935,11 @@
         }
       ],
       "answer": "both",
-      "explain": "« καλοκαίρι » has a singular and a plural: « καλοκαίρια ». Example: Το καλοκαίρι πάμε στη θάλασσα.",
+      "explain": "« καλοκαίρι » has a singular and a plural: « καλοκαίρια ». Example: Το καλοκαίρι κάνει ζέστη.",
       "source": {
         "entry": "el:kalokairi:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CE%BB%CE%BF%CE%BA%CE%B1%CE%AF%CF%81%CE%B9"
@@ -9321,6 +9647,53 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:kathimerini:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "καθημερινή",
+        "emoji": "📅",
+        "definition": "ημέρα από Δευτέρα έως Παρασκευή"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« καθημερινή » has a singular and a plural: « καθημερινές ». Example: Η Δευτέρα είναι καθημερινή.",
+      "source": {
+        "entry": "el:kathimerini:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CE%B8%CE%B7%CE%BC%CE%B5%CF%81%CE%B9%CE%BD%CE%AE"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -11050,6 +11423,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:krevatokamara:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "κρεβατοκάμαρα",
+        "emoji": "🛏️",
+        "definition": "δωμάτιο για ύπνο"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« κρεβατοκάμαρα » has a singular and a plural: « κρεβατοκάμαρες ». Example: Η κρεβατοκάμαρα είναι μεγάλη.",
+      "source": {
+        "entry": "el:krevatokamara:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CF%81%CE%B5%CE%B2%CE%B1%CF%84%CE%BF%CE%BA%CE%AC%CE%BC%CE%B1%CF%81%CE%B1"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:kryo:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -12410,6 +12830,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:mellon:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "μέλλον",
+        "emoji": "🔮",
+        "definition": "ο χρόνος που έρχεται"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« μέλλον » is uncountable, so it is used in the singular only. Example: Το μέλλον είναι αβέβαιο.",
+      "source": {
+        "entry": "el:mellon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CE%AD%CE%BB%CE%BB%CE%BF%CE%BD"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:menoy:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -13099,14 +13566,14 @@
       "source": {
         "entry": "el:minas:noun",
         "repo": "COSYdata",
-        "path": "vocabulary/el/a1/time.json"
+        "path": "vocabulary/el/a1/days_months_seasons.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%BC%CE%AE%CE%BD%CE%B1%CF%82"
       },
       "tags": [
         "time",
-        "general"
+        "days_months_seasons"
       ]
     },
     {
@@ -16200,6 +16667,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:parelthon:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "παρελθόν",
+        "emoji": "⌛",
+        "definition": "Ο χρόνος που έχει ήδη περάσει."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« παρελθόν » is uncountable, so it is used in the singular only. Example: Δεν θέλω να σκέφτομαι το παρελθόν.",
+      "source": {
+        "entry": "el:parelthon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CF%81%CE%B5%CE%BB%CE%B8%CF%8C%CE%BD"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:parko:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -16243,6 +16757,53 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:paron:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "παρόν",
+        "emoji": "⌛",
+        "definition": "ο χρόνος που ζούμε τώρα"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« παρόν » is uncountable, so it is used in the singular only. Example: Ζούμε στο παρόν.",
+      "source": {
+        "entry": "el:paron:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%B1%CF%81%CF%8C%CE%BD"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {
@@ -19799,6 +20360,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:savvatokyriako:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "σαββατοκύριακο",
+        "emoji": "📅",
+        "definition": "Το Σάββατο και η Κυριακή."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« σαββατοκύριακο » has a singular and a plural: « σαββατοκύριακα ». Example: Το σαββατοκύριακο ξεκουράζομαι.",
+      "source": {
+        "entry": "el:savvatokyriako:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CE%B1%CE%B2%CE%B2%CE%B1%CF%84%CE%BF%CE%BA%CF%8D%CF%81%CE%B9%CE%B1%CE%BA%CE%BF"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:schedio:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -22322,6 +22930,53 @@
       "tags": [
         "technology",
         "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:tilefono:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "τηλέφωνο",
+        "emoji": "☎️",
+        "definition": "Μια συσκευή για να μιλάς με κάποιον που είναι μακριά."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« τηλέφωνο » has a singular and a plural: « τηλέφωνα ». Example: Το τηλέφωνο χτυπάει.",
+      "source": {
+        "entry": "el:tilefono:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CE%B7%CE%BB%CE%AD%CF%86%CF%89%CE%BD%CE%BF"
+      },
+      "tags": [
+        "communication",
+        "general"
       ]
     },
     {

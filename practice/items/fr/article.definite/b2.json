@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.definite",
   "level": "B2",
-  "count": 246,
+  "count": 247,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1261,6 +1261,46 @@
       "tags": [
         "Communication",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:contribution:noun#article:definite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.article.definite",
+      "format": "choice",
+      "prompt": "Choose the definite article.",
+      "stimulus": {
+        "text": "___ contribution",
+        "emoji": "🤝",
+        "transcription": "/kɔ̃.tʁi.by.sjɔ̃/",
+        "definition": "ce que l’on apporte à un résultat"
+      },
+      "options": [
+        {
+          "value": "le",
+          "label": "le"
+        },
+        {
+          "value": "la",
+          "label": "la"
+        }
+      ],
+      "answer": "la",
+      "explain": "« contribution » is feminine, so « la contribution ». Example: Sa contribution est importante.",
+      "source": {
+        "entry": "fr:contribution:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=contribution"
+      },
+      "tags": [
+        "work",
+        "general"
       ]
     },
     {

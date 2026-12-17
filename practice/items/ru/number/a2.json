@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "A2",
-  "count": 506,
+  "count": 510,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2860,6 +2860,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:dnevnoe-vremya:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "дневное время",
+        "definition": "часть суток, когда светло"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« дневное время » is uncountable, so it is used in the singular only. Example: Днём — это дневное время.",
+      "source": {
+        "entry": "ru:dnevnoe-vremya:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:dnevnoy-svet:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "дневной свет",
+        "definition": "естественное освещение в течение дня"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« дневной свет » is uncountable, so it is used in the singular only. Example: В комнате много дневного света.",
+      "source": {
+        "entry": "ru:dnevnoy-svet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%BE%D0%B9%20%D1%81%D0%B2%D0%B5%D1%82"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:dogovor:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -3507,53 +3599,6 @@
       "tags": [
         "objects",
         "personal_items"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "ru:eda:noun#number",
-      "owner": "COSYdata",
-      "lang": "ru",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "еда",
-        "emoji": "🍲",
-        "definition": "Всё, что человек ест."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "singular",
-      "explain": "« еда » is uncountable, so it is used in the singular only. Example: В холодильнике нет еды.",
-      "source": {
-        "entry": "ru:eda:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/ru/a2/food.json"
-      },
-      "links": {
-        "entry": "vocabulary/ru/index.html?word=%D0%B5%D0%B4%D0%B0"
-      },
-      "tags": [
-        "food",
-        "general"
       ]
     },
     {
@@ -10855,6 +10900,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:nochnoe-vremya:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ночное время",
+        "definition": "часть суток, когда темно"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ночное время » is uncountable, so it is used in the singular only. Example: Ночью — это ночное время.",
+      "source": {
+        "entry": "ru:nochnoe-vremya:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%BE%D1%87%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:noutbuk-dlya-raboty:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -17738,6 +17829,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:sova:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "сова",
+        "definition": "человек, который поздно ложится спать"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« сова » has a singular and a plural: « совы ». Example: Мой брат — сова.",
+      "source": {
+        "entry": "ru:sova:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D0%BE%D0%B2%D0%B0"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:soveshchaniye:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -23392,6 +23529,52 @@
       "tags": [
         "weather",
         "precipitation_sky"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:zhavoronok:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "жаворонок",
+        "definition": "человек, который рано встаёт"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« жаворонок » has a singular and a plural: « жаворонки ». Example: Она — жаворонок.",
+      "source": {
+        "entry": "ru:zhavoronok:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B6%D0%B0%D0%B2%D0%BE%D1%80%D0%BE%D0%BD%D0%BE%D0%BA"
+      },
+      "tags": [
+        "time",
+        "general"
       ]
     },
     {

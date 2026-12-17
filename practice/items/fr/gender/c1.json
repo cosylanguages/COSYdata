@@ -4,8 +4,54 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "C1",
-  "count": 111,
+  "count": 141,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:acquisition:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "acquisition",
+        "emoji": "🏷️",
+        "transcription": "/akizisjɔ̃/",
+        "definition": "processus d’obtention de quelque chose; achat d’une entreprise",
+        "example": "L’acquisition de la start-up a coûté 4,2 milliards de dollars."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« acquisition » is feminine. Example: L’acquisition de la start-up a coûté 4,2 milliards de dollars.",
+      "source": {
+        "entry": "fr:acquisition:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/affaires--commerce.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=acquisition",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Affaires & Commerce",
+        "Général"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "fr:acuite:noun#gender",
@@ -98,6 +144,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:adversite:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "adversité",
+        "emoji": "🌧️",
+        "transcription": "/advɛʁsite/",
+        "definition": "situation difficile ou désagréable",
+        "example": "Elle a montré une force remarquable face à l’adversité."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« adversité » is feminine. Example: Elle a montré une force remarquable face à l’adversité.",
+      "source": {
+        "entry": "fr:adversite:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/emotions--sentiments.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=adversit%C3%A9",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Émotions & Sentiments",
+        "Sentiments négatifs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:agent-conversationnel:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -144,6 +236,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:agregat:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "agrégat",
+        "emoji": "➕",
+        "transcription": "/aɡʁeɡa/",
+        "definition": "total ou montant combiné",
+        "example": "L’agrégat des scores détermine votre classement final."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« agrégat » is masculine. Example: L’agrégat des scores détermine votre classement final.",
+      "source": {
+        "entry": "fr:agregat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=agr%C3%A9gat",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Science",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:algorithme:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -186,6 +324,144 @@
       "tags": [
         "Technologie & Médias",
         "Intelligence artificielle"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:allegation:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "allégation",
+        "emoji": "🗣️",
+        "transcription": "/aleɡasjɔ̃/",
+        "definition": "affirmation selon laquelle quelqu’un a fait quelque chose de mal, sans preuve",
+        "example": "Le ministre a nié toutes les allégations de corruption."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« allégation » is feminine. Example: Le ministre a nié toutes les allégations de corruption.",
+      "source": {
+        "entry": "fr:allegation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/droit--justice.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=all%C3%A9gation",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Droit & Justice",
+        "Système juridique"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:anecdote:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "anecdote",
+        "emoji": "💬",
+        "transcription": "/anɛkdɔt/",
+        "definition": "courte histoire personnelle intéressante",
+        "example": "Il a commencé la présentation par une anecdote sur son premier jour dans l’entreprise."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« anecdote » is feminine. Example: Il a commencé la présentation par une anecdote sur son premier jour dans l’entreprise.",
+      "source": {
+        "entry": "fr:anecdote:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=anecdote",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Communication",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:anomalie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "anomalie",
+        "emoji": "📊",
+        "transcription": "/anɔmali/",
+        "definition": "chose différente de ce qui est normal ou attendu",
+        "example": "Le pic de température en février était une anomalie statistique."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« anomalie » is feminine. Example: Le pic de température en février était une anomalie statistique.",
+      "source": {
+        "entry": "fr:anomalie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=anomalie",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Science",
+        "Général"
       ]
     },
     {
@@ -642,6 +918,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:bouleversement:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "bouleversement",
+        "emoji": "🌪️",
+        "transcription": "/bulvɛʁsəmɑ̃/",
+        "definition": "changement ou perturbation violente ou soudaine",
+        "example": "Le bouleversement politique a conduit à des mois d’instabilité."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« bouleversement » is masculine. Example: Le bouleversement politique a conduit à des mois d’instabilité.",
+      "source": {
+        "entry": "fr:bouleversement:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/societe--politique.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=bouleversement",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:bureaucratie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "bureaucratie",
+        "emoji": "🏛️",
+        "transcription": "/byʁɔkʁasi/",
+        "definition": "ensemble excessif de règles et de procédures officielles",
+        "example": "Créer une entreprise dans ce pays implique une énorme bureaucratie."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« bureaucratie » is feminine. Example: Créer une entreprise dans ce pays implique une énorme bureaucratie.",
+      "source": {
+        "entry": "fr:bureaucratie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/administration.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=bureaucratie",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Administration",
+        "Documents officiels"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:caducite:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -768,6 +1136,52 @@
       },
       "links": {
         "entry": "vocabulary/fr/index.html?word=carence",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:catalyseur:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "catalyseur",
+        "emoji": "⚡",
+        "transcription": "/katalizœʁ/",
+        "definition": "élément qui provoque un changement important",
+        "example": "La crise économique a été un catalyseur de réforme politique."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« catalyseur » is masculine. Example: La crise économique a été un catalyseur de réforme politique.",
+      "source": {
+        "entry": "fr:catalyseur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/vocabulaire-general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=catalyseur",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
       },
       "tags": [
@@ -1184,6 +1598,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:connotation:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "connotation",
+        "transcription": "/kɔ.nɔ.ta.sjɔ̃/",
+        "definition": "Le sens secondaire attaché à un mot.",
+        "example": "La connotation politique du terme varie."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« connotation » is feminine. Example: La connotation politique du terme varie.",
+      "source": {
+        "entry": "fr:connotation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/philosophie.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=connotation",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Philosophie",
+        "Logique"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:contingence:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1364,6 +1823,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:debacle:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "débâcle",
+        "emoji": "💥",
+        "transcription": "/debɑkl/",
+        "definition": "désastre ou échec soudain et complet",
+        "example": "Le lancement du produit a été une débâcle — rien ne fonctionnait comme prévu."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« débâcle » is feminine. Example: Le lancement du produit a été une débâcle — rien ne fonctionnait comme prévu.",
+      "source": {
+        "entry": "fr:debacle:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/affaires--commerce.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=d%C3%A9b%C3%A2cle",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Affaires & Commerce",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:decence:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1405,6 +1910,52 @@
       "tags": [
         "Société & Politique",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:defenseur:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "défenseur",
+        "emoji": "📢",
+        "transcription": "/defɑ̃sœʁ/",
+        "definition": "personne qui soutient une cause",
+        "example": "Les défenseurs de la nouvelle loi affirment qu’elle réduira les inégalités."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« défenseur » is masculine. Example: Les défenseurs de la nouvelle loi affirment qu’elle réduira les inégalités.",
+      "source": {
+        "entry": "fr:defenseur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=d%C3%A9fenseur",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "politics",
+        "general"
       ]
     },
     {
@@ -1816,6 +2367,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:disposition:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "disposition",
+        "emoji": "🙂",
+        "transcription": "/dispozisjɔ̃/",
+        "definition": "caractère naturel ou tendance d’une personne",
+        "example": "Elle a une disposition joyeuse qui met tout le monde à l’aise."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« disposition » is feminine. Example: Elle a une disposition joyeuse qui met tout le monde à l’aise.",
+      "source": {
+        "entry": "fr:disposition:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/personnalite.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=disposition",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Personnalité",
+        "Traits de personnalité"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:dissidence:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -2131,6 +2728,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:emancipation:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "émancipation",
+        "emoji": "🕊️",
+        "transcription": "/emɑ̃sipasjɔ̃/",
+        "definition": "processus de libération de restrictions",
+        "example": "L’émancipation des personnes réduites en esclavage a été un tournant de l’histoire américaine."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« émancipation » is feminine. Example: L’émancipation des personnes réduites en esclavage a été un tournant de l’histoire américaine.",
+      "source": {
+        "entry": "fr:emancipation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/societe--politique.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=%C3%A9mancipation",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:empirisme:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -2403,6 +3046,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:extrait:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "extrait",
+        "emoji": "📑",
+        "transcription": "/ɛkstʁɛ/",
+        "definition": "court passage tiré d’un texte, d’un film ou d’une musique",
+        "example": "L’article comprend un extrait du discours du premier ministre."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« extrait » is masculine. Example: L’article comprend un extrait du discours du premier ministre.",
+      "source": {
+        "entry": "fr:extrait:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/medias.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=extrait",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Médias",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:faience:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -2584,6 +3273,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:grief:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "grief",
+        "emoji": "📢",
+        "transcription": "/ɡʁijɛf/",
+        "definition": "tort réel ou perçu qui justifie une plainte",
+        "example": "Les travailleurs ont déposé un grief officiel concernant des conditions dangereuses."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« grief » is masculine. Example: Les travailleurs ont déposé un grief officiel concernant des conditions dangereuses.",
+      "source": {
+        "entry": "fr:grief:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/travail--professions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=grief",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:hameconnage:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -2716,6 +3451,144 @@
       "tags": [
         "Vocabulaire général",
         "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:hierarchie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "hiérarchie",
+        "emoji": "🏢",
+        "transcription": "/jeʁaʁʃi/",
+        "definition": "système classé par statut ou autorité",
+        "example": "Dans la hiérarchie de l’entreprise, elle rend directement compte au PDG."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« hiérarchie » is feminine. Example: Dans la hiérarchie de l’entreprise, elle rend directement compte au PDG.",
+      "source": {
+        "entry": "fr:hierarchie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/travail--professions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=hi%C3%A9rarchie",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:homologue:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "homologue",
+        "emoji": "🤝",
+        "transcription": "/ɔmɔlɔɡ/",
+        "definition": "personne ou chose qui correspond à une autre",
+        "example": "Le premier ministre britannique a rencontré son homologue français à Paris."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "common",
+      "explain": "« homologue » is common. Example: Le premier ministre britannique a rencontré son homologue français à Paris.",
+      "source": {
+        "entry": "fr:homologue:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/travail--professions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=homologue",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:humilite:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "humilité",
+        "emoji": "🙏",
+        "transcription": "/ymilite/",
+        "definition": "qualité d’avoir une opinion modeste de sa propre importance",
+        "example": "Malgré son succès, il parle toujours avec humilité."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« humilité » is feminine. Example: Malgré son succès, il parle toujours avec humilité.",
+      "source": {
+        "entry": "fr:humilite:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/personnalite.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=humilit%C3%A9",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Personnalité",
+        "Traits de personnalité"
       ]
     },
     {
@@ -2986,6 +3859,51 @@
       "tags": [
         "Vocabulaire général",
         "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:inference:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "inférence",
+        "transcription": "/ɛ̃.fe.ʁɑ̃s/",
+        "definition": "Une conclusion tirée de prémisses.",
+        "example": "L'inférence repose sur deux indices."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« inférence » is feminine. Example: L'inférence repose sur deux indices.",
+      "source": {
+        "entry": "fr:inference:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/philosophie.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=inf%C3%A9rence",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Philosophie",
+        "Logique"
       ]
     },
     {
@@ -3263,6 +4181,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:justification:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "justification",
+        "emoji": "🧾",
+        "transcription": "/ʒystifikasjɔ̃/",
+        "definition": "raison qui explique une décision",
+        "example": "La justification de la décision a été publiée sur le site."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« justification » is feminine. Example: La justification de la décision a été publiée sur le site.",
+      "source": {
+        "entry": "fr:justification:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=justification",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:latence:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -3304,6 +4268,144 @@
       "tags": [
         "Vocabulaire général",
         "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:legislation:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "législation",
+        "emoji": "📜",
+        "transcription": "/leʒislasjɔ̃/",
+        "definition": "ensemble des lois; processus d’élaboration des lois",
+        "example": "Une nouvelle législation sur la protection des données entre en vigueur le mois prochain."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« législation » is feminine. Example: Une nouvelle législation sur la protection des données entre en vigueur le mois prochain.",
+      "source": {
+        "entry": "fr:legislation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/droit--justice.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=l%C3%A9gislation",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Droit & Justice",
+        "Système juridique"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:levier:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "levier",
+        "emoji": "🪝",
+        "transcription": "/ləvje/",
+        "definition": "moyen d’action ou d’influence",
+        "example": "Les petites entreprises peuvent utiliser les réseaux sociaux comme levier pour atteindre un public mondial."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« levier » is masculine. Example: Les petites entreprises peuvent utiliser les réseaux sociaux comme levier pour atteindre un public mondial.",
+      "source": {
+        "entry": "fr:levier:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/affaires--commerce.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=levier",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Affaires & Commerce",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:lobby:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "lobby",
+        "emoji": "🏛️",
+        "transcription": "/lɔbi/",
+        "definition": "groupe qui cherche à influencer les politiciens",
+        "example": "Le lobby technologique s’est fortement opposé à la nouvelle réglementation."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« lobby » is masculine. Example: Le lobby technologique s’est fortement opposé à la nouvelle réglementation.",
+      "source": {
+        "entry": "fr:lobby:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/politique.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=lobby",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Politique",
+        "Général"
       ]
     },
     {
@@ -3670,6 +4772,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:paradigme:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "paradigme",
+        "transcription": "/pa.ʁa.diɡm/",
+        "definition": "Un modèle théorique qui structure une recherche.",
+        "example": "Le paradigme dominant oriente les questions."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« paradigme » is masculine. Example: Le paradigme dominant oriente les questions.",
+      "source": {
+        "entry": "fr:paradigme:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/philosophie.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=paradigme",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Philosophie",
+        "Épistémologie"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:pare-feu:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -3712,6 +4859,52 @@
       "tags": [
         "Technologie & Médias",
         "Cybersécurité"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:partisan:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "partisan",
+        "emoji": "📢",
+        "transcription": "/paʁtizɑ̃/",
+        "definition": "personne qui défend une cause",
+        "example": "Les partisans de la nouvelle loi affirment qu’elle réduira les inégalités."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« partisan » is masculine. Example: Les partisans de la nouvelle loi affirment qu’elle réduira les inégalités.",
+      "source": {
+        "entry": "fr:partisan:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/societe--politique.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=partisan",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
       ]
     },
     {
@@ -4076,6 +5269,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:prerogative:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "prérogative",
+        "emoji": "👑",
+        "transcription": "/pʁeʁɔɡativ/",
+        "definition": "droit ou privilège exclusif",
+        "example": "C’est la prérogative du directeur d’approuver ou de refuser les demandes de congé."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« prérogative » is feminine. Example: C’est la prérogative du directeur d’approuver ou de refuser les demandes de congé.",
+      "source": {
+        "entry": "fr:prerogative:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/travail--professions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=pr%C3%A9rogative",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:probabilite:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -4393,6 +5632,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:repercussion:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "répercussion",
+        "emoji": "🌊",
+        "transcription": "/ʁepɛʁkysjɔ̃/",
+        "definition": "conséquence inattendue d’une action",
+        "example": "La décision a eu de graves répercussions sur toute l’industrie."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« répercussion » is feminine. Example: La décision a eu de graves répercussions sur toute l’industrie.",
+      "source": {
+        "entry": "fr:repercussion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/vocabulaire-general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=r%C3%A9percussion",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:restructuration:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -4524,6 +5809,52 @@
       "tags": [
         "Technologie & Médias",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:serendipite:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "sérendipité",
+        "emoji": "🍀",
+        "transcription": "/seʁɑ̃dipite/",
+        "definition": "fait de trouver quelque chose de bon par hasard",
+        "example": "Rencontrer mon cofondateur lors d’une conférence aléatoire a été une pure sérendipité."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« sérendipité » is feminine. Example: Rencontrer mon cofondateur lors d’une conférence aléatoire a été une pure sérendipité.",
+      "source": {
+        "entry": "fr:serendipite:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/vocabulaire-general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=s%C3%A9rendipit%C3%A9",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
       ]
     },
     {
@@ -4886,6 +6217,52 @@
       "tags": [
         "Émotions & Sentiments",
         "Sentiments négatifs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:trajectoire:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "trajectoire",
+        "emoji": "📈",
+        "transcription": "/tʁaʒɛktwaʁ/",
+        "definition": "chemin suivi par un objet en mouvement; direction du développement",
+        "example": "La trajectoire de croissance de l’entreprise suggère qu’elle doublera de taille d’ici 2028."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« trajectoire » is feminine. Example: La trajectoire de croissance de l’entreprise suggère qu’elle doublera de taille d’ici 2028.",
+      "source": {
+        "entry": "fr:trajectoire:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/vocabulaire-general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=trajectoire",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
       ]
     },
     {

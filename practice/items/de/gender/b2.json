@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "B2",
-  "count": 20,
+  "count": 99,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -50,6 +50,52 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:anekdote:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Anekdote",
+        "emoji": "💬",
+        "transcription": "/anɛkˈdoːtə/",
+        "definition": "kurze persönliche Geschichte",
+        "example": "Er begann die Präsentation mit einer Anekdote über seinen ersten Arbeitstag."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Anekdote » is feminine. Example: Er begann die Präsentation mit einer Anekdote über seinen ersten Arbeitstag.",
+      "source": {
+        "entry": "de:anekdote:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Anekdote",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
       ]
     },
     {
@@ -100,6 +146,190 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:annahme:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Annahme",
+        "emoji": "💭",
+        "transcription": "/ˈannaːmə/",
+        "definition": "eine Idee, die ohne Beweis akzeptiert wird",
+        "example": "Die Annahme war falsch."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Annahme » is feminine. Example: Die Annahme war falsch.",
+      "source": {
+        "entry": "de:annahme:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Annahme",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:anomalie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Anomalie",
+        "emoji": "📊",
+        "transcription": "/anomaˈliː/",
+        "definition": "etwas, das von der Norm abweicht",
+        "example": "Der Temperaturanstieg im Februar war eine statistische Anomalie."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Anomalie » is feminine. Example: Der Temperaturanstieg im Februar war eine statistische Anomalie.",
+      "source": {
+        "entry": "de:anomalie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Anomalie",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:anpassung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Anpassung",
+        "emoji": "🔄",
+        "transcription": "/ˈanpasʊŋ/",
+        "definition": "das Anpassen an eine neue Situation",
+        "example": "Die Anpassung war schwierig."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Anpassung » is feminine. Example: Die Anpassung war schwierig.",
+      "source": {
+        "entry": "de:anpassung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Anpassung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:anreiz:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Anreiz",
+        "emoji": "🎁",
+        "transcription": "/ˈanʁaɪ̯ts/",
+        "definition": "etwas, das eine Handlung fördert",
+        "example": "Die Regierung schuf steuerliche Anreize für grüne Unternehmen."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Anreiz » is masculine. Example: Die Regierung schuf steuerliche Anreize für grüne Unternehmen.",
+      "source": {
+        "entry": "de:anreiz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Anreiz",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "business",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:anspruch:noun#gender",
       "owner": "COSYdata",
       "lang": "de",
@@ -137,6 +367,98 @@
       },
       "links": {
         "entry": "vocabulary/de/index.html?word=Anspruch",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:asyl:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Asyl",
+        "emoji": "🛡️",
+        "transcription": "/aˈzyːl/",
+        "definition": "Schutz für einen Flüchtling",
+        "example": "Das Land gewährte dem Journalisten politisches Asyl."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Asyl » is neuter. Example: Das Land gewährte dem Journalisten politisches Asyl.",
+      "source": {
+        "entry": "de:asyl:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Asyl",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "politics",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:ausmass:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Ausmaß",
+        "emoji": "📏",
+        "transcription": "/ˈaʊ̯smaːs/",
+        "definition": "Bedeutung oder Größe eines Phänomens",
+        "example": "Das Ausmaß der Krise ist noch schwer einzuschätzen."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Ausmaß » is neuter. Example: Das Ausmaß der Krise ist noch schwer einzuschätzen.",
+      "source": {
+        "entry": "de:ausmass:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Ausma%C3%9F",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
       },
       "tags": [
@@ -192,6 +514,144 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:auszug:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Auszug",
+        "emoji": "📑",
+        "transcription": "/ˈaʊ̯stsuːk/",
+        "definition": "kurzer Teil eines Textes, Films oder Liedes",
+        "example": "Der Artikel enthält einen Auszug aus der Rede des Premierministers."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Auszug » is masculine. Example: Der Artikel enthält einen Auszug aus der Rede des Premierministers.",
+      "source": {
+        "entry": "de:auszug:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/media.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Auszug",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "media",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:autonomie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Autonomie",
+        "emoji": "🗽",
+        "transcription": "/aʊ̯tonoˈmiː/",
+        "definition": "Fähigkeit, selbst zu entscheiden",
+        "example": "Die Region erhielt größere politische Autonomie."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Autonomie » is feminine. Example: Die Region erhielt größere politische Autonomie.",
+      "source": {
+        "entry": "de:autonomie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Autonomie",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:befuerworter:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Befürworter",
+        "emoji": "📢",
+        "transcription": "/bəˈfyːɐ̯vɔʁtɐ/",
+        "definition": "Person, die eine Sache unterstützt",
+        "example": "Die Befürworter des neuen Gesetzes sagen, dass es Ungleichheiten verringert."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Befürworter » is masculine. Example: Die Befürworter des neuen Gesetzes sagen, dass es Ungleichheiten verringert.",
+      "source": {
+        "entry": "de:befuerworter:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Bef%C3%BCrworter",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "politics",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:beitrag:noun#gender",
       "owner": "COSYdata",
       "lang": "de",
@@ -234,6 +694,52 @@
       "tags": [
         "society",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:bemuehung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Bemühung",
+        "emoji": "💪",
+        "transcription": "/bəˈmyːʊŋ/",
+        "definition": "Anstrengung, etwas zu erreichen",
+        "example": "Das Projekt erforderte eine große Bemühung des gesamten Teams."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Bemühung » is feminine. Example: Das Projekt erforderte eine große Bemühung des gesamten Teams.",
+      "source": {
+        "entry": "de:bemuehung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Bem%C3%BChung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {
@@ -330,6 +836,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:bescheidenheit:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Bescheidenheit",
+        "emoji": "🙇",
+        "transcription": "/bəˈʃaɪ̯dn̩haɪ̯t/",
+        "definition": "Eigenschaft, bescheiden von sich zu denken",
+        "example": "Trotz des Erfolgs spricht er immer mit Bescheidenheit."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Bescheidenheit » is feminine. Example: Trotz des Erfolgs spricht er immer mit Bescheidenheit.",
+      "source": {
+        "entry": "de:bescheidenheit:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/descriptors.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Bescheidenheit",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "descriptors",
+        "personality_traits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:beschwerde:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Beschwerde",
+        "emoji": "😞",
+        "transcription": "/bəˈʃveːɐ̯də/",
+        "definition": "Erklärung der Unzufriedenheit",
+        "example": "Sie reichte eine förmliche Beschwerde über den Service ein."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Beschwerde » is feminine. Example: Sie reichte eine förmliche Beschwerde über den Service ein.",
+      "source": {
+        "entry": "de:beschwerde:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Beschwerde",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "emotions",
+        "negative_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:bewertung:noun#gender",
       "owner": "COSYdata",
       "lang": "de",
@@ -422,6 +1020,144 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:buerokratie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Bürokratie",
+        "emoji": "🏛️",
+        "transcription": "/byʁokʁaˈtiː/",
+        "definition": "übermäßige Regeln und Verfahren",
+        "example": "Eine Firma in diesem Land zu gründen erfordert enorme Bürokratie."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Bürokratie » is feminine. Example: Eine Firma in diesem Land zu gründen erfordert enorme Bürokratie.",
+      "source": {
+        "entry": "de:buerokratie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=B%C3%BCrokratie",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:dankbarkeit:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Dankbarkeit",
+        "emoji": "🙏",
+        "transcription": "/ˈdaŋkbaːɐ̯kaɪ̯t/",
+        "definition": "Gefühl der Erkenntlichkeit",
+        "example": "Sie drückte ihre Dankbarkeit gegenüber allen Helfern aus."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Dankbarkeit » is feminine. Example: Sie drückte ihre Dankbarkeit gegenüber allen Helfern aus.",
+      "source": {
+        "entry": "de:dankbarkeit:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Dankbarkeit",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "emotions",
+        "positive_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:debakel:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Debakel",
+        "emoji": "💥",
+        "transcription": "/deˈbaːkl̩/",
+        "definition": "plötzliches und schweres Ereignis mit großem Schaden",
+        "example": "Der Produktstart war ein Debakel: Nichts funktionierte."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Debakel » is neuter. Example: Der Produktstart war ein Debakel: Nichts funktionierte.",
+      "source": {
+        "entry": "de:debakel:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Debakel",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:debatte:noun#gender",
       "owner": "COSYdata",
       "lang": "de",
@@ -468,6 +1204,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:dilemma:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Dilemma",
+        "emoji": "⚖️",
+        "transcription": "/diˈlɛma/",
+        "definition": "schwierige Wahl zwischen zwei Möglichkeiten",
+        "example": "Er steht vor einem Dilemma: den Job annehmen oder bei der Familie bleiben."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Dilemma » is neuter. Example: Er steht vor einem Dilemma: den Job annehmen oder bei der Familie bleiben.",
+      "source": {
+        "entry": "de:dilemma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Dilemma",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:diskrepanz:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Diskrepanz",
+        "emoji": "📊",
+        "transcription": "/dɪskʁeˈpants/",
+        "definition": "Unterschied oder Unstimmigkeit zwischen zwei Dingen",
+        "example": "Es gibt eine Diskrepanz zwischen den Berichtsdaten und den offiziellen Zahlen."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Diskrepanz » is feminine. Example: Es gibt eine Diskrepanz zwischen den Berichtsdaten und den offiziellen Zahlen.",
+      "source": {
+        "entry": "de:diskrepanz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Diskrepanz",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:diskussion:noun#gender",
       "owner": "COSYdata",
       "lang": "de",
@@ -510,6 +1338,190 @@
       "tags": [
         "communication",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:einhaltung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Einhaltung",
+        "emoji": "✅",
+        "transcription": "/ˈaɪ̯nhalˌtʊŋ/",
+        "definition": "Beachtung von Regeln oder Normen",
+        "example": "Die Einhaltung der neuen Vorschriften ist verpflichtend."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Einhaltung » is feminine. Example: Die Einhaltung der neuen Vorschriften ist verpflichtend.",
+      "source": {
+        "entry": "de:einhaltung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Einhaltung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:emanzipation:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Emanzipation",
+        "emoji": "🕊️",
+        "transcription": "/emantsipaˈtsi̯oːn/",
+        "definition": "Prozess der Befreiung von Einschränkungen",
+        "example": "Die Emanzipation der Frauen veränderte den Arbeitsmarkt."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Emanzipation » is feminine. Example: Die Emanzipation der Frauen veränderte den Arbeitsmarkt.",
+      "source": {
+        "entry": "de:emanzipation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Emanzipation",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:emission:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Emission",
+        "emoji": "🏭",
+        "transcription": "/emɪˈsi̯oːn/",
+        "definition": "Gas, das in die Luft gelangt",
+        "example": "Die Emissionen sind gesunken."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Emission » is feminine. Example: Die Emissionen sind gesunken.",
+      "source": {
+        "entry": "de:emission:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/environment.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Emission",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "environment",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:empathie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Empathie",
+        "emoji": "💗",
+        "transcription": "/ɛmpaˈtiː/",
+        "definition": "Fähigkeit, Gefühle anderer zu verstehen",
+        "example": "Ein guter Arzt zeigt Empathie gegenüber Patienten."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Empathie » is feminine. Example: Ein guter Arzt zeigt Empathie gegenüber Patienten.",
+      "source": {
+        "entry": "de:empathie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Empathie",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "emotions",
+        "positive_feelings"
       ]
     },
     {
@@ -652,6 +1664,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:eventualitaet:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Eventualität",
+        "emoji": "🎲",
+        "transcription": "/evɛntualiˈtɛːt/",
+        "definition": "unvorhergesehene oder mögliche Umstände",
+        "example": "Der Plan sieht einen Fonds für jede Eventualität vor."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Eventualität » is feminine. Example: Der Plan sieht einen Fonds für jede Eventualität vor.",
+      "source": {
+        "entry": "de:eventualitaet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Eventualit%C3%A4t",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:faehigkeit:noun#gender",
       "owner": "COSYdata",
       "lang": "de",
@@ -693,6 +1751,52 @@
       },
       "tags": [
         "education",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:flugbahn:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Flugbahn",
+        "emoji": "📈",
+        "transcription": "/ˈfluːkbaːn/",
+        "definition": "Weg eines bewegten Objekts; Entwicklungsrichtung",
+        "example": "Die Flugbahn des Unternehmenswachstums deutet auf eine Verdopplung bis 2028 hin."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Flugbahn » is feminine. Example: Die Flugbahn des Unternehmenswachstums deutet auf eine Verdopplung bis 2028 hin.",
+      "source": {
+        "entry": "de:flugbahn:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Flugbahn",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "science",
         "general"
       ]
     },
@@ -790,6 +1894,190 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:gegenstueck:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Gegenstück",
+        "emoji": "🤝",
+        "transcription": "/ˈɡeːɡn̩ˌʃtʏk/",
+        "definition": "Person oder Sache, die einer anderen entspricht",
+        "example": "Der britische Premierminister traf sein französisches Gegenstück in Paris."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Gegenstück » is neuter. Example: Der britische Premierminister traf sein französisches Gegenstück in Paris.",
+      "source": {
+        "entry": "de:gegenstueck:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Gegenst%C3%BCck",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:gesamtheit:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Gesamtheit",
+        "emoji": "➕",
+        "transcription": "/ɡəˈzamthaɪ̯t/",
+        "definition": "Summe aller Teile oder Elemente",
+        "example": "Die Gesamtheit der Punkte bestimmt deine Endplatzierung."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Gesamtheit » is feminine. Example: Die Gesamtheit der Punkte bestimmt deine Endplatzierung.",
+      "source": {
+        "entry": "de:gesamtheit:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Gesamtheit",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:gesetzgebung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Gesetzgebung",
+        "emoji": "📜",
+        "transcription": "/ɡəˈzɛtsˌɡeːbʊŋ/",
+        "definition": "Gesamtheit der Gesetze",
+        "example": "Die neue Gesetzgebung tritt im Januar in Kraft."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Gesetzgebung » is feminine. Example: Die neue Gesetzgebung tritt im Januar in Kraft.",
+      "source": {
+        "entry": "de:gesetzgebung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Gesetzgebung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:gleichgewicht:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Gleichgewicht",
+        "emoji": "⚖️",
+        "transcription": "/ˈɡlaɪ̯çɡəˌvɪçt/",
+        "definition": "Zustand der Stabilität zwischen gegensätzlichen Kräften",
+        "example": "Das Gleichgewicht zwischen Arbeit und Privatleben ist schwer zu halten."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Gleichgewicht » is neuter. Example: Das Gleichgewicht zwischen Arbeit und Privatleben ist schwer zu halten.",
+      "source": {
+        "entry": "de:gleichgewicht:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Gleichgewicht",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:gleichheit:noun#gender",
       "owner": "COSYdata",
       "lang": "de",
@@ -832,6 +2120,144 @@
       "tags": [
         "society",
         "social_structures"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:gluecklicherzufall:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "glücklicher Zufall",
+        "emoji": "🍀",
+        "transcription": "/ˈɡlʏklɪçɐ ˈtsuːfal/",
+        "definition": "zufällige glückliche Entdeckung",
+        "example": "Meinen Mitgründer auf einer Konferenz zu treffen war ein glücklicher Zufall."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« glücklicher Zufall » is masculine. Example: Meinen Mitgründer auf einer Konferenz zu treffen war ein glücklicher Zufall.",
+      "source": {
+        "entry": "de:gluecklicherzufall:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=gl%C3%BCcklicher%20Zufall",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:haftung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Haftung",
+        "emoji": "📋",
+        "transcription": "/ˈhaftʊŋ/",
+        "definition": "Pflicht, für etwas einzustehen",
+        "example": "Das Unternehmen übernahm die Haftung für den Fehler."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Haftung » is feminine. Example: Das Unternehmen übernahm die Haftung für den Fehler.",
+      "source": {
+        "entry": "de:haftung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Haftung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:hebel:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Hebel",
+        "emoji": "🪝",
+        "transcription": "/ˈheːbl̩/",
+        "definition": "Mittel zur Wirkung oder Einflussnahme",
+        "example": "Soziale Medien können ein Hebel sein, um ein globales Publikum zu erreichen."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Hebel » is masculine. Example: Soziale Medien können ein Hebel sein, um ein globales Publikum zu erreichen.",
+      "source": {
+        "entry": "de:hebel:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Hebel",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "business",
+        "general"
       ]
     },
     {
@@ -882,6 +2308,190 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:hierarchie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Hierarchie",
+        "emoji": "🏢",
+        "transcription": "/hi̯eʁaʁˈçiː/",
+        "definition": "nach Rang oder Autorität geordnetes System",
+        "example": "In der Unternehmenshierarchie berichtet er direkt an den Generaldirektor."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Hierarchie » is feminine. Example: In der Unternehmenshierarchie berichtet er direkt an den Generaldirektor.",
+      "source": {
+        "entry": "de:hierarchie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Hierarchie",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:hypothese:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Hypothese",
+        "emoji": "💡",
+        "transcription": "/hypoˈteːzə/",
+        "definition": "wahrscheinliche, noch unbestätigte Erklärung",
+        "example": "Die Hypothese wird in neuen Experimenten geprüft."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Hypothese » is feminine. Example: Die Hypothese wird in neuen Experimenten geprüft.",
+      "source": {
+        "entry": "de:hypothese:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Hypothese",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:implikation:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Implikation",
+        "emoji": "🔗",
+        "transcription": "/ɪmplikaˈtsi̯oːn/",
+        "definition": "eine mögliche Folge",
+        "example": "Die Implikation ist klar."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Implikation » is feminine. Example: Die Implikation ist klar.",
+      "source": {
+        "entry": "de:implikation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Implikation",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:innovation:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Innovation",
+        "emoji": "💡",
+        "transcription": "/ɪnovaˈtsi̯oːn/",
+        "definition": "eine neue nützliche Idee oder Methode",
+        "example": "Die Innovation hat den Markt verändert."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Innovation » is feminine. Example: Die Innovation hat den Markt verändert.",
+      "source": {
+        "entry": "de:innovation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Innovation",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:investition:noun#gender",
       "owner": "COSYdata",
       "lang": "de",
@@ -924,6 +2534,2030 @@
       "tags": [
         "work",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:katalysator:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Katalysator",
+        "emoji": "⚡",
+        "transcription": "/katalyˈzaːtoːɐ̯/",
+        "definition": "Faktor, der eine wichtige Veränderung auslöst",
+        "example": "Die Wirtschaftskrise war ein Katalysator für politische Reformen."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Katalysator » is masculine. Example: Die Wirtschaftskrise war ein Katalysator für politische Reformen.",
+      "source": {
+        "entry": "de:katalysator:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Katalysator",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:koalition:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Koalition",
+        "emoji": "🤝",
+        "transcription": "/koaliˈtsi̯oːn/",
+        "definition": "zeitweilige Allianz von Gruppen oder Parteien",
+        "example": "Die Regierungskoalition umfasst drei Parteien."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Koalition » is feminine. Example: Die Regierungskoalition umfasst drei Parteien.",
+      "source": {
+        "entry": "de:koalition:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Koalition",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:konnotation:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Konnotation",
+        "emoji": "💬",
+        "transcription": "/kɔnotaˈtsi̯oːn/",
+        "definition": "zusätzliche Bedeutung oder Nebenton eines Wortes",
+        "example": "Das Wort „Haus“ hat eine starke emotionale Konnotation."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Konnotation » is feminine. Example: Das Wort „Haus“ hat eine starke emotionale Konnotation.",
+      "source": {
+        "entry": "de:konnotation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Konnotation",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:konsens:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Konsens",
+        "emoji": "🤝",
+        "transcription": "/kɔnˈzɛns/",
+        "definition": "allgemeine Übereinstimmung einer Gruppe",
+        "example": "Der wissenschaftliche Konsens zum Klima ist klar."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Konsens » is masculine. Example: Der wissenschaftliche Konsens zum Klima ist klar.",
+      "source": {
+        "entry": "de:konsens:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Konsens",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "politics",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:konsum:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Konsum",
+        "emoji": "🛒",
+        "transcription": "/kɔnˈzuːm/",
+        "definition": "das Nutzen oder Essen von Gütern",
+        "example": "Der Konsum ist gestiegen."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Konsum » is masculine. Example: Der Konsum ist gestiegen.",
+      "source": {
+        "entry": "de:konsum:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Konsum",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:kriterium:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Kriterium",
+        "emoji": "📋",
+        "transcription": "/kʁiˈteːʁiʊm/",
+        "definition": "Maßstab zur Bewertung oder Entscheidung",
+        "example": "Qualität ist das wichtigste Kriterium bei der Auswahl."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Kriterium » is neuter. Example: Qualität ist das wichtigste Kriterium bei der Auswahl.",
+      "source": {
+        "entry": "de:kriterium:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Kriterium",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:lobby:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Lobby",
+        "emoji": "🏛️",
+        "transcription": "/ˈlɔbi/",
+        "definition": "Gruppe, die Politiker beeinflussen will",
+        "example": "Die Tech-Lobby widersetzte sich der neuen Regulierung."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Lobby » is feminine. Example: Die Tech-Lobby widersetzte sich der neuen Regulierung.",
+      "source": {
+        "entry": "de:lobby:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Lobby",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:mandat:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Mandat",
+        "emoji": "📜",
+        "transcription": "/manˈdaːt/",
+        "definition": "offizielle Vollmacht oder Auftrag",
+        "example": "Die Regierung erhielt ein klares Mandat von den Wählern."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Mandat » is neuter. Example: Die Regierung erhielt ein klares Mandat von den Wählern.",
+      "source": {
+        "entry": "de:mandat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Mandat",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:mangel:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Mangel",
+        "emoji": "📉",
+        "transcription": "/ˈmaŋl̩/",
+        "definition": "Fehlen oder Unzulänglichkeit von etwas",
+        "example": "Der Mangel an ausgebildeten Pflegekräften besorgt die Region."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Mangel » is masculine. Example: Der Mangel an ausgebildeten Pflegekräften besorgt die Region.",
+      "source": {
+        "entry": "de:mangel:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Mangel",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:massstab:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Maßstab",
+        "emoji": "📏",
+        "transcription": "/ˈmaːsˌʃtaːp/",
+        "definition": "Vergleichsgröße oder Richtschnur",
+        "example": "Die Ergebnisse sind ein Maßstab für künftige Studien."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Maßstab » is masculine. Example: Die Ergebnisse sind ein Maßstab für künftige Studien.",
+      "source": {
+        "entry": "de:massstab:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Ma%C3%9Fstab",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:mehrdeutigkeit:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Mehrdeutigkeit",
+        "emoji": "🌫️",
+        "transcription": "/ˈmeːɐ̯dɔɪ̯tɪçkaɪ̯t/",
+        "definition": "fehlende Eindeutigkeit oder doppelte Deutung",
+        "example": "Die Mehrdeutigkeit der Formulierung führte zu Verwirrung."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Mehrdeutigkeit » is feminine. Example: Die Mehrdeutigkeit der Formulierung führte zu Verwirrung.",
+      "source": {
+        "entry": "de:mehrdeutigkeit:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Mehrdeutigkeit",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:methodik:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Methodik",
+        "emoji": "📚",
+        "transcription": "/meˈtoːdɪk/",
+        "definition": "System von Forschungsmethoden",
+        "example": "Die Methodik der Studie wird im ersten Kapitel beschrieben."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Methodik » is feminine. Example: Die Methodik der Studie wird im ersten Kapitel beschrieben.",
+      "source": {
+        "entry": "de:methodik:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Methodik",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:nachwirkung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Nachwirkung",
+        "emoji": "🌊",
+        "transcription": "/ˈnaːxvɪʁkʊŋ/",
+        "definition": "indirekte Folge einer Handlung",
+        "example": "Die Entscheidung hatte schwere Nachwirkungen für die gesamte Branche."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Nachwirkung » is feminine. Example: Die Entscheidung hatte schwere Nachwirkungen für die gesamte Branche.",
+      "source": {
+        "entry": "de:nachwirkung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Nachwirkung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:naehe:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Nähe",
+        "emoji": "📍",
+        "transcription": "/ˈnɛːə/",
+        "definition": "geringe Entfernung in Raum oder Zeit",
+        "example": "Die Nähe zum Bahnhof macht die Wohnung sehr begehrt."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Nähe » is feminine. Example: Die Nähe zum Bahnhof macht die Wohnung sehr begehrt.",
+      "source": {
+        "entry": "de:naehe:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=N%C3%A4he",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:neigung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Neigung",
+        "emoji": "🧭",
+        "transcription": "/ˈnaɪ̯ɡʊŋ/",
+        "definition": "natürliche Tendenz oder Vorliebe",
+        "example": "Sie hat eine Neigung zu den Naturwissenschaften."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Neigung » is feminine. Example: Sie hat eine Neigung zu den Naturwissenschaften.",
+      "source": {
+        "entry": "de:neigung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/descriptors.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Neigung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "descriptors",
+        "personality_traits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:nuance:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Nuance",
+        "emoji": "🎨",
+        "transcription": "/nyˈãːsə/",
+        "definition": "kleiner Bedeutungs- oder Farbunterschied",
+        "example": "Die Übersetzung verlor einige Nuancen des Originaltextes."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Nuance » is feminine. Example: Die Übersetzung verlor einige Nuancen des Originaltextes.",
+      "source": {
+        "entry": "de:nuance:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Nuance",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:paradigma:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Paradigma",
+        "emoji": "🧩",
+        "transcription": "/paʁaˈdiːɡma/",
+        "definition": "Modell oder typisches Beispiel",
+        "example": "Die Entdeckung veränderte das Paradigma der medizinischen Forschung."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Paradigma » is neuter. Example: Die Entdeckung veränderte das Paradigma der medizinischen Forschung.",
+      "source": {
+        "entry": "de:paradigma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Paradigma",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:paradoxon:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Paradoxon",
+        "emoji": "🔄",
+        "transcription": "/paʁaˈdɔksɔn/",
+        "definition": "Aussage, die widersprüchlich erscheint, aber wahr sein kann",
+        "example": "Es ist ein Paradoxon, dass Menschen mit weniger Zeit mehr schaffen."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Paradoxon » is neuter. Example: Es ist ein Paradoxon, dass Menschen mit weniger Zeit mehr schaffen.",
+      "source": {
+        "entry": "de:paradoxon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Paradoxon",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:parameter:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Parameter",
+        "emoji": "📈",
+        "transcription": "/paˈʁaːmetɐ/",
+        "definition": "Bezugswert oder Kennzahl",
+        "example": "Die Temperatur ist ein wichtiger Parameter des Experiments."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Parameter » is masculine. Example: Die Temperatur ist ein wichtiger Parameter des Experiments.",
+      "source": {
+        "entry": "de:parameter:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Parameter",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:perspektive:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Perspektive",
+        "emoji": "👁️",
+        "transcription": "/pɛʁspɛkˈtiːvə/",
+        "definition": "eine bestimmte Art, etwas zu sehen",
+        "example": "Aus meiner Perspektive ist das richtig."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Perspektive » is feminine. Example: Aus meiner Perspektive ist das richtig.",
+      "source": {
+        "entry": "de:perspektive:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Perspektive",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:praemisse:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Prämisse",
+        "emoji": "🧱",
+        "transcription": "/pʁɛˈmɪsə/",
+        "definition": "Idee, die einem Denken zugrunde liegt",
+        "example": "Die Prämisse des Arguments ist, dass die Nachfrage steigen wird."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Prämisse » is feminine. Example: Die Prämisse des Arguments ist, dass die Nachfrage steigen wird.",
+      "source": {
+        "entry": "de:praemisse:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Pr%C3%A4misse",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:praezedenzfall:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Präzedenzfall",
+        "emoji": "📚",
+        "transcription": "/pʁɛtseˈdɛntsˌfal/",
+        "definition": "Handlung oder Entscheidung, die als Beispiel dient",
+        "example": "Die Entscheidung schuf einen Präzedenzfall für ähnliche Fälle."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Präzedenzfall » is masculine. Example: Die Entscheidung schuf einen Präzedenzfall für ähnliche Fälle.",
+      "source": {
+        "entry": "de:praezedenzfall:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Pr%C3%A4zedenzfall",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:propaganda:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Propaganda",
+        "emoji": "📢",
+        "transcription": "/pʁopaˈɡanda/",
+        "definition": "Information zur Beeinflussung der Meinung",
+        "example": "Politische Propaganda überschwemmte die sozialen Medien."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Propaganda » is feminine. Example: Politische Propaganda überschwemmte die sozialen Medien.",
+      "source": {
+        "entry": "de:propaganda:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/media.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Propaganda",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "media",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:raetsel:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Rätsel",
+        "emoji": "❓",
+        "transcription": "/ˈʁɛːtsl̩/",
+        "definition": "etwas schwer zu Verstehendes",
+        "example": "Das Verschwinden des Dokuments bleibt ein Rätsel."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Rätsel » is neuter. Example: Das Verschwinden des Dokuments bleibt ein Rätsel.",
+      "source": {
+        "entry": "de:raetsel:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=R%C3%A4tsel",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:rhetorik:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Rhetorik",
+        "emoji": "🎤",
+        "transcription": "/ʁeˈtoːʁɪk/",
+        "definition": "Kunst, überzeugend zu sprechen oder zu schreiben",
+        "example": "Die Rede war voller Rhetorik, aber ohne konkrete Vorschläge."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Rhetorik » is feminine. Example: Die Rede war voller Rhetorik, aber ohne konkrete Vorschläge.",
+      "source": {
+        "entry": "de:rhetorik:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Rhetorik",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:sanktion:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Sanktion",
+        "emoji": "⚖️",
+        "transcription": "/zaŋkˈtsi̯oːn/",
+        "definition": "Strafe oder Zwangsmaßnahme",
+        "example": "Die Europäische Union verhängte Wirtschaftssanktionen gegen das Land."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Sanktion » is feminine. Example: Die Europäische Union verhängte Wirtschaftssanktionen gegen das Land.",
+      "source": {
+        "entry": "de:sanktion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Sanktion",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:schlussfolgerung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Schlussfolgerung",
+        "emoji": "🧠",
+        "transcription": "/ˈʃlʊsˌfɔlɡəʁʊŋ/",
+        "definition": "durch Denken gewonnene Folgerung",
+        "example": "Die Schlussfolgerung der Forscher beruht auf unvollständigen Daten."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Schlussfolgerung » is feminine. Example: Die Schlussfolgerung der Forscher beruht auf unvollständigen Daten.",
+      "source": {
+        "entry": "de:schlussfolgerung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Schlussfolgerung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:souveraenitaet:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Souveränität",
+        "emoji": "🏛️",
+        "transcription": "/zuvəʁɛniˈtɛːt/",
+        "definition": "höchste Autorität eines Staates",
+        "example": "Die nationale Souveränität ist ein Grundprinzip."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Souveränität » is feminine. Example: Die nationale Souveränität ist ein Grundprinzip.",
+      "source": {
+        "entry": "de:souveraenitaet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Souver%C3%A4nit%C3%A4t",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "politics",
+        "government"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:transformation:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Transformation",
+        "emoji": "🔁",
+        "transcription": "/tʁansfɔʁmaˈtsi̯oːn/",
+        "definition": "eine völlige Veränderung",
+        "example": "Die Transformation dauert Jahre."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Transformation » is feminine. Example: Die Transformation dauert Jahre.",
+      "source": {
+        "entry": "de:transformation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Transformation",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:trugschluss:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Trugschluss",
+        "emoji": "❌",
+        "transcription": "/ˈtʁuːkˌʃlʊs/",
+        "definition": "falsche Überzeugung oder falsches Denken",
+        "example": "Die Idee, dass Geld Glück bringt, ist ein verbreiteter Trugschluss."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Trugschluss » is masculine. Example: Die Idee, dass Geld Glück bringt, ist ein verbreiteter Trugschluss.",
+      "source": {
+        "entry": "de:trugschluss:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Trugschluss",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:uebernahme:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Übernahme",
+        "emoji": "🏷️",
+        "transcription": "/ˈyːbɐˌnaːmə/",
+        "definition": "Erwerb von etwas; Kauf eines Unternehmens",
+        "example": "Die Übernahme des Start-ups kostete 4,2 Milliarden Dollar."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Übernahme » is feminine. Example: Die Übernahme des Start-ups kostete 4,2 Milliarden Dollar.",
+      "source": {
+        "entry": "de:uebernahme:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=%C3%9Cbernahme",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "business",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:ueberwachung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Überwachung",
+        "emoji": "👁️",
+        "transcription": "/yːbɐˈvaxʊŋ/",
+        "definition": "aufmerksame und fortlaufende Beobachtung",
+        "example": "Die Überwachung durch Kameras nahm in der Stadt zu."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Überwachung » is feminine. Example: Die Überwachung durch Kameras nahm in der Stadt zu.",
+      "source": {
+        "entry": "de:ueberwachung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=%C3%9Cberwachung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:umbruch:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Umbruch",
+        "emoji": "🌪️",
+        "transcription": "/ˈʊmbʁʊx/",
+        "definition": "plötzliche und tiefgreifende Veränderung",
+        "example": "Der politische Umbruch brachte Monate der Instabilität."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Umbruch » is masculine. Example: Der politische Umbruch brachte Monate der Instabilität.",
+      "source": {
+        "entry": "de:umbruch:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Umbruch",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:ungleichheit:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Ungleichheit",
+        "emoji": "⚖️",
+        "transcription": "/ˈʊnɡlaɪ̯çhaɪ̯t/",
+        "definition": "unfaire Unterschiede zwischen Gruppen",
+        "example": "Die Ungleichheit ist ein Problem."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Ungleichheit » is feminine. Example: Die Ungleichheit ist ein Problem.",
+      "source": {
+        "entry": "de:ungleichheit:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/society.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Ungleichheit",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:variable:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Variable",
+        "emoji": "📈",
+        "transcription": "/vaʁiˈaːblə/",
+        "definition": "Faktor, der sich ändern oder gemessen werden kann",
+        "example": "Die Zeit ist eine wichtige Variable im Experiment."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Variable » is feminine. Example: Die Zeit ist eine wichtige Variable im Experiment.",
+      "source": {
+        "entry": "de:variable:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Variable",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:verachtung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Verachtung",
+        "emoji": "😠",
+        "transcription": "/fɛɐ̯ˈʔaxtʊŋ/",
+        "definition": "Gefühl der Überlegenheit und Missachtung",
+        "example": "Er betrachtete den Vorschlag mit Verachtung."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Verachtung » is feminine. Example: Er betrachtete den Vorschlag mit Verachtung.",
+      "source": {
+        "entry": "de:verachtung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/emotions.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Verachtung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "emotions",
+        "negative_feelings"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:verhaeltnis:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Verhältnis",
+        "emoji": "🤝",
+        "transcription": "/fɛɐ̯ˈhɛltnɪs/",
+        "definition": "Beziehung oder Verbindung zwischen Personen",
+        "example": "Zwischen den beiden Abteilungen besteht ein gutes Verhältnis."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Verhältnis » is neuter. Example: Zwischen den beiden Abteilungen besteht ein gutes Verhältnis.",
+      "source": {
+        "entry": "de:verhaeltnis:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Verh%C3%A4ltnis",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:verhandlung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Verhandlung",
+        "emoji": "🤝",
+        "transcription": "/fɛɐ̯ˈhandlʊŋ/",
+        "definition": "Gespräch, um eine Einigung zu erreichen",
+        "example": "Die Verhandlung war erfolgreich."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Verhandlung » is feminine. Example: Die Verhandlung war erfolgreich.",
+      "source": {
+        "entry": "de:verhandlung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Verhandlung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:vorrecht:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Vorrecht",
+        "emoji": "👑",
+        "transcription": "/ˈfoːɐ̯ʁɛçt/",
+        "definition": "ausschließliches Recht oder Privileg",
+        "example": "Die Genehmigung von Urlaub ist ein Vorrecht des Direktors."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Vorrecht » is neuter. Example: Die Genehmigung von Urlaub ist ein Vorrecht des Direktors.",
+      "source": {
+        "entry": "de:vorrecht:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Vorrecht",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:vorwurf:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Vorwurf",
+        "emoji": "⚖️",
+        "transcription": "/ˈfoːɐ̯vʊʁf/",
+        "definition": "Aussage, dass jemand schuld sei",
+        "example": "Der Staatsanwalt erhob einen schweren Vorwurf gegen das Unternehmen."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Vorwurf » is masculine. Example: Der Staatsanwalt erhob einen schweren Vorwurf gegen das Unternehmen.",
+      "source": {
+        "entry": "de:vorwurf:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Vorwurf",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "law",
+        "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:wartung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Wartung",
+        "emoji": "🔧",
+        "transcription": "/ˈvaʁtʊŋ/",
+        "definition": "das Prüfen und Pflegen eines Geräts",
+        "example": "Die Wartung ist wichtig."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Wartung » is feminine. Example: Die Wartung ist wichtig.",
+      "source": {
+        "entry": "de:wartung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Wartung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "technology",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:widerspruch:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Widerspruch",
+        "emoji": "✋",
+        "transcription": "/ˈviːdɐˌʃpʁʊx/",
+        "definition": "Ablehnung einer Meinung oder eines Regimes",
+        "example": "Der interne Widerspruch wurde unterdrückt."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Widerspruch » is masculine. Example: Der interne Widerspruch wurde unterdrückt.",
+      "source": {
+        "entry": "de:widerspruch:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/politics.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Widerspruch",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "politics",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:zensur:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Zensur",
+        "emoji": "🔇",
+        "transcription": "/tsɛnˈzuːɐ̯/",
+        "definition": "Kontrolle von Information oder Meinung",
+        "example": "Die Zensur der Medien wurde verurteilt."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Zensur » is feminine. Example: Die Zensur der Medien wurde verurteilt.",
+      "source": {
+        "entry": "de:zensur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/media.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Zensur",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "media",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:zustaendigkeit:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Zuständigkeit",
+        "emoji": "⚖️",
+        "transcription": "/ˈtsuːʃtɛndɪçkaɪ̯t/",
+        "definition": "rechtliche Befugnis zu entscheiden",
+        "example": "Der Fall liegt außerhalb der Zuständigkeit des örtlichen Gerichts."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Zuständigkeit » is feminine. Example: Der Fall liegt außerhalb der Zuständigkeit des örtlichen Gerichts.",
+      "source": {
+        "entry": "de:zustaendigkeit:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/law.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Zust%C3%A4ndigkeit",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "law",
+        "legal_system"
       ]
     }
   ]

@@ -4,8 +4,48 @@
   "lang": "fr",
   "facet": "word.article.indefinite",
   "level": "C1",
-  "count": 49,
+  "count": 72,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:acquisition:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ acquisition",
+        "emoji": "🏷️",
+        "transcription": "/akizisjɔ̃/",
+        "definition": "processus d’obtention de quelque chose; achat d’une entreprise"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« acquisition » is feminine, so « une acquisition ». Example: L’acquisition de la start-up a coûté 4,2 milliards de dollars.",
+      "source": {
+        "entry": "fr:acquisition:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/affaires--commerce.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=acquisition"
+      },
+      "tags": [
+        "Affaires & Commerce",
+        "Général"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "fr:agent-conversationnel:noun#article:indefinite",
@@ -48,6 +88,46 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:agregat:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ agrégat",
+        "emoji": "➕",
+        "transcription": "/aɡʁeɡa/",
+        "definition": "total ou montant combiné"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« agrégat » is masculine, so « un agrégat ». Example: L’agrégat des scores détermine votre classement final.",
+      "source": {
+        "entry": "fr:agregat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=agr%C3%A9gat"
+      },
+      "tags": [
+        "Science",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:algorithme:noun#article:indefinite",
       "owner": "COSYdata",
       "lang": "fr",
@@ -84,6 +164,126 @@
       "tags": [
         "Technologie & Médias",
         "Intelligence artificielle"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:allegation:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ allégation",
+        "emoji": "🗣️",
+        "transcription": "/aleɡasjɔ̃/",
+        "definition": "affirmation selon laquelle quelqu’un a fait quelque chose de mal, sans preuve"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« allégation » is feminine, so « une allégation ». Example: Le ministre a nié toutes les allégations de corruption.",
+      "source": {
+        "entry": "fr:allegation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/droit--justice.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=all%C3%A9gation"
+      },
+      "tags": [
+        "Droit & Justice",
+        "Système juridique"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:anecdote:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ anecdote",
+        "emoji": "💬",
+        "transcription": "/anɛkdɔt/",
+        "definition": "courte histoire personnelle intéressante"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« anecdote » is feminine, so « une anecdote ». Example: Il a commencé la présentation par une anecdote sur son premier jour dans l’entreprise.",
+      "source": {
+        "entry": "fr:anecdote:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=anecdote"
+      },
+      "tags": [
+        "Communication",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:anomalie:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ anomalie",
+        "emoji": "📊",
+        "transcription": "/anɔmali/",
+        "definition": "chose différente de ce qui est normal ou attendu"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« anomalie » is feminine, so « une anomalie ». Example: Le pic de température en février était une anomalie statistique.",
+      "source": {
+        "entry": "fr:anomalie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/science.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=anomalie"
+      },
+      "tags": [
+        "Science",
+        "Général"
       ]
     },
     {
@@ -361,6 +561,46 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:bouleversement:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ bouleversement",
+        "emoji": "🌪️",
+        "transcription": "/bulvɛʁsəmɑ̃/",
+        "definition": "changement ou perturbation violente ou soudaine"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« bouleversement » is masculine, so « un bouleversement ». Example: Le bouleversement politique a conduit à des mois d’instabilité.",
+      "source": {
+        "entry": "fr:bouleversement:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/societe--politique.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=bouleversement"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:calumet:noun#article:indefinite",
       "owner": "COSYdata",
       "lang": "fr",
@@ -439,6 +679,46 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:catalyseur:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ catalyseur",
+        "emoji": "⚡",
+        "transcription": "/katalizœʁ/",
+        "definition": "élément qui provoque un changement important"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« catalyseur » is masculine, so « un catalyseur ». Example: La crise économique a été un catalyseur de réforme politique.",
+      "source": {
+        "entry": "fr:catalyseur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/vocabulaire-general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=catalyseur"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:cognee:noun#article:indefinite",
       "owner": "COSYdata",
       "lang": "fr",
@@ -474,6 +754,45 @@
       "tags": [
         "Vocabulaire général",
         "Objets courants"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:connotation:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ connotation",
+        "transcription": "/kɔ.nɔ.ta.sjɔ̃/",
+        "definition": "Le sens secondaire attaché à un mot."
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« connotation » is feminine, so « une connotation ». Example: La connotation politique du terme varie.",
+      "source": {
+        "entry": "fr:connotation:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/philosophie.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=connotation"
+      },
+      "tags": [
+        "Philosophie",
+        "Logique"
       ]
     },
     {
@@ -552,6 +871,86 @@
       "tags": [
         "Argent & Finance",
         "Finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:debacle:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ débâcle",
+        "emoji": "💥",
+        "transcription": "/debɑkl/",
+        "definition": "désastre ou échec soudain et complet"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« débâcle » is feminine, so « une débâcle ». Example: Le lancement du produit a été une débâcle — rien ne fonctionnait comme prévu.",
+      "source": {
+        "entry": "fr:debacle:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/affaires--commerce.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=d%C3%A9b%C3%A2cle"
+      },
+      "tags": [
+        "Affaires & Commerce",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:defenseur:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ défenseur",
+        "emoji": "📢",
+        "transcription": "/defɑ̃sœʁ/",
+        "definition": "personne qui soutient une cause"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« défenseur » is masculine, so « un défenseur ». Example: Les défenseurs de la nouvelle loi affirment qu’elle réduira les inégalités.",
+      "source": {
+        "entry": "fr:defenseur:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=d%C3%A9fenseur"
+      },
+      "tags": [
+        "politics",
+        "general"
       ]
     },
     {
@@ -748,6 +1147,46 @@
       "tags": [
         "Vocabulaire général",
         "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:disposition:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ disposition",
+        "emoji": "🙂",
+        "transcription": "/dispozisjɔ̃/",
+        "definition": "caractère naturel ou tendance d’une personne"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« disposition » is feminine, so « une disposition ». Example: Elle a une disposition joyeuse qui met tout le monde à l’aise.",
+      "source": {
+        "entry": "fr:disposition:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/personnalite.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=disposition"
+      },
+      "tags": [
+        "Personnalité",
+        "Traits de personnalité"
       ]
     },
     {
@@ -986,6 +1425,46 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:extrait:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ extrait",
+        "emoji": "📑",
+        "transcription": "/ɛkstʁɛ/",
+        "definition": "court passage tiré d’un texte, d’un film ou d’une musique"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« extrait » is masculine, so « un extrait ». Example: L’article comprend un extrait du discours du premier ministre.",
+      "source": {
+        "entry": "fr:extrait:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/medias.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=extrait"
+      },
+      "tags": [
+        "Médias",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:faience:noun#article:indefinite",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1059,6 +1538,86 @@
       },
       "tags": [
         "Famille & Proches",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:grief:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ grief",
+        "emoji": "📢",
+        "transcription": "/ɡʁijɛf/",
+        "definition": "tort réel ou perçu qui justifie une plainte"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« grief » is masculine, so « un grief ». Example: Les travailleurs ont déposé un grief officiel concernant des conditions dangereuses.",
+      "source": {
+        "entry": "fr:grief:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/travail--professions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=grief"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:hierarchie:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ hiérarchie",
+        "emoji": "🏢",
+        "transcription": "/jeʁaʁʃi/",
+        "definition": "système classé par statut ou autorité"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« hiérarchie » is feminine, so « une hiérarchie ». Example: Dans la hiérarchie de l’entreprise, elle rend directement compte au PDG.",
+      "source": {
+        "entry": "fr:hierarchie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/travail--professions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=hi%C3%A9rarchie"
+      },
+      "tags": [
+        "Travail & Professions",
         "Général"
       ]
     },
@@ -1177,6 +1736,45 @@
       "tags": [
         "Vocabulaire général",
         "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:inference:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ inférence",
+        "transcription": "/ɛ̃.fe.ʁɑ̃s/",
+        "definition": "Une conclusion tirée de prémisses."
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« inférence » is feminine, so « une inférence ». Example: L'inférence repose sur deux indices.",
+      "source": {
+        "entry": "fr:inference:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/philosophie.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=inf%C3%A9rence"
+      },
+      "tags": [
+        "Philosophie",
+        "Logique"
       ]
     },
     {
@@ -1340,6 +1938,126 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:justification:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ justification",
+        "emoji": "🧾",
+        "transcription": "/ʒystifikasjɔ̃/",
+        "definition": "raison qui explique une décision"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« justification » is feminine, so « une justification ». Example: La justification de la décision a été publiée sur le site.",
+      "source": {
+        "entry": "fr:justification:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=justification"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:levier:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ levier",
+        "emoji": "🪝",
+        "transcription": "/ləvje/",
+        "definition": "moyen d’action ou d’influence"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« levier » is masculine, so « un levier ». Example: Les petites entreprises peuvent utiliser les réseaux sociaux comme levier pour atteindre un public mondial.",
+      "source": {
+        "entry": "fr:levier:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/affaires--commerce.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=levier"
+      },
+      "tags": [
+        "Affaires & Commerce",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:lobby:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ lobby",
+        "emoji": "🏛️",
+        "transcription": "/lɔbi/",
+        "definition": "groupe qui cherche à influencer les politiciens"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« lobby » is masculine, so « un lobby ». Example: Le lobby technologique s’est fortement opposé à la nouvelle réglementation.",
+      "source": {
+        "entry": "fr:lobby:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/politique.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=lobby"
+      },
+      "tags": [
+        "Politique",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:logiciel-malveillant:noun#article:indefinite",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1419,6 +2137,45 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:paradigme:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ paradigme",
+        "transcription": "/pa.ʁa.diɡm/",
+        "definition": "Un modèle théorique qui structure une recherche."
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« paradigme » is masculine, so « un paradigme ». Example: Le paradigme dominant oriente les questions.",
+      "source": {
+        "entry": "fr:paradigme:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/philosophie.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=paradigme"
+      },
+      "tags": [
+        "Philosophie",
+        "Épistémologie"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:pare-feu:noun#article:indefinite",
       "owner": "COSYdata",
       "lang": "fr",
@@ -1455,6 +2212,46 @@
       "tags": [
         "Technologie & Médias",
         "Cybersécurité"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:partisan:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ partisan",
+        "emoji": "📢",
+        "transcription": "/paʁtizɑ̃/",
+        "definition": "personne qui défend une cause"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« partisan » is masculine, so « un partisan ». Example: Les partisans de la nouvelle loi affirment qu’elle réduira les inégalités.",
+      "source": {
+        "entry": "fr:partisan:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/societe--politique.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=partisan"
+      },
+      "tags": [
+        "Société & Politique",
+        "Général"
       ]
     },
     {
@@ -1533,6 +2330,46 @@
       "tags": [
         "Voyages & Transport",
         "Véhicules et transport"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:prerogative:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ prérogative",
+        "emoji": "👑",
+        "transcription": "/pʁeʁɔɡativ/",
+        "definition": "droit ou privilège exclusif"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« prérogative » is feminine, so « une prérogative ». Example: C’est la prérogative du directeur d’approuver ou de refuser les demandes de congé.",
+      "source": {
+        "entry": "fr:prerogative:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/travail--professions.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=pr%C3%A9rogative"
+      },
+      "tags": [
+        "Travail & Professions",
+        "Général"
       ]
     },
     {
@@ -1690,6 +2527,46 @@
       "tags": [
         "Vocabulaire général",
         "Divers"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:repercussion:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ répercussion",
+        "emoji": "🌊",
+        "transcription": "/ʁepɛʁkysjɔ̃/",
+        "definition": "conséquence inattendue d’une action"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« répercussion » is feminine, so « une répercussion ». Example: La décision a eu de graves répercussions sur toute l’industrie.",
+      "source": {
+        "entry": "fr:repercussion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/vocabulaire-general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=r%C3%A9percussion"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
       ]
     },
     {
@@ -1886,6 +2763,46 @@
       "tags": [
         "Émotions & Sentiments",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:trajectoire:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ trajectoire",
+        "emoji": "📈",
+        "transcription": "/tʁaʒɛktwaʁ/",
+        "definition": "chemin suivi par un objet en mouvement; direction du développement"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« trajectoire » is feminine, so « une trajectoire ». Example: La trajectoire de croissance de l’entreprise suggère qu’elle doublera de taille d’ici 2028.",
+      "source": {
+        "entry": "fr:trajectoire:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/vocabulaire-general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=trajectoire"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
       ]
     },
     {

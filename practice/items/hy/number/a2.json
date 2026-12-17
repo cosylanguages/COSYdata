@@ -4,7 +4,7 @@
   "lang": "hy",
   "facet": "word.number",
   "level": "A2",
-  "count": 405,
+  "count": 408,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1696,53 +1696,6 @@
       "tags": [
         "emotions",
         "negative_feelings"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "hy:avtotnak:noun#number",
-      "owner": "COSYdata",
-      "lang": "hy",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "ավտոտնակ",
-        "emoji": "🏠",
-        "definition": "Վայր, որտեղ կանգնում է մեքենան։"
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« ավտոտնակ » has a singular and a plural: « ավտոտնակներ ». Example: Մեքենան կանգնած է ավտոտնակում։",
-      "source": {
-        "entry": "hy:avtotnak:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/hy/a2/transport.json"
-      },
-      "links": {
-        "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%BE%D5%BF%D5%B8%D5%BF%D5%B6%D5%A1%D5%AF"
-      },
-      "tags": [
-        "transport",
-        "general"
       ]
     },
     {
@@ -5080,6 +5033,98 @@
       "tags": [
         "work",
         "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:gisherayin-trchun:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "գիշերային թռչուն",
+        "definition": "մարդ, որը ուշ է քնում"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« գիշերային թռչուն » has a singular and a plural: « գիշերային թռչուններ ». Example: Եղբայրս գիշերային թռչուն է։",
+      "source": {
+        "entry": "hy:gisherayin-trchun:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A3%D5%AB%D5%B7%D5%A5%D6%80%D5%A1%D5%B5%D5%AB%D5%B6%20%D5%A9%D5%BC%D5%B9%D5%B8%D6%82%D5%B6"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:gisherayin-zham:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "գիշերային ժամ",
+        "definition": "գիշերվա մութ պահը"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« գիշերային ժամ » is uncountable, so it is used in the singular only. Example: Գիշերային ժամին քաղաքը հանգիստ է։",
+      "source": {
+        "entry": "hy:gisherayin-zham:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A3%D5%AB%D5%B7%D5%A5%D6%80%D5%A1%D5%B5%D5%AB%D5%B6%20%D5%AA%D5%A1%D5%B4"
+      },
+      "tags": [
+        "time",
+        "time_periods"
       ]
     },
     {
@@ -10912,53 +10957,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "hy:mijantsk:noun#number",
-      "owner": "COSYdata",
-      "lang": "hy",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "միջանցք",
-        "emoji": "🚪",
-        "definition": "Սենյակները միացնող նեղ տարածք։"
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« միջանցք » has a singular and a plural: « միջանցքներ ». Example: Միջանցքը տանում էր դեպի խոհանոց։",
-      "source": {
-        "entry": "hy:mijantsk:noun",
-        "repo": "COSYdata",
-        "path": "vocabulary/hy/a2/housing.json"
-      },
-      "links": {
-        "entry": "vocabulary/hy/index.html?word=%D5%B4%D5%AB%D5%BB%D5%A1%D5%B6%D6%81%D6%84"
-      },
-      "tags": [
-        "housing",
-        "rooms_spaces"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "hy:mijots:noun#number",
       "owner": "COSYdata",
       "lang": "hy",
@@ -16270,6 +16268,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:tserek-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ցերեկ",
+        "definition": "օրվա լուսավոր մասը"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ցերեկ » is uncountable, so it is used in the singular only. Example: Ցերեկը աշխատում եմ։",
+      "source": {
+        "entry": "hy:tserek-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D6%81%D5%A5%D6%80%D5%A5%D5%AF"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:tserekayin-luys:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ցերեկային լույս",
+        "definition": "օրվա բնական լուսավորությունը"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ցերեկային լույս » is uncountable, so it is used in the singular only. Example: Սենյակում շատ ցերեկային լույս կա։",
+      "source": {
+        "entry": "hy:tserekayin-luys:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D6%81%D5%A5%D6%80%D5%A5%D5%AF%D5%A1%D5%B5%D5%AB%D5%B6%20%D5%AC%D5%B8%D6%82%D5%B5%D5%BD"
+      },
+      "tags": [
+        "time",
+        "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:tsragrashar:noun#number",
       "owner": "COSYdata",
       "lang": "hy",
@@ -17112,6 +17202,52 @@
       "tags": [
         "business",
         "commerce"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:vagh-artnatsogh:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "վաղ արթնացող",
+        "definition": "մարդ, որը շուտ է արթնանում"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« վաղ արթնացող » has a singular and a plural: « վաղ արթնացողներ ». Example: Նա վաղ արթնացող է։",
+      "source": {
+        "entry": "hy:vagh-artnatsogh:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a2/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%BE%D5%A1%D5%B2%20%D5%A1%D6%80%D5%A9%D5%B6%D5%A1%D6%81%D5%B8%D5%B2"
+      },
+      "tags": [
+        "time",
+        "general"
       ]
     },
     {

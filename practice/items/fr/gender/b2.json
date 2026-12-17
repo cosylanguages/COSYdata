@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "B2",
-  "count": 350,
+  "count": 351,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2990,6 +2990,52 @@
       "tags": [
         "Communication",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:contribution:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "contribution",
+        "emoji": "🤝",
+        "transcription": "/kɔ̃.tʁi.by.sjɔ̃/",
+        "definition": "ce que l’on apporte à un résultat",
+        "example": "Sa contribution est importante."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« contribution » is feminine (la contribution). Example: Sa contribution est importante.",
+      "source": {
+        "entry": "fr:contribution:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=contribution",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "work",
+        "general"
       ]
     },
     {

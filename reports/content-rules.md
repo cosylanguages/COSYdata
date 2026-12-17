@@ -14,34 +14,34 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 55408 |
+| Entries scanned | 56996 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
-| Wrong-script strings | 0 |
+| Wrong-script strings | 1 |
 | Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 3219 |
-| Strings with many unknown words | 15121 |
+| Strings with above-level content words | 3339 |
+| Strings with many unknown words | 16038 |
 | Sentences above the level length limit | 19 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2174 | 0 | 0 | 0 | 0 | 14 | 1221 | 0 |
-| br | 607 | 0 | 0 | 0 | 0 | 0 | 526 | 3 |
-| cv | 677 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 2962 | 0 | 0 | 0 | 0 | 91 | 116 | 6 |
-| el | 3465 | 0 | 0 | 0 | 0 | 44 | 2621 | 0 |
-| en | 18392 | 0 | 0 | 0 | 0 | 2184 | 27 | 5 |
-| es | 2505 | 0 | 0 | 0 | 0 | 85 | 778 | 1 |
-| fr | 7660 | 0 | 0 | 0 | 0 | 237 | 22 | 0 |
-| hy | 1416 | 0 | 0 | 0 | 0 | 5 | 1679 | 0 |
-| it | 4495 | 0 | 0 | 0 | 0 | 428 | 3031 | 4 |
-| ka | 2856 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| pt | 2349 | 0 | 0 | 0 | 0 | 85 | 846 | 0 |
-| ru | 3677 | 0 | 0 | 0 | 0 | 33 | 4233 | 0 |
-| tt | 2173 | 0 | 0 | 0 | 0 | 13 | 2 | 0 |
+| ba | 2218 | 0 | 0 | 0 | 0 | 15 | 1228 | 0 |
+| br | 665 | 0 | 0 | 0 | 0 | 0 | 516 | 3 |
+| cv | 703 | 0 | 0 | 0 | 0 | 0 | 9 | 0 |
+| de | 3203 | 0 | 0 | 0 | 0 | 98 | 184 | 6 |
+| el | 3614 | 0 | 1 | 0 | 0 | 55 | 2811 | 0 |
+| en | 18464 | 0 | 0 | 0 | 0 | 2185 | 26 | 5 |
+| es | 2729 | 0 | 0 | 0 | 0 | 108 | 952 | 1 |
+| fr | 7778 | 0 | 0 | 0 | 0 | 256 | 22 | 0 |
+| hy | 1452 | 0 | 0 | 0 | 0 | 5 | 1738 | 0 |
+| it | 4666 | 0 | 0 | 0 | 0 | 447 | 3042 | 4 |
+| ka | 2878 | 0 | 0 | 0 | 0 | 1 | 16 | 0 |
+| pt | 2575 | 0 | 0 | 0 | 0 | 116 | 1059 | 0 |
+| ru | 3851 | 0 | 0 | 0 | 0 | 37 | 4432 | 0 |
+| tt | 2200 | 0 | 0 | 0 | 0 | 16 | 3 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
 
@@ -55,7 +55,7 @@ None.
 
 ### 2.1 Wrong script
 
-None.
+- `el:pantachouparon:adjective (C1, examples)`: Τα smartphones έχουν γίνει πανταχού παρόντα, ακόμη και στα πιο απομακρυσμένα χωριά.
 
 Accepted exceptions:
 - `ru:stavit-tochki-nad-i:idiom` (The Latin i is part of the idiom.)
@@ -81,6 +81,7 @@ A string is listed when it has at least two content words above the entry level 
 
 - `ba:qondoz:noun (A1, definitions)`: Һыу буйында йәшәгән тешле йәнлек. [тешле:A2, йәнлек:A2]
 - `ba:selawsen:noun (A1, definitions)`: Оҙон ҡойроҡло төҫлө ҡош. [ҡойроҡло:A2, төҫлө:A2]
+- `ba:ay-1:noun (A1, examples)`: Киләһе айҙа каникул була. [киләһе:A2, каникул:A2]
 - `ba:harymhaq:noun (A1, definitions)`: Үткер еҫле, тешле үҫемлек. [үткер:A2, еҫле:A2, тешле:A2, үҫемлек:A2]
 - `ba:qyyar:noun (A1, definitions)`: Йәшел төҫлө оҙонса йәшелсә. [төҫлө:A2, йәшелсә:A2]
 - `ba:qoymaq:noun (A1, definitions)`: Йоҡа итеп бешерелгән ҡамыр аҙығы. [йоҡа:A2, ҡамыр:A2]
@@ -94,14 +95,17 @@ A string is listed when it has at least two content words above the entry level 
 - `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
 - `ba:timerse:noun (A1, definitions)`: Тимерҙән әйбер эшләүсе оҫта. [әйбер:A2, оҫта:A2]
 - `de:sollen:verb (A1, definitions)`: Dass etwas erwartet oder verlangt wird. [erwartet:B1, verlangt:B1]
+- `de:benutzen:verb (A1, definitions)`: Etwas für einen Zweck einsetzen. [zweck:A2, einsetzen:B2]
 - `de:versuchen:verb (A1, definitions)`: Sich bemühen, etwas zu schaffen; etwas testen. [schaffen:B1, testen:A2]
 - `de:laufen:verb (A1, definitions)`: Sich zu Fuß in normalem Tempo bewegen. [normalem:B1, bewegen:A2]
+- `de:danken:verb (A1, definitions)`: Jemandem Dankbarkeit ausdrücken. [dankbarkeit:B2, ausdrucken:B2]
 - `de:organisieren:verb (A1, definitions)`: Etwas planmäßig vorbereiten oder gestalten. [vorbereiten:A2, gestalten:B1]
 - `de:abfahren:verb (A1, definitions)`: Mit einem Fahrzeug einen Ort verlassen. [fahrzeug:A2, ort:A2]
 - `de:rechnen:verb (A1, definitions)`: Mathematische Aufgaben lösen. [aufgaben:A2, losen:B1]
 - `de:zaehlen:verb (A1, definitions)`: Nummern der Reihe nach nennen oder eine Menge ermitteln. [nummern:A2, nennen:A2]
 - `de:tut-mir-leid:phrase (A1, definitions)`: Ausdruck von Bedauern. [ausdruck:B1, bedauern:B1]
 - `de:rufen:verb (A1, definitions)`: Mit lauter Stimme nach jemandem verlangen. [stimme:A2, verlangen:B1]
+- `de:dienstag:noun (A1, examples)`: Ich spiele oft am Dienstag Fußball. [spiele:A2, fußball:A2]
 - `de:krank:adjective (A1, definitions)`: Leidet an einer Krankheit oder fühlt sich unwohl. [leidet:B1, krankheit:B1]
 - `de:hoch:adjective (A1, definitions)`: Über dem Durchschnitt an Höhe. [durchschnitt:B1, hohe:A2]
 - `de:hoch:adjective (A1, examples)`: Die Miete in dieser Gegend ist sehr hoch. [miete:A2, gegend:B1]
@@ -121,8 +125,8 @@ A string is listed when it has at least two content words above the entry level 
 - `de:traeumen:verb (A1, examples)`: Ich träume oft von einer langen Reise um die Welt. [traume:B1, langen:A2, welt:A2]
 - `de:zusammenpassen:verb (A1, examples)`: Diese zwei Farben passen sehr gut zusammen. [farben:A2, passen:A2]
 - `de:zusammenpassen:verb (A1, examples)`: Das Hemd passt nicht mit dieser Krawatte zusammen. [passt:A2, krawatte:A2]
-- `de:haben:verb (A1, definitions)`: Etwas besitzen; etwas erleben. [besitzen:A2, erleben:B1]
 - `de:wie:adverb (A1, definitions)`: Fragt nach einer Art oder einem Zustand. [art:B1, zustand:A2]
+- `de:bei:preposition (A1, definitions)`: Drückt eine Nähe oder einen Ort aus. [nahe:B2, ort:A2]
 - `de:fuer:preposition (A1, definitions)`: Drückt einen Zweck oder einen Empfänger aus. [zweck:A2, empfanger:B1]
 - `de:der:determiner (A1, definitions)`: Bestimmter Artikel für ein männliches Nomen im Nominativ. [bestimmter:B1, artikel:A2, mannliches:A2]
 - `de:die:determiner (A1, definitions)`: Bestimmter Artikel für ein weibliches Nomen im Nominativ. [bestimmter:B1, artikel:A2, weibliches:A2]
@@ -167,34 +171,25 @@ A string is listed when it has at least two content words above the entry level 
 - `de:ihren-formal:determiner (A1, definitions)`: Possessivartikel der höflichen Anrede für eine männliche Sache im Akkusativ. [anrede:B1, mannliche:A2, sache:A2]
 - `de:nase:noun (A1, definitions)`: Ein Teil des Gesichts zum Riechen. [gesichts:A2, riechen:A2]
 - `de:stiege:noun (A1, definitions)`: Eine Folge von Stufen, die von einem Stockwerk zum anderen führt. [folge:B1, fuhrt:B1]
+- `de:haben:verb (A1, definitions)`: Etwas besitzen; etwas erleben. [besitzen:A2, erleben:B1]
 - `de:kellnerin:noun (A1, definitions)`: Eine weibliche Person, die im Restaurant bedient. [weibliche:A2, bedient:B1]
 - `de:aussehen:verb (A2, definitions)`: Einen bestimmten Eindruck zu machen. [bestimmten:B1, eindruck:B1]
+- `de:vergleichen:verb (A2, definitions)`: Gemeinsamkeiten und Unterschiede feststellen. [unterschiede:B1, feststellen:B2]
 - `de:ungesund:adjective (A2, definitions)`: Der Gesundheit schädlich. [gesundheit:B1, schadlich:B1]
 - `de:abhaengen:verb (A2, definitions)`: Von Bedingungen oder Entscheidungen bestimmt werden. [bedingungen:B1, entscheidungen:B1, bestimmt:B1]
 - `de:interessiert:adjective (A2, examples)`: Er ist sehr interessiert an moderner Technologie. [moderner:B1, technologie:B1]
 - `de:problem:noun (A2, definitions)`: Schwierige Situation, die gelöst werden muss. [situation:B1, gelost:B1]
-- `de:schuetzen:verb (A2, definitions)`: Vor Gefahren, Kälte oder Schaden bewahren. [gefahren:B1, schaden:B1, bewahren:B2]
-- `de:schon:particle (A2, definitions)`: Modalpartikel, die eine Erwartung bestätigt oder beruhigt. [erwartung:B2, beruhigt:B1]
-- `de:versicherung:noun (A2, definitions)`: Schützt vor hohen Kosten bei Schäden oder Krankheit. [schaden:B1, krankheit:B1]
-- `de:brettspiel:noun (A2, definitions)`: Ein Spiel mit Figuren oder Karten auf einem flachen Karton. [figuren:B1, flachen:B1]
-- `de:charakter:noun (A2, definitions)`: Die Art, wie ein Mensch denkt und handelt. [art:B1, handelt:B1]
-- `de:bildschirm:noun (A2, definitions)`: Die Fläche, auf der ein Gerät Bilder und Texte zeigt. [flache:B1, gerat:B1]
 
 ### 3.2 Strings with many unknown words
 
 A string is listed when at least three content words are not in the dictionary and they are at least 40% of its content words. This is usually a coverage signal, not a defect.
 
 - `ba:taratyu:verb (A1, examples)`: Гәзиттәрҙе таратыу иртән башлана. [гәзиттәрҙе, иртән, башлана]
-- `ba:bulyu:verb (A1, definitions)`: Барлыҡта тороу, ниндәйҙер хәлдә тороу. [барлыҡта, ниндәйҙер, хәлдә]
 - `ba:toyou:verb (A1, definitions)`: Ниндәйҙер хәлде йәки хис-тойғоно кисереү. [ниндәйҙер, хәлде, тойғоно, кисереү]
 - `ba:toyou:verb (A1, examples)`: Ул үҙен арыған итеп тоя. [үҙен, итеп, тоя]
 - `ba:halyu:verb (A1, definitions)`: Берәй нәмәне билдәле бер урынға ҡуйыу. [нәмәне, билдәле, урынға, ҡуйыу]
 - `ba:halyu:verb (A1, examples)`: Сумкаңды бында һал. [сумкаңды, бында, һал]
 - `ba:kullanyu:verb (A1, definitions)`: Берәй нәмәне ниндәйҙер маҡсатта файҙаланыу. [нәмәне, ниндәйҙер, маҡсатта, файҙаланыу]
-- `ba:asyu:verb (A1, definitions)`: Ябыҡ нәмәне асып ҡуйыу. [нәмәне, асып, ҡуйыу]
-- `ba:asyu:verb (A1, examples)`: Ул офисты иртәнге һағат һигеҙҙә аса. [офисты, иртәнге, һағат, һигеҙҙә, аса]
-- `ba:asyu:verb (B2, definitions)`: Ябыҡ нәмәне асып ҡуйыу. [нәмәне, асып, ҡуйыу]
-- `ba:asyu:verb (B2, examples)`: Ул офисты иртәнге һағат һигеҙҙә аса. [офисты, иртәнге, һағат, һигеҙҙә, аса]
 - `ba:yabyu:verb (A1, definitions)`: Асыҡ нәмәне ябып ҡуйыу. [нәмәне, ябып, ҡуйыу]
 - `ba:yabyu:verb (A1, examples)`: Ул офисты алтыла яба. [офисты, алтыла, яба]
 - `ba:bashlau:verb (A1, examples)`: Мин эшкә һигеҙ тулыуҙа башлайым. [эшкә, тулыуҙа, башлайым]
@@ -202,7 +197,7 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:yarzham-iteu:verb (A1, definitions)`: Берәй кешегә икенсе нәмәне эшләргә булышыу. [кешегә, нәмәне, эшләргә, булышыу]
 - `ba:tyryshyu:verb (A1, definitions)`: Берәй нәмәне эшләргә маташыу. [нәмәне, эшләргә, маташыу]
 - `ba:kurhateu:verb (A1, definitions)`: Берәй нәмәне башҡаларға күрергә мөмкинлек биреү. [нәмәне, башҡаларға, күрергә]
-- `ba:kurhateu:verb (A1, examples)`: Һеҙ миңә системаның нисек эшләгәнен күрһәтә алаһығыҙмы? [миңә, системаның, нисек, эшләгәнен, күрһәтә, алаһығыҙмы]
+- `ba:kurhateu:verb (A1, examples)`: Һеҙ миңә системаның нисек эшләгәнен күрһәтә алаһығыҙмы? [миңә, системаның, эшләгәнен, күрһәтә, алаһығыҙмы]
 - `ba:tabyu:verb (A1, definitions)`: Эҙләү һөҙөмтәһендә осратыу. [эҙләү, һөҙөмтәһендә, осратыу]
 - `ba:borou:verb (A1, examples)`: Офис янында һулға боролоғоҙ. [янында, һулға, боролоғоҙ]
 - `ba:kiltereu:verb (A1, definitions)`: Берәй нәмәне үҙең менән алып килеү. [нәмәне, үҙең, алып]
@@ -210,7 +205,6 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:ayteu:verb (A1, examples)`: Ул һәр иртә һаумы тип әйтә. [һаумы, тип, әйтә]
 - `ba:hoylau:verb (A1, examples)`: Ул үҙенең тарихын һөйләй. [үҙенең, тарихын, һөйләй]
 - `ba:tynglau:verb (A1, definitions)`: Тауыштарға иғтибар итеү. [тауыштарға, иғтибар, итеү]
-- `ba:kileu:verb (A1, definitions)`: Берәй урынға йәки кешегә яҡынлашыу. [урынға, кешегә, яҡынлашыу]
 - `ba:mashina-yorotou:verb (A1, definitions)`: Транспорт сараһын идара итеү. [сараһын, идара, итеү]
 - `ba:sayakhat-iteu:verb (A1, definitions)`: Бер урындан икенсе урынға сәфәр ҡылыу. [урындан, урынға, ҡылыу]
 - `ba:ashau:verb (A1, definitions)`: Ризыҡты ауыҙға алып йотоу. [ризыҡты, ауыҙға, алып, йотоу]
@@ -219,9 +213,6 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:ash-beshereu:verb (A1, definitions)`: Ризыҡты йылытып әҙерләү. [ризыҡты, йылытып, әҙерләү]
 - `ba:totonou:verb (A1, definitions)`: Аҡсаны билдәле бер нәмәгә сарыф итеү. [аҡсаны, билдәле, нәмәгә, сарыф, итеү]
 - `ba:uylau:verb (A1, definitions)`: Аҡылды ҡулланып фекер йөрөтөү. [аҡылды, ҡулланып, йөрөтөү]
-- `ba:telau:verb (A1, definitions)`: Күңел һөйгән нәмәгә ынтылыу. [күңел, һөйгән, нәмәгә, ынтылыу]
-- `ba:karak-bulyu:verb (A1, definitions)`: Ниндәйҙер нәмәгә мохтажлыҡ кисереү. [ниндәйҙер, нәмәгә, мохтажлыҡ, кисереү]
-- `ba:yaratyu:verb (A1, definitions)`: Берәй кешегә йәки нәмәгә ныҡ һөйөү хисе тотоу. [кешегә, нәмәгә, ныҡ, хисе]
 - `ba:ultyryu:verb (A1, definitions)`: Кәүҙәне урындыҡта йәки ерҙә вертикаль булмаған хәлдә тотоу. [кәүҙәне, урындыҡта, ерҙә, вертикаль, булмаған, хәлдә]
 - `ba:torou:verb (A1, definitions)`: Аяҡ өҫтөндә вертикаль хәлдә булыу. [өҫтөндә, вертикаль, хәлдә]
 - `ba:ostau:verb (A1, definitions)`: Берәй нәмәгә икенсе нәмәне ҡушыу. [нәмәгә, нәмәне, ҡушыу]
@@ -244,6 +235,15 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:tikshereu:verb (A1, definitions)`: Нәмәнең хәлен, сифатын ҡарап сығыу. [нәмәнең, хәлен, сифатын, ҡарап, сығыу]
 - `ba:tikshereu:verb (B2, definitions)`: Нәмәнең хәлен, сифатын ҡарап сығыу. [нәмәнең, хәлен, сифатын, ҡарап, сығыу]
 - `ba:bayram-iteu:verb (A1, examples)`: Беҙ тыуған көндө байрам иттек. [тыуған, көндө, иттек]
+- `ba:yyyyu:verb (A1, definitions)`: Нәмәләрҙе бер урынға туплау. [нәмәләрҙе, урынға, туплау]
+- `ba:botorou:verb (A1, definitions)`: Берәй эште ахырына еткереү. [эште, ахырына, еткереү]
+- `ba:hagynyu:verb (A1, definitions)`: Берәй кешене йәки нәмәне юҡһыныу. [кешене, нәмәне, юҡһыныу]
+- `ba:tanyshtyryu:verb (A1, examples)`: Ул дуҫын миңә таныштырҙы. [дуҫын, миңә, таныштырҙы]
+- `ba:tozhoteu:verb (A1, definitions)`: Ватылған нәмәне рәтләү. [ватылған, нәмәне, рәтләү]
+- `ba:eteu:verb (A1, definitions)`: Нәмәне алға йәки ситкә этәреү. [нәмәне, алға, ситкә]
+- `ba:ala-alyu:verb (A1, examples)`: Мин башҡортса һөйләшә алам. [башҡортса, һөйләшә, алам]
+- `ba:tieshlek:noun (A1, examples)`: Миңә барырға тура килә. [миңә, барырға, килә]
+- `ba:buldyryu:verb (A1, definitions)`: Эшне эшләргә сәләтле булыу. [эшне, эшләргә, сәләтле]
 
 ### 3.3 Sentences above the level length limit
 
