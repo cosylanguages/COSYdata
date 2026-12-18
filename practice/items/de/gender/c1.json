@@ -4,8 +4,53 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "C1",
-  "count": 7,
+  "count": 8,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:aggregat:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Aggregat",
+        "transcription": "/Aggregˈat/",
+        "definition": "Eine Gesamtheit aus vielen einzelnen Teilen.",
+        "example": "Das Aggregat der Daten zeigt einen klaren Trend."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Aggregat » is neuter. Example: Das Aggregat der Daten zeigt einen klaren Trend.",
+      "source": {
+        "entry": "de:aggregat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Aggregat",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "de:behauptung:noun#gender",
