@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "C1",
-  "count": 115,
+  "count": 116,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -754,6 +754,52 @@
       "tags": [
         "media",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:antilogos:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "αντίλογος",
+        "definition": "Δήλωση ή γνώμη αντίθετη προς μια άλλη."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« αντίλογος » has a singular and a plural: « αντίλογοι ». Example: Δεν υπήρξε αντίλογος στο σχέδιο.",
+      "source": {
+        "entry": "el:antilogos:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CF%84%CE%AF%CE%BB%CE%BF%CE%B3%CE%BF%CF%82"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
