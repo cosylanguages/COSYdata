@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "C1",
-  "count": 80,
+  "count": 82,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -664,6 +664,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:emansipatsiya:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "эмансипация",
+        "definition": "Процесс достижения равенства и свободы."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« эмансипация » has a singular and a plural: « эмансипации ». Example: Эмансипация женщин изменила общество.",
+      "source": {
+        "entry": "ru:emansipatsiya:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%8D%D0%BC%D0%B0%D0%BD%D1%81%D0%B8%D0%BF%D0%B0%D1%86%D0%B8%D1%8F"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:empatiya:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -986,6 +1032,52 @@
       "tags": [
         "work",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:inakomyslie:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "инакомыслие",
+        "definition": "Несогласие с господствующей властью."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« инакомыслие » has a singular and a plural: « инакомыслия ». Example: Политическое инакомыслие сурово наказывалось.",
+      "source": {
+        "entry": "ru:inakomyslie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B8%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D1%8B%D1%81%D0%BB%D0%B8%D0%B5"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
