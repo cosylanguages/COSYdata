@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "C1",
-  "count": 115,
+  "count": 116,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -786,6 +786,54 @@
       "tags": [
         "media",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:antilogos:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "αντίλογος",
+        "definition": "Δήλωση ή γνώμη αντίθετη προς μια άλλη.",
+        "example": "Δεν υπήρξε αντίλογος στο σχέδιο."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« αντίλογος » is masculine. Example: Δεν υπήρξε αντίλογος στο σχέδιο.",
+      "source": {
+        "entry": "el:antilogos:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CF%84%CE%AF%CE%BB%CE%BF%CE%B3%CE%BF%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
