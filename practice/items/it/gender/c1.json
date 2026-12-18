@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "C1",
-  "count": 73,
+  "count": 75,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1797,6 +1797,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:imprevisto:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "imprevisto",
+        "transcription": "/im.preˈvi.sto/",
+        "definition": "Possibile situazione futura.",
+        "example": "Abbiamo un piano per ogni imprevisto."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« imprevisto » is masculine (l'imprevisto). Example: Abbiamo un piano per ogni imprevisto.",
+      "source": {
+        "entry": "it:imprevisto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=imprevisto",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "business",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:inferenza:noun#gender",
       "owner": "COSYdata",
       "lang": "it",
@@ -2664,6 +2709,51 @@
       },
       "tags": [
         "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:revisione:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "revisione",
+        "transcription": "/re.viˈzjo.ne/",
+        "definition": "Ristrutturazione profonda di un sistema.",
+        "example": "Il governo vuole una revisione del sistema fiscale."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« revisione » is feminine (la revisione). Example: Il governo vuole una revisione del sistema fiscale.",
+      "source": {
+        "entry": "it:revisione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=revisione",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "business",
         "general"
       ]
     },
