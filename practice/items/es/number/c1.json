@@ -1,0 +1,57 @@
+{
+  "schema": "cosy.practice.feed/1",
+  "owner": "COSYdata",
+  "lang": "es",
+  "facet": "word.number",
+  "level": "C1",
+  "count": 1,
+  "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:afirmacion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "afirmación",
+        "transcription": "/a.fiɾ.maˈθjon/",
+        "definition": "Declaración presentada como verdadera."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« afirmación » has a singular and a plural: « afirmaciones ». Example: El ministro rechazó todas las afirmaciones sobre corrupción.",
+      "source": {
+        "entry": "es:afirmacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=afirmaci%C3%B3n"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    }
+  ]
+}
