@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.number",
   "level": "C1",
-  "count": 2,
+  "count": 4,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -47,6 +47,53 @@
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=afirmaci%C3%B3n"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:disenso:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "disenso",
+        "transcription": "/diˈsen.so/",
+        "definition": "Oposición a un régimen o a una autoridad."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« disenso » has a singular and a plural: « disensos ». Example: El disenso político se castigaba con dureza.",
+      "source": {
+        "entry": "es:disenso:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=disenso"
       },
       "tags": [
         "general",
@@ -98,6 +145,53 @@
       "tags": [
         "business",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:lobby:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "lobby",
+        "transcription": "/ˈlo.bi/",
+        "definition": "Grupo que influye en las decisiones políticas."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« lobby » has a singular and a plural: « lobbies ». Example: El lobby del automóvil es poderoso.",
+      "source": {
+        "entry": "es:lobby:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=lobby"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     }
   ]
