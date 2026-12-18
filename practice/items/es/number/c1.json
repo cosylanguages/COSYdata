@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.number",
   "level": "C1",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -51,6 +51,53 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:imprevisto:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "imprevisto",
+        "transcription": "/im.pɾeˈβis.to/",
+        "definition": "Posible situación futura."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« imprevisto » has a singular and a plural: « imprevistos ». Example: Tenemos un plan para cada imprevisto.",
+      "source": {
+        "entry": "es:imprevisto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/c1/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=imprevisto"
+      },
+      "tags": [
+        "business",
+        "general"
       ]
     }
   ]
