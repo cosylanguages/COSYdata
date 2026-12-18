@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.gender",
   "level": "B2",
-  "count": 213,
+  "count": 222,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -984,6 +984,51 @@
       "tags": [
         "housing",
         "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:dostizhenie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "достижение",
+        "emoji": "🏆",
+        "definition": "Успешный результат.",
+        "example": "Это большое достижение."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« достижение » is neuter. Example: Это большое достижение.",
+      "source": {
+        "entry": "ru:dostizhenie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%BE%D1%81%D1%82%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {
@@ -4187,6 +4232,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:obsluzhivanie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "обслуживание",
+        "emoji": "🔧",
+        "definition": "Работа для поддержания.",
+        "example": "Обслуживание необходимо."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« обслуживание » is neuter. Example: Обслуживание необходимо.",
+      "source": {
+        "entry": "ru:obsluzhivanie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:odinochestvo:noun#gender",
       "owner": "COSYdata",
       "lang": "ru",
@@ -5029,6 +5119,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:potreblenie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "потребление",
+        "emoji": "🔌",
+        "definition": "Использование ресурсов.",
+        "example": "Потребление энергии выросло."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« потребление » is neuter. Example: Потребление энергии выросло.",
+      "source": {
+        "entry": "ru:potreblenie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "environment",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:povestvovaniye:noun#gender",
       "owner": "COSYdata",
       "lang": "ru",
@@ -5158,6 +5293,51 @@
       },
       "tags": [
         "emotions",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:predpolozhenie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "предположение",
+        "emoji": "💭",
+        "definition": "Идея без доказательства.",
+        "example": "Это предположение нужно проверить."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« предположение » is neuter. Example: Это предположение нужно проверить.",
+      "source": {
+        "entry": "ru:predpolozhenie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D1%80%D0%B5%D0%B4%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -5382,6 +5562,51 @@
       },
       "tags": [
         "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:preobrazovanie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "преобразование",
+        "emoji": "🔄",
+        "definition": "Полное изменение.",
+        "example": "Преобразование города быстрое."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« преобразование » is neuter. Example: Преобразование города быстрое.",
+      "source": {
+        "entry": "ru:preobrazovanie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -8459,6 +8684,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:trebovanie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "требование",
+        "emoji": "📋",
+        "definition": "То, что необходимо.",
+        "example": "Требование — опыт."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« требование » is neuter. Example: Требование — опыт.",
+      "source": {
+        "entry": "ru:trebovanie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:tshchatelnaya-proverka:noun#gender",
       "owner": "COSYdata",
       "lang": "ru",
@@ -8902,6 +9172,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:vklad:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "вклад",
+        "emoji": "🤝",
+        "definition": "Помощь в результат.",
+        "example": "Его вклад важен."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« вклад » is masculine. Example: Его вклад важен.",
+      "source": {
+        "entry": "ru:vklad:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:vosproizvedeniye:noun#gender",
       "owner": "COSYdata",
       "lang": "ru",
@@ -8942,6 +9257,51 @@
       },
       "tags": [
         "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:vozmozhnost:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "возможность",
+        "emoji": "🌟",
+        "definition": "Удобный шанс.",
+        "example": "Это хорошая возможность."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« возможность » is feminine. Example: Это хорошая возможность.",
+      "source": {
+        "entry": "ru:vozmozhnost:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -9343,6 +9703,51 @@
       },
       "tags": [
         "law",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:zanyatost:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "занятость",
+        "emoji": "💼",
+        "definition": "Оплачиваемая работа.",
+        "example": "Занятость выросла."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« занятость » is feminine. Example: Занятость выросла.",
+      "source": {
+        "entry": "ru:zanyatost:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%BE%D1%81%D1%82%D1%8C",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "work",
         "general"
       ]
     },

@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "A1",
-  "count": 656,
+  "count": 658,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1477,6 +1477,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:armadio:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "armadio",
+        "emoji": "👗",
+        "transcription": "/arˈmadjo/",
+        "definition": "Un mobile per riporre i vestiti.",
+        "example": "I miei vestiti sono nell'armadio."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« armadio » is masculine (l'armadio). Example: I miei vestiti sono nell'armadio.",
+      "source": {
+        "entry": "it:armadio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=armadio",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "housing",
+        "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:arrivo:noun#gender",
       "owner": "COSYdata",
       "lang": "it",
@@ -2202,6 +2248,51 @@
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=bagno",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:balcone:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "balcone",
+        "transcription": "/balˈkone/",
+        "definition": "Spazio esterno di un appartamento.",
+        "example": "Le piante sono sul balcone."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« balcone » is masculine. Example: Le piante sono sul balcone.",
+      "source": {
+        "entry": "it:balcone:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=balcone",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
       },
       "tags": [

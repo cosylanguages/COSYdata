@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.number",
   "level": "A1",
-  "count": 448,
+  "count": 452,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -16239,6 +16239,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:portatil:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "portátil",
+        "emoji": "💻",
+        "transcription": "/puɾˈtatil/",
+        "definition": "Um computador pequeno que se pode levar de um lugar para outro."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« portátil » has a singular and a plural: « portáteis ». Example: Escrevo os trabalhos no portátil.",
+      "source": {
+        "entry": "pt:portatil:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=port%C3%A1til"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:porto:noun#number",
       "owner": "COSYdata",
       "lang": "pt",
@@ -17664,6 +17712,53 @@
       "tags": [
         "clothing",
         "everyday_wear"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:roupeiro:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "roupeiro",
+        "transcription": "/ʁoˈpɐjɾu/",
+        "definition": "Móvel para guardar roupa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« roupeiro » has a singular and a plural: « roupeiros ». Example: O roupeiro está cheio.",
+      "source": {
+        "entry": "pt:roupeiro:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=roupeiro"
+      },
+      "tags": [
+        "housing",
+        "furniture"
       ]
     },
     {
@@ -19480,6 +19575,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:tablet:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "tablet",
+        "transcription": "/ˈtablɛt/",
+        "definition": "Computador pequeno com ecrã tátil."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« tablet » has a singular and a plural: « tablets ». Example: O tablet está na mesa.",
+      "source": {
+        "entry": "pt:tablet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=tablet"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:tapete:noun#number",
       "owner": "COSYdata",
       "lang": "pt",
@@ -21044,6 +21186,54 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:varanda:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "varanda",
+        "emoji": "🌿",
+        "transcription": "/vɐˈɾɐ̃dɐ/",
+        "definition": "Uma plataforma exterior de uma casa ou apartamento."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« varanda » has a singular and a plural: « varandas ». Example: Na varanda há vasos com flores.",
+      "source": {
+        "entry": "pt:varanda:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=varanda"
+      },
+      "tags": [
+        "housing",
+        "building_types"
       ]
     },
     {

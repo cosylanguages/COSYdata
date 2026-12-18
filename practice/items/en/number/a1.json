@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "A1",
-  "count": 923,
+  "count": 924,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1443,6 +1443,54 @@
       "tags": [
         "objects",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:balcony:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "balcony",
+        "emoji": "🏙️",
+        "transcription": "/ˈbæl.kə.ni/",
+        "definition": "A platform built on the outer wall of a building."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« balcony » has a singular and a plural: « balconies ». Example: We sat on the balcony watching sunset.",
+      "source": {
+        "entry": "en:balcony:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=balcony"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {

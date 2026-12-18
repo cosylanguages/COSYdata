@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "B2",
-  "count": 99,
+  "count": 101,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -141,6 +141,52 @@
       },
       "tags": [
         "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:anforderung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Anforderung",
+        "emoji": "📋",
+        "transcription": "/ˈanfɔʁdəʁʊŋ/",
+        "definition": "Eine Bedingung, die erfüllt werden muss.",
+        "example": "Die Anforderungen an den Job sind hoch."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Anforderung » is feminine. Example: Die Anforderungen an den Job sind hoch.",
+      "source": {
+        "entry": "de:anforderung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Anforderung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "work",
         "general"
       ]
     },
@@ -2810,6 +2856,52 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:leistung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Leistung",
+        "emoji": "🏆",
+        "transcription": "/ˈlaɪ̯stʊŋ/",
+        "definition": "Ergebnis einer Arbeit oder Anstrengung.",
+        "example": "Ihre Leistung im Projekt war beeindruckend."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Leistung » is feminine. Example: Ihre Leistung im Projekt war beeindruckend.",
+      "source": {
+        "entry": "de:leistung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Leistung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "work",
+        "general"
       ]
     },
     {

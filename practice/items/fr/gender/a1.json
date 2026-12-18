@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "A1",
-  "count": 849,
+  "count": 851,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1376,6 +1376,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:armoire:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "armoire",
+        "emoji": "👗",
+        "transcription": "/aʁ.mwaʁ/",
+        "definition": "Un meuble pour ranger les vêtements.",
+        "example": "Mes vêtements sont dans l'armoire."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« armoire » is feminine (l'armoire). Example: Mes vêtements sont dans l'armoire.",
+      "source": {
+        "entry": "fr:armoire:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=armoire",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Logement & Maison",
+        "Meubles"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:arret-de-bus:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -2193,6 +2239,51 @@
       "tags": [
         "Logement & Maison",
         "Meubles"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:balcon:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "balcon",
+        "transcription": "/bal.kɔ̃/",
+        "definition": "Plateforme extérieure d'un étage.",
+        "example": "Nous prenons le café sur le balcon."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« balcon » is masculine (un balcon). Example: Nous prenons le café sur le balcon.",
+      "source": {
+        "entry": "fr:balcon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=balcon",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Logement & Maison",
+        "Pièces et espaces"
       ]
     },
     {

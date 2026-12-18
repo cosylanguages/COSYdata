@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "B2",
-  "count": 213,
+  "count": 222,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1028,6 +1028,53 @@
       "tags": [
         "housing",
         "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:dostizhenie:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "достижение",
+        "emoji": "🏆",
+        "definition": "Успешный результат."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« достижение » has a singular and a plural: « достижения ». Example: Это большое достижение.",
+      "source": {
+        "entry": "ru:dostizhenie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%BE%D1%81%D1%82%D0%B8%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {
@@ -4375,6 +4422,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:obsluzhivanie:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "обслуживание",
+        "emoji": "🔧",
+        "definition": "Работа для поддержания."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« обслуживание » is uncountable, so it is used in the singular only. Example: Обслуживание необходимо.",
+      "source": {
+        "entry": "ru:obsluzhivanie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BE%D0%B1%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:odinochestvo:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -5255,6 +5349,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:potreblenie:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "потребление",
+        "emoji": "🔌",
+        "definition": "Использование ресурсов."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« потребление » is uncountable, so it is used in the singular only. Example: Потребление энергии выросло.",
+      "source": {
+        "entry": "ru:potreblenie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5"
+      },
+      "tags": [
+        "environment",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:povestvovaniye:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -5390,6 +5531,53 @@
       },
       "tags": [
         "emotions",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:predpolozhenie:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "предположение",
+        "emoji": "💭",
+        "definition": "Идея без доказательства."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« предположение » has a singular and a plural: « предположения ». Example: Это предположение нужно проверить.",
+      "source": {
+        "entry": "ru:predpolozhenie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D1%80%D0%B5%D0%B4%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -5624,6 +5812,53 @@
       },
       "tags": [
         "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:preobrazovanie:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "преобразование",
+        "emoji": "🔄",
+        "definition": "Полное изменение."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« преобразование » has a singular and a plural: « преобразования ». Example: Преобразование города быстрое.",
+      "source": {
+        "entry": "ru:preobrazovanie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -8839,6 +9074,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:trebovanie:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "требование",
+        "emoji": "📋",
+        "definition": "То, что необходимо."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« требование » has a singular and a plural: « требования ». Example: Требование — опыт.",
+      "source": {
+        "entry": "ru:trebovanie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%82%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:tshchatelnaya-proverka:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -9302,6 +9584,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:vklad:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "вклад",
+        "emoji": "🤝",
+        "definition": "Помощь в результат."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« вклад » has a singular and a plural: « вклады ». Example: Его вклад важен.",
+      "source": {
+        "entry": "ru:vklad:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%BA%D0%BB%D0%B0%D0%B4"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:vosproizvedeniye:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -9344,6 +9673,53 @@
       },
       "tags": [
         "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:vozmozhnost:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "возможность",
+        "emoji": "🌟",
+        "definition": "Удобный шанс."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« возможность » has a singular and a plural: « возможности ». Example: Это хорошая возможность.",
+      "source": {
+        "entry": "ru:vozmozhnost:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%8C"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -9763,6 +10139,53 @@
       },
       "tags": [
         "law",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:zanyatost:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "занятость",
+        "emoji": "💼",
+        "definition": "Оплачиваемая работа."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« занятость » is uncountable, so it is used in the singular only. Example: Занятость выросла.",
+      "source": {
+        "entry": "ru:zanyatost:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%BE%D1%81%D1%82%D1%8C"
+      },
+      "tags": [
+        "work",
         "general"
       ]
     },

@@ -4,7 +4,7 @@
   "lang": "tt",
   "facet": "word.number",
   "level": "A1",
-  "count": 468,
+  "count": 470,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -13497,6 +13497,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "tt:noutbuk:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ноутбук",
+        "emoji": "💻",
+        "definition": "Кечкенә күчерелмә компьютер."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ноутбук » has a singular and a plural: « ноутбуклар ». Example: Ноутбук сумкага керә.",
+      "source": {
+        "entry": "tt:noutbuk:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BD%D0%BE%D1%83%D1%82%D0%B1%D1%83%D0%BA"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "tt:noyabr:noun#number",
       "owner": "COSYdata",
       "lang": "tt",
@@ -14292,6 +14339,53 @@
       "tags": [
         "clothing",
         "everyday_wear"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:planshet:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "планшет",
+        "emoji": "📱",
+        "definition": "Кечкенә компьютер."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« планшет » has a singular and a plural: « планшетлар ». Example: Планшет сумкага керә.",
+      "source": {
+        "entry": "tt:planshet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BF%D0%BB%D0%B0%D0%BD%D1%88%D0%B5%D1%82"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {

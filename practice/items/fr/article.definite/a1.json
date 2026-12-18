@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.definite",
   "level": "A1",
-  "count": 686,
+  "count": 687,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -161,6 +161,45 @@
       "tags": [
         "Logement & Maison",
         "Meubles"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:balcon:noun#article:definite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.article.definite",
+      "format": "choice",
+      "prompt": "Choose the definite article.",
+      "stimulus": {
+        "text": "___ balcon",
+        "transcription": "/bal.kɔ̃/",
+        "definition": "Plateforme extérieure d'un étage."
+      },
+      "options": [
+        {
+          "value": "le",
+          "label": "le"
+        },
+        {
+          "value": "la",
+          "label": "la"
+        }
+      ],
+      "answer": "le",
+      "explain": "« balcon » is masculine, so « le balcon ». Example: Nous prenons le café sur le balcon.",
+      "source": {
+        "entry": "fr:balcon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=balcon"
+      },
+      "tags": [
+        "Logement & Maison",
+        "Pièces et espaces"
       ]
     },
     {

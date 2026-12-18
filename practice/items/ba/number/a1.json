@@ -4,7 +4,7 @@
   "lang": "ba",
   "facet": "word.number",
   "level": "A1",
-  "count": 468,
+  "count": 470,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -11880,6 +11880,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ba:noutbuk:noun#number",
+      "owner": "COSYdata",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ноутбук",
+        "definition": "Күсереп йөрөтөлә торған компьютер."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ноутбук » has a singular and a plural: « ноутбуктар ». Example: Ноутбукты сумкаға һалдым.",
+      "source": {
+        "entry": "ba:noutbuk:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ba/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%BD%D0%BE%D1%83%D1%82%D0%B1%D1%83%D0%BA"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ba:noyabr:noun#number",
       "owner": "COSYdata",
       "lang": "ba",
@@ -12620,6 +12666,52 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:planshet:noun#number",
+      "owner": "COSYdata",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "планшет",
+        "definition": "Ҡул менән идара ителгән компьютер."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« планшет » has a singular and a plural: « планшеттар ». Example: Планшетта китап уҡыйым.",
+      "source": {
+        "entry": "ba:planshet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ba/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%BF%D0%BB%D0%B0%D0%BD%D1%88%D0%B5%D1%82"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {

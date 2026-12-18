@@ -8,16 +8,16 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 56996 |
-| Entries with `pos` | 56996 |
+| Entries scanned | 57167 |
+| Entries with `pos` | 57167 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 17542 |
-| Multiword entries missing `unit_type` | 90 |
+| Entries with `unit_type` | 17573 |
+| Multiword entries missing `unit_type` | 99 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
-| Verbs (and verb idioms) missing `transitivity` | 421 |
-| Russian nouns at A1-B2 missing `animacy` | 8 |
+| Verbs (and verb idioms) missing `transitivity` | 452 |
+| Russian nouns at A1-B2 missing `animacy` | 17 |
 | Entries with `sense` but no `sense_label` | 0 |
 | Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
@@ -32,39 +32,39 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 2218 | 0 | 15 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
-| br | 665 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
-| cv | 703 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| de | 3203 | 0 | 3 | 73 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
-| el | 3614 | 0 | 2 | 41 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 0 |
+| br | 674 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6 | 0 |
+| cv | 753 | 0 | 16 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
+| de | 3210 | 0 | 3 | 75 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
+| el | 3625 | 0 | 2 | 44 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 23 | 0 |
 | en | 18464 | 0 | 0 | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 |
-| es | 2729 | 0 | 5 | 71 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
-| fr | 7778 | 0 | 8 | 43 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 0 |
-| hy | 1452 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
-| it | 4666 | 0 | 4 | 54 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 0 |
-| ka | 2878 | 0 | 6 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
-| pt | 2575 | 0 | 9 | 77 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
-| ru | 3851 | 0 | 5 | 47 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 0 |
-| tt | 2200 | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
+| es | 2743 | 0 | 5 | 74 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 | 0 |
+| fr | 7779 | 0 | 8 | 44 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 29 | 0 |
+| hy | 1456 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
+| it | 4678 | 0 | 5 | 59 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 28 | 0 |
+| ka | 2880 | 0 | 6 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
+| pt | 2608 | 0 | 9 | 81 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 0 |
+| ru | 3878 | 0 | 5 | 51 | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 19 | 0 |
+| tt | 2201 | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 28232 |
-| verb | 8626 |
-| adjective | 8495 |
+| noun | 28310 |
+| verb | 8657 |
+| adjective | 8522 |
 | idiom | 3657 |
-| phrase | 2511 |
+| phrase | 2523 |
 | numeral | 1604 |
-| adverb | 1146 |
+| adverb | 1160 |
 | determiner | 633 |
 | phrasal_verb | 571 |
-| pronoun | 354 |
-| preposition | 283 |
+| pronoun | 360 |
+| preposition | 284 |
 | interjection | 215 |
 | particle | 210 |
 | clause | 164 |
-| conjunction | 151 |
+| conjunction | 153 |
 | postposition | 144 |
 
 ## Findings
@@ -100,6 +100,14 @@ None.
 - `cv:esh-kune:noun` (noun, A1)
 - `cv:shuralna-kun:noun` (noun, A1)
 - `cv:payan-kas:phrase` (phrase, A1)
+- `cv:yultash-kher:noun` (noun, A1)
+- `cv:yultash-arsyn:noun` (noun, A1)
+- `cv:irkhi-apat:noun` (noun, A1)
+- `cv:kantarkhi-apat:noun` (noun, A1)
+- `cv:kaskhi-apat:noun` (noun, A1)
+- `cv:syvarmalli-pulem:noun` (noun, A1)
+- `cv:kunak-puleme:noun` (noun, A1)
+- `cv:ash-puleme:noun` (noun, A1)
 - `cv:kun-suti:noun` (noun, A2)
 - `cv:kun-vakhache:noun` (noun, A2)
 - `cv:cer-vakhache:noun` (noun, A2)
@@ -109,14 +117,6 @@ None.
 - `de:schwer-fassbar:adjective` (undefined, B2)
 - `de:sich-verschlechtern:verb` (verb, B2)
 - `el:fos-tis-imeras:noun` (noun, A2)
-- `el:proinos-typos:noun` (noun, A2)
-- `es:dia-laborable:noun` (noun, A1)
-- `es:esta-noche:phrase` (phrase, A1)
-- `es:lleno-de-energia:adjective` (adjective, A1)
-- `es:horas-de-luz:noun` (noun, A2)
-- `es:horas-nocturnas:noun` (noun, A2)
-- `fr:jour-de-semaine:noun` (noun, A1)
-- `fr:plein-d-energie:adjective` (adjective, A1)
 
 ### 3. `pos` / `form` mismatch on single tokens
 
@@ -137,8 +137,18 @@ None.
 ### 5. `transitivity` missing on verbs and verb idioms
 
 - `ba:nafratlaneu:verb` (A1)
+- `cv:pul:verb` (A1)
+- `cv:tav:verb` (A1)
+- `cv:kay:verb` (A1)
+- `cv:kamalla:verb` (A1)
+- `cv:yurat:verb` (A1)
+- `cv:kuray-mas:verb` (A1)
+- `cv:il:verb` (A1)
+- `cv:tule:verb` (A1)
+- `cv:us:verb` (A1)
 - `de:aufrechterhalten:verb` (B2)
 - `de:erhalten:verb` (B2)
+- `de:neigen-zu:verb` (B2)
 - `de:analysieren:verb` (B2)
 - `de:transformieren:verb` (B2)
 - `de:lindern:verb` (B2)
@@ -166,16 +176,6 @@ None.
 - `de:implizieren:verb` (B2)
 - `de:erleiden:verb` (B2)
 - `de:hemmen:verb` (B2)
-- `de:ausloesen:verb` (B2)
-- `de:berufen:verb` (B2)
-- `de:mildern:verb` (B2)
-- `de:erfordern:verb` (B2)
-- `de:negieren:verb` (B2)
-- `de:verpflichten:verb` (B2)
-- `de:fortbestehen:verb` (B2)
-- `de:postulieren:verb` (B2)
-- `de:vorausgehen:verb` (B2)
-- `de:vorherrschen:verb` (B2)
 
 ### 6. `animacy` missing on Russian nouns at A1-B2
 
@@ -187,6 +187,15 @@ None.
 - `ru:nochnoe-vremya:noun` (A2)
 - `ru:sova:noun` (A2)
 - `ru:zhavoronok:noun` (A2)
+- `ru:predpolozhenie:noun` (B2)
+- `ru:dostizhenie:noun` (B2)
+- `ru:vklad:noun` (B2)
+- `ru:zanyatost:noun` (B2)
+- `ru:vozmozhnost:noun` (B2)
+- `ru:trebovanie:noun` (B2)
+- `ru:potreblenie:noun` (B2)
+- `ru:obsluzhivanie:noun` (B2)
+- `ru:preobrazovanie:noun` (B2)
 
 ### 7. `sense_label` missing when `sense` is present
 
@@ -218,8 +227,8 @@ None.
 
 ## Recommended order
 
-1. Fill `transitivity` for the 421 verb(s) listed above.
-2. Fill `animacy` for the 8 Russian noun(s) at A1-B2 listed above.
+1. Fill `transitivity` for the 452 verb(s) listed above.
+2. Fill `animacy` for the 17 Russian noun(s) at A1-B2 listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 

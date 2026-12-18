@@ -4,7 +4,7 @@
   "lang": "cv",
   "facet": "word.number",
   "level": "A1",
-  "count": 205,
+  "count": 234,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -337,6 +337,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:aram:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "арӑм",
+        "emoji": "👩",
+        "definition": "Упӑшкӑллӑ хӗрарӑм."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« арӑм » has a singular and a plural: « арӑмсем ». Example: Арӑм апат пӗҫерет.",
+      "source": {
+        "entry": "cv:aram:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B0%D1%80%D3%91%D0%BC"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:arcyn:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -478,6 +525,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:ash-puleme:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "аш пӳлӗмӗ",
+        "emoji": "🍽️",
+        "definition": "Апат ҫимелли пӳлӗм."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« аш пӳлӗмӗ » has a singular and a plural: « аш пӳлӗмӗсем ». Example: Аш пӳлӗмӗнче сӗтел пур.",
+      "source": {
+        "entry": "cv:ash-puleme:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B0%D1%88%20%D0%BF%D3%B3%D0%BB%D3%97%D0%BC%D3%97"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:ash:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -520,6 +614,53 @@
       },
       "tags": [
         "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:ashshe-amashshe:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ашшӗ-амӑшӗ",
+        "emoji": "👪",
+        "definition": "Ача ҫуратнӑ ҫынсем."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« ашшӗ-амӑшӗ » is plural only (pluralia tantum). Example: Ашшӗ-амӑшӗ ачана пӑхаҫҫӗ.",
+      "source": {
+        "entry": "cv:ashshe-amashshe:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B0%D1%88%D1%88%D3%97-%D0%B0%D0%BC%D3%91%D1%88%D3%97"
+      },
+      "tags": [
+        "family",
         "general"
       ]
     },
@@ -2546,6 +2687,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:garazh:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "гараж",
+        "emoji": "🚗",
+        "definition": "Машина лартмалли вырӑн."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« гараж » has a singular and a plural: « гаражсем ». Example: Машина гаражра.",
+      "source": {
+        "entry": "cv:garazh:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/housing/homes.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B3%D0%B0%D1%80%D0%B0%D0%B6"
+      },
+      "tags": [
+        "housing",
+        "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:iem:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -2635,6 +2823,53 @@
       },
       "tags": [
         "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:irkhi-apat:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ирхи апат",
+        "emoji": "🍳",
+        "definition": "Кун пуҫламӗшӗнчи апат."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ирхи апат » has a singular and a plural: « ирхи апатсем ». Example: Ирхи апат 7 сехетре.",
+      "source": {
+        "entry": "cv:irkhi-apat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/food.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B8%D1%80%D1%85%D0%B8%20%D0%B0%D0%BF%D0%B0%D1%82"
+      },
+      "tags": [
+        "food",
         "general"
       ]
     },
@@ -3204,6 +3439,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:kantarkhi-apat:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "кӑнтӑрхи апат",
+        "emoji": "🍲",
+        "definition": "Кӑнтӑрлахи апат."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« кӑнтӑрхи апат » has a singular and a plural: « кӑнтӑрхи апатсем ». Example: Кӑнтӑрхи апат 12 сехетре.",
+      "source": {
+        "entry": "cv:kantarkhi-apat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/food.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D3%91%D0%BD%D1%82%D3%91%D1%80%D1%85%D0%B8%20%D0%B0%D0%BF%D0%B0%D1%82"
+      },
+      "tags": [
+        "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:kanu:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -3439,6 +3721,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:kaskhi-apat:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "каҫхи апат",
+        "emoji": "🍽️",
+        "definition": "Кун вӗҫӗнчи апат."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« каҫхи апат » has a singular and a plural: « каҫхи апатсем ». Example: Каҫхи апат 19 сехетре.",
+      "source": {
+        "entry": "cv:kaskhi-apat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/food.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D0%B0%D2%AB%D1%85%D0%B8%20%D0%B0%D0%BF%D0%B0%D1%82"
+      },
+      "tags": [
+        "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:keneke:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -3623,6 +3952,53 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:khak:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "хак",
+        "emoji": "💲",
+        "definition": "Тӳлемелли сумма."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« хак » has a singular and a plural: « хаксем ». Example: Ку япалан хакӗ пысӑк.",
+      "source": {
+        "entry": "cv:khak:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%85%D0%B0%D0%BA"
+      },
+      "tags": [
+        "shopping",
+        "general"
       ]
     },
     {
@@ -3858,6 +4234,53 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:kher:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "хӗр",
+        "emoji": "👧",
+        "definition": "Хӗрача."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« хӗр » has a singular and a plural: « хӗрсем ». Example: Хӗрӗм институтра вӗренет.",
+      "source": {
+        "entry": "cv:kher:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%85%D3%97%D1%80"
+      },
+      "tags": [
+        "family",
+        "general"
       ]
     },
     {
@@ -4144,6 +4567,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:khvatter:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "хваттер",
+        "emoji": "🏢",
+        "definition": "Пӳлӗмсен ушкӑнӗ пӗр ҫуртра."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« хваттер » has a singular and a plural: « хваттерсем ». Example: Хваттер иккӗмӗш хутра.",
+      "source": {
+        "entry": "cv:khvatter:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/housing/homes.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%85%D0%B2%D0%B0%D1%82%D1%82%D0%B5%D1%80"
+      },
+      "tags": [
+        "housing",
+        "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:khypar:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -4191,6 +4661,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:kil:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "кил",
+        "emoji": "🏠",
+        "definition": "Ҫын пурӑнакан вырӑн."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« кил » has a singular and a plural: « килсем ». Example: Килте апат пӗҫереҫҫӗ.",
+      "source": {
+        "entry": "cv:kil:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/housing/homes.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D0%B8%D0%BB"
+      },
+      "tags": [
+        "housing",
+        "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:klass:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -4234,6 +4751,100 @@
       "tags": [
         "education",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:kompyuter:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "компьютер",
+        "emoji": "🖥️",
+        "definition": "Хисапламалли машина."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« компьютер » has a singular and a plural: « компьютерсем ». Example: Компьютер ӗҫлеме пулӑшать.",
+      "source": {
+        "entry": "cv:kompyuter:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:koridor:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "коридор",
+        "emoji": "🚪",
+        "definition": "Кӗмелли пӳлӗм."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« коридор » has a singular and a plural: « коридорсем ». Example: Коридор сарлака.",
+      "source": {
+        "entry": "cv:koridor:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D0%BE%D1%80%D0%B8%D0%B4%D0%BE%D1%80"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -4426,6 +5037,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:kukhnya:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "кухня",
+        "emoji": "🍳",
+        "definition": "Апат пӗҫермелли пӳлӗм."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« кухня » has a singular and a plural: « кухнясем ». Example: Кухня ҫуртра.",
+      "source": {
+        "entry": "cv:kukhnya:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D1%83%D1%85%D0%BD%D1%8F"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:kule:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -4516,6 +5174,53 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:kunak-puleme:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "кунак пӳлӗмӗ",
+        "emoji": "🛋️",
+        "definition": "Хӑна илмелли пӳлӗм."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« кунак пӳлӗмӗ » has a singular and a plural: « кунак пӳлӗмӗсем ». Example: Кунак пӳлӗмӗнче диван пур.",
+      "source": {
+        "entry": "cv:kunak-puleme:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D1%83%D0%BD%D0%B0%D0%BA%20%D0%BF%D3%B3%D0%BB%D3%97%D0%BC%D3%97"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -4802,6 +5507,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:metro:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "метро",
+        "emoji": "🚇",
+        "definition": "Ҫӗр айӗнчи поезд."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« метро » has the same form in the singular and the plural. Example: Метро хула айӗнче.",
+      "source": {
+        "entry": "cv:metro:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BC%D0%B5%D1%82%D1%80%D0%BE"
+      },
+      "tags": [
+        "travel",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:minut:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -4892,6 +5644,100 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:noutbuk:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ноутбук",
+        "emoji": "💻",
+        "definition": "Куҫса ҫӳремелли компьютер."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ноутбук » has a singular and a plural: « ноутбуксем ». Example: Ноутбук сумкӑра.",
+      "source": {
+        "entry": "cv:noutbuk:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BD%D0%BE%D1%83%D1%82%D0%B1%D1%83%D0%BA"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:ofis:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "офис",
+        "emoji": "🏢",
+        "definition": "Ӗҫлемелли пӳлӗм."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« офис » has a singular and a plural: « офиссем ». Example: Офис хула варринче.",
+      "source": {
+        "entry": "cv:ofis:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BE%D1%84%D0%B8%D1%81"
+      },
+      "tags": [
+        "work",
+        "general"
       ]
     },
     {
@@ -5456,6 +6302,53 @@
       "tags": [
         "family",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:planshet:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "планшет",
+        "emoji": "💻",
+        "definition": "Хупӑ компьютер."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« планшет » has a singular and a plural: « планшетсем ». Example: Планшет сӗтел ҫинче.",
+      "source": {
+        "entry": "cv:planshet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BF%D0%BB%D0%B0%D0%BD%D1%88%D0%B5%D1%82"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {
@@ -7151,6 +8044,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:syvarmalli-pulem:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ҫывӑрмалли пӳлӗм",
+        "emoji": "🛏️",
+        "definition": "Канамалли пӳлӗм."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ҫывӑрмалли пӳлӗм » has a singular and a plural: « ҫывӑрмалли пӳлӗмсем ». Example: Ҫывӑрмалли пӳлӗм иккӗмӗш хутра.",
+      "source": {
+        "entry": "cv:syvarmalli-pulem:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D2%AB%D1%8B%D0%B2%D3%91%D1%80%D0%BC%D0%B0%D0%BB%D0%BB%D0%B8%20%D0%BF%D3%B3%D0%BB%D3%97%D0%BC"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:syvlakh:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -7240,6 +8180,53 @@
       },
       "tags": [
         "nature",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:taksi:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "такси",
+        "emoji": "🚕",
+        "definition": "Тӳлевлӗ машина."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« такси » has the same form in the singular and the plural. Example: Такси килчӗ.",
+      "source": {
+        "entry": "cv:taksi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%82%D0%B0%D0%BA%D1%81%D0%B8"
+      },
+      "tags": [
+        "travel",
         "general"
       ]
     },
@@ -7480,6 +8467,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:telefon:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "телефон",
+        "emoji": "📱",
+        "definition": "Ҫыхӑну хатӗрӗ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« телефон » has a singular and a plural: « телефонсем ». Example: Телефон ҫинче калаҫрӑм.",
+      "source": {
+        "entry": "cv:telefon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD"
+      },
+      "tags": [
+        "technology",
+        "communication_tech"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:tieshlek:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -7662,6 +8696,53 @@
       "tags": [
         "nature",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:tualet:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "туалет",
+        "emoji": "🚻",
+        "definition": "Ҫуынмалли вырӑн."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« туалет » has a singular and a plural: « туалетсем ». Example: Туалет коридорта.",
+      "source": {
+        "entry": "cv:tualet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%82%D1%83%D0%B0%D0%BB%D0%B5%D1%82"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -8230,6 +9311,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:upashka:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "упӑшка",
+        "emoji": "👨",
+        "definition": "Арӑмлӑ арҫын."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« упӑшка » has a singular and a plural: « упӑшкасем ». Example: Упӑшка ӗҫе каять.",
+      "source": {
+        "entry": "cv:upashka:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%83%D0%BF%D3%91%D1%88%D0%BA%D0%B0"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:ura:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -8559,6 +9687,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:vanna:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ванна",
+        "emoji": "🛁",
+        "definition": "Ҫуынмалли пӳлӗм."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ванна » has a singular and a plural: « ваннасем ». Example: Ванна ҫуртра.",
+      "source": {
+        "entry": "cv:vanna:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:varman:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -8837,6 +10012,53 @@
       "tags": [
         "education",
         "academic_roles"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:vokzal:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "вокзал",
+        "emoji": "🚉",
+        "definition": "Поезд чарӑнакан вырӑн."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« вокзал » has a singular and a plural: « вокзалсем ». Example: Вокзал хула варринче.",
+      "source": {
+        "entry": "cv:vokzal:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB"
+      },
+      "tags": [
+        "travel",
+        "general"
       ]
     },
     {
@@ -9358,6 +10580,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:yultash-arsyn:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "юлташ арҫын",
+        "emoji": "👨",
+        "definition": "Юратнӑ арҫын."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« юлташ арҫын » has a singular and a plural: « юлташ арҫынсем ». Example: Юлташ арҫынӗ ӗҫре.",
+      "source": {
+        "entry": "cv:yultash-arsyn:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%8E%D0%BB%D1%82%D0%B0%D1%88%20%D0%B0%D1%80%D2%AB%D1%8B%D0%BD"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:yultash-kher:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "юлташ хӗр",
+        "emoji": "👩",
+        "definition": "Юратнӑ хӗр."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« юлташ хӗр » has a singular and a plural: « юлташ хӗрсем ». Example: Юлташ хӗрӗпе кинона кайрӗ.",
+      "source": {
+        "entry": "cv:yultash-kher:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%8E%D0%BB%D1%82%D0%B0%D1%88%20%D1%85%D3%97%D1%80"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:yultash:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -9636,6 +10952,53 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:yval:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ывӑл",
+        "emoji": "👦",
+        "definition": "Арҫын ача."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ывӑл » has a singular and a plural: « ывӑлсем ». Example: Ывӑлӑм шкулта вӗренет.",
+      "source": {
+        "entry": "cv:yval:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%8B%D0%B2%D3%91%D0%BB"
+      },
+      "tags": [
+        "family",
+        "general"
       ]
     }
   ]
