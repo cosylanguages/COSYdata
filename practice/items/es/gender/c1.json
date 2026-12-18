@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.gender",
   "level": "C1",
-  "count": 4,
+  "count": 6,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -44,6 +44,96 @@
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=afirmaci%C3%B3n",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:comprension:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "comprensión",
+        "transcription": "/kom.pɾenˈsjon/",
+        "definition": "Capacidad de entender algo.",
+        "example": "La comprensión del texto requiere tiempo."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« comprensión » is feminine (la comprensión). Example: La comprensión del texto requiere tiempo.",
+      "source": {
+        "entry": "es:comprension:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=comprensi%C3%B3n",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:debacle:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "debacle",
+        "transcription": "/deˈβa.kle/",
+        "definition": "Fracaso total.",
+        "example": "La debacle económica arruinó al país."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« debacle » is feminine (la debacle). Example: La debacle económica arruinó al país.",
+      "source": {
+        "entry": "es:debacle:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=debacle",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
       },
       "tags": [
