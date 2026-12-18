@@ -3,7 +3,7 @@
 Generated: 2026-12-18
 
 Entries with `valency`: **6185**
-Entries with a complement-taking transitivity but no `valency`: **816** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **818** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -652,5 +652,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:combattre:verb` | B2 | `verb` | `transitive` |
 | `fr:compromettre:verb` | B2 | `verb` | `transitive` |
 | `fr:conquerir:verb` | B2 | `verb` | `transitive` |
-| … | | | 316 more |
+| … | | | 318 more |
 
