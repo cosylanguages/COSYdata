@@ -12,7 +12,7 @@ derived adjectives, at B2 or lower. No requested word is left only at C1 or C2.
 
 ## Changes
 
-### New B2 entries — 92
+### New B2 entries — 93
 
 | Language | Entries | Words |
 | --- | ---: | --- |
@@ -20,7 +20,7 @@ derived adjectives, at B2 or lower. No requested word is left only at C1 or C2.
 | Spanish | 12 | `irrelevante`, `contribución`, `desigualdad`, `adaptar`, `consumir`, `emisión`, `renovable`, `transformar`, `a pesar de`, `además`, `sin embargo`, `es probable que` |
 | Italian | 12 | `analizzare`, `irrilevante`, `significativo`, `raggiungibile`, `contributo`, `negoziazione`, `adattare`, `consumare`, `innovativo`, `mantenere`, `trasformazione`, `tendere a` |
 | Portuguese | 32 | `supor`, `evidência`, `avaliação`, `perspetiva`, `relevante`, `irrelevante`, `significativo`, `conquista`, `alcançável`, `contribuição`, `desigualdade`, `negociação`, `oportunidade`, `requisito`, `adaptar`, `adaptação`, `consumir`, `consumo`, `emissão`, `inovação`, `inovador`, `manutenção`, `renovável`, `sustentável`, `transformar`, `transformação`, `apesar de`, `além disso`, `no entanto`, `tender a`, `até certo ponto`, `é provável que` |
-| Russian | 26 | `анализировать`, `предположение`, `релевантный`, `нерелевантный`, `значительный`, `достижение`, `достижимый`, `вклад`, `занятость`, `возможность`, `требование`, `адаптировать`, `потреблять`, `потребление`, `инновационный`, `обслуживание`, `возобновляемый`, `преобразовывать`, `преобразование`, `несмотря на`, `кроме того`, `тем не менее`, `иметь тенденцию`, `в некоторой степени`, `тогда как`, `вероятно` |
+| Russian | 27 | `анализировать`, `вносить вклад`, `предположение`, `релевантный`, `нерелевантный`, `значительный`, `достижение`, `достижимый`, `вклад`, `занятость`, `возможность`, `требование`, `адаптировать`, `потреблять`, `потребление`, `инновационный`, `обслуживание`, `возобновляемый`, `преобразовывать`, `преобразование`, `несмотря на`, `кроме того`, `тем не менее`, `иметь тенденцию`, `в некоторой степени`, `тогда как`, `вероятно` |
 
 ### Derived adjectives — 27
 
