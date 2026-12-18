@@ -53,10 +53,26 @@ were reused and given `replaces`; new entries live in
 | pt | 6 | 51 |
 | ru | 13 | 44 |
 
-## Remaining batches
+## Batch 2 — precision adjectives (completed)
 
-2. Precision adjectives in `c1/precision-adjectives.json` — 39 per language,
-   273 entries.
+All 39 precision adjectives are covered in the seven languages. Existing
+entries were reused and given `replaces`; new entries live in
+`vocabulary/<lang>/c1/precision-adjectives.json`.
+
+| Language | New entries | Existing entries reused |
+| --- | --- | --- |
+| de | 10 | 29 |
+| el | 5 | 34 |
+| es | 3 | 36 |
+| fr | 0 | 39 |
+| it | 2 | 37 |
+| pt | 4 | 35 |
+| ru | 9 | 30 |
+
+French already had all 39, so no French precision-adjectives file is kept.
+
+## Remaining batch
+
 3. Remaining nouns and phrases in the appropriate C1/B2 files — 142 per
    language, 994 entries.
 
