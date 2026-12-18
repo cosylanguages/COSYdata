@@ -56,6 +56,7 @@ Products live in `products/<name>/` as three files plus a README; `test:products
 - `shared/emoji/openmoji/` is a pinned OpenMoji 17.0.0 subset (CC BY-SA 4.0). The SVGs are unmodified; the generated `map.json` maps each Unicode grapheme to a hexcode and falls back to the native glyph when absent.
 - After adding a new `emoji` value, run `npm run build:emoji`. `npm run check:emoji` (part of `validate`) fails when the map or the SVG hashes are stale.
 - Attribution and the license carve-out live in `THIRD_PARTY_NOTICES.md`, `LICENSE`, and the dictionary footer. Do not recolor, edit, or sprite-sheet the SVGs; that would create a CC BY-SA adaptation.
+- **`image` beats `emoji` for a word the owner has drawn.** The schema already allows `"image": "images/words/<name>.png"` (repo-relative). `shared/dictionary-ui.js` renders it in the entry card's framed plate at 40 px and falls back to the emoji everywhere else — the autocomplete row and the word-of-the-day card stay emoji, because a scene drawing is unreadable at 16 px. Artwork is project-owned (not OpenMoji), so no CC BY-SA obligation attaches to it; keep `images/words/` byte-identical to the lesson copy in COSYplatform (`lessons/_media/week1/`), and `npm run build` after any change because `build-search-index.js` copies `image` into the lightweight entries.
 
 ## Frontend design
 - Public pages load `shared/handmade.css` **last**, after `tokens.css`, the component CSS and `shared/vendor/`. Keep it that way: it overrides the vendored rounded/card defaults without editing `shared/vendor/`.

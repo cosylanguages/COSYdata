@@ -1372,6 +1372,20 @@ input::placeholder, textarea::placeholder {
   height: 100%;
 }
 
+/* A drawn picture fills the same plate as an emoji icon, a little larger: a scene needs
+   more room than a single glyph to be recognisable. */
+.cosy-dict-emoji--image {
+  width: 40px;
+  height: 40px;
+}
+
+.cosy-dict-emoji .cosy-dict-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 /* Header: a hairline under the entry, display headword. */
 .cosy-dict-card-header {
   align-items: flex-start;
