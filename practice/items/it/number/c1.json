@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "C1",
-  "count": 65,
+  "count": 72,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -392,6 +392,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:asserzione:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "asserzione",
+        "transcription": "/as.serˈtsjo.ne/",
+        "definition": "Affermazione presentata come vera."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« asserzione » has a singular and a plural: « asserzioni ». Example: Il ministro ha respinto tutte le asserzioni sulla corruzione.",
+      "source": {
+        "entry": "it:asserzione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=asserzione"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:automazione:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -436,6 +483,53 @@
       "tags": [
         "technology",
         "artificial_intelligence"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:avversita:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "avversità",
+        "transcription": "/av.ver.siˈta/",
+        "definition": "Circostanza difficile e sfavorevole."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« avversità » is uncountable, so it is used in the singular only. Example: Ha sopportato con coraggio ogni avversità.",
+      "source": {
+        "entry": "it:avversita:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=avversit%C3%A0"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
@@ -1734,6 +1828,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:impresa:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "impresa",
+        "transcription": "/imˈpre.za/",
+        "definition": "Tentativo di fare qualcosa di difficile."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« impresa » has a singular and a plural: « imprese ». Example: La conquista dello spazio è l’impresa più audace dell’umanità.",
+      "source": {
+        "entry": "it:impresa:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=impresa"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:inferenza:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -1778,6 +1919,53 @@
       "tags": [
         "science",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:lamentela:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "lamentela",
+        "transcription": "/la.menˈtɛ.la/",
+        "definition": "Denuncia di un’ingiustizia."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« lamentela » has a singular and a plural: « lamentele ». Example: I dipendenti hanno presentato una lamentela ufficiale.",
+      "source": {
+        "entry": "it:lamentela:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=lamentela"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
@@ -2258,6 +2446,53 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:precedente:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "precedente",
+        "transcription": "/pre.tʃeˈdɛn.te/",
+        "definition": "Caso anteriore che serve da esempio."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« precedente » has a singular and a plural: « precedenti ». Example: La sentenza ha creato un precedente.",
+      "source": {
+        "entry": "it:precedente:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=precedente"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
@@ -2838,6 +3073,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:sofisma:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sofisma",
+        "transcription": "/soˈfiz.ma/",
+        "definition": "Ragionamento falso presentato come valido."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sofisma » has a singular and a plural: « sofismi ». Example: L’idea che usiamo solo il 10 % del cervello è un sofisma.",
+      "source": {
+        "entry": "it:sofisma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sofisma"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:sostenitore:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -3122,6 +3404,53 @@
       "tags": [
         "science",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:vicinanza:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "vicinanza",
+        "transcription": "/vi.tʃiˈnan.tsa/",
+        "definition": "Breve distanza nello spazio o nel tempo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« vicinanza » is uncountable, so it is used in the singular only. Example: La vicinanza dell’hotel all’aeroporto è comoda.",
+      "source": {
+        "entry": "it:vicinanza:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=vicinanza"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     }
   ]

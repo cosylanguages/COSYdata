@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.plural",
   "level": "C1",
-  "count": 35,
+  "count": 40,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -23,20 +23,20 @@
       },
       "options": [
         {
-          "value": "sforzi",
-          "label": "sforzi"
+          "value": "coalizioni",
+          "label": "coalizioni"
         },
         {
-          "value": "gastronomie",
-          "label": "gastronomie"
+          "value": "carenze",
+          "label": "carenze"
         },
         {
           "value": "acquisizioni",
           "label": "acquisizioni"
         },
         {
-          "value": "anomalie",
-          "label": "anomalie"
+          "value": "gastronomie",
+          "label": "gastronomie"
         }
       ],
       "answer": "acquisizioni",
@@ -75,16 +75,16 @@
           "label": "aggregati"
         },
         {
-          "value": "aneddoti",
-          "label": "aneddoti"
+          "value": "dilemmi",
+          "label": "dilemmi"
         },
         {
-          "value": "leve",
-          "label": "leve"
+          "value": "inferenze",
+          "label": "inferenze"
         },
         {
-          "value": "enigmi",
-          "label": "enigmi"
+          "value": "algoritmi",
+          "label": "algoritmi"
         }
       ],
       "answer": "aggregati",
@@ -119,16 +119,16 @@
       },
       "options": [
         {
-          "value": "fallacie",
-          "label": "fallacie"
-        },
-        {
-          "value": "leve",
-          "label": "leve"
-        },
-        {
           "value": "acquisizioni",
           "label": "acquisizioni"
+        },
+        {
+          "value": "coalizioni",
+          "label": "coalizioni"
+        },
+        {
+          "value": "aneddoti",
+          "label": "aneddoti"
         },
         {
           "value": "algoritmi",
@@ -167,16 +167,16 @@
       },
       "options": [
         {
+          "value": "anomalie",
+          "label": "anomalie"
+        },
+        {
           "value": "coalizioni",
           "label": "coalizioni"
         },
         {
-          "value": "dilemmi",
-          "label": "dilemmi"
-        },
-        {
-          "value": "sfumature",
-          "label": "sfumature"
+          "value": "mandati",
+          "label": "mandati"
         },
         {
           "value": "aneddoti",
@@ -215,20 +215,20 @@
       },
       "options": [
         {
-          "value": "aggregati",
-          "label": "aggregati"
+          "value": "lamentele",
+          "label": "lamentele"
         },
         {
           "value": "anomalie",
           "label": "anomalie"
         },
         {
-          "value": "dialettiche",
-          "label": "dialettiche"
+          "value": "algoritmi",
+          "label": "algoritmi"
         },
         {
-          "value": "coalizioni",
-          "label": "coalizioni"
+          "value": "disastri",
+          "label": "disastri"
         }
       ],
       "answer": "anomalie",
@@ -263,16 +263,16 @@
       },
       "options": [
         {
-          "value": "prerogative",
-          "label": "prerogative"
+          "value": "contingenze",
+          "label": "contingenze"
         },
         {
-          "value": "paradossi",
-          "label": "paradossi"
+          "value": "algoritmi",
+          "label": "algoritmi"
         },
         {
-          "value": "aggregati",
-          "label": "aggregati"
+          "value": "anomalie",
+          "label": "anomalie"
         },
         {
           "value": "arredamenti",
@@ -296,6 +296,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:asserzione:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "asserzione",
+        "transcription": "/as.serˈtsjo.ne/",
+        "definition": "Affermazione presentata come vera."
+      },
+      "options": [
+        {
+          "value": "asserzioni",
+          "label": "asserzioni"
+        },
+        {
+          "value": "acquisizioni",
+          "label": "acquisizioni"
+        },
+        {
+          "value": "sostenitori",
+          "label": "sostenitori"
+        },
+        {
+          "value": "estratti",
+          "label": "estratti"
+        }
+      ],
+      "answer": "asserzioni",
+      "explain": "The plural of « asserzione » is « asserzioni ». Example: Il ministro ha respinto tutte le asserzioni sulla corruzione.",
+      "source": {
+        "entry": "it:asserzione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=asserzione"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:carenza:noun#plural",
       "owner": "COSYdata",
       "lang": "it",
@@ -311,20 +358,20 @@
       },
       "options": [
         {
-          "value": "aggregati",
-          "label": "aggregati"
+          "value": "estratti",
+          "label": "estratti"
         },
         {
-          "value": "catalizzatori",
-          "label": "catalizzatori"
+          "value": "sostenitori",
+          "label": "sostenitori"
         },
         {
           "value": "carenze",
           "label": "carenze"
         },
         {
-          "value": "paradossi",
-          "label": "paradossi"
+          "value": "gastronomie",
+          "label": "gastronomie"
         }
       ],
       "answer": "carenze",
@@ -363,16 +410,16 @@
           "label": "catalizzatori"
         },
         {
-          "value": "disastri",
-          "label": "disastri"
+          "value": "aggregati",
+          "label": "aggregati"
         },
         {
-          "value": "inferenze",
-          "label": "inferenze"
+          "value": "sanzioni",
+          "label": "sanzioni"
         },
         {
-          "value": "connotazioni",
-          "label": "connotazioni"
+          "value": "sostenitori",
+          "label": "sostenitori"
         }
       ],
       "answer": "catalizzatori",
@@ -411,16 +458,16 @@
           "label": "coalizioni"
         },
         {
-          "value": "omologhi",
-          "label": "omologhi"
+          "value": "aggregati",
+          "label": "aggregati"
         },
         {
-          "value": "gerarchie",
-          "label": "gerarchie"
+          "value": "imprese",
+          "label": "imprese"
         },
         {
-          "value": "anomalie",
-          "label": "anomalie"
+          "value": "aneddoti",
+          "label": "aneddoti"
         }
       ],
       "answer": "coalizioni",
@@ -459,16 +506,16 @@
           "label": "connotazioni"
         },
         {
-          "value": "carenze",
-          "label": "carenze"
+          "value": "aggregati",
+          "label": "aggregati"
         },
         {
-          "value": "fallacie",
-          "label": "fallacie"
+          "value": "sforzi",
+          "label": "sforzi"
         },
         {
-          "value": "prerogative",
-          "label": "prerogative"
+          "value": "algoritmi",
+          "label": "algoritmi"
         }
       ],
       "answer": "connotazioni",
@@ -503,16 +550,16 @@
       },
       "options": [
         {
-          "value": "aggregati",
-          "label": "aggregati"
+          "value": "asserzioni",
+          "label": "asserzioni"
         },
         {
-          "value": "disastri",
-          "label": "disastri"
+          "value": "aneddoti",
+          "label": "aneddoti"
         },
         {
-          "value": "arredamenti",
-          "label": "arredamenti"
+          "value": "gastronomie",
+          "label": "gastronomie"
         },
         {
           "value": "contingenze",
@@ -551,20 +598,20 @@
       },
       "options": [
         {
-          "value": "arredamenti",
-          "label": "arredamenti"
+          "value": "variabili",
+          "label": "variabili"
         },
         {
           "value": "dialettiche",
           "label": "dialettiche"
         },
         {
-          "value": "sanzioni",
-          "label": "sanzioni"
+          "value": "acquisizioni",
+          "label": "acquisizioni"
         },
         {
-          "value": "coalizioni",
-          "label": "coalizioni"
+          "value": "inferenze",
+          "label": "inferenze"
         }
       ],
       "answer": "dialettiche",
@@ -603,16 +650,16 @@
           "label": "dilemmi"
         },
         {
-          "value": "algoritmi",
-          "label": "algoritmi"
+          "value": "sconvolgimenti",
+          "label": "sconvolgimenti"
         },
         {
-          "value": "paradossi",
-          "label": "paradossi"
+          "value": "arredamenti",
+          "label": "arredamenti"
         },
         {
-          "value": "coalizioni",
-          "label": "coalizioni"
+          "value": "disastri",
+          "label": "disastri"
         }
       ],
       "answer": "dilemmi",
@@ -651,16 +698,16 @@
           "label": "disastri"
         },
         {
-          "value": "sconvolgimenti",
-          "label": "sconvolgimenti"
-        },
-        {
-          "value": "paradossi",
-          "label": "paradossi"
-        },
-        {
           "value": "aneddoti",
           "label": "aneddoti"
+        },
+        {
+          "value": "sostenitori",
+          "label": "sostenitori"
+        },
+        {
+          "value": "dilemmi",
+          "label": "dilemmi"
         }
       ],
       "answer": "disastri",
@@ -695,16 +742,16 @@
       },
       "options": [
         {
-          "value": "connotazioni",
-          "label": "connotazioni"
+          "value": "asserzioni",
+          "label": "asserzioni"
         },
         {
-          "value": "aggregati",
-          "label": "aggregati"
+          "value": "acquisizioni",
+          "label": "acquisizioni"
         },
         {
-          "value": "leve",
-          "label": "leve"
+          "value": "estratti",
+          "label": "estratti"
         },
         {
           "value": "discrepanze",
@@ -747,16 +794,16 @@
           "label": "enigmi"
         },
         {
-          "value": "prerogative",
-          "label": "prerogative"
+          "value": "paradigmi",
+          "label": "paradigmi"
         },
         {
-          "value": "sfumature",
-          "label": "sfumature"
+          "value": "aneddoti",
+          "label": "aneddoti"
         },
         {
-          "value": "sconvolgimenti",
-          "label": "sconvolgimenti"
+          "value": "mandati",
+          "label": "mandati"
         }
       ],
       "answer": "enigmi",
@@ -791,12 +838,12 @@
       },
       "options": [
         {
-          "value": "prerogative",
-          "label": "prerogative"
+          "value": "connotazioni",
+          "label": "connotazioni"
         },
         {
-          "value": "sfumature",
-          "label": "sfumature"
+          "value": "asserzioni",
+          "label": "asserzioni"
         },
         {
           "value": "traiettorie",
@@ -843,16 +890,16 @@
           "label": "fallacie"
         },
         {
-          "value": "algoritmi",
-          "label": "algoritmi"
+          "value": "sanzioni",
+          "label": "sanzioni"
         },
         {
-          "value": "acquisizioni",
-          "label": "acquisizioni"
+          "value": "dilemmi",
+          "label": "dilemmi"
         },
         {
-          "value": "leve",
-          "label": "leve"
+          "value": "aneddoti",
+          "label": "aneddoti"
         }
       ],
       "answer": "fallacie",
@@ -887,20 +934,20 @@
       },
       "options": [
         {
-          "value": "carenze",
-          "label": "carenze"
+          "value": "mandati",
+          "label": "mandati"
         },
         {
           "value": "gastronomie",
           "label": "gastronomie"
         },
         {
-          "value": "aggregati",
-          "label": "aggregati"
+          "value": "fallacie",
+          "label": "fallacie"
         },
         {
-          "value": "connotazioni",
-          "label": "connotazioni"
+          "value": "anomalie",
+          "label": "anomalie"
         }
       ],
       "answer": "gastronomie",
@@ -935,20 +982,20 @@
       },
       "options": [
         {
-          "value": "omologhi",
-          "label": "omologhi"
+          "value": "algoritmi",
+          "label": "algoritmi"
         },
         {
-          "value": "connotazioni",
-          "label": "connotazioni"
+          "value": "enigmi",
+          "label": "enigmi"
         },
         {
           "value": "gerarchie",
           "label": "gerarchie"
         },
         {
-          "value": "aneddoti",
-          "label": "aneddoti"
+          "value": "connotazioni",
+          "label": "connotazioni"
         }
       ],
       "answer": "gerarchie",
@@ -968,6 +1015,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:impresa:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "impresa",
+        "transcription": "/imˈpre.za/",
+        "definition": "Tentativo di fare qualcosa di difficile."
+      },
+      "options": [
+        {
+          "value": "imprese",
+          "label": "imprese"
+        },
+        {
+          "value": "ripercussioni",
+          "label": "ripercussioni"
+        },
+        {
+          "value": "precedenti",
+          "label": "precedenti"
+        },
+        {
+          "value": "aneddoti",
+          "label": "aneddoti"
+        }
+      ],
+      "answer": "imprese",
+      "explain": "The plural of « impresa » is « imprese ». Example: La conquista dello spazio è l’impresa più audace dell’umanità.",
+      "source": {
+        "entry": "it:impresa:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=impresa"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:inferenza:noun#plural",
       "owner": "COSYdata",
       "lang": "it",
@@ -983,16 +1077,16 @@
       },
       "options": [
         {
-          "value": "prerogative",
-          "label": "prerogative"
+          "value": "anomalie",
+          "label": "anomalie"
         },
         {
-          "value": "gerarchie",
-          "label": "gerarchie"
+          "value": "sconvolgimenti",
+          "label": "sconvolgimenti"
         },
         {
-          "value": "connotazioni",
-          "label": "connotazioni"
+          "value": "omologhi",
+          "label": "omologhi"
         },
         {
           "value": "inferenze",
@@ -1016,6 +1110,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:lamentela:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "lamentela",
+        "transcription": "/la.menˈtɛ.la/",
+        "definition": "Denuncia di un’ingiustizia."
+      },
+      "options": [
+        {
+          "value": "prerogative",
+          "label": "prerogative"
+        },
+        {
+          "value": "aneddoti",
+          "label": "aneddoti"
+        },
+        {
+          "value": "lamentele",
+          "label": "lamentele"
+        },
+        {
+          "value": "sconvolgimenti",
+          "label": "sconvolgimenti"
+        }
+      ],
+      "answer": "lamentele",
+      "explain": "The plural of « lamentela » is « lamentele ». Example: I dipendenti hanno presentato una lamentela ufficiale.",
+      "source": {
+        "entry": "it:lamentela:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=lamentela"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:leva:noun#plural",
       "owner": "COSYdata",
       "lang": "it",
@@ -1031,16 +1172,16 @@
       },
       "options": [
         {
-          "value": "contingenze",
-          "label": "contingenze"
+          "value": "asserzioni",
+          "label": "asserzioni"
         },
         {
-          "value": "aggregati",
-          "label": "aggregati"
+          "value": "anomalie",
+          "label": "anomalie"
         },
         {
-          "value": "coalizioni",
-          "label": "coalizioni"
+          "value": "inferenze",
+          "label": "inferenze"
         },
         {
           "value": "leve",
@@ -1079,16 +1220,16 @@
       },
       "options": [
         {
+          "value": "asserzioni",
+          "label": "asserzioni"
+        },
+        {
           "value": "arredamenti",
           "label": "arredamenti"
         },
         {
-          "value": "fallacie",
-          "label": "fallacie"
-        },
-        {
-          "value": "aneddoti",
-          "label": "aneddoti"
+          "value": "connotazioni",
+          "label": "connotazioni"
         },
         {
           "value": "mandati",
@@ -1127,16 +1268,16 @@
       },
       "options": [
         {
-          "value": "sconvolgimenti",
-          "label": "sconvolgimenti"
+          "value": "acquisizioni",
+          "label": "acquisizioni"
         },
         {
-          "value": "paradossi",
-          "label": "paradossi"
+          "value": "gerarchie",
+          "label": "gerarchie"
         },
         {
-          "value": "sforzi",
-          "label": "sforzi"
+          "value": "leve",
+          "label": "leve"
         },
         {
           "value": "omologhi",
@@ -1175,12 +1316,12 @@
       },
       "options": [
         {
-          "value": "contingenze",
-          "label": "contingenze"
+          "value": "enigmi",
+          "label": "enigmi"
         },
         {
-          "value": "aneddoti",
-          "label": "aneddoti"
+          "value": "asserzioni",
+          "label": "asserzioni"
         },
         {
           "value": "paradigmi",
@@ -1223,16 +1364,16 @@
       },
       "options": [
         {
-          "value": "sanzioni",
-          "label": "sanzioni"
+          "value": "leve",
+          "label": "leve"
         },
         {
-          "value": "traiettorie",
-          "label": "traiettorie"
+          "value": "contingenze",
+          "label": "contingenze"
         },
         {
-          "value": "catalizzatori",
-          "label": "catalizzatori"
+          "value": "anomalie",
+          "label": "anomalie"
         },
         {
           "value": "paradossi",
@@ -1256,6 +1397,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:precedente:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "precedente",
+        "transcription": "/pre.tʃeˈdɛn.te/",
+        "definition": "Caso anteriore che serve da esempio."
+      },
+      "options": [
+        {
+          "value": "precedenti",
+          "label": "precedenti"
+        },
+        {
+          "value": "catalizzatori",
+          "label": "catalizzatori"
+        },
+        {
+          "value": "paradossi",
+          "label": "paradossi"
+        },
+        {
+          "value": "dilemmi",
+          "label": "dilemmi"
+        }
+      ],
+      "answer": "precedenti",
+      "explain": "The plural of « precedente » is « precedenti ». Example: La sentenza ha creato un precedente.",
+      "source": {
+        "entry": "it:precedente:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=precedente"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:prerogativa:noun#plural",
       "owner": "COSYdata",
       "lang": "it",
@@ -1271,20 +1459,20 @@
       },
       "options": [
         {
-          "value": "inferenze",
-          "label": "inferenze"
+          "value": "dialettiche",
+          "label": "dialettiche"
         },
         {
           "value": "prerogative",
           "label": "prerogative"
         },
         {
-          "value": "paradigmi",
-          "label": "paradigmi"
+          "value": "anomalie",
+          "label": "anomalie"
         },
         {
-          "value": "aneddoti",
-          "label": "aneddoti"
+          "value": "sconvolgimenti",
+          "label": "sconvolgimenti"
         }
       ],
       "answer": "prerogative",
@@ -1319,20 +1507,20 @@
       },
       "options": [
         {
-          "value": "estratti",
-          "label": "estratti"
+          "value": "aneddoti",
+          "label": "aneddoti"
         },
         {
-          "value": "algoritmi",
-          "label": "algoritmi"
+          "value": "contingenze",
+          "label": "contingenze"
         },
         {
           "value": "ripercussioni",
           "label": "ripercussioni"
         },
         {
-          "value": "carenze",
-          "label": "carenze"
+          "value": "aggregati",
+          "label": "aggregati"
         }
       ],
       "answer": "ripercussioni",
@@ -1371,16 +1559,16 @@
           "label": "sanzioni"
         },
         {
-          "value": "aggregati",
-          "label": "aggregati"
+          "value": "catalizzatori",
+          "label": "catalizzatori"
         },
         {
-          "value": "paradigmi",
-          "label": "paradigmi"
+          "value": "aneddoti",
+          "label": "aneddoti"
         },
         {
-          "value": "acquisizioni",
-          "label": "acquisizioni"
+          "value": "paradossi",
+          "label": "paradossi"
         }
       ],
       "answer": "sanzioni",
@@ -1415,20 +1603,20 @@
       },
       "options": [
         {
-          "value": "connotazioni",
-          "label": "connotazioni"
+          "value": "paradigmi",
+          "label": "paradigmi"
         },
         {
-          "value": "algoritmi",
-          "label": "algoritmi"
+          "value": "aggregati",
+          "label": "aggregati"
         },
         {
           "value": "sconvolgimenti",
           "label": "sconvolgimenti"
         },
         {
-          "value": "coalizioni",
-          "label": "coalizioni"
+          "value": "contingenze",
+          "label": "contingenze"
         }
       ],
       "answer": "sconvolgimenti",
@@ -1463,20 +1651,20 @@
       },
       "options": [
         {
-          "value": "anomalie",
-          "label": "anomalie"
+          "value": "aneddoti",
+          "label": "aneddoti"
         },
         {
-          "value": "estratti",
-          "label": "estratti"
+          "value": "dialettiche",
+          "label": "dialettiche"
         },
         {
           "value": "sforzi",
           "label": "sforzi"
         },
         {
-          "value": "discrepanze",
-          "label": "discrepanze"
+          "value": "anomalie",
+          "label": "anomalie"
         }
       ],
       "answer": "sforzi",
@@ -1511,20 +1699,20 @@
       },
       "options": [
         {
-          "value": "traiettorie",
-          "label": "traiettorie"
+          "value": "inferenze",
+          "label": "inferenze"
         },
         {
-          "value": "sconvolgimenti",
-          "label": "sconvolgimenti"
+          "value": "catalizzatori",
+          "label": "catalizzatori"
         },
         {
           "value": "sfumature",
           "label": "sfumature"
         },
         {
-          "value": "aneddoti",
-          "label": "aneddoti"
+          "value": "sforzi",
+          "label": "sforzi"
         }
       ],
       "answer": "sfumature",
@@ -1540,6 +1728,53 @@
       "tags": [
         "communication",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:sofisma:noun#plural",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "sofisma",
+        "transcription": "/soˈfiz.ma/",
+        "definition": "Ragionamento falso presentato come valido."
+      },
+      "options": [
+        {
+          "value": "enigmi",
+          "label": "enigmi"
+        },
+        {
+          "value": "algoritmi",
+          "label": "algoritmi"
+        },
+        {
+          "value": "catalizzatori",
+          "label": "catalizzatori"
+        },
+        {
+          "value": "sofismi",
+          "label": "sofismi"
+        }
+      ],
+      "answer": "sofismi",
+      "explain": "The plural of « sofisma » is « sofismi ». Example: L’idea che usiamo solo il 10 % del cervello è un sofisma.",
+      "source": {
+        "entry": "it:sofisma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sofisma"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
@@ -1563,16 +1798,16 @@
           "label": "sostenitori"
         },
         {
-          "value": "acquisizioni",
-          "label": "acquisizioni"
+          "value": "fallacie",
+          "label": "fallacie"
         },
         {
-          "value": "gastronomie",
-          "label": "gastronomie"
+          "value": "arredamenti",
+          "label": "arredamenti"
         },
         {
-          "value": "prerogative",
-          "label": "prerogative"
+          "value": "aneddoti",
+          "label": "aneddoti"
         }
       ],
       "answer": "sostenitori",
@@ -1607,20 +1842,20 @@
       },
       "options": [
         {
-          "value": "arredamenti",
-          "label": "arredamenti"
+          "value": "leve",
+          "label": "leve"
         },
         {
           "value": "traiettorie",
           "label": "traiettorie"
         },
         {
-          "value": "aggregati",
-          "label": "aggregati"
+          "value": "omologhi",
+          "label": "omologhi"
         },
         {
-          "value": "aneddoti",
-          "label": "aneddoti"
+          "value": "catalizzatori",
+          "label": "catalizzatori"
         }
       ],
       "answer": "traiettorie",
@@ -1659,16 +1894,16 @@
           "label": "variabili"
         },
         {
-          "value": "estratti",
-          "label": "estratti"
+          "value": "gastronomie",
+          "label": "gastronomie"
         },
         {
-          "value": "arredamenti",
-          "label": "arredamenti"
+          "value": "dilemmi",
+          "label": "dilemmi"
         },
         {
-          "value": "coalizioni",
-          "label": "coalizioni"
+          "value": "aggregati",
+          "label": "aggregati"
         }
       ],
       "answer": "variabili",
