@@ -3,7 +3,7 @@
 Generated: 2026-12-18
 
 Entries with `valency`: **6185**
-Entries with a complement-taking transitivity but no `valency`: **780** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **783** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -252,6 +252,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `de:beantragen:verb` | B1 | `verb` | `transitive` |
 | `de:wahrnehmen:verb` | B1 | `verb` | `transitive` |
 | `de:annehmen:verb` | B1 | `verb` | `transitive` |
+| `de:preisgeben:verb` | C1 | `verb` | `transitive` |
+| `de:ueberholen:verb` | C1 | `verb` | `transitive` |
+| `de:straffen:verb` | C1 | `verb` | `transitive` |
 | `el:afino:verb` | A1 | `verb` | `transitive` |
 | `el:chairomai:verb` | A1 | `verb` | `prepositional` |
 | `el:etoimazo:verb` | A1 | `verb` | `transitive` |
@@ -649,8 +652,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:s-enquerir:verb` | B2 | `verb` | `prepositional` |
 | `fr:s-estimer:verb` | B2 | `verb` | `complex_transitive` |
 | `fr:s-imposer:verb` | B2 | `verb` | `prepositional` |
-| `fr:s-ingerer:verb` | B2 | `verb` | `prepositional` |
-| `fr:s-insurger:verb` | B2 | `verb` | `prepositional` |
-| `fr:s-interroger:verb` | B2 | `verb` | `prepositional` |
-| … | | | 280 more |
+| … | | | 283 more |
 
