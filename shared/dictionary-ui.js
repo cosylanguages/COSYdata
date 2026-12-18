@@ -3099,6 +3099,23 @@ export async function initDictionaryUI(container, options = {}) {
     return span;
   }
 
+  // An entry may carry its own artwork (`image`) instead of an emoji. The plate is the
+  // same, so a drawn picture and an OpenMoji icon sit at the same size.
+  function imageHtml(image) {
+    if (!image) return '';
+    const normalizedBaseUrl = (baseUrl || DEFAULT_BASE_URL).replace(/\/?$/, '/');
+    const src = /^(?:https?:)?\/\//.test(image) ? image : normalizedBaseUrl + image.replace(/^\//, '');
+    return `<img class="cosy-dict-image" src="${escapeHtml(src)}" alt="" aria-hidden="true" loading="lazy" decoding="async">`;
+  }
+
+  function entryGlyphElement(entry) {
+    if (!entry || !entry.image) return emojiElement(entry && entry.emoji);
+    const span = document.createElement('span');
+    span.className = 'cosy-dict-emoji cosy-dict-emoji--image';
+    span.innerHTML = imageHtml(entry.image);
+    return span;
+  }
+
   const favorites = getFavorites(lang);
   if (entries.length) {
     let pruned = false;
@@ -4395,8 +4412,8 @@ ${wotdIpa ? `<span class="cosy-dict-ipa">${escapeHtml(wotdIpa)}</span>` : (fullW
     const titleGroup = document.createElement('div');
     titleGroup.className = 'cosy-dict-title-group';
 
-    if (lightweightEntry.emoji) {
-      titleGroup.appendChild(emojiElement(lightweightEntry.emoji));
+    if (lightweightEntry.image || lightweightEntry.emoji) {
+      titleGroup.appendChild(entryGlyphElement(lightweightEntry));
     }
 
     const wordSpan = document.createElement('h3');
