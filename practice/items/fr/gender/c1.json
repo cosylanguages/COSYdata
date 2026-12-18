@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "C1",
-  "count": 141,
+  "count": 142,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5175,6 +5175,51 @@
       "tags": [
         "Philosophie",
         "Épistémologie"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:precedent:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "précédent",
+        "transcription": "/pʁe.se.dɑ̃/",
+        "definition": "Événement antérieur qui sert d’exemple pour l’avenir.",
+        "example": "La décision de justice a créé un précédent."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« précédent » is masculine (le précédent). Example: La décision de justice a créé un précédent.",
+      "source": {
+        "entry": "fr:precedent:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=pr%C3%A9c%C3%A9dent",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Divers"
       ]
     },
     {

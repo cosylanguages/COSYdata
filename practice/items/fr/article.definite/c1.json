@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.definite",
   "level": "C1",
-  "count": 88,
+  "count": 89,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2441,6 +2441,45 @@
       "tags": [
         "Philosophie",
         "Épistémologie"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:precedent:noun#article:definite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.definite",
+      "format": "choice",
+      "prompt": "Choose the definite article.",
+      "stimulus": {
+        "text": "___ précédent",
+        "transcription": "/pʁe.se.dɑ̃/",
+        "definition": "Événement antérieur qui sert d’exemple pour l’avenir."
+      },
+      "options": [
+        {
+          "value": "le",
+          "label": "le"
+        },
+        {
+          "value": "la",
+          "label": "la"
+        }
+      ],
+      "answer": "le",
+      "explain": "« précédent » is masculine, so « le précédent ». Example: La décision de justice a créé un précédent.",
+      "source": {
+        "entry": "fr:precedent:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=pr%C3%A9c%C3%A9dent"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Divers"
       ]
     },
     {
