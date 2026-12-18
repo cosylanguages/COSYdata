@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.gender",
   "level": "C1",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -49,6 +49,51 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:imprevisto:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "imprevisto",
+        "transcription": "/im.pɾeˈβis.to/",
+        "definition": "Posible situación futura.",
+        "example": "Tenemos un plan para cada imprevisto."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« imprevisto » is masculine. Example: Tenemos un plan para cada imprevisto.",
+      "source": {
+        "entry": "es:imprevisto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/c1/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=imprevisto",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "business",
+        "general"
       ]
     }
   ]

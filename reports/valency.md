@@ -3,7 +3,7 @@
 Generated: 2026-12-18
 
 Entries with `valency`: **6185**
-Entries with a complement-taking transitivity but no `valency`: **807** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **814** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -518,6 +518,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `es:diversificar:verb` | B2 | `verb` | `transitive` |
 | `es:frenar:verb` | B2 | `verb` | `transitive` |
 | `es:percibir:verb` | B2 | `verb` | `transitive` |
+| `es:desplegar:verb` | C1 | `verb` | `transitive` |
+| `es:acumular:verb` | C1 | `verb` | `transitive` |
+| `es:aprovechar:verb` | C1 | `verb` | `transitive` |
+| `es:procurarse:verb` | C1 | `verb` | `transitive` |
+| `es:encabezar:verb` | C1 | `verb` | `transitive` |
+| `es:agilizar:verb` | C1 | `verb` | `transitive` |
+| `es:rendir:verb` | C1 | `verb` | `transitive` |
 | `fr:avoir-besoin:verb` | A1 | `verb` | `prepositional` |
 | `fr:chauffer:verb` | A1 | `verb` | `transitive` |
 | `fr:embrasser:verb` | A1 | `verb` | `transitive` |
@@ -645,12 +652,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:conquerir:verb` | B2 | `verb` | `transitive` |
 | `fr:consister-en:verb` | B2 | `verb` | `prepositional` |
 | `fr:contrefaire:verb` | B2 | `verb` | `transitive` |
-| `fr:imputer:verb` | B2 | `verb` | `prepositional` |
-| `fr:inciter:verb` | B2 | `verb` | `prepositional` |
-| `fr:incomber:verb` | B2 | `verb` | `prepositional` |
-| `fr:maudire:verb` | B2 | `verb` | `transitive` |
-| `fr:parfaire:verb` | B2 | `verb` | `transitive` |
-| `fr:s-abstenir:verb` | B2 | `verb` | `prepositional` |
-| `fr:s-abstenir-de:verb` | B2 | `verb` | `prepositional` |
-| … | | | 307 more |
+| … | | | 314 more |
 
