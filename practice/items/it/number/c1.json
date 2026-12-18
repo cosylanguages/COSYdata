@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "C1",
-  "count": 74,
+  "count": 75,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1201,6 +1201,53 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:disfatta:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "disfatta",
+        "transcription": "/diˈsfat.ta/",
+        "definition": "Fallimento completo o grande disastro."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« disfatta » has a singular and a plural: « disfatte ». Example: L’evento è stato una disfatta.",
+      "source": {
+        "entry": "it:disfatta:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=disfatta"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {

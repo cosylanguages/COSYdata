@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "C1",
-  "count": 75,
+  "count": 76,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1151,6 +1151,51 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:disfatta:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "disfatta",
+        "transcription": "/diˈsfat.ta/",
+        "definition": "Fallimento completo o grande disastro.",
+        "example": "L’evento è stato una disfatta."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« disfatta » is feminine (la disfatta). Example: L’evento è stato una disfatta.",
+      "source": {
+        "entry": "it:disfatta:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=disfatta",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
