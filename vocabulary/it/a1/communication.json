@@ -66,7 +66,8 @@
     "sense": "greeting",
     "sense_label": "saluto",
     "sense_group": "it:ciao:interjection",
-    "sense_index": 1
+    "sense_index": 1,
+    "synonym_ids": ["it:buongiorno:interjection"]
   },
   {
     "id": "it:ciao-congedo:interjection",
@@ -90,7 +91,7 @@
     "updated": "2026-12-13",
     "transcription": "/ˈtʃaː.o/",
     "emoji": "👋",
-    "image": "images/words/greeting-1-hello.png",
+    "image": "images/words/greeting-2-goodbye.png",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
@@ -98,7 +99,9 @@
     "sense": "farewell",
     "sense_label": "congedo",
     "sense_group": "it:ciao:interjection",
-    "sense_index": 2
+    "sense_index": 2,
+    "synonym_ids": ["it:arrivederci:interjection"],
+    "synonym_ids": ["it:arrivederci:interjection"]
   },
   {
     "id": "it:arrivederci:interjection",
@@ -122,11 +125,14 @@
     "updated": "2026-12-13",
     "transcription": "/ar.ri.veˈder.tʃi/",
     "emoji": "👋",
+    "image": "images/words/greeting-2-goodbye.png",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "it:arrivederci:interjection"
+    "sense_group": "it:arrivederci:interjection",
+    "synonym_ids": ["it:ciao-congedo:interjection"],
+    "synonym_ids": ["it:ciao-congedo:interjection"]
   },
   {
     "id": "it:per-favore:phrase",
@@ -355,7 +361,8 @@
     "sense_group": "it:buongiorno:interjection",
     "antonym_ids": [
       "it:buonasera:interjection"
-    ]
+    ],
+    "synonym_ids": ["it:ciao:interjection"]
   },
   {
     "id": "it:buonasera:interjection",

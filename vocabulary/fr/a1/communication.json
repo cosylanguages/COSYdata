@@ -184,7 +184,8 @@
     "unit_type": "word",
     "register": "informal",
     "sense_group": "fr:salut:interjection",
-    "sense_index": 1
+    "sense_index": 1,
+    "synonym_ids": ["fr:bonjour:interjection"]
   },
   {
     "id": "fr:salut-farewell:interjection",
@@ -208,6 +209,7 @@
     "sub_theme": "Général",
     "updated": "2026-12-13",
     "emoji": "👋",
+    "image": "images/words/greeting-2-goodbye.png",
     "no_antonym": true,
     "sense": "farewell",
     "sense_label": "au revoir",
@@ -215,7 +217,9 @@
     "unit_type": "word",
     "register": "informal",
     "sense_group": "fr:salut:interjection",
-    "sense_index": 2
+    "sense_index": 2,
+    "synonym_ids": ["fr:au-revoir:phrase"],
+    "synonym_ids": ["fr:au-revoir:phrase"]
   },
   {
     "id": "fr:au-revoir:phrase",
@@ -239,11 +243,14 @@
     "sub_theme": "Général",
     "updated": "2026-12-11",
     "emoji": "👋",
+    "image": "images/words/greeting-2-goodbye.png",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "fr:au-revoir:interjection"
+    "sense_group": "fr:au-revoir:interjection",
+    "synonym_ids": ["fr:salut-farewell:interjection"],
+    "synonym_ids": ["fr:salut-farewell:interjection"]
   },
   {
     "id": "fr:s-il-vous-plait:phrase",
@@ -474,7 +481,8 @@
     "sense_group": "fr:bonjour:interjection",
     "antonym_ids": [
       "fr:bonsoir:interjection"
-    ]
+    ],
+    "synonym_ids": ["fr:salut:interjection"]
   },
   {
     "id": "fr:bonsoir:interjection",
