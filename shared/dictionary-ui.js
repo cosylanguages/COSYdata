@@ -3109,10 +3109,11 @@ export async function initDictionaryUI(container, options = {}) {
   }
 
   function entryGlyphElement(entry) {
-    if (!entry || !entry.image) return emojiElement(entry && entry.emoji);
+    const art = entry && (entry.icon || entry.image);
+    if (!art) return emojiElement(entry && entry.emoji);
     const span = document.createElement('span');
     span.className = 'cosy-dict-emoji cosy-dict-emoji--image';
-    span.innerHTML = imageHtml(entry.image);
+    span.innerHTML = imageHtml(art);
     return span;
   }
 
@@ -4412,7 +4413,7 @@ ${wotdIpa ? `<span class="cosy-dict-ipa">${escapeHtml(wotdIpa)}</span>` : (fullW
     const titleGroup = document.createElement('div');
     titleGroup.className = 'cosy-dict-title-group';
 
-    if (lightweightEntry.image || lightweightEntry.emoji) {
+    if (lightweightEntry.icon || lightweightEntry.image || lightweightEntry.emoji) {
       titleGroup.appendChild(entryGlyphElement(lightweightEntry));
     }
 
