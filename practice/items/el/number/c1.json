@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "C1",
-  "count": 114,
+  "count": 115,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1223,6 +1223,52 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:athroisma:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "άθροισμα",
+        "definition": "Ένα σύνολο από πολλά επιμέρους μέρη."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« άθροισμα » has a singular and a plural: « αθροίσματα ». Example: Το άθροισμα των δεδομένων δείχνει σαφή τάση.",
+      "source": {
+        "entry": "el:athroisma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%AC%CE%B8%CF%81%CE%BF%CE%B9%CF%83%CE%BC%CE%B1"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {

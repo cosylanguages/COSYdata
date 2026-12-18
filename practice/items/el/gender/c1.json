@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "C1",
-  "count": 114,
+  "count": 115,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1275,6 +1275,54 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:athroisma:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "άθροισμα",
+        "definition": "Ένα σύνολο από πολλά επιμέρους μέρη.",
+        "example": "Το άθροισμα των δεδομένων δείχνει σαφή τάση."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« άθροισμα » is neuter. Example: Το άθροισμα των δεδομένων δείχνει σαφή τάση.",
+      "source": {
+        "entry": "el:athroisma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%AC%CE%B8%CF%81%CE%BF%CE%B9%CF%83%CE%BC%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
