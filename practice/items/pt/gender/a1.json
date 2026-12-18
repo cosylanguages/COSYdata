@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.gender",
   "level": "A1",
-  "count": 452,
+  "count": 454,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -7160,6 +7160,52 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:estacao:noun#gender",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "estação",
+        "emoji": "🚉",
+        "transcription": "/ɨʃtɐˈsɐ̃w̃/",
+        "definition": "O lugar onde param os comboios.",
+        "example": "A estação fica longe."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« estação » is feminine. Example: A estação fica longe.",
+      "source": {
+        "entry": "pt:estacao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=esta%C3%A7%C3%A3o",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "transport",
+        "general"
       ]
     },
     {
@@ -17375,6 +17421,51 @@
       },
       "links": {
         "entry": "vocabulary/pt/index.html?word=sala%20de%20estar",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:sala-de-jantar:noun#gender",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "sala de jantar",
+        "transcription": "/ˈsalɐ dɨ ʒɐ̃ˈtaɾ/",
+        "definition": "divisão da casa onde a família come as refeições",
+        "example": "Jantamos na sala de jantar."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« sala de jantar » is feminine. Example: Jantamos na sala de jantar.",
+      "source": {
+        "entry": "pt:sala-de-jantar:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=sala%20de%20jantar",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
       },
       "tags": [

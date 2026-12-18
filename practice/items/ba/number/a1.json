@@ -4,7 +4,7 @@
   "lang": "ba",
   "facet": "word.number",
   "level": "A1",
-  "count": 470,
+  "count": 472,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -18256,6 +18256,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ba:toshton-hun:noun#number",
+      "owner": "COSYdata",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "төштән һуң",
+        "emoji": "🌤️",
+        "definition": "Көндөң төш ваҡытынан һуңғы өлөшө."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« төштән һуң » is uncountable, so it is used in the singular only. Example: Төштән һуң беҙ паркка барабыҙ.",
+      "source": {
+        "entry": "ba:toshton-hun:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ba/a1/time.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D1%82%D3%A9%D1%88%D1%82%D3%99%D0%BD%20%D2%BB%D1%83%D2%A3"
+      },
+      "tags": [
+        "time",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ba:toyma:noun#number",
       "owner": "COSYdata",
       "lang": "ba",
@@ -21442,6 +21489,52 @@
       "tags": [
         "body",
         "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:yort:noun#number",
+      "owner": "COSYdata",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "йорт",
+        "definition": "Кешеләр йәшәй торған бина."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« йорт » has a singular and a plural: « йорттар ». Example: Беҙҙең йорт ҙур.",
+      "source": {
+        "entry": "ba:yort:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ba/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%B9%D0%BE%D1%80%D1%82"
+      },
+      "tags": [
+        "housing",
+        "building_types"
       ]
     },
     {

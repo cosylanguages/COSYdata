@@ -4,7 +4,7 @@
   "lang": "br",
   "facet": "word.number",
   "level": "A1",
-  "count": 170,
+  "count": 172,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1924,6 +1924,54 @@
       "tags": [
         "time",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:eurier:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "eurier",
+        "emoji": "⌚",
+        "transcription": "/ˈøʁjɛʁ/",
+        "definition": "Ur benveg a ziskouez an eur."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« eurier » has a singular and a plural: « eurieroù ». Example: Prenet em eus un eurier nevez.",
+      "source": {
+        "entry": "br:eurier:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=eurier"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {
@@ -7872,6 +7920,53 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:urzhiataer-hezoug:noun#number",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "urzhiataer hezoug",
+        "emoji": "💻",
+        "definition": "Ur mashin da jediñ a c’haller dougen e pep lec’h."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« urzhiataer hezoug » has a singular and a plural: « urzhiataerioù hezoug ». Example: Va urzhiataer hezoug a zo war an daol.",
+      "source": {
+        "entry": "br:urzhiataer-hezoug:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=urzhiataer%20hezoug"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {

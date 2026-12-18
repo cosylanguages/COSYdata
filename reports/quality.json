@@ -2,15 +2,15 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 57766,
-  "findings": 0,
-  "entries_with_findings": 0,
+  "entries": 57781,
+  "findings": 1,
+  "entries_with_findings": 1,
   "findings_share": 0,
   "baseline": {
     "total": 0,
     "generated": "2026-12-10"
   },
-  "new": 0,
+  "new": 1,
   "resolved": 0,
   "rules": [
     {
@@ -118,8 +118,8 @@
     {
       "code": "missing-transcription",
       "description": "The entry has no IPA transcription.",
-      "findings": 0,
-      "new": 0
+      "findings": 1,
+      "new": 1
     },
     {
       "code": "pseudo-transcription",
@@ -170,8 +170,38 @@
       "new": 0
     }
   ],
-  "by_code": [],
-  "by_language": [],
-  "by_level": [],
-  "sample": []
+  "by_code": [
+    {
+      "code": "missing-transcription",
+      "findings": 1,
+      "examples": [
+        "br:urzhiataer-hezoug:noun"
+      ],
+      "new": 1,
+      "share": 100
+    }
+  ],
+  "by_language": [
+    {
+      "code": "br",
+      "findings": 1,
+      "entries": 684,
+      "share": 0.1
+    }
+  ],
+  "by_level": [
+    {
+      "level": "A1",
+      "findings": 1,
+      "entries": 16368,
+      "share": 0
+    }
+  ],
+  "sample": [
+    {
+      "code": "missing-transcription",
+      "subject": "br:urzhiataer-hezoug:noun",
+      "detail": "transcription and transliteration are absent or empty"
+    }
+  ]
 }

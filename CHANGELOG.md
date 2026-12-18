@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- A1 core list re-check: added 16 missing A1 entries (de 1, es 1, pt 1, ru 2, el 2, ka 3, hy 2, br 2, ba 1) and moved 3 entries from A2 to A1 (`es:estacion:noun`, `pt:estacao:noun`, `ba:yort:noun`); open items in `reports/needs-review/a1-core-list-recheck-2026-12-18.md`.
+
 - B2 academic final check (de, el, en, es, fr, it, pt, ru): re-audited the full requested list, including word families and the nine collocations (all present in every language at B2 or lower). Added 18 missing entries (German 2, Greek 4, Spanish 5, French 1, Italian 5, Portuguese 1) and moved 55 target verbs from `actions`/theme files into the `verbs.json` of their own level (IDs unchanged). `sense_index` was filled on two existing Greek entries (`απόδειξη` receipt, `παρά` minus-time) because new homograph senses share their sense group. Remaining note: Russian `способствовать` stays at C1 (extra synonym; `вносить вклад` covers contribute at B2).
 
 - C1 precision adjectives: covered the 39-adjective list in German, Greek, Spanish, French, Italian, Portuguese and Russian; existing entries were reused and given `replaces`.

@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.gender",
   "level": "A1",
-  "count": 452,
+  "count": 454,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4331,6 +4331,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:comedor:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "comedor",
+        "transcription": "/komeˈðoɾ/",
+        "definition": "La habitación de la casa donde la familia come.",
+        "example": "Cenamos en el comedor."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« comedor » is masculine. Example: Cenamos en el comedor.",
+      "source": {
+        "entry": "es:comedor:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=comedor",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:comida:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -6351,6 +6396,52 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:estacion:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "estación",
+        "emoji": "🚉",
+        "transcription": "/estaˈθjon/",
+        "definition": "El lugar donde paran los trenes.",
+        "example": "La estación está lejos."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« estación » is feminine (la estación). Example: La estación está lejos.",
+      "source": {
+        "entry": "es:estacion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/transport.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=estaci%C3%B3n",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "transport",
+        "general"
       ]
     },
     {

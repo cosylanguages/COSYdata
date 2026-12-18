@@ -4,7 +4,7 @@
   "lang": "ka",
   "facet": "word.number",
   "level": "A1",
-  "count": 588,
+  "count": 590,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5376,6 +5376,52 @@
       "tags": [
         "emotions",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:garaji:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "გარაჟი",
+        "definition": "შენობა, სადაც მანქანას აყენებენ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« გარაჟი » has a singular and a plural: « გარაჟები ». Example: ჩვენი გარაჟი პატარაა.",
+      "source": {
+        "entry": "ka:garaji:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%92%E1%83%90%E1%83%A0%E1%83%90%E1%83%9F%E1%83%98"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -19932,6 +19978,52 @@
       "tags": [
         "housing",
         "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:sasadilo:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "სასადილო",
+        "definition": "ოთახი, სადაც ოჯახი საჭმელს მიირთმევს."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« სასადილო » has a singular and a plural: « სასადილოები ». Example: სასადილო დიდია.",
+      "source": {
+        "entry": "ka:sasadilo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%90%E1%83%A1%E1%83%90%E1%83%93%E1%83%98%E1%83%9A%E1%83%9D"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {

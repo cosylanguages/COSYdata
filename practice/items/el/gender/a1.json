@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "A1",
-  "count": 546,
+  "count": 548,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2790,6 +2790,54 @@
       "tags": [
         "leisure",
         "games_hobbies"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:chol:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "χολ",
+        "definition": "ο χώρος μέσα στην είσοδο του σπιτιού",
+        "example": "Το χολ του σπιτιού είναι μικρό."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« χολ » is neuter. Example: Το χολ του σπιτιού είναι μικρό.",
+      "source": {
+        "entry": "el:chol:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%87%CE%BF%CE%BB",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -6055,6 +6103,55 @@
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CF%86%CE%B9%CE%BB%CE%B5%CE%BD%CE%AC%CE%B4%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:fili:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "φίλη",
+        "emoji": "👩",
+        "definition": "γυναίκα με την οποία συνδέεται κανείς με φιλία",
+        "example": "Η φίλη μου μένει κοντά."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« φίλη » is feminine. Example: Η φίλη μου μένει κοντά.",
+      "source": {
+        "entry": "el:fili:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%86%CE%AF%CE%BB%CE%B7",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
       },
       "tags": [

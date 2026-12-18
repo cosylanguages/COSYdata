@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "A1",
-  "count": 416,
+  "count": 417,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4138,6 +4138,51 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:esszimmer:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Esszimmer",
+        "transcription": "/ˈɛsˌtsɪmɐ/",
+        "definition": "Der Raum in der Wohnung, in dem man isst.",
+        "example": "Wir essen im Esszimmer."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Esszimmer » is neuter. Example: Wir essen im Esszimmer.",
+      "source": {
+        "entry": "de:esszimmer:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Esszimmer",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {

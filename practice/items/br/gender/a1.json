@@ -4,7 +4,7 @@
   "lang": "br",
   "facet": "word.gender",
   "level": "A1",
-  "count": 146,
+  "count": 148,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1614,6 +1614,52 @@
       "tags": [
         "time",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:eurier:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "eurier",
+        "emoji": "⌚",
+        "transcription": "/ˈøʁjɛʁ/",
+        "definition": "Ur benveg a ziskouez an eur.",
+        "example": "Prenet em eus un eurier nevez."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« eurier » is masculine. Example: Prenet em eus un eurier nevez.",
+      "source": {
+        "entry": "br:eurier:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=eurier",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {
@@ -6532,6 +6578,51 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:urzhiataer-hezoug:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "urzhiataer hezoug",
+        "emoji": "💻",
+        "definition": "Ur mashin da jediñ a c’haller dougen e pep lec’h.",
+        "example": "Va urzhiataer hezoug a zo war an daol."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« urzhiataer hezoug » is masculine. Example: Va urzhiataer hezoug a zo war an daol.",
+      "source": {
+        "entry": "br:urzhiataer-hezoug:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=urzhiataer%20hezoug",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {

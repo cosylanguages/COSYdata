@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.number",
   "level": "A1",
-  "count": 452,
+  "count": 454,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -7474,6 +7474,54 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:estacao:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "estação",
+        "emoji": "🚉",
+        "transcription": "/ɨʃtɐˈsɐ̃w̃/",
+        "definition": "O lugar onde param os comboios."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« estação » has a singular and a plural: « estações ». Example: A estação fica longe.",
+      "source": {
+        "entry": "pt:estacao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/a1/travel.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=esta%C3%A7%C3%A3o"
+      },
+      "tags": [
+        "transport",
+        "general"
       ]
     },
     {
@@ -18138,6 +18186,53 @@
       },
       "links": {
         "entry": "vocabulary/pt/index.html?word=sala%20de%20estar"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:sala-de-jantar:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sala de jantar",
+        "transcription": "/ˈsalɐ dɨ ʒɐ̃ˈtaɾ/",
+        "definition": "divisão da casa onde a família come as refeições"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sala de jantar » has a singular and a plural: « salas de jantar ». Example: Jantamos na sala de jantar.",
+      "source": {
+        "entry": "pt:sala-de-jantar:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=sala%20de%20jantar"
       },
       "tags": [
         "housing",

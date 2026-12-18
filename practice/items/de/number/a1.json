@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "A1",
-  "count": 441,
+  "count": 442,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4653,6 +4653,53 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:esszimmer:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Esszimmer",
+        "transcription": "/ˈɛsˌtsɪmɐ/",
+        "definition": "Der Raum in der Wohnung, in dem man isst."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« Esszimmer » has the same form in the singular and the plural. Example: Wir essen im Esszimmer.",
+      "source": {
+        "entry": "de:esszimmer:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Esszimmer"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {

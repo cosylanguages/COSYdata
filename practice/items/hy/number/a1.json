@@ -4,7 +4,7 @@
   "lang": "hy",
   "facet": "word.number",
   "level": "A1",
-  "count": 447,
+  "count": 449,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3529,6 +3529,52 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:chashasenyak:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ճաշասենյակ",
+        "definition": "Սենյակ, որտեղ ուտում են։"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ճաշասենյակ » has a singular and a plural: « ճաշասենյակներ ». Example: Ճաշասենյակը մեծ է։",
+      "source": {
+        "entry": "hy:chashasenyak:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%B3%D5%A1%D5%B7%D5%A1%D5%BD%D5%A5%D5%B6%D5%B5%D5%A1%D5%AF"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -9355,6 +9401,53 @@
       "tags": [
         "weather",
         "precipitation_sky"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:kesorits-heto:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "կեսօրից հետո",
+        "emoji": "🌤️",
+        "definition": "Օրվա այն մասը, որ ճաշի ժամից մինչև երեկո է։"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« կեսօրից հետո » is uncountable, so it is used in the singular only. Example: Կեսօրից հետո մենք զբոսնում ենք։",
+      "source": {
+        "entry": "hy:kesorits-heto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/days_months_seasons.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%AF%D5%A5%D5%BD%D6%85%D6%80%D5%AB%D6%81%20%D5%B0%D5%A5%D5%BF%D5%B8"
+      },
+      "tags": [
+        "time",
+        "days_months_seasons"
       ]
     },
     {

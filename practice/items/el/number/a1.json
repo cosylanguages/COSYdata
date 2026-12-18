@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A1",
-  "count": 546,
+  "count": 548,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2676,6 +2676,52 @@
       "tags": [
         "leisure",
         "games_hobbies"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:chol:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "χολ",
+        "definition": "ο χώρος μέσα στην είσοδο του σπιτιού"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« χολ » has the same form in the singular and the plural. Example: Το χολ του σπιτιού είναι μικρό.",
+      "source": {
+        "entry": "el:chol:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/housing/rooms.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%87%CE%BF%CE%BB"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -5808,6 +5854,53 @@
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CF%86%CE%B9%CE%BB%CE%B5%CE%BD%CE%AC%CE%B4%CE%B1"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:fili:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "φίλη",
+        "emoji": "👩",
+        "definition": "γυναίκα με την οποία συνδέεται κανείς με φιλία"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« φίλη » has a singular and a plural: « φίλες ». Example: Η φίλη μου μένει κοντά.",
+      "source": {
+        "entry": "el:fili:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%86%CE%AF%CE%BB%CE%B7"
       },
       "tags": [
         "family",
