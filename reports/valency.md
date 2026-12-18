@@ -3,7 +3,7 @@
 Generated: 2026-12-18
 
 Entries with `valency`: **6185**
-Entries with a complement-taking transitivity but no `valency`: **787** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **791** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -359,6 +359,10 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:ypotheto:verb` | B2 | `verb` | `complex_transitive` |
 | `el:epikrato:verb` | B2 | `verb` | `prepositional` |
 | `el:analyo:verb` | B2 | `verb` | `transitive` |
+| `el:afora:verb` | C1 | `verb` | `transitive` |
+| `el:promethevomai:verb` | C1 | `verb` | `transitive` |
+| `el:egkataleipo:verb` | C1 | `verb` | `transitive` |
+| `el:exorthologizo:verb` | C1 | `verb` | `transitive` |
 | `en:apologize-to:verb` | A2 | `verb` | `prepositional` |
 | `en:awake:verb` | A2 | `verb` | `transitive` |
 | `en:belong-in:verb` | A2 | `verb` | `prepositional` |
@@ -648,9 +652,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:parfaire:verb` | B2 | `verb` | `transitive` |
 | `fr:s-abstenir:verb` | B2 | `verb` | `prepositional` |
 | `fr:s-abstenir-de:verb` | B2 | `verb` | `prepositional` |
-| `fr:s-adonner:verb` | B2 | `verb` | `prepositional` |
-| `fr:s-appuyer:verb` | B2 | `verb` | `prepositional` |
-| `fr:s-en-prendre:verb` | B2 | `verb` | `prepositional` |
-| `fr:s-en-remettre:verb` | B2 | `verb` | `prepositional` |
-| … | | | 287 more |
+| … | | | 291 more |
 

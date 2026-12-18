@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "C1",
-  "count": 112,
+  "count": 113,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2440,6 +2440,52 @@
       "tags": [
         "money",
         "finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:exagora:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "εξαγορά",
+        "definition": "Η αγορά μιας εταιρείας."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« εξαγορά » has a singular and a plural: « εξαγορές ». Example: Η εξαγορά του ανταγωνιστή εγκρίθηκε.",
+      "source": {
+        "entry": "el:exagora:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%BE%CE%B1%CE%B3%CE%BF%CF%81%CE%AC"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
