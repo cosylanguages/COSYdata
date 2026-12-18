@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.gender",
   "level": "C1",
-  "count": 78,
+  "count": 79,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1840,6 +1840,50 @@
       },
       "tags": [
         "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:pogloshchenie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "поглощение",
+        "definition": "Покупка одной компании другой.",
+        "example": "Поглощение конкурента было одобрено."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« поглощение » is neuter. Example: Поглощение конкурента было одобрено.",
+      "source": {
+        "entry": "ru:pogloshchenie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/c1/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%BE%D0%B3%D0%BB%D0%BE%D1%89%D0%B5%D0%BD%D0%B8%D0%B5",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "business",
         "general"
       ]
     },
