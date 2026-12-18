@@ -6,9 +6,9 @@ The targets are **editorial floors**, not official CEFR word counts. A level bel
 
 ## Headline
 
-- Entries audited: **57,167**
-- Entries inside declared scope: **56,817**
-- Missing against in-scope floors: **21,181** entries
+- Entries audited: **57,194**
+- Entries inside declared scope: **56,844**
+- Missing against in-scope floors: **21,154** entries
 - Missing pronunciation (IPA or transliteration, excluding idioms and proverbs): **0**
 - Foreign-script contamination: **0** field(s)
 - Duplicate IDs: **0**
@@ -26,16 +26,16 @@ Missing themes are measured against the English theme set at the same level: the
 | `ba` | 994 | 1224 | - (0) | - (0) | - (0) | - (0) | 2218 | 0 |
 | `br` | **651** ! | **23** ! | - (0) | - (0) | - (0) | - (0) | 674 | 1426 |
 | `cv` | **737** ! | **16** ! | - (0) | - (0) | - (0) | - (0) | 753 | 1347 |
-| `de` | 1098 | 1366 | **403** ! | **343** ! | - (0) | - (0) | 3210 | 2254 |
-| `el` | 1277 | 1359 | **316** ! | **317** ! | **230** ! | **126** ! | 3625 | 3811 |
+| `de` | 1098 | 1366 | **403** ! | **344** ! | - (0) | - (0) | 3211 | 2253 |
+| `el` | 1277 | 1359 | **316** ! | **323** ! | **230** ! | **126** ! | 3631 | 3805 |
 | `en` | 1956 | 3460 | 4443 | 4472 | 2732 | 1401 | 18464 | 0 |
-| `es` | 990 | 1218 | **187** ! | **348** ! | - (0) | - (0) | 2743 | 2465 |
+| `es` | 990 | 1218 | **187** ! | **353** ! | - (0) | - (0) | 2748 | 2460 |
 | `fr` | 1911 | 1501 | **1443** ! | **1308** ! | **981** ! | **635** ! | 7779 | 433 |
 | `hy` | 948 | **508** ! | - (0) | - (0) | - (0) | - (0) | 1456 | 692 |
-| `it` | 1418 | **960** ! | **1021** ! | **576** ! | **523** ! | **180** ! | 4678 | 2740 |
+| `it` | 1418 | **960** ! | **1021** ! | **581** ! | **523** ! | **180** ! | 4683 | 2735 |
 | `ka` | 1195 | 1335 | - (7) | - (127) | - (90) | - (126) | 2880 | 0 |
-| `pt` | 989 | 1219 | **84** ! | **316** ! | - (0) | - (0) | 2608 | 2600 |
-| `ru` | 1213 | 1278 | **409** ! | **430** ! | **408** ! | **140** ! | 3878 | 3413 |
+| `pt` | 989 | 1219 | **84** ! | **321** ! | - (0) | - (0) | 2613 | 2595 |
+| `ru` | 1213 | 1278 | **409** ! | **435** ! | **408** ! | **140** ! | 3883 | 3408 |
 | `tt` | 973 | 1228 | - (0) | - (0) | - (0) | - (0) | 2201 | 0 |
 
 ## Priority ranking
@@ -44,12 +44,12 @@ Languages sorted by the number of entries missing inside their declared scope. S
 
 | Rank | Language | In-scope entries | Missing | Missing core themes |
 | ---: | --- | ---: | ---: | ---: |
-| 1 | `el` | 3625 | 3811 | 117 |
-| 2 | `ru` | 3878 | 3413 | 97 |
-| 3 | `it` | 4678 | 2740 | 67 |
-| 4 | `pt` | 2608 | 2600 | 74 |
-| 5 | `es` | 2743 | 2465 | 58 |
-| 6 | `de` | 3210 | 2254 | 53 |
+| 1 | `el` | 3631 | 3805 | 117 |
+| 2 | `ru` | 3883 | 3408 | 97 |
+| 3 | `it` | 4683 | 2735 | 67 |
+| 4 | `pt` | 2613 | 2595 | 74 |
+| 5 | `es` | 2748 | 2460 | 58 |
+| 6 | `de` | 3211 | 2253 | 53 |
 | 7 | `br` | 674 | 1426 | 53 |
 | 8 | `cv` | 753 | 1347 | 57 |
 | 9 | `hy` | 1456 | 692 | 22 |
@@ -90,25 +90,25 @@ Declared scope: A1 → A2. In-scope entries: 753. Missing against floors: **1347
 
 ### `de`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3210. Missing against floors: **2254**. Missing core themes: **53**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 3211. Missing against floors: **2253**. Missing core themes: **53**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1098 | 900 | 0 | internet, religion, science |
 | A2 | 1366 | 1200 | 0 | administration, internet, law, politics, religion |
 | B1 | 403 | 1500 | 1097 | activities, animals, body, business, colors, crime, internet, leisure, measurement, nature, navigation, numbers, objects, personality, politics, science, shapes, sports, transport |
-| B2 | 343 | 1500 | 1157 | activities, administration, animals, arts, body, clothing, colors, crime, family, food, geography, housing, internet, leisure, measurement, nature, navigation, numbers, objects, philosophy, religion, shapes, sports, transport, travel, weather |
+| B2 | 344 | 1500 | 1156 | activities, administration, animals, arts, body, clothing, colors, crime, family, food, geography, housing, internet, leisure, measurement, nature, navigation, numbers, objects, philosophy, religion, shapes, sports, transport, travel, weather |
 
 ### `el`
 
-Declared scope: A1 → A2 → B1 → B2 → C1 → C2. In-scope entries: 3625. Missing against floors: **3811**. Missing core themes: **117**.
+Declared scope: A1 → A2 → B1 → B2 → C1 → C2. In-scope entries: 3631. Missing against floors: **3805**. Missing core themes: **117**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1277 | 900 | 0 | activities, arts, body, internet, media, money, navigation, personality, religion, science, sports, transport |
 | A2 | 1359 | 1200 | 0 | administration, internet, law |
 | B1 | 316 | 1500 | 1184 | activities, animals, business, clothing, colors, crime, descriptors, internet, leisure, measurement, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, time, transport, weather |
-| B2 | 317 | 1500 | 1183 | activities, administration, animals, business, clothing, colors, crime, family, geography, internet, leisure, measurement, navigation, numbers, objects, personality, religion, shapes, shopping, sports, time, transport, travel, weather |
+| B2 | 323 | 1500 | 1177 | activities, administration, animals, business, clothing, colors, crime, family, geography, internet, leisure, measurement, navigation, numbers, objects, personality, religion, shapes, shopping, sports, time, transport, travel, weather |
 | C1 | 230 | 1000 | 770 | administration, animals, body, clothing, crime, education, family, food, geography, grammar, health, housing, leisure, measurement, numbers, objects, personality, religion, shapes, sports, transport |
 | C2 | 126 | 800 | 674 | administration, animals, arts, body, business, clothing, colors, communication, crime, education, emotions, environment, family, food, geography, grammar, health, housing, internet, law, measurement, media, money, nature, objects, personality, politics, science, shapes, shopping, society, sports, transport, travel, weather |
 
@@ -127,14 +127,14 @@ Declared scope: A1 → A2 → B1 → B2 → C1 → C2. In-scope entries: 18464. 
 
 ### `es`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2743. Missing against floors: **2465**. Missing core themes: **58**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2748. Missing against floors: **2460**. Missing core themes: **58**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 990 | 900 | 0 | body, internet, money, religion, science |
 | A2 | 1218 | 1200 | 0 | internet, law, politics, religion |
 | B1 | 187 | 1500 | 1313 | activities, animals, business, clothing, colors, crime, geography, grammar, internet, leisure, measurement, navigation, numbers, objects, personality, politics, religion, science, shapes, sports, transport, travel |
-| B2 | 348 | 1500 | 1152 | activities, administration, animals, body, clothing, colors, crime, education, family, geography, health, housing, internet, leisure, measurement, nature, navigation, numbers, objects, philosophy, religion, shapes, shopping, sports, technology, transport, weather |
+| B2 | 353 | 1500 | 1147 | activities, administration, animals, body, clothing, colors, crime, education, family, geography, health, housing, internet, leisure, measurement, nature, navigation, numbers, objects, philosophy, religion, shapes, shopping, sports, technology, transport, weather |
 
 ### `fr`
 
@@ -160,14 +160,14 @@ Declared scope: A1 → A2. In-scope entries: 1456. Missing against floors: **692
 
 ### `it`
 
-Declared scope: A1 → A2 → B1 → B2 → C1 → C2. In-scope entries: 4678. Missing against floors: **2740**. Missing core themes: **67**.
+Declared scope: A1 → A2 → B1 → B2 → C1 → C2. In-scope entries: 4683. Missing against floors: **2735**. Missing core themes: **67**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1418 | 900 | 0 | body, money, religion, science |
 | A2 | 960 | 1200 | 240 | — |
 | B1 | 1021 | 1500 | 479 | colors |
-| B2 | 576 | 1500 | 924 | administration, clothing, colors, leisure, shapes, shopping, sports |
+| B2 | 581 | 1500 | 919 | administration, clothing, colors, leisure, shapes, shopping, sports |
 | C1 | 523 | 1000 | 477 | administration, animals, arts, body, clothing, crime, education, environment, family, geography, grammar, health, leisure, measurement, numbers, objects, personality, religion, shapes, sports, transport, travel, weather |
 | C2 | 180 | 800 | 620 | administration, animals, arts, body, business, clothing, colors, crime, education, emotions, environment, family, food, geography, grammar, health, housing, internet, measurement, media, money, nature, objects, personality, science, shapes, shopping, sports, transport, travel, weather, work |
 
@@ -182,25 +182,25 @@ Declared scope: A1 → A2. In-scope entries: 2530. Missing against floors: **0**
 
 ### `pt`
 
-Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2608. Missing against floors: **2600**. Missing core themes: **74**.
+Declared scope: A1 → A2 → B1 → B2. In-scope entries: 2613. Missing against floors: **2595**. Missing core themes: **74**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 989 | 900 | 0 | body, internet, money, religion, science |
 | A2 | 1219 | 1200 | 0 | internet, politics, religion |
 | B1 | 84 | 1500 | 1416 | activities, animals, arts, body, business, clothing, colors, crime, education, emotions, environment, family, health, housing, internet, law, leisure, measurement, media, nature, navigation, numbers, objects, personality, philosophy, politics, religion, science, shapes, shopping, sports, technology, time, transport, travel |
-| B2 | 316 | 1500 | 1184 | activities, administration, animals, arts, body, clothing, colors, crime, education, family, food, geography, health, housing, internet, leisure, measurement, nature, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, technology, transport, travel, weather |
+| B2 | 321 | 1500 | 1179 | activities, administration, animals, arts, body, clothing, colors, crime, education, family, food, geography, health, housing, internet, leisure, measurement, nature, navigation, numbers, objects, personality, philosophy, religion, shapes, shopping, sports, technology, transport, travel, weather |
 
 ### `ru`
 
-Declared scope: A1 → A2 → B1 → B2 → C1 → C2. In-scope entries: 3878. Missing against floors: **3413**. Missing core themes: **97**.
+Declared scope: A1 → A2 → B1 → B2 → C1 → C2. In-scope entries: 3883. Missing against floors: **3408**. Missing core themes: **97**.
 
 | Level | Entries | Floor | Deficit | Missing themes |
 | --- | ---: | ---: | ---: | --- |
 | A1 | 1213 | 900 | 0 | arts, internet, measurement, media, money, personality, religion, science, shapes, transport |
 | A2 | 1278 | 1200 | 0 | administration, body, clothing, colors, law, personality, politics, science, transport |
 | B1 | 409 | 1500 | 1091 | activities, animals, body, clothing, colors, crime, internet, law, measurement, navigation, numbers, shapes, shopping, sports |
-| B2 | 430 | 1500 | 1070 | activities, administration, animals, business, clothing, colors, crime, food, geography, internet, navigation, numbers, religion, shopping, transport, weather |
+| B2 | 435 | 1500 | 1065 | activities, administration, animals, business, clothing, colors, crime, food, geography, internet, navigation, numbers, religion, shopping, transport, weather |
 | C1 | 408 | 1000 | 592 | administration, animals, arts, body, clothing, crime, environment, geography, leisure, numbers, objects, religion, shapes, sports, transport, travel, weather |
 | C2 | 140 | 800 | 660 | administration, animals, arts, body, business, clothing, colors, crime, education, emotions, environment, family, food, general, geography, grammar, housing, internet, measurement, media, money, nature, objects, personality, science, shapes, shopping, sports, transport, travel, weather |
 
