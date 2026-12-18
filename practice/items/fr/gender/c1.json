@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "C1",
-  "count": 142,
+  "count": 143,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -6354,6 +6354,51 @@
       "tags": [
         "Philosophie",
         "Éthique et morale"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:variable:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "variable",
+        "transcription": "/va.ʁjabl/",
+        "definition": "Facteur qui peut changer.",
+        "example": "La variable indépendante a été manipulée expérimentalement."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« variable » is feminine (la variable). Example: La variable indépendante a été manipulée expérimentalement.",
+      "source": {
+        "entry": "fr:variable:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=variable",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Divers"
       ]
     },
     {
