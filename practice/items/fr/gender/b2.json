@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "B2",
-  "count": 351,
+  "count": 352,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -49,6 +49,52 @@
       "tags": [
         "Philosophie",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:accomplissement:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "accomplissement",
+        "emoji": "🏆",
+        "transcription": "/a.kɔ̃.pli.smɑ̃/",
+        "definition": "résultat important obtenu après un effort",
+        "example": "Ce diplôme est un grand accomplissement pour elle."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« accomplissement » is masculine (l'accomplissement). Example: Ce diplôme est un grand accomplissement pour elle.",
+      "source": {
+        "entry": "fr:accomplissement:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=accomplissement",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
       ]
     },
     {

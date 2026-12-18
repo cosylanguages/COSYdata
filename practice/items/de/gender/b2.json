@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "B2",
-  "count": 101,
+  "count": 102,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -877,6 +877,52 @@
       },
       "tags": [
         "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:beschaeftigung:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Beschäftigung",
+        "emoji": "💼",
+        "transcription": "/bəˈʃɛftɪɡʊŋ/",
+        "definition": "bezahlte Arbeit",
+        "example": "Er sucht eine feste Beschäftigung in der Stadt."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Beschäftigung » is feminine. Example: Er sucht eine feste Beschäftigung in der Stadt.",
+      "source": {
+        "entry": "de:beschaeftigung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Besch%C3%A4ftigung",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "work",
         "general"
       ]
     },

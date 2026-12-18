@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "B2",
-  "count": 351,
+  "count": 352,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -51,6 +51,54 @@
       "tags": [
         "Philosophie",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:accomplissement:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "accomplissement",
+        "emoji": "🏆",
+        "transcription": "/a.kɔ̃.pli.smɑ̃/",
+        "definition": "résultat important obtenu après un effort"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« accomplissement » has a singular and a plural: « accomplissements ». Example: Ce diplôme est un grand accomplissement pour elle.",
+      "source": {
+        "entry": "fr:accomplissement:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=accomplissement"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
       ]
     },
     {

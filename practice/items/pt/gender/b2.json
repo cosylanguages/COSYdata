@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.gender",
   "level": "B2",
-  "count": 98,
+  "count": 99,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4323,6 +4323,52 @@
       },
       "links": {
         "entry": "vocabulary/pt/index.html?word=s%C3%ADntese",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:suposicao:noun#gender",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "suposição",
+        "emoji": "💭",
+        "transcription": "/supoziˈsɐ̃w/",
+        "definition": "ideia aceite sem prova",
+        "example": "A tua suposição estava errada."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« suposição » is feminine. Example: A tua suposição estava errada.",
+      "source": {
+        "entry": "pt:suposicao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=suposi%C3%A7%C3%A3o",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
       },
       "tags": [
