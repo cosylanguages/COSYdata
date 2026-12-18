@@ -93,10 +93,17 @@ were reused and given `replaces`; new entries live in the language's C1
 | el | research | 17 | 8 | 8 |
 | el | politics | 13 | 4 | 8 |
 | el | general | 15 | 7 | 6 |
+| fr | abstract nouns | 38 | 5 | 32 |
+| fr | business | 24 | 12 | 12 |
+| fr | argument | 20 | 5 | 15 |
+| fr | personality | 18 | 8 | 10 |
+| fr | research | 17 | 5 | 12 |
+| fr | politics | 13 | 2 | 11 |
+| fr | general | 15 | 2 | 13 |
 
-German and Greek now cover the full list. The remaining 710 entries are 142
-each for Spanish, French, Italian, Portuguese and Russian.
+German, Greek and French now cover the full list. The remaining 568 entries
+are 142 each for Spanish, Italian, Portuguese and Russian.
 
-Until those batches are written, those five dictionaries do not cover the
+Until those batches are written, those four dictionaries do not cover the
 full list. Synonyms and family words must be checked before adding
 so that an existing entry is reused instead of duplicated.

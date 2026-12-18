@@ -10,7 +10,7 @@ A collision is two distinct headwords in the same language and part of speech th
 - Entries scanned: **57,808**
 - Entries with a finalized `pos`: **57,808**
 - Entries with `sense_group`: **57,808**
-- Entries with `sense_index`: **1,708**
+- Entries with `sense_index`: **1,721**
 - Entries whose `pos` matches the canonical `form` (`number` → `numeral`): **37,286**
 - Distinct sense groups: **57,479**
 - Entries without `pos`: **0**
