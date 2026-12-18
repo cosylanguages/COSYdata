@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "C1",
-  "count": 116,
+  "count": 117,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1909,6 +1909,54 @@
       "tags": [
         "society",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:eftychis-symtosi:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ευτυχής σύμπτωση",
+        "definition": "Τυχαίο γεγονός που φέρνει καλό αποτέλεσμα.",
+        "example": "Ήταν ευτυχής σύμπτωση που συναντηθήκαμε."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ευτυχής σύμπτωση » is feminine. Example: Ήταν ευτυχής σύμπτωση που συναντηθήκαμε.",
+      "source": {
+        "entry": "el:eftychis-symtosi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%85%CF%84%CF%85%CF%87%CE%AE%CF%82%20%CF%83%CF%8D%CE%BC%CF%80%CF%84%CF%89%CF%83%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {

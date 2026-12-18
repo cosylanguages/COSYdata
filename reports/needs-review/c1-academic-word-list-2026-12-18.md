@@ -71,11 +71,32 @@ entries were reused and given `replaces`; new entries live in
 
 French already had all 39, so no French precision-adjectives file is kept.
 
-## Remaining batch
+## Batch 3 — remaining nouns and phrases (in progress)
 
-3. Remaining nouns and phrases in the appropriate C1/B2 files — 142 per
-   language, 994 entries.
+The 142 remaining headwords are covered in German and Greek. Existing entries
+were reused and given `replaces`; new entries live in the language's C1
+`general.json`, `verbs.json` and `adjectives.json` files.
 
-Until these batches are written, the seven non-English dictionaries do not
-cover the full list. Synonyms and family words must be checked before adding
+| Language | Group | Items | New entries | Existing entries reused |
+| --- | --- | --- | --- | --- |
+| de | general | 15 | 1 | 14 |
+| de | abstract nouns | 38 | 7 | 31 |
+| de | business | 24 | 3 | 21 |
+| de | argument | 20 | 4 | 16 |
+| de | personality | 18 | 2 | 16 |
+| de | research | 17 | 3 | 14 |
+| de | politics | 13 | 0 | 13 |
+| el | abstract nouns | 38 | 11 | 18 |
+| el | business | 24 | 16 | 6 |
+| el | argument | 20 | 8 | 9 |
+| el | personality | 17 | 12 | 4 |
+| el | research | 17 | 8 | 8 |
+| el | politics | 13 | 4 | 8 |
+| el | general | 15 | 7 | 6 |
+
+German and Greek now cover the full list. The remaining 710 entries are 142
+each for Spanish, French, Italian, Portuguese and Russian.
+
+Until those batches are written, those five dictionaries do not cover the
+full list. Synonyms and family words must be checked before adding
 so that an existing entry is reused instead of duplicated.
