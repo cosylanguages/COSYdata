@@ -7,8 +7,8 @@ Armenian and Georgian are excluded as requested.
 
 ## Result
 
-All eight languages now cover the requested B2 academic list at B2 or lower.
-No requested word is left only at C1 or C2.
+All eight languages now cover the requested B2 academic list, including the
+derived adjectives, at B2 or lower. No requested word is left only at C1 or C2.
 
 ## Changes
 
@@ -21,6 +21,15 @@ No requested word is left only at C1 or C2.
 | Italian | 12 | `analizzare`, `irrilevante`, `significativo`, `raggiungibile`, `contributo`, `negoziazione`, `adattare`, `consumare`, `innovativo`, `mantenere`, `trasformazione`, `tendere a` |
 | Portuguese | 32 | `supor`, `evidência`, `avaliação`, `perspetiva`, `relevante`, `irrelevante`, `significativo`, `conquista`, `alcançável`, `contribuição`, `desigualdade`, `negociação`, `oportunidade`, `requisito`, `adaptar`, `adaptação`, `consumir`, `consumo`, `emissão`, `inovação`, `inovador`, `manutenção`, `renovável`, `sustentável`, `transformar`, `transformação`, `apesar de`, `além disso`, `no entanto`, `tender a`, `até certo ponto`, `é provável que` |
 | Russian | 26 | `анализировать`, `предположение`, `релевантный`, `нерелевантный`, `значительный`, `достижение`, `достижимый`, `вклад`, `занятость`, `возможность`, `требование`, `адаптировать`, `потреблять`, `потребление`, `инновационный`, `обслуживание`, `возобновляемый`, `преобразовывать`, `преобразование`, `несмотря на`, `кроме того`, `тем не менее`, `иметь тенденцию`, `в некоторой степени`, `тогда как`, `вероятно` |
+
+### Derived adjectives — 27
+
+- German: `adaptiv`
+- Greek: `διαπραγματεύσιμος`, `προσαρμοστικός`, `προσαρμόσιμος`, `συντηρήσιμος`, `μετασχηματίσιμος`, `τείνω`
+- Spanish: `negociable`, `adaptativo`, `adaptable`, `mantenible`, `transformable`
+- Italian: `negoziabile`, `adattivo`, `adattabile`, `mantenibile`, `trasformabile`
+- Portuguese: `negociável`, `adaptativo`, `adaptável`, `mantível`, `transformável`
+- Russian: `обсуждаемый`, `адаптивный`, `адаптируемый`, `поддерживаемый`, `преобразуемый`
 
 ### German and French — 7
 
