@@ -3,7 +3,7 @@
 Generated: 2026-12-18
 
 Entries with `valency`: **6185**
-Entries with a complement-taking transitivity but no `valency`: **814** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **815** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -525,6 +525,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `es:encabezar:verb` | C1 | `verb` | `transitive` |
 | `es:agilizar:verb` | C1 | `verb` | `transitive` |
 | `es:rendir:verb` | C1 | `verb` | `transitive` |
+| `es:rebatir:verb` | C1 | `verb` | `transitive` |
 | `fr:avoir-besoin:verb` | A1 | `verb` | `prepositional` |
 | `fr:chauffer:verb` | A1 | `verb` | `transitive` |
 | `fr:embrasser:verb` | A1 | `verb` | `transitive` |
@@ -651,6 +652,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:compromettre:verb` | B2 | `verb` | `transitive` |
 | `fr:conquerir:verb` | B2 | `verb` | `transitive` |
 | `fr:consister-en:verb` | B2 | `verb` | `prepositional` |
-| `fr:contrefaire:verb` | B2 | `verb` | `transitive` |
-| … | | | 314 more |
+| … | | | 315 more |
 
