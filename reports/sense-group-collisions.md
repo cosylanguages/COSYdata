@@ -7,32 +7,32 @@ A collision is two distinct headwords in the same language and part of speech th
 
 ## Completion
 
-- Entries scanned: **57,276**
-- Entries with a finalized `pos`: **57,276**
-- Entries with `sense_group`: **57,276**
-- Entries with `sense_index`: **827**
-- Entries whose `pos` matches the canonical `form` (`number` → `numeral`): **37,150**
-- Distinct sense groups: **56,964**
+- Entries scanned: **57,477**
+- Entries with a finalized `pos`: **57,477**
+- Entries with `sense_group`: **57,477**
+- Entries with `sense_index`: **844**
+- Entries whose `pos` matches the canonical `form` (`number` → `numeral`): **37,153**
+- Distinct sense groups: **57,156**
 - Entries without `pos`: **0**
 
 ## Languages
 
 | Language | Entries | Levels |
 | --- | ---: | --- |
-| ba | 2,218 | A1, A2 |
-| br | 674 | A1, A2 |
-| cv | 753 | A1, A2 |
-| de | 3,222 | A1, A2, B1, B2 |
-| el | 3,644 | A1, A2, B1, B2, C1, C2 |
-| en | 18,464 | A1, A2, B1, B2, C1, C2 |
-| es | 2,762 | A1, A2, B1, B2 |
-| fr | 7,789 | A1, A2, B1, B2, C1, C2 |
-| hy | 1,456 | A1, A2 |
-| it | 4,697 | A1, A2, B1, B2, C1, C2 |
-| ka | 2,880 | A1, A2, B1, B2, C1, C2 |
-| pt | 2,623 | A1, A2, B1, B2 |
-| ru | 3,893 | A1, A2, B1, B2, C1, C2 |
-| tt | 2,201 | A1, A2 |
+| ba | 2,226 | A1, A2 |
+| br | 682 | A1, A2 |
+| cv | 761 | A1, A2 |
+| de | 3,244 | A1, A2, B1, B2, C1 |
+| el | 3,667 | A1, A2, B1, B2, C1, C2 |
+| en | 18,468 | A1, A2, B1, B2, C1, C2 |
+| es | 2,785 | A1, A2, B1, B2, C1 |
+| fr | 7,809 | A1, A2, B1, B2, C1, C2 |
+| hy | 1,463 | A1, A2 |
+| it | 4,718 | A1, A2, B1, B2, C1, C2 |
+| ka | 2,887 | A1, A2, B1, B2, C1, C2 |
+| pt | 2,646 | A1, A2, B1, B2, C1 |
+| ru | 3,912 | A1, A2, B1, B2, C1, C2 |
+| tt | 2,209 | A1, A2 |
 
 ## Method
 
@@ -49,7 +49,7 @@ No collisions between distinct headwords.
 
 ## Case and orthographic variants
 
-Variant groups: **13**
+Variant groups: **14**
 
 | sense_group | words | entry ids |
 | --- | --- | --- |
@@ -64,5 +64,6 @@ Variant groups: **13**
 | `en:dead-end:noun` | `Dead end`, `dead end` | `en:dead-end:idiom`, `en:dead-end:noun` |
 | `en:pole:noun` | `Pole`, `pole` | `en:pole-1:noun`, `en:pole-geographic:noun`, `en:pole:noun` |
 | `es:noruega:noun` | `Noruega`, `noruega` | `es:noruega-1:noun`, `es:noruega:noun` |
+| `it:prendere-lautobus:verb` | `prendere l'autobus`, `prendere l’autobus` | `it:prendere-l-autobus:phrase`, `it:prendere-lautobus:idiom`, `it:prendere-lautobus:phrase` |
 | `it:ucraina:noun` | `Ucraina`, `ucraina` | `it:ucraina-1:noun`, `it:ucraina:noun` |
 | `it:un:determiner` | `un`, `un'` | `it:un-apostrofo:determiner`, `it:un:determiner` |
