@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "C1",
-  "count": 113,
+  "count": 114,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3717,6 +3717,54 @@
       "tags": [
         "philosophy",
         "ethics_morality"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:omologo:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ομόλογο",
+        "definition": "Πρόσωπο ή πράγμα που αντιστοιχεί σε άλλο.",
+        "example": "Ο Έλληνας υπουργός συνάντησε τον Γάλλο ομόλογό του."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« ομόλογο » is neuter. Example: Ο Έλληνας υπουργός συνάντησε τον Γάλλο ομόλογό του.",
+      "source": {
+        "entry": "el:omologo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BF%CE%BC%CF%8C%CE%BB%CE%BF%CE%B3%CE%BF",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {

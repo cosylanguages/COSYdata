@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "C1",
-  "count": 113,
+  "count": 114,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3565,6 +3565,52 @@
       "tags": [
         "philosophy",
         "ethics_morality"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:omologo:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ομόλογο",
+        "definition": "Πρόσωπο ή πράγμα που αντιστοιχεί σε άλλο."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ομόλογο » has a singular and a plural: « ομόλογα ». Example: Ο Έλληνας υπουργός συνάντησε τον Γάλλο ομόλογό του.",
+      "source": {
+        "entry": "el:omologo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BF%CE%BC%CF%8C%CE%BB%CE%BF%CE%B3%CE%BF"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
