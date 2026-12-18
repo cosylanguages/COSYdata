@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.gender",
   "level": "B2",
-  "count": 126,
+  "count": 128,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3619,6 +3619,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:logro:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "logro",
+        "emoji": "🏆",
+        "transcription": "/ˈloɣɾo/",
+        "definition": "resultado que se consigue con esfuerzo",
+        "example": "Terminar la carrera fue un gran logro para ella."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« logro » is masculine. Example: Terminar la carrera fue un gran logro para ella.",
+      "source": {
+        "entry": "es:logro:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=logro",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:magnitud:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -5394,6 +5440,52 @@
       "tags": [
         "work",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:suposicion:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "suposición",
+        "emoji": "💭",
+        "transcription": "/suposiˈθjon/",
+        "definition": "idea que se acepta sin pruebas",
+        "example": "Tu suposición resultó ser falsa."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« suposición » is feminine (la suposición). Example: Tu suposición resultó ser falsa.",
+      "source": {
+        "entry": "es:suposicion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=suposici%C3%B3n",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {

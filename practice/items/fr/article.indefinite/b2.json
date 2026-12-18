@@ -4,8 +4,48 @@
   "lang": "fr",
   "facet": "word.article.indefinite",
   "level": "B2",
-  "count": 237,
+  "count": 238,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:accomplissement:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "B2",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ accomplissement",
+        "emoji": "🏆",
+        "transcription": "/a.kɔ̃.pli.smɑ̃/",
+        "definition": "résultat important obtenu après un effort"
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« accomplissement » is masculine, so « un accomplissement ». Example: Ce diplôme est un grand accomplissement pour elle.",
+      "source": {
+        "entry": "fr:accomplissement:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=accomplissement"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Concepts abstraits"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "fr:accroissement:noun#article:indefinite",

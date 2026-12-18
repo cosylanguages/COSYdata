@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "B2",
-  "count": 102,
+  "count": 103,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -915,6 +915,54 @@
       },
       "tags": [
         "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:beschaeftigung:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Beschäftigung",
+        "emoji": "💼",
+        "transcription": "/bəˈʃɛftɪɡʊŋ/",
+        "definition": "bezahlte Arbeit"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Beschäftigung » has a singular and a plural: « Beschäftigungen ». Example: Er sucht eine feste Beschäftigung in der Stadt.",
+      "source": {
+        "entry": "de:beschaeftigung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Besch%C3%A4ftigung"
+      },
+      "tags": [
+        "work",
         "general"
       ]
     },

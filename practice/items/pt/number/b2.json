@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.number",
   "level": "B2",
-  "count": 98,
+  "count": 99,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4512,6 +4512,54 @@
       },
       "links": {
         "entry": "vocabulary/pt/index.html?word=s%C3%ADntese"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:suposicao:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "suposição",
+        "emoji": "💭",
+        "transcription": "/supoziˈsɐ̃w/",
+        "definition": "ideia aceite sem prova"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« suposição » has a singular and a plural: « suposições ». Example: A tua suposição estava errada.",
+      "source": {
+        "entry": "pt:suposicao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=suposi%C3%A7%C3%A3o"
       },
       "tags": [
         "general",

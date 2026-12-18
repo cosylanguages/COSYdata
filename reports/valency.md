@@ -286,7 +286,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:parakalo:verb` | A2 | `verb` | `transitive` |
 | `el:proeidopoio:verb` | A2 | `verb` | `transitive` |
 | `el:prostatevo:verb` | A2 | `verb` | `transitive` |
-| `el:stirizo:verb` | A2 | `verb` | `transitive` |
 | `el:stirizomai:verb` | A2 | `verb` | `prepositional` |
 | `el:sygchairo:verb` | A2 | `verb` | `transitive` |
 | `el:synithizo:verb` | A2 | `verb` | `prepositional` |
@@ -297,13 +296,13 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:vicho:verb` | A2 | `verb` | `prepositional` |
 | `el:vlepomai:verb` | A2 | `verb` | `prepositional` |
 | `el:yposchomai:verb` | A2 | `verb` | `transitive` |
+| `el:stirizo:verb` | A2 | `verb` | `transitive` |
 | `el:alloiono:verb` | B1 | `verb` | `transitive` |
 | `el:aposkopo:verb` | B1 | `verb` | `prepositional` |
 | `el:apotrepo:verb` | B1 | `verb` | `transitive` |
 | `el:diamorfono:verb` | B1 | `verb` | `transitive` |
 | `el:diapsevdo:verb` | B1 | `verb` | `transitive` |
 | `el:diasfalizo:verb` | B1 | `verb` | `transitive` |
-| `el:diatiro:verb` | B1 | `verb` | `transitive` |
 | `el:dievthyno:verb` | B1 | `verb` | `transitive` |
 | `el:dioiko:verb` | B1 | `verb` | `transitive` |
 | `el:engyomai:verb` | B1 | `verb` | `transitive` |
@@ -318,7 +317,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:ekmetallevomai:verb` | B1 | `verb` | `transitive` |
 | `el:prokalo:verb` | B1 | `verb` | `transitive` |
 | `el:epimeno:verb` | B1 | `verb` | `prepositional` |
-| `el:analyo:verb` | B2 | `verb` | `transitive` |
+| `el:diatiro:verb` | B1 | `verb` | `transitive` |
 | `el:apoprosanatolizo:verb` | B2 | `verb` | `transitive` |
 | `el:aposyndeo:verb` | B2 | `verb` | `transitive` |
 | `el:aposyntheto:verb` | B2 | `verb` | `transitive` |
@@ -352,6 +351,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:ypotassomai:verb` | B2 | `verb` | `prepositional` |
 | `el:ypotheto:verb` | B2 | `verb` | `complex_transitive` |
 | `el:epikrato:verb` | B2 | `verb` | `prepositional` |
+| `el:analyo:verb` | B2 | `verb` | `transitive` |
 | `en:apologize-to:verb` | A2 | `verb` | `prepositional` |
 | `en:awake:verb` | A2 | `verb` | `transitive` |
 | `en:belong-in:verb` | A2 | `verb` | `prepositional` |
@@ -601,7 +601,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:acquerir:verb` | B1 | `verb` | `transitive` |
 | `fr:exceder:verb` | B1 | `verb` | `transitive` |
 | `fr:consister:verb` | B1 | `verb` | `prepositional` |
-| `fr:contribuer:verb` | B1 | `verb` | `prepositional` |
 | `fr:manquer-de:verb` | B1 | `verb` | `prepositional` |
 | `fr:renoncer:verb` | B1 | `verb` | `prepositional` |
 | `fr:se-baser:verb` | B1 | `verb` | `prepositional` |
@@ -628,6 +627,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:relancer:verb` | B1 | `verb` | `transitive` |
 | `fr:clarifier:verb` | B1 | `verb` | `transitive` |
 | `fr:preceder:verb` | B1 | `verb` | `transitive` |
+| `fr:contribuer:verb` | B1 | `verb` | `prepositional` |
 | `fr:aspirer:verb` | B2 | `verb` | `prepositional` |
 | `fr:combattre:verb` | B2 | `verb` | `transitive` |
 | `fr:compromettre:verb` | B2 | `verb` | `transitive` |

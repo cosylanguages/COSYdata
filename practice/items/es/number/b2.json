@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.number",
   "level": "B2",
-  "count": 126,
+  "count": 128,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3777,6 +3777,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:logro:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "logro",
+        "emoji": "🏆",
+        "transcription": "/ˈloɣɾo/",
+        "definition": "resultado que se consigue con esfuerzo"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« logro » has a singular and a plural: « logros ». Example: Terminar la carrera fue un gran logro para ella.",
+      "source": {
+        "entry": "es:logro:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=logro"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:magnitud:noun#number",
       "owner": "COSYdata",
       "lang": "es",
@@ -5630,6 +5678,54 @@
       "tags": [
         "work",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:suposicion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "suposición",
+        "emoji": "💭",
+        "transcription": "/suposiˈθjon/",
+        "definition": "idea que se acepta sin pruebas"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« suposición » has a singular and a plural: « suposiciones ». Example: Tu suposición resultó ser falsa.",
+      "source": {
+        "entry": "es:suposicion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=suposici%C3%B3n"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {

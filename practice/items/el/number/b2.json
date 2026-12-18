@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "B2",
-  "count": 240,
+  "count": 242,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1261,6 +1261,54 @@
       "tags": [
         "money",
         "finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:apodixi-proof:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "απόδειξη",
+        "emoji": "🔍",
+        "transcription": "/aˈpoðixi/",
+        "definition": "στοιχείο που δείχνει ότι κάτι είναι αληθινό"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« απόδειξη » has a singular and a plural: « αποδείξεις ». Example: Η αστυνομία βρήκε μια καθαρή απόδειξη για την ενοχή του.",
+      "source": {
+        "entry": "el:apodixi-proof:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CF%8C%CE%B4%CE%B5%CE%B9%CE%BE%CE%B7"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {
@@ -10276,6 +10324,54 @@
       "tags": [
         "philosophy",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:synepagogi:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "συνεπαγωγή",
+        "emoji": "💭",
+        "transcription": "/sinepaɣoˈʝi/",
+        "definition": "αυτό που προκύπτει έμμεσα από μια πράξη ή μια απόφαση"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« συνεπαγωγή » has a singular and a plural: « συνεπαγωγές ». Example: Η απόφαση έχει σοβαρές συνεπαγωγές για την οικονομία.",
+      "source": {
+        "entry": "el:synepagogi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%BD%CE%B5%CF%80%CE%B1%CE%B3%CF%89%CE%B3%CE%AE"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {
