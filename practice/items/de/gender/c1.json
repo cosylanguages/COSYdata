@@ -1,0 +1,55 @@
+{
+  "schema": "cosy.practice.feed/1",
+  "owner": "COSYdata",
+  "lang": "de",
+  "facet": "word.gender",
+  "level": "C1",
+  "count": 1,
+  "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:gluecksfall:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Glücksfall",
+        "transcription": "/ˈɡlʏksˌfal/",
+        "definition": "Etwas Gutes, das durch Zufall gefunden wird.",
+        "example": "Meinen Mitgründer auf einer Konferenz zu treffen war ein Glücksfall."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Glücksfall » is masculine. Example: Meinen Mitgründer auf einer Konferenz zu treffen war ein Glücksfall.",
+      "source": {
+        "entry": "de:gluecksfall:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Gl%C3%BCcksfall",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    }
+  ]
+}
