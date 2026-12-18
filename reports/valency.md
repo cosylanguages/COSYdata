@@ -1,6 +1,6 @@
 # Valency audit
 
-Generated: 2026-12-17
+Generated: 2026-12-18
 
 Entries with `valency`: **6185**
 Entries with a complement-taking transitivity but no `valency`: **780** (report-only)
@@ -157,8 +157,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `ba:oyrateu:verb` | A1 | `verb` | `transitive` |
 | `cv:tereslev-tuma:verb` | A1 | `verb` | `transitive` |
 | `cv:suylama:verb` | A1 | `verb` | `transitive` |
-| `de:kennen:verb` | A1 | `verb` | `transitive` |
 | `de:entschuldigen:verb` | A1 | `verb` | `transitive` |
+| `de:kennen:verb` | A1 | `verb` | `transitive` |
 | `de:achten:verb` | A1 | `verb` | `prepositional` |
 | `de:bedanken:verb` | A1 | `verb` | `prepositional` |
 | `de:einverstanden-sein:verb` | A1 | `verb` | `copular` |
@@ -491,9 +491,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `en:leave-someone-in-the-lurch:idiom` | C1 | `idiom` | `transitive` |
 | `en:have-a-whale-of-a-time:idiom` | C1 | `idiom` | `transitive` |
 | `en:keep-your-nose-to-the-grindstone:idiom` | C1 | `idiom` | `transitive` |
-| `es:buscar:verb` | A1 | `verb` | `transitive` |
-| `es:detestar:verb` | A1 | `verb` | `transitive` |
 | `es:comprender:verb` | A1 | `verb` | `transitive` |
+| `es:detestar:verb` | A1 | `verb` | `transitive` |
+| `es:buscar:verb` | A1 | `verb` | `transitive` |
 | `es:fabricar:verb` | A2 | `verb` | `transitive` |
 | `es:convencer:verb` | B1 | `verb` | `transitive` |
 | `es:comprobar:verb` | B1 | `verb` | `transitive` |
@@ -507,6 +507,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `es:diversificar:verb` | B2 | `verb` | `transitive` |
 | `es:frenar:verb` | B2 | `verb` | `transitive` |
 | `es:percibir:verb` | B2 | `verb` | `transitive` |
+| `fr:avoir-besoin:verb` | A1 | `verb` | `prepositional` |
 | `fr:chauffer:verb` | A1 | `verb` | `transitive` |
 | `fr:embrasser:verb` | A1 | `verb` | `transitive` |
 | `fr:emmener:verb` | A1 | `verb` | `transitive` |
@@ -527,7 +528,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:venir-de:verb` | A1 | `verb` | `prepositional` |
 | `fr:parler-a:verb` | A1 | `verb` | `prepositional` |
 | `fr:travailler-sur:verb` | A1 | `verb` | `prepositional` |
-| `fr:avoir-besoin:verb` | A1 | `verb` | `prepositional` |
 | `fr:accuser:verb` | A2 | `verb` | `transitive` |
 | `fr:admirer:verb` | A2 | `verb` | `transitive` |
 | `fr:agacer:verb` | A2 | `verb` | `transitive` |

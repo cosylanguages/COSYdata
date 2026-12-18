@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.gender",
   "level": "A1",
-  "count": 449,
+  "count": 452,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1384,6 +1384,52 @@
       "tags": [
         "transport",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:balcon:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "balcón",
+        "emoji": "🌿",
+        "transcription": "/balˈkon/",
+        "definition": "Una plataforma exterior de una vivienda.",
+        "example": "En el balcón hay macetas con flores."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« balcón » is masculine. Example: En el balcón hay macetas con flores.",
+      "source": {
+        "entry": "es:balcon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=balc%C3%B3n",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -16056,6 +16102,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:portatil:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "portátil",
+        "emoji": "💻",
+        "transcription": "/poɾˈtatil/",
+        "definition": "Un ordenador pequeño que se puede llevar de un sitio a otro.",
+        "example": "Escribo los deberes en el portátil."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« portátil » is masculine. Example: Escribo los deberes en el portátil.",
+      "source": {
+        "entry": "es:portatil:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=port%C3%A1til",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:portugues:noun#gender",
       "owner": "COSYdata",
       "lang": "es",
@@ -18352,6 +18444,52 @@
       "tags": [
         "navigation",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:tableta:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "tableta",
+        "emoji": "💻",
+        "transcription": "/taˈβleta/",
+        "definition": "Ordenador plano y portátil con pantalla táctil.",
+        "example": "Leo las noticias en la tableta."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« tableta » is feminine (la tableta). Example: Leo las noticias en la tableta.",
+      "source": {
+        "entry": "es:tableta:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=tableta",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {

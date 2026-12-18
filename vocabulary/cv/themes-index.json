@@ -33,6 +33,7 @@
     "cv:ecme:verb",
     "cv:ecse-yama:verb",
     "cv:enenme:verb",
+    "cv:il:verb",
     "cv:ilertmeshken:verb",
     "cv:ilme:verb",
     "cv:ilmesh:verb",
@@ -47,12 +48,14 @@
     "cv:kalasma:verb",
     "cv:kamal-pur:phrase",
     "cv:kamal-tuma:verb",
+    "cv:kamalla:verb",
     "cv:kamallama:verb",
     "cv:kanama:verb",
     "cv:kanashma:verb",
     "cv:kapashma:verb",
     "cv:kashkarma:verb",
     "cv:katartma:verb",
+    "cv:kay:verb",
     "cv:kayma:verb",
     "cv:keneke-vulama:verb",
     "cv:kerme:verb",
@@ -81,6 +84,7 @@
     "cv:kucarma:verb",
     "cv:kulma:verb",
     "cv:kun-puclanma:verb",
+    "cv:kuray-mas:verb",
     "cv:kurma:verb",
     "cv:kusma:verb",
     "cv:larma:verb",
@@ -101,6 +105,7 @@
     "cv:pelterme:verb",
     "cv:perleshme:verb",
     "cv:peterme:verb",
+    "cv:pul:verb",
     "cv:pula-pur:verb",
     "cv:pulashma:verb",
     "cv:pulma:verb",
@@ -128,6 +133,7 @@
     "cv:tama:verb",
     "cv:tarashma:verb",
     "cv:tashlama:verb",
+    "cv:tav:verb",
     "cv:tekenme:verb",
     "cv:televizor-pakhma:verb",
     "cv:teresleme:verb",
@@ -137,6 +143,7 @@
     "cv:titerme:verb",
     "cv:tivesh:noun",
     "cv:tukhma:verb",
+    "cv:tule:verb",
     "cv:tuma:verb",
     "cv:tupashma:verb",
     "cv:tupma:verb",
@@ -147,6 +154,7 @@
     "cv:ucma:verb",
     "cv:ucsa-pama:verb",
     "cv:urama-tukhma:verb",
+    "cv:us:verb",
     "cv:usa-kurma:verb",
     "cv:usalma:verb",
     "cv:usme:verb",
@@ -171,6 +179,7 @@
     "cv:yulma:verb",
     "cv:yultashpa-vylyama:verb",
     "cv:yur-cuma:verb",
+    "cv:yurat:verb",
     "cv:yuratma:verb",
     "cv:yuratmas:verb",
     "cv:yurlama:verb",
@@ -350,9 +359,18 @@
     "cv:zhek-kurmash:verb"
   ],
   "actions/general": [
+    "cv:il:verb",
     "cv:ilse-ilme:verb",
     "cv:kamal-tuma:verb",
-    "cv:peterme:verb"
+    "cv:kamalla:verb",
+    "cv:kay:verb",
+    "cv:kuray-mas:verb",
+    "cv:peterme:verb",
+    "cv:pul:verb",
+    "cv:tav:verb",
+    "cv:tule:verb",
+    "cv:us:verb",
+    "cv:yurat:verb"
   ],
   "actions/physical_movement": [
     "cv:kusma:verb",
@@ -475,6 +493,7 @@
     "cv:cuta:adjective",
     "cv:cynla:adjective",
     "cv:cyrna:adjective",
+    "cv:dartle:adjective",
     "cv:ikkemesh:adjective",
     "cv:incetri:adjective",
     "cv:irkhi:adjective",
@@ -501,6 +520,7 @@
     "cv:khulakhi:adjective",
     "cv:khupa:adjective",
     "cv:khura:adjective",
+    "cv:khurla:adjective",
     "cv:khurlakhla:adjective",
     "cv:khyta:adjective",
     "cv:kilti:adjective",
@@ -526,6 +546,7 @@
     "cv:pysak:adjective",
     "cv:sakharla:adjective",
     "cv:sara:adjective",
+    "cv:savanasla:adjective",
     "cv:setle:adjective",
     "cv:shalakhi:adjective",
     "cv:shap:adjective",
@@ -705,6 +726,11 @@
     "cv:yvanne:adjective",
     "cv:yyvar:adjective"
   ],
+  "descriptors/quality_condition": [
+    "cv:dartle:adjective",
+    "cv:khurla:adjective",
+    "cv:savanasla:adjective"
+  ],
   "education": [
     "cv:bukva:noun",
     "cv:karandash:noun",
@@ -761,31 +787,47 @@
     "cv:acha:noun",
     "cv:anne:noun",
     "cv:appa:noun",
+    "cv:aram:noun",
     "cv:asanne:noun",
     "cv:asatte:noun",
+    "cv:ashshe-amashshe:noun",
     "cv:atte:noun",
     "cv:ceme:noun",
+    "cv:kher:noun",
     "cv:kukaci:noun",
     "cv:kukamai:noun",
     "cv:pichche:noun",
     "cv:shalla:noun",
-    "cv:yat:noun"
+    "cv:upashka:noun",
+    "cv:yat:noun",
+    "cv:yultash-arsyn:noun",
+    "cv:yultash-kher:noun",
+    "cv:yval:noun"
   ],
   "family/general": [
     "cv:anne:noun",
     "cv:appa:noun",
+    "cv:aram:noun",
     "cv:asanne:noun",
     "cv:asatte:noun",
+    "cv:ashshe-amashshe:noun",
     "cv:atte:noun",
     "cv:ceme:noun",
+    "cv:kher:noun",
     "cv:kukaci:noun",
     "cv:kukamai:noun",
     "cv:pichche:noun",
     "cv:shalla:noun",
-    "cv:yat:noun"
+    "cv:upashka:noun",
+    "cv:yat:noun",
+    "cv:yval:noun"
   ],
   "family/immediate_family": [
     "cv:acha:noun"
+  ],
+  "family/relationships": [
+    "cv:yultash-arsyn:noun",
+    "cv:yultash-kher:noun"
   ],
   "food": [
     "cv:apat:noun",
@@ -798,9 +840,12 @@
     "cv:chei:noun",
     "cv:cu:noun",
     "cv:cyrla:noun",
+    "cv:irkhi-apat:noun",
     "cv:kakai:noun",
     "cv:kakay-sh-rpi:noun",
+    "cv:kantarkhi-apat:noun",
     "cv:kashak:noun",
+    "cv:kaskhi-apat:noun",
     "cv:khayar:noun",
     "cv:khuplu:noun",
     "cv:kukal:noun",
@@ -827,9 +872,12 @@
     "cv:chei:noun",
     "cv:cu:noun",
     "cv:cyrla:noun",
+    "cv:irkhi-apat:noun",
     "cv:kakai:noun",
     "cv:kakay-sh-rpi:noun",
+    "cv:kantarkhi-apat:noun",
     "cv:kashak:noun",
+    "cv:kaskhi-apat:noun",
     "cv:khayar:noun",
     "cv:khuplu:noun",
     "cv:kukal:noun",
@@ -906,6 +954,7 @@
   "grammar": [
     "cv:an:particle",
     "cv:anchakh:conjunction",
+    "cv:asta:adverb",
     "cv:cak:determiner",
     "cv:capla:particle",
     "cv:cinche:postposition",
@@ -917,9 +966,11 @@
     "cv:epe:pronoun",
     "cv:epir:pronoun",
     "cv:ike:determiner",
+    "cv:kam:pronoun",
     "cv:kashni:determiner",
     "cv:khal:adverb",
     "cv:khash:determiner",
+    "cv:khashan:adverb",
     "cv:khyccan:postposition",
     "cv:ku:determiner",
     "cv:lach:adverb",
@@ -927,13 +978,16 @@
     "cv:manan:determiner",
     "cv:mar:particle",
     "cv:men:determiner",
+    "cv:menle:adverb",
     "cv:menshen-tesen:conjunction",
+    "cv:menshen:adverb",
     "cv:numay:adverb",
     "cv:numay:determiner",
     "cv:payan:adverb",
     "cv:payne:postposition",
     "cv:pek:postposition",
     "cv:per:determiner",
+    "cv:perle:adverb",
     "cv:piren:determiner",
     "cv:pirki:postposition",
     "cv:pulin:particle",
@@ -959,7 +1013,12 @@
     "cv:yran:adverb"
   ],
   "grammar/adverbs": [
+    "cv:asta:adverb",
+    "cv:khashan:adverb",
     "cv:lach:adverb",
+    "cv:menle:adverb",
+    "cv:menshen:adverb",
+    "cv:perle:adverb",
     "cv:yaltakh:adverb"
   ],
   "grammar/conjunctions_connectors": [
@@ -1004,6 +1063,7 @@
     "cv:cak:determiner",
     "cv:epe:pronoun",
     "cv:epir:pronoun",
+    "cv:kam:pronoun",
     "cv:kashni:determiner",
     "cv:khash:determiner",
     "cv:ku:determiner",
@@ -1053,18 +1113,31 @@
   ],
   "housing": [
     "cv:alak:noun",
+    "cv:ash-puleme:noun",
     "cv:chureche:noun",
     "cv:curt:noun",
     "cv:divan:noun",
+    "cv:garazh:noun",
     "cv:kamaka:noun",
     "cv:kashta:noun",
+    "cv:khvatter:noun",
+    "cv:kil:noun",
+    "cv:koridor:noun",
+    "cv:kukhnya:noun",
+    "cv:kunak-puleme:noun",
     "cv:pakhcha:noun",
     "cv:pokan:noun",
     "cv:pulem:noun",
-    "cv:setel:noun"
+    "cv:setel:noun",
+    "cv:syvarmalli-pulem:noun",
+    "cv:tualet:noun",
+    "cv:vanna:noun"
   ],
   "housing/building_types": [
-    "cv:curt:noun"
+    "cv:curt:noun",
+    "cv:garazh:noun",
+    "cv:khvatter:noun",
+    "cv:kil:noun"
   ],
   "housing/daily_life": [
     "cv:pakhcha:noun"
@@ -1078,6 +1151,15 @@
     "cv:pokan:noun",
     "cv:pulem:noun",
     "cv:setel:noun"
+  ],
+  "housing/rooms_spaces": [
+    "cv:ash-puleme:noun",
+    "cv:koridor:noun",
+    "cv:kukhnya:noun",
+    "cv:kunak-puleme:noun",
+    "cv:syvarmalli-pulem:noun",
+    "cv:tualet:noun",
+    "cv:vanna:noun"
   ],
   "nature": [
     "cv:caltar:noun",
@@ -1104,6 +1186,16 @@
     "cv:kurak:noun",
     "cv:varmanlakh:noun",
     "cv:yaprakh:noun"
+  ],
+  "navigation": [
+    "cv:inse:adverb",
+    "cv:sulakhay:adjective",
+    "cv:syltam:adjective"
+  ],
+  "navigation/asking_giving_directions": [
+    "cv:inse:adverb",
+    "cv:sulakhay:adjective",
+    "cv:syltam:adjective"
   ],
   "numbers": [
     "cv:cer:number",
@@ -1335,6 +1427,12 @@
     "cv:viccemesh:number",
     "cv:vunnamesh:number"
   ],
+  "shopping": [
+    "cv:khak:noun"
+  ],
+  "shopping/general": [
+    "cv:khak:noun"
+  ],
   "society": [
     "cv:arcyn:noun",
     "cv:cyn:noun",
@@ -1350,6 +1448,20 @@
     "cv:arcyn:noun",
     "cv:cyn:noun",
     "cv:kheraram:noun"
+  ],
+  "technology": [
+    "cv:kompyuter:noun",
+    "cv:noutbuk:noun",
+    "cv:planshet:noun",
+    "cv:telefon:noun"
+  ],
+  "technology/communication_tech": [
+    "cv:telefon:noun"
+  ],
+  "technology/devices_hardware": [
+    "cv:kompyuter:noun",
+    "cv:noutbuk:noun",
+    "cv:planshet:noun"
   ],
   "time": [
     "cv:aka:noun",
@@ -1485,15 +1597,18 @@
     "cv:khula:noun",
     "cv:lavkka:noun",
     "cv:mashina:noun",
+    "cv:metro:noun",
     "cv:park:noun",
     "cv:pasar:noun",
     "cv:poezd:noun",
     "cv:rossiya:noun",
     "cv:sumka:noun",
+    "cv:taksi:noun",
     "cv:transport:noun",
     "cv:ucalsa-cyreni:noun",
     "cv:uram:noun",
     "cv:velosiped:noun",
+    "cv:vokzal:noun",
     "cv:volga:noun",
     "cv:yal:noun"
   ],
@@ -1507,14 +1622,17 @@
     "cv:khula:noun",
     "cv:lavkka:noun",
     "cv:mashina:noun",
+    "cv:metro:noun",
     "cv:park:noun",
     "cv:pasar:noun",
     "cv:poezd:noun",
     "cv:rossiya:noun",
     "cv:sumka:noun",
+    "cv:taksi:noun",
     "cv:ucalsa-cyreni:noun",
     "cv:uram:noun",
     "cv:velosiped:noun",
+    "cv:vokzal:noun",
     "cv:volga:noun",
     "cv:yal:noun"
   ],
@@ -1542,10 +1660,12 @@
   "work": [
     "cv:ec:noun",
     "cv:ecce:noun",
+    "cv:ofis:noun",
     "cv:ukca:noun"
   ],
   "work/general": [
     "cv:ec:noun",
+    "cv:ofis:noun",
     "cv:ukca:noun"
   ],
   "work/professions_jobs": [

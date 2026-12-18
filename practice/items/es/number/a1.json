@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.number",
   "level": "A1",
-  "count": 449,
+  "count": 452,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1444,6 +1444,54 @@
       "tags": [
         "transport",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:balcon:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "balcón",
+        "emoji": "🌿",
+        "transcription": "/balˈkon/",
+        "definition": "Una plataforma exterior de una vivienda."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« balcón » has a singular and a plural: « balcones ». Example: En el balcón hay macetas con flores.",
+      "source": {
+        "entry": "es:balcon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=balc%C3%B3n"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {
@@ -16754,6 +16802,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:portatil:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "portátil",
+        "emoji": "💻",
+        "transcription": "/poɾˈtatil/",
+        "definition": "Un ordenador pequeño que se puede llevar de un sitio a otro."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« portátil » has a singular and a plural: « portátiles ». Example: Escribo los deberes en el portátil.",
+      "source": {
+        "entry": "es:portatil:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=port%C3%A1til"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:portugues:noun#number",
       "owner": "COSYdata",
       "lang": "es",
@@ -19150,6 +19246,54 @@
       "tags": [
         "navigation",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:tableta:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "tableta",
+        "emoji": "💻",
+        "transcription": "/taˈβleta/",
+        "definition": "Ordenador plano y portátil con pantalla táctil."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« tableta » has a singular and a plural: « tabletas ». Example: Leo las noticias en la tableta.",
+      "source": {
+        "entry": "es:tableta:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=tableta"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {

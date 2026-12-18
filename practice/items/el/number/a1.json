@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A1",
-  "count": 545,
+  "count": 546,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -13996,6 +13996,52 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:mpalkoni:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "μπαλκόνι",
+        "definition": "Εξωτερικός χώρος σε έναν όροφο."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« μπαλκόνι » has a singular and a plural: « μπαλκόνια ». Example: Το μπαλκόνι έχει θέα στη θάλασσα.",
+      "source": {
+        "entry": "el:mpalkoni:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CF%80%CE%B1%CE%BB%CE%BA%CF%8C%CE%BD%CE%B9"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {

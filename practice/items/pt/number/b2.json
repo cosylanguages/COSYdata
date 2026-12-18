@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.number",
   "level": "B2",
-  "count": 83,
+  "count": 98,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -100,6 +100,54 @@
       "tags": [
         "law",
         "legal_system"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:adaptacao:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "adaptação",
+        "emoji": "🔄",
+        "transcription": "/ɐdɐtɐˈsɐ̃w/",
+        "definition": "Mudança para nova situação."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« adaptação » has a singular and a plural: « adaptações ». Example: A adaptação foi rápida.",
+      "source": {
+        "entry": "pt:adaptacao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=adapta%C3%A7%C3%A3o"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {
@@ -728,6 +776,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:avaliacao:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "avaliação",
+        "emoji": "📊",
+        "transcription": "/avɐljɐˈsɐ̃w/",
+        "definition": "Julgamento de qualidade."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« avaliação » has a singular and a plural: « avaliações ». Example: A avaliação foi positiva.",
+      "source": {
+        "entry": "pt:avaliacao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=avalia%C3%A7%C3%A3o"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:burocracia:noun#number",
       "owner": "COSYdata",
       "lang": "pt",
@@ -1016,6 +1112,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:conquista:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "conquista",
+        "emoji": "🏆",
+        "transcription": "/kõˈkiʃtɐ/",
+        "definition": "Resultado difícil."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« conquista » has a singular and a plural: « conquistas ». Example: A vitória foi uma grande conquista.",
+      "source": {
+        "entry": "pt:conquista:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=conquista"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:consenso:noun#number",
       "owner": "COSYdata",
       "lang": "pt",
@@ -1059,6 +1203,54 @@
       },
       "tags": [
         "politics",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:consumo:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "consumo",
+        "emoji": "🔌",
+        "transcription": "/kõˈsumu/",
+        "definition": "Uso de bens ou energia."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« consumo » has a singular and a plural: « consumos ». Example: O consumo de energia baixou.",
+      "source": {
+        "entry": "pt:consumo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=consumo"
+      },
+      "tags": [
+        "environment",
         "general"
       ]
     },
@@ -1156,6 +1348,54 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:contribuicao:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "contribuição",
+        "emoji": "🤝",
+        "transcription": "/kõtɾibuˈsɐ̃w/",
+        "definition": "Ajuda a um resultado."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« contribuição » has a singular and a plural: « contribuições ». Example: A contribuição foi decisiva.",
+      "source": {
+        "entry": "pt:contribuicao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=contribui%C3%A7%C3%A3o"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {
@@ -1444,6 +1684,54 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:desigualdade:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "desigualdade",
+        "emoji": "⚖️",
+        "transcription": "/dɨziɡwalˈdadɨ/",
+        "definition": "Diferença injusta."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« desigualdade » has a singular and a plural: « desigualdades ». Example: A desigualdade cresceu.",
+      "source": {
+        "entry": "pt:desigualdade:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=desigualdade"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {
@@ -1784,6 +2072,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:emissao:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "emissão",
+        "emoji": "🏭",
+        "transcription": "/ɨmiˈsɐ̃w/",
+        "definition": "Gás enviado ao ar."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« emissão » has a singular and a plural: « emissões ». Example: A emissão de CO2 deve baixar.",
+      "source": {
+        "entry": "pt:emissao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=emiss%C3%A3o"
+      },
+      "tags": [
+        "environment",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:enigma:noun#number",
       "owner": "COSYdata",
       "lang": "pt",
@@ -2020,6 +2356,54 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:evidencia:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "evidência",
+        "emoji": "🔎",
+        "transcription": "/eviˈdẽsjɐ/",
+        "definition": "Facto que mostra a verdade."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« evidência » has a singular and a plural: « evidências ». Example: Há evidência de progresso.",
+      "source": {
+        "entry": "pt:evidencia:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=evid%C3%AAncia"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {
@@ -2408,6 +2792,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:inovacao:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "inovação",
+        "emoji": "💡",
+        "transcription": "/inuvɐˈsɐ̃w/",
+        "definition": "Ideia nova e útil."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« inovação » has a singular and a plural: « inovações ». Example: A inovação melhora a vida.",
+      "source": {
+        "entry": "pt:inovacao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=inova%C3%A7%C3%A3o"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:jurisdicao:noun#number",
       "owner": "COSYdata",
       "lang": "pt",
@@ -2744,6 +3176,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:manutencao:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "manutenção",
+        "emoji": "🔧",
+        "transcription": "/mɐnuˈtẽsɐ̃w/",
+        "definition": "Trabalho para manter."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« manutenção » has a singular and a plural: « manutenções ». Example: A manutenção é necessária.",
+      "source": {
+        "entry": "pt:manutencao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=manuten%C3%A7%C3%A3o"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:matiz:noun#number",
       "owner": "COSYdata",
       "lang": "pt",
@@ -2840,6 +3320,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:negociacao:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "negociação",
+        "emoji": "🤝",
+        "transcription": "/nɨɡusjɐˈsɐ̃w/",
+        "definition": "Discussão para acordo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« negociação » has a singular and a plural: « negociações ». Example: A negociação durou horas.",
+      "source": {
+        "entry": "pt:negociacao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=negocia%C3%A7%C3%A3o"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:nuance:noun#number",
       "owner": "COSYdata",
       "lang": "pt",
@@ -2883,6 +3411,54 @@
       },
       "tags": [
         "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:oportunidade:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "oportunidade",
+        "emoji": "🌟",
+        "transcription": "/ɔpuɾtuniˈdadɨ/",
+        "definition": "Chance favorável."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« oportunidade » has a singular and a plural: « oportunidades ». Example: Esta é uma boa oportunidade.",
+      "source": {
+        "entry": "pt:oportunidade:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=oportunidade"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -3027,6 +3603,54 @@
       },
       "tags": [
         "science",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:perspetiva:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "perspetiva",
+        "emoji": "👁️",
+        "transcription": "/pɨɾʃpɛˈtivɐ/",
+        "definition": "Modo de ver."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« perspetiva » has a singular and a plural: « perspetivas ». Example: A perspetiva mudou.",
+      "source": {
+        "entry": "pt:perspetiva:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=perspetiva"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -3608,6 +4232,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:requisito:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "requisito",
+        "emoji": "📋",
+        "transcription": "/ʁɨkiˈzitu/",
+        "definition": "Algo necessário."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« requisito » has a singular and a plural: « requisitos ». Example: O requisito é experiência.",
+      "source": {
+        "entry": "pt:requisito:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=requisito"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:retorica:noun#number",
       "owner": "COSYdata",
       "lang": "pt",
@@ -3891,6 +4563,54 @@
       },
       "tags": [
         "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:transformacao:noun#number",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "transformação",
+        "emoji": "🔄",
+        "transcription": "/tɾɐ̃ʃfoɾmɐˈsɐ̃w/",
+        "definition": "Mudança completa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« transformação » has a singular and a plural: « transformações ». Example: A transformação foi rápida.",
+      "source": {
+        "entry": "pt:transformacao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=transforma%C3%A7%C3%A3o"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },

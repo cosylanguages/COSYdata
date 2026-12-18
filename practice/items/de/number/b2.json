@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "B2",
-  "count": 100,
+  "count": 102,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -147,6 +147,54 @@
       },
       "tags": [
         "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:anforderung:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Anforderung",
+        "emoji": "📋",
+        "transcription": "/ˈanfɔʁdəʁʊŋ/",
+        "definition": "Eine Bedingung, die erfüllt werden muss."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Anforderung » has a singular and a plural: « Anforderungen ». Example: Die Anforderungen an den Job sind hoch.",
+      "source": {
+        "entry": "de:anforderung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Anforderung"
+      },
+      "tags": [
+        "work",
         "general"
       ]
     },
@@ -2932,6 +2980,54 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:leistung:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Leistung",
+        "emoji": "🏆",
+        "transcription": "/ˈlaɪ̯stʊŋ/",
+        "definition": "Ergebnis einer Arbeit oder Anstrengung."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Leistung » has a singular and a plural: « Leistungen ». Example: Ihre Leistung im Projekt war beeindruckend.",
+      "source": {
+        "entry": "de:leistung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Leistung"
+      },
+      "tags": [
+        "work",
+        "general"
       ]
     },
     {

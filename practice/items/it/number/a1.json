@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A1",
-  "count": 656,
+  "count": 658,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1541,6 +1541,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:armadio:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "armadio",
+        "emoji": "👗",
+        "transcription": "/arˈmadjo/",
+        "definition": "Un mobile per riporre i vestiti."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« armadio » has a singular and a plural: « armadi ». Example: I miei vestiti sono nell'armadio.",
+      "source": {
+        "entry": "it:armadio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=armadio"
+      },
+      "tags": [
+        "housing",
+        "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:arrivo:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -2299,6 +2347,53 @@
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=bagno"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:balcone:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "balcone",
+        "transcription": "/balˈkone/",
+        "definition": "Spazio esterno di un appartamento."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« balcone » has a singular and a plural: « balconi ». Example: Le piante sono sul balcone.",
+      "source": {
+        "entry": "it:balcone:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=balcone"
       },
       "tags": [
         "housing",

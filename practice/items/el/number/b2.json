@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "B2",
-  "count": 238,
+  "count": 240,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4020,6 +4020,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:epiteugma:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "επίτευγμα",
+        "emoji": "🏆",
+        "definition": "Κάτι δύσκολο που πετυχαίνει κάποιος."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« επίτευγμα » has a singular and a plural: « επιτεύγματα ». Example: Η νίκη ήταν μεγάλο επίτευγμα.",
+      "source": {
+        "entry": "el:epiteugma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CE%AF%CF%84%CE%B5%CF%85%CE%B3%CE%BC%CE%B1"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:epitirisi:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -6489,6 +6536,53 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:metaskhimatismos:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "μετασχηματισμός",
+        "emoji": "🔄",
+        "definition": "Πλήρης αλλαγή."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« μετασχηματισμός » has a singular and a plural: « μετασχηματισμοί ». Example: Ο μετασχηματισμός της πόλης κράτησε χρόνια.",
+      "source": {
+        "entry": "el:metaskhimatismos:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CE%B5%CF%84%CE%B1%CF%83%CF%87%CE%B7%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CE%BC%CF%8C%CF%82"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {

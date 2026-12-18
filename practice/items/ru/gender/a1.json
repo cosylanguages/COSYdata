@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.gender",
   "level": "A1",
-  "count": 506,
+  "count": 507,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -767,6 +767,50 @@
       "tags": [
         "family",
         "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:balkon:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "балкон",
+        "definition": "Открытая площадка на этаже дома.",
+        "example": "На балконе стоят цветы."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« балкон » is masculine. Example: На балконе стоят цветы.",
+      "source": {
+        "entry": "ru:balkon:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B1%D0%B0%D0%BB%D0%BA%D0%BE%D0%BD",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "housing",
+        "rooms_spaces"
       ]
     },
     {

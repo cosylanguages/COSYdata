@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "A1",
-  "count": 439,
+  "count": 441,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -10838,6 +10838,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:laptop:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Laptop",
+        "emoji": "💻",
+        "transcription": "/ˈlɛptɔp/",
+        "definition": "Ein kleiner Computer, den man leicht mitnehmen kann."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Laptop » has a singular and a plural: « Laptops ». Example: Ich schreibe die E-Mail auf dem Laptop.",
+      "source": {
+        "entry": "de:laptop:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Laptop"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:lehrer:noun#number",
       "owner": "COSYdata",
       "lang": "de",
@@ -17773,6 +17821,54 @@
       "tags": [
         "clothing",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:tablet:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Tablet",
+        "emoji": "💻",
+        "transcription": "/ˈtɛblət/",
+        "definition": "Ein flacher, tragbarer Computer mit Touchscreen."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Tablet » has a singular and a plural: « Tablets ». Example: Ich lese die Nachrichten auf dem Tablet.",
+      "source": {
+        "entry": "de:tablet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Tablet"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {

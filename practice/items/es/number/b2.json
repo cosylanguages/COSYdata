@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.number",
   "level": "B2",
-  "count": 123,
+  "count": 126,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1011,6 +1011,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:contribucion:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "contribución",
+        "emoji": "🤝",
+        "transcription": "/kontɾiβuˈθjon/",
+        "definition": "Aporte a un resultado."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« contribución » has a singular and a plural: « contribuciones ». Example: Su contribución fue decisiva.",
+      "source": {
+        "entry": "es:contribucion:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=contribuci%C3%B3n"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:cooperacion:noun#number",
       "owner": "COSYdata",
       "lang": "es",
@@ -1393,6 +1441,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:desigualdad:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "desigualdad",
+        "emoji": "⚖️",
+        "transcription": "/desiɣwalˈdad/",
+        "definition": "Diferencia injusta entre grupos."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« desigualdad » has a singular and a plural: « desigualdades ». Example: La desigualdad económica ha crecido.",
+      "source": {
+        "entry": "es:desigualdad:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=desigualdad"
+      },
+      "tags": [
+        "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:desprecio:noun#number",
       "owner": "COSYdata",
       "lang": "es",
@@ -1723,6 +1819,54 @@
       },
       "tags": [
         "society",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:emision:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "B2",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "emisión",
+        "emoji": "🏭",
+        "transcription": "/emiˈsjon/",
+        "definition": "Gas que se envía al aire."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« emisión » has a singular and a plural: « emisiones ». Example: La emisión de CO2 debe bajar.",
+      "source": {
+        "entry": "es:emision:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=emisi%C3%B3n"
+      },
+      "tags": [
+        "environment",
         "general"
       ]
     },

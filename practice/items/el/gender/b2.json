@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "B2",
-  "count": 238,
+  "count": 240,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4192,6 +4192,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:epiteugma:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "επίτευγμα",
+        "emoji": "🏆",
+        "definition": "Κάτι δύσκολο που πετυχαίνει κάποιος.",
+        "example": "Η νίκη ήταν μεγάλο επίτευγμα."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« επίτευγμα » is neuter. Example: Η νίκη ήταν μεγάλο επίτευγμα.",
+      "source": {
+        "entry": "el:epiteugma:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CE%AF%CF%84%CE%B5%CF%85%CE%B3%CE%BC%CE%B1",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:epitirisi:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -6767,6 +6816,55 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:metaskhimatismos:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "B2",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "μετασχηματισμός",
+        "emoji": "🔄",
+        "definition": "Πλήρης αλλαγή.",
+        "example": "Ο μετασχηματισμός της πόλης κράτησε χρόνια."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« μετασχηματισμός » is masculine. Example: Ο μετασχηματισμός της πόλης κράτησε χρόνια.",
+      "source": {
+        "entry": "el:metaskhimatismos:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/b2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CE%B5%CF%84%CE%B1%CF%83%CF%87%CE%B7%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CE%BC%CF%8C%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "society",
+        "general"
       ]
     },
     {

@@ -14,14 +14,14 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 56996 |
+| Entries scanned | 57167 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 1 |
 | Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 3339 |
-| Strings with many unknown words | 16038 |
+| Strings with above-level content words | 3353 |
+| Strings with many unknown words | 15947 |
 | Sentences above the level length limit | 19 |
 
 ## By language
@@ -29,19 +29,19 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 2218 | 0 | 0 | 0 | 0 | 15 | 1228 | 0 |
-| br | 665 | 0 | 0 | 0 | 0 | 0 | 516 | 3 |
-| cv | 703 | 0 | 0 | 0 | 0 | 0 | 9 | 0 |
-| de | 3203 | 0 | 0 | 0 | 0 | 98 | 184 | 6 |
-| el | 3614 | 0 | 1 | 0 | 0 | 55 | 2811 | 0 |
-| en | 18464 | 0 | 0 | 0 | 0 | 2185 | 26 | 5 |
-| es | 2729 | 0 | 0 | 0 | 0 | 108 | 952 | 1 |
-| fr | 7778 | 0 | 0 | 0 | 0 | 256 | 22 | 0 |
-| hy | 1452 | 0 | 0 | 0 | 0 | 5 | 1738 | 0 |
-| it | 4666 | 0 | 0 | 0 | 0 | 447 | 3042 | 4 |
-| ka | 2878 | 0 | 0 | 0 | 0 | 1 | 16 | 0 |
-| pt | 2575 | 0 | 0 | 0 | 0 | 116 | 1059 | 0 |
-| ru | 3851 | 0 | 0 | 0 | 0 | 37 | 4432 | 0 |
-| tt | 2200 | 0 | 0 | 0 | 0 | 16 | 3 | 0 |
+| br | 674 | 0 | 0 | 0 | 0 | 0 | 517 | 3 |
+| cv | 753 | 0 | 0 | 0 | 0 | 0 | 9 | 0 |
+| de | 3210 | 0 | 0 | 0 | 0 | 104 | 183 | 6 |
+| el | 3625 | 0 | 1 | 0 | 0 | 55 | 2811 | 0 |
+| en | 18464 | 0 | 0 | 0 | 0 | 2186 | 26 | 5 |
+| es | 2743 | 0 | 0 | 0 | 0 | 109 | 948 | 1 |
+| fr | 7779 | 0 | 0 | 0 | 0 | 259 | 22 | 0 |
+| hy | 1456 | 0 | 0 | 0 | 0 | 5 | 1696 | 0 |
+| it | 4678 | 0 | 0 | 0 | 0 | 448 | 3027 | 4 |
+| ka | 2880 | 0 | 0 | 0 | 0 | 1 | 16 | 0 |
+| pt | 2608 | 0 | 0 | 0 | 0 | 117 | 1058 | 0 |
+| ru | 3878 | 0 | 0 | 0 | 0 | 38 | 4402 | 0 |
+| tt | 2201 | 0 | 0 | 0 | 0 | 16 | 4 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
 
@@ -94,17 +94,7 @@ A string is listed when it has at least two content words above the entry level 
 - `ba:tungarak:adjective (A1, definitions)`: Тигеҙ йомро формалы. [тигеҙ:A2, йомро:A2, формалы:A2]
 - `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
 - `ba:timerse:noun (A1, definitions)`: Тимерҙән әйбер эшләүсе оҫта. [әйбер:A2, оҫта:A2]
-- `de:sollen:verb (A1, definitions)`: Dass etwas erwartet oder verlangt wird. [erwartet:B1, verlangt:B1]
-- `de:benutzen:verb (A1, definitions)`: Etwas für einen Zweck einsetzen. [zweck:A2, einsetzen:B2]
-- `de:versuchen:verb (A1, definitions)`: Sich bemühen, etwas zu schaffen; etwas testen. [schaffen:B1, testen:A2]
-- `de:laufen:verb (A1, definitions)`: Sich zu Fuß in normalem Tempo bewegen. [normalem:B1, bewegen:A2]
-- `de:danken:verb (A1, definitions)`: Jemandem Dankbarkeit ausdrücken. [dankbarkeit:B2, ausdrucken:B2]
-- `de:organisieren:verb (A1, definitions)`: Etwas planmäßig vorbereiten oder gestalten. [vorbereiten:A2, gestalten:B1]
-- `de:abfahren:verb (A1, definitions)`: Mit einem Fahrzeug einen Ort verlassen. [fahrzeug:A2, ort:A2]
-- `de:rechnen:verb (A1, definitions)`: Mathematische Aufgaben lösen. [aufgaben:A2, losen:B1]
-- `de:zaehlen:verb (A1, definitions)`: Nummern der Reihe nach nennen oder eine Menge ermitteln. [nummern:A2, nennen:A2]
 - `de:tut-mir-leid:phrase (A1, definitions)`: Ausdruck von Bedauern. [ausdruck:B1, bedauern:B1]
-- `de:rufen:verb (A1, definitions)`: Mit lauter Stimme nach jemandem verlangen. [stimme:A2, verlangen:B1]
 - `de:dienstag:noun (A1, examples)`: Ich spiele oft am Dienstag Fußball. [spiele:A2, fußball:A2]
 - `de:krank:adjective (A1, definitions)`: Leidet an einer Krankheit oder fühlt sich unwohl. [leidet:B1, krankheit:B1]
 - `de:hoch:adjective (A1, definitions)`: Über dem Durchschnitt an Höhe. [durchschnitt:B1, hohe:A2]
@@ -114,17 +104,6 @@ A string is listed when it has at least two content words above the entry level 
 - `de:dank:noun (A1, definitions)`: Ausdruck der Anerkennung für eine erhaltene Hilfe oder ein Geschenk. [ausdruck:B1, anerkennung:B2, hilfe:A2, geschenk:B1]
 - `de:interesse:noun (A1, definitions)`: Aufmerksamkeit oder Neugier für ein Thema oder eine Sache. [neugier:A2, thema:A2, sache:A2]
 - `de:lust:noun (A1, definitions)`: Verlangen oder Wunsch nach etwas Gemütlichem oder Leckerem. [verlangen:B1, gemutlichem:A2, leckerem:A2]
-- `de:achten:verb (A1, examples)`: Beim Einkaufen achtet sie immer auf die Qualität. [einkaufen:A2, qualitat:B1]
-- `de:einverstanden-sein:verb (A1, definitions)`: Eine Entscheidung oder Meinung zustimmend akzeptieren. [entscheidung:B1, meinung:B1, akzeptieren:B1]
-- `de:freuen:verb (A1, definitions)`: Freude bezüglich eines zukünftigen («auf») oder vergangenen/gegenwärtigen Ereignisses («über») empfinden. [freude:A2, ereignisses:B1]
-- `de:interessieren:verb (A1, examples)`: Interessierst du dich für moderne Kunst? [moderne:B1, kunst:A2]
-- `de:interessieren:verb (A1, examples)`: Er interessiert sich sehr für Geschichte. [interessiert:A2, geschichte:A2]
-- `de:kuemmern:verb (A1, definitions)`: Sorge tragen, sich eine Angelegenheit annehmen. [sorge:A2, annehmen:B1]
-- `de:leid-tun:verb (A1, definitions)`: Bedauern ausdrücken. [bedauern:B1, ausdrucken:B2]
-- `de:traeumen:verb (A1, definitions)`: Im Schlaf oder in Gedanken Sehnsucht nach etwas haben. [gedanken:B1, sehnsucht:A2]
-- `de:traeumen:verb (A1, examples)`: Ich träume oft von einer langen Reise um die Welt. [traume:B1, langen:A2, welt:A2]
-- `de:zusammenpassen:verb (A1, examples)`: Diese zwei Farben passen sehr gut zusammen. [farben:A2, passen:A2]
-- `de:zusammenpassen:verb (A1, examples)`: Das Hemd passt nicht mit dieser Krawatte zusammen. [passt:A2, krawatte:A2]
 - `de:wie:adverb (A1, definitions)`: Fragt nach einer Art oder einem Zustand. [art:B1, zustand:A2]
 - `de:bei:preposition (A1, definitions)`: Drückt eine Nähe oder einen Ort aus. [nahe:B2, ort:A2]
 - `de:fuer:preposition (A1, definitions)`: Drückt einen Zweck oder einen Empfänger aus. [zweck:A2, empfanger:B1]
@@ -169,89 +148,110 @@ A string is listed when it has at least two content words above the entry level 
 - `de:ihr-formal:determiner (A1, definitions)`: Possessivartikel der höflichen Anrede für eine männliche oder neutrale Sache. [anrede:B1, mannliche:A2, sache:A2]
 - `de:ihre-formal:determiner (A1, definitions)`: Possessivartikel der höflichen Anrede für eine weibliche Sache oder eine Pluralgruppe. [anrede:B1, weibliche:A2, sache:A2]
 - `de:ihren-formal:determiner (A1, definitions)`: Possessivartikel der höflichen Anrede für eine männliche Sache im Akkusativ. [anrede:B1, mannliche:A2, sache:A2]
+- `de:welcher:pronoun (A1, definitions)`: Fragepronomen für eine männliche Person oder Sache. [mannliche:A2, sache:A2]
 - `de:nase:noun (A1, definitions)`: Ein Teil des Gesichts zum Riechen. [gesichts:A2, riechen:A2]
 - `de:stiege:noun (A1, definitions)`: Eine Folge von Stufen, die von einem Stockwerk zum anderen führt. [folge:B1, fuhrt:B1]
 - `de:haben:verb (A1, definitions)`: Etwas besitzen; etwas erleben. [besitzen:A2, erleben:B1]
+- `de:rufen:verb (A1, definitions)`: Mit lauter Stimme nach jemandem verlangen. [stimme:A2, verlangen:B1]
+- `de:sollen:verb (A1, definitions)`: Dass etwas erwartet oder verlangt wird. [erwartet:B1, verlangt:B1]
+- `de:nehmen:verb (A1, definitions)`: Etwas halten und bewegen; benutzen oder konsumieren. [bewegen:A2, konsumieren:B2]
+- `de:benutzen:verb (A1, definitions)`: Etwas für einen Zweck einsetzen. [zweck:A2, einsetzen:B2]
+- `de:versuchen:verb (A1, definitions)`: Sich bemühen, etwas zu schaffen; etwas testen. [schaffen:B1, testen:A2]
+- `de:laufen:verb (A1, definitions)`: Sich zu Fuß in normalem Tempo bewegen. [normalem:B1, bewegen:A2]
+- `de:danken:verb (A1, definitions)`: Jemandem Dankbarkeit ausdrücken. [dankbarkeit:B2, ausdrucken:B2]
+- `de:organisieren:verb (A1, definitions)`: Etwas planmäßig vorbereiten oder gestalten. [vorbereiten:A2, gestalten:B1]
+- `de:abfahren:verb (A1, definitions)`: Mit einem Fahrzeug einen Ort verlassen. [fahrzeug:A2, ort:A2]
+- `de:rechnen:verb (A1, definitions)`: Mathematische Aufgaben lösen. [aufgaben:A2, losen:B1]
+- `de:zaehlen:verb (A1, definitions)`: Nummern der Reihe nach nennen oder eine Menge ermitteln. [nummern:A2, nennen:A2]
+- `de:achten:verb (A1, examples)`: Beim Einkaufen achtet sie immer auf die Qualität. [einkaufen:A2, qualitat:B1]
+- `de:einverstanden-sein:verb (A1, definitions)`: Eine Entscheidung oder Meinung zustimmend akzeptieren. [entscheidung:B1, meinung:B1, akzeptieren:B1]
+- `de:freuen:verb (A1, definitions)`: Freude bezüglich eines zukünftigen («auf») oder vergangenen/gegenwärtigen Ereignisses («über») empfinden. [freude:A2, ereignisses:B1]
+- `de:interessieren:verb (A1, examples)`: Interessierst du dich für moderne Kunst? [moderne:B1, kunst:A2]
+- `de:interessieren:verb (A1, examples)`: Er interessiert sich sehr für Geschichte. [interessiert:A2, geschichte:A2]
+- `de:kuemmern:verb (A1, definitions)`: Sorge tragen, sich eine Angelegenheit annehmen. [sorge:A2, annehmen:B1]
+- `de:leid-tun:verb (A1, definitions)`: Bedauern ausdrücken. [bedauern:B1, ausdrucken:B2]
+- `de:traeumen:verb (A1, definitions)`: Im Schlaf oder in Gedanken Sehnsucht nach etwas haben. [gedanken:B1, sehnsucht:A2]
+- `de:traeumen:verb (A1, examples)`: Ich träume oft von einer langen Reise um die Welt. [traume:B1, langen:A2, welt:A2]
+- `de:zusammenpassen:verb (A1, examples)`: Diese zwei Farben passen sehr gut zusammen. [farben:A2, passen:A2]
+- `de:zusammenpassen:verb (A1, examples)`: Das Hemd passt nicht mit dieser Krawatte zusammen. [passt:A2, krawatte:A2]
 - `de:kellnerin:noun (A1, definitions)`: Eine weibliche Person, die im Restaurant bedient. [weibliche:A2, bedient:B1]
 - `de:aussehen:verb (A2, definitions)`: Einen bestimmten Eindruck zu machen. [bestimmten:B1, eindruck:B1]
 - `de:vergleichen:verb (A2, definitions)`: Gemeinsamkeiten und Unterschiede feststellen. [unterschiede:B1, feststellen:B2]
 - `de:ungesund:adjective (A2, definitions)`: Der Gesundheit schädlich. [gesundheit:B1, schadlich:B1]
-- `de:abhaengen:verb (A2, definitions)`: Von Bedingungen oder Entscheidungen bestimmt werden. [bedingungen:B1, entscheidungen:B1, bestimmt:B1]
-- `de:interessiert:adjective (A2, examples)`: Er ist sehr interessiert an moderner Technologie. [moderner:B1, technologie:B1]
-- `de:problem:noun (A2, definitions)`: Schwierige Situation, die gelöst werden muss. [situation:B1, gelost:B1]
+- `de:note:noun (A2, definitions)`: Die Bewertung einer Leistung in der Schule. [bewertung:B2, leistung:B2]
 
 ### 3.2 Strings with many unknown words
 
 A string is listed when at least three content words are not in the dictionary and they are at least 40% of its content words. This is usually a coverage signal, not a defect.
 
-- `ba:taratyu:verb (A1, examples)`: Гәзиттәрҙе таратыу иртән башлана. [гәзиттәрҙе, иртән, башлана]
-- `ba:toyou:verb (A1, definitions)`: Ниндәйҙер хәлде йәки хис-тойғоно кисереү. [ниндәйҙер, хәлде, тойғоно, кисереү]
-- `ba:toyou:verb (A1, examples)`: Ул үҙен арыған итеп тоя. [үҙен, итеп, тоя]
-- `ba:halyu:verb (A1, definitions)`: Берәй нәмәне билдәле бер урынға ҡуйыу. [нәмәне, билдәле, урынға, ҡуйыу]
-- `ba:halyu:verb (A1, examples)`: Сумкаңды бында һал. [сумкаңды, бында, һал]
-- `ba:kullanyu:verb (A1, definitions)`: Берәй нәмәне ниндәйҙер маҡсатта файҙаланыу. [нәмәне, ниндәйҙер, маҡсатта, файҙаланыу]
-- `ba:yabyu:verb (A1, definitions)`: Асыҡ нәмәне ябып ҡуйыу. [нәмәне, ябып, ҡуйыу]
-- `ba:yabyu:verb (A1, examples)`: Ул офисты алтыла яба. [офисты, алтыла, яба]
-- `ba:bashlau:verb (A1, examples)`: Мин эшкә һигеҙ тулыуҙа башлайым. [эшкә, тулыуҙа, башлайым]
-- `ba:tamamlau:verb (A1, examples)`: Ул эшен биштә тамамлай. [эшен, биштә, тамамлай]
-- `ba:yarzham-iteu:verb (A1, definitions)`: Берәй кешегә икенсе нәмәне эшләргә булышыу. [кешегә, нәмәне, эшләргә, булышыу]
-- `ba:tyryshyu:verb (A1, definitions)`: Берәй нәмәне эшләргә маташыу. [нәмәне, эшләргә, маташыу]
-- `ba:kurhateu:verb (A1, definitions)`: Берәй нәмәне башҡаларға күрергә мөмкинлек биреү. [нәмәне, башҡаларға, күрергә]
-- `ba:kurhateu:verb (A1, examples)`: Һеҙ миңә системаның нисек эшләгәнен күрһәтә алаһығыҙмы? [миңә, системаның, эшләгәнен, күрһәтә, алаһығыҙмы]
-- `ba:tabyu:verb (A1, definitions)`: Эҙләү һөҙөмтәһендә осратыу. [эҙләү, һөҙөмтәһендә, осратыу]
-- `ba:borou:verb (A1, examples)`: Офис янында һулға боролоғоҙ. [янында, һулға, боролоғоҙ]
-- `ba:kiltereu:verb (A1, definitions)`: Берәй нәмәне үҙең менән алып килеү. [нәмәне, үҙең, алып]
-- `ba:kiltereu:verb (A1, examples)`: Эшкә үҙең менән төшкө аш килтер. [эшкә, үҙең, төшкө, килтер]
-- `ba:ayteu:verb (A1, examples)`: Ул һәр иртә һаумы тип әйтә. [һаумы, тип, әйтә]
-- `ba:hoylau:verb (A1, examples)`: Ул үҙенең тарихын һөйләй. [үҙенең, тарихын, һөйләй]
-- `ba:tynglau:verb (A1, definitions)`: Тауыштарға иғтибар итеү. [тауыштарға, иғтибар, итеү]
-- `ba:mashina-yorotou:verb (A1, definitions)`: Транспорт сараһын идара итеү. [сараһын, идара, итеү]
-- `ba:sayakhat-iteu:verb (A1, definitions)`: Бер урындан икенсе урынға сәфәр ҡылыу. [урындан, урынға, ҡылыу]
-- `ba:ashau:verb (A1, definitions)`: Ризыҡты ауыҙға алып йотоу. [ризыҡты, ауыҙға, алып, йотоу]
-- `ba:eseu:verb (A1, definitions)`: Шыйыҡлыҡты ауыҙға алып йотоу. [шыйыҡлыҡты, ауыҙға, алып, йотоу]
-- `ba:yoklau:verb (A1, definitions)`: Күҙҙәрҙе йомоп ял итеү. [күҙҙәрҙе, йомоп, итеү]
-- `ba:ash-beshereu:verb (A1, definitions)`: Ризыҡты йылытып әҙерләү. [ризыҡты, йылытып, әҙерләү]
-- `ba:totonou:verb (A1, definitions)`: Аҡсаны билдәле бер нәмәгә сарыф итеү. [аҡсаны, билдәле, нәмәгә, сарыф, итеү]
-- `ba:uylau:verb (A1, definitions)`: Аҡылды ҡулланып фекер йөрөтөү. [аҡылды, ҡулланып, йөрөтөү]
-- `ba:ultyryu:verb (A1, definitions)`: Кәүҙәне урындыҡта йәки ерҙә вертикаль булмаған хәлдә тотоу. [кәүҙәне, урындыҡта, ерҙә, вертикаль, булмаған, хәлдә]
-- `ba:torou:verb (A1, definitions)`: Аяҡ өҫтөндә вертикаль хәлдә булыу. [өҫтөндә, вертикаль, хәлдә]
-- `ba:ostau:verb (A1, definitions)`: Берәй нәмәгә икенсе нәмәне ҡушыу. [нәмәгә, нәмәне, ҡушыу]
-- `ba:engeu:verb (A1, definitions)`: Ярышта еңеп сығыу. [ярышта, еңеп, сығыу]
-- `ba:engeu:verb (B2, definitions)`: Ярышта еңеп сығыу. [ярышта, еңеп, сығыу]
-- `ba:kotou:verb (A1, definitions)`: Берәй нәмәнең булыуын көтөп тороу. [нәмәнең, булыуын, көтөп]
-- `ba:ebareu:verb (A1, definitions)`: Берәй нәмәне адресатҡа юллау. [нәмәне, адресатҡа, юллау]
-- `ba:kalyu:verb (A1, definitions)`: Берәй ерҙә булып, китеүҙән туҡтау. [ерҙә, булып, китеүҙән]
-- `ba:tartyu:verb (A1, definitions)`: Нәмәне үҙеңә табан көс менән йүнәлтеү. [нәмәне, үҙеңә, көс, йүнәлтеү]
-- `ba:etareu:verb (A1, definitions)`: Нәмәне үҙеңдән ситкә көс менән йүнәлтеү. [нәмәне, үҙеңдән, ситкә, көс, йүнәлтеү]
-- `ba:bulesheu:verb (A1, definitions)`: Берәй нәмәне башҡалар менән бүлеү. [нәмәне, башҡалар, бүлеү]
-- `ba:beyeu:verb (A1, definitions)`: Музыкаға хәрәкәт итеү. [музыкаға, хәрәкәт, итеү]
-- `ba:yyrlau:verb (A1, definitions)`: Музыкаль тауыш менән көйләп башҡарыу. [музыкаль, тауыш, көйләп, башҡарыу]
-- `ba:hikereu:verb (A1, definitions)`: Аяҡ менән ерҙән күтәрелеп кире төшөү. [ерҙән, күтәрелеп, кире]
-- `ba:yozhou:verb (A1, definitions)`: Һыу өҫтөндә хәрәкәт итеү. [өҫтөндә, хәрәкәт, итеү]
-- `ba:yozhou:verb (B2, definitions)`: Һыу өҫтөндә хәрәкәт итеү. [өҫтөндә, хәрәкәт, итеү]
-- `ba:kurtymga-alyu:verb (A1, definitions)`: Аҡсаға ваҡытлыса файҙаланыу. [аҡсаға, ваҡытлыса, файҙаланыу]
-- `ba:sakyryu:verb (A1, examples)`: Ул мине ҡунаҡҡа саҡырҙы. [мине, ҡунаҡҡа, саҡырҙы]
-- `ba:toshou:verb (A1, definitions)`: Өҫтән аҫҡа табан хәрәкәт итеү. [өҫтән, аҫҡа, хәрәкәт, итеү]
-- `ba:tikshereu:verb (A1, definitions)`: Нәмәнең хәлен, сифатын ҡарап сығыу. [нәмәнең, хәлен, сифатын, ҡарап, сығыу]
-- `ba:tikshereu:verb (B2, definitions)`: Нәмәнең хәлен, сифатын ҡарап сығыу. [нәмәнең, хәлен, сифатын, ҡарап, сығыу]
-- `ba:bayram-iteu:verb (A1, examples)`: Беҙ тыуған көндө байрам иттек. [тыуған, көндө, иттек]
-- `ba:yyyyu:verb (A1, definitions)`: Нәмәләрҙе бер урынға туплау. [нәмәләрҙе, урынға, туплау]
-- `ba:botorou:verb (A1, definitions)`: Берәй эште ахырына еткереү. [эште, ахырына, еткереү]
-- `ba:hagynyu:verb (A1, definitions)`: Берәй кешене йәки нәмәне юҡһыныу. [кешене, нәмәне, юҡһыныу]
-- `ba:tanyshtyryu:verb (A1, examples)`: Ул дуҫын миңә таныштырҙы. [дуҫын, миңә, таныштырҙы]
-- `ba:tozhoteu:verb (A1, definitions)`: Ватылған нәмәне рәтләү. [ватылған, нәмәне, рәтләү]
-- `ba:eteu:verb (A1, definitions)`: Нәмәне алға йәки ситкә этәреү. [нәмәне, алға, ситкә]
-- `ba:ala-alyu:verb (A1, examples)`: Мин башҡортса һөйләшә алам. [башҡортса, һөйләшә, алам]
 - `ba:tieshlek:noun (A1, examples)`: Миңә барырға тура килә. [миңә, барырға, килә]
-- `ba:buldyryu:verb (A1, definitions)`: Эшне эшләргә сәләтле булыу. [эшне, эшләргә, сәләтле]
+- `ba:kosh:noun (A1, definitions)`: Ҡанатлы, һауала оса торған хайуан. [һауала, оса, торған, хайуан]
+- `ba:balyk:noun (A1, definitions)`: Һыуҙа йәшәй торған хайуан. [һыуҙа, йәшәй, торған, хайуан]
+- `ba:hyyyr:noun (A1, definitions)`: Һөт бирә торған ҙур өй хайуаны. [бирә, торған, хайуаны]
+- `ba:at:noun (A1, definitions)`: Көслө, тиҙ саба торған хайуан. [саба, торған, хайуан]
+- `ba:bure:noun (A1, definitions)`: Урманда йәшәй торған ертҡыс хайуан. [урманда, йәшәй, торған, ертҡыс, хайуан]
+- `ba:haryq:noun (A1, definitions)`: Йөнөнән йылы кейем эшләй торған өй хайуаны. [йөнөнән, эшләй, торған, хайуаны]
+- `ba:kazha:noun (A1, definitions)`: Һөтөн эсә торған мөгөҙлө өй хайуаны. [һөтөн, эсә, торған, хайуаны]
+- `ba:urdak:noun (A1, definitions)`: Һыуҙа йөҙә торған ҡош. [һыуҙа, йөҙә, торған]
+- `ba:quyan:noun (A1, definitions)`: Оҙон ҡолаҡлы, тиҙ йүгереүсе хайуан. [ҡолаҡлы, йүгереүсе, хайуан]
+- `ba:ayiu:noun (A1, definitions)`: Ҙур кәүҙәле, йөнлө урман хайуаны. [кәүҙәле, йөнлө, хайуаны]
+- `ba:qaz:noun (A1, definitions)`: Һыуҙа йөҙә торған ҙур ҡош. [һыуҙа, йөҙә, торған]
+- `ba:qolon:noun (A1, examples)`: Ҡолон болонда йүгереп йөрөй. [болонда, йүгереп, йөрөй]
+- `ba:terpe:noun (A1, definitions)`: Энәле арҡалы бәләкәй хайуан. [энәле, арҡалы, хайуан]
+- `ba:oko:noun (A1, definitions)`: Төндә оса торған ҡош. [төндә, оса, торған]
+- `ba:yarghanat:noun (A1, definitions)`: Төндә оса торған йәнлек. [төндә, оса, торған]
+- `ba:yorek:noun (A1, definitions)`: Ҡанды тән буйлап йөрөтөүсе орган. [ҡанды, буйлап, йөрөтөүсе, орган]
+- `ba:upka:noun (A1, definitions)`: Һулыш алыуға ярҙам иткән орган. [һулыш, алыуға, ярҙам, иткән, орган]
+- `ba:bawer:noun (A1, definitions)`: Ҡанды таҙартыуҙа ҡатнашҡан эске орган. [ҡанды, таҙартыуҙа, ҡатнашҡан, эске, орган]
+- `ba:boyor:noun (A1, definitions)`: Ҡанды таҙартыусы парлы орган. [ҡанды, таҙартыусы, парлы, орган]
+- `ba:ashqazan:noun (A1, definitions)`: Аҙыҡты эшкәртеүсе эске орган. [аҙыҡты, эшкәртеүсе, эске, орган]
+- `ba:inbash:noun (A1, definitions)`: Ҡулдың кәүҙәгә тоташҡан өлөшө. [ҡулдың, кәүҙәгә, тоташҡан, өлөшө]
+- `ba:terhak:noun (A1, definitions)`: Ҡулдың бөгөлөү урыны. [ҡулдың, бөгөлөү, урыны]
+- `ba:belak:noun (A1, definitions)`: Ҡулдың терһәктән алып ҡулға тиклем өлөшө. [ҡулдың, терһәктән, алып, ҡулға, өлөшө]
+- `ba:tesh:noun (A1, definitions)`: Ауыҙҙағы аҙыҡты ваҡлаусы ҡаты өлөш. [ауыҙҙағы, аҙыҡты, ваҡлаусы]
+- `ba:haqal:noun (A1, definitions)`: Ирҙең битендә үҫкән йөн. [ирҙең, битендә, үҫкән]
+- `ba:kukrek:noun (A1, definitions)`: Кәүҙәнең алғы өлөшө. [кәүҙәнең, алғы, өлөшө]
+- `ba:kukrek:noun (A1, examples)`: Күкрәгемдә ауырлыҡ бар. [күкрәгемдә, ауырлыҡ, бар]
+- `ba:arqa:noun (A1, definitions)`: Кәүҙәнең артҡы өлөшө. [кәүҙәнең, артҡы, өлөшө]
+- `ba:es:noun (A1, definitions)`: Кәүҙәнең эске ҡыуышлығы. [кәүҙәнең, эске, ҡыуышлығы]
+- `ba:baltyr:noun (A1, definitions)`: Аяҡтың тубыҡ менән табан араһы. [аяҡтың, тубыҡ, араһы]
+- `ba:uksa:noun (A1, definitions)`: Табандың артҡы өлөшө. [табандың, артҡы, өлөшө]
+- `ba:us:noun (A1, definitions)`: Ҡулдың эске яғы. [ҡулдың, эске, яғы]
+- `ba:qultyq:noun (A1, examples)`: Ҡултығымда ауыртҡыс бар. [ҡултығымда, ауыртҡыс, бар]
+- `ba:bot:noun (A1, definitions)`: Аяҡтың өҫкө өлөшө. [аяҡтың, өҫкө, өлөшө]
+- `ba:hyrt:noun (A1, definitions)`: Кәүҙәнең артҡы яғы. [кәүҙәнең, артҡы, яғы]
+- `ba:tush:noun (A1, definitions)`: Кәүҙәнең алғы өлөшө. [кәүҙәнең, алғы, өлөшө]
+- `ba:tush:noun (A1, examples)`: Түшемдә ауырлыҡ бар. [түшемдә, ауырлыҡ, бар]
+- `ba:tire:noun (A1, definitions)`: Кәүҙәне ҡаплаған ҡатлам. [кәүҙәне, ҡаплаған, ҡатлам]
+- `ba:qan:noun (A1, definitions)`: Кәүҙә буйлап аҡҡан ҡыҙыл шыйыҡлыҡ. [кәүҙә, буйлап, аҡҡан, шыйыҡлыҡ]
+- `ba:talaq:noun (A1, definitions)`: Ҡанды таҙартыусы эске орган. [ҡанды, таҙартыусы, эске, орган]
+- `ba:ut-1:noun (A1, definitions)`: Бауырҙа эшләнгән һары шыйыҡлыҡ. [бауырҙа, эшләнгән, шыйыҡлыҡ]
+- `ba:ayak-kieme:noun (A1, definitions)`: Аяктарға кейелә торған нәмә. [аяктарға, кейелә, торған]
+- `ba:sumka:noun (A1, examples)`: Мин әйберҙәремде сумкала йөрөтәм. [әйберҙәремде, сумкала, йөрөтәм]
+- `ba:kulmak:noun (A1, definitions)`: Өҫкә кейелә торған кейем. [өҫкә, кейелә, торған]
+- `ba:beyalay:noun (A1, definitions)`: Ҡулды һалҡындан һаҡлай торған кейем. [ҡулды, һалҡындан, һаҡлай, торған]
+- `ba:alyaplqys:noun (A1, definitions)`: Кейемде бысрауҙан һаҡлау өсөн кейә торған кейем. [кейемде, бысрауҙан, кейә, торған]
+- `ba:qayysh:noun (A1, definitions)`: Билде быуып тора торған тар кейем. [билде, быуып, торған]
+- `ba:itek:noun (A1, definitions)`: Аяҡҡа кейә торған ҡышҡы аяҡ кейеме. [аяҡҡа, кейә, торған, ҡышҡы, кейеме]
+- `ba:bashmaq:noun (A1, definitions)`: Аяҡҡа кейә торған еңел аяҡ кейеме. [аяҡҡа, кейә, торған, кейеме]
+- `ba:shal:noun (A1, definitions)`: Иңбашҡа һала торған йылы кейем. [иңбашҡа, һала, торған]
+- `ba:yawlyq:noun (A1, definitions)`: Башҡа бәйләй торған туҡыма. [бәйләй, торған, туҡыма]
+- `ba:oyyq:noun (A1, definitions)`: Аяҡҡа кейә торған йомшаҡ кейем. [аяҡҡа, кейә, торған]
+- `ba:toyma:noun (A1, definitions)`: Кейемде ҡаптыра торған бәләкәй әйбер. [кейемде, ҡаптыра, торған]
+- `ba:toyma:noun (A1, examples)`: Төймәне тегеп ҡуйҙым. [төймәне, тегеп, ҡуйҙым]
+- `ba:elmak:noun (A1, examples)`: Пальтоны элмәккә элдем. [пальтоны, элмәккә, элдем]
+- `ba:baylawes:noun (A1, definitions)`: Башҡа бәйләй торған туҡыма. [бәйләй, торған, туҡыма]
+- `ba:bilbaw:noun (A1, definitions)`: Билде быуып тора торған туҡыма. [билде, быуып, торған, туҡыма]
+- `ba:rakhmat:interjection (A1, definitions)`: Ярҙам өсөн әйтелә торған һүҙ. [ярҙам, әйтелә, торған]
+- `ba:ay:interjection (A1, definitions)`: Ҡапыл ауыртыуҙы белдерә. [ҡапыл, ауыртыуҙы, белдерә]
 
 ### 3.3 Sentences above the level length limit
 
 Limits: A1 14, A2 18, B1 22, B2 28, C1 34, C2 40 words.
 
-- `br:en-em-zistendan-1:verb (A1, examples)`: En em zistendañ a ran e-pad an dibenn-sizhun ha ne wirian ket ma fosteloù morse.
 - `br:dipitet-1:adjective (A1, definitions)`: Bezañ trist abalamour d'un dra bennak n'eo ket bet ken mat ha ma oa rakwelet.
 - `br:kenderc-hel-1:verb (A1, examples)`: Kendalc'het en deus da labourat goude c'hwec'h eur daoust ma ne oa ket e-tailh.
+- `br:en-em-zistendan-1:verb (A1, examples)`: En em zistendañ a ran e-pad an dibenn-sizhun ha ne wirian ket ma fosteloù morse.
 - `de:seine:determiner (A1, definitions)`: Possessivartikel für eine weibliche Sache oder eine Pluralgruppe, die einer männlichen Person oder Sache gehört.
 - `de:ihre:determiner (A1, definitions)`: Possessivartikel für eine weibliche Sache oder eine Pluralgruppe, die einer weiblichen Person oder Gruppe gehört.
 - `de:unser:determiner (A1, definitions)`: Possessivartikel für eine männliche oder neutrale Sache, die dem Sprecher und mindestens einer weiteren Person gehört.
@@ -264,10 +264,10 @@ Limits: A1 14, A2 18, B1 22, B2 28, C1 34, C2 40 words.
 - `en:hazard:noun (A2, examples)`: Government bailouts of insolvent megabanks inadvertently created severe moral hazard by encouraging executives to undertake excessively speculative investments without accountability.
 - `en:clear:adjective (A2, examples)`: The professor provided a clear explanation of complex economic principles, breaking down intricate statistical models into intuitive concepts for first-year students.
 - `es:vecino:noun (A1, definitions)`: Una persona que vive cerca, en el mismo edificio o en la casa de al lado.
-- `it:fare-il-pendolare:verb (A1, definitions)`: Viaggiare per una certa distanza tra la propria casa e il posto di lavoro regolarmente.
 - `it:cereali:noun (A1, definitions)`: Cibo fatto di chicchi di grano che le persone mangiano spesso a colazione con il latte.
 - `it:gli:determiner (A1, definitions)`: Articolo determinativo maschile plurale usato prima di vocali o s+consonante, z, ps, gn, x.
 - `it:quello:determiner (A1, definitions)`: Determinante dimostrativo maschile singolare usato prima di s più consonante, z, ps, gn o x.
+- `it:fare-il-pendolare:verb (A1, definitions)`: Viaggiare per una certa distanza tra la propria casa e il posto di lavoro regolarmente.
 
 ## 4. Machine-readable output
 

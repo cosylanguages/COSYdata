@@ -4,7 +4,7 @@
   "lang": "ka",
   "facet": "word.number",
   "level": "A1",
-  "count": 585,
+  "count": 588,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -238,6 +238,53 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:aivani:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "აივანი",
+        "emoji": "🏡",
+        "definition": "სახლის გარე ნაწილი, სადაც ფეხით გადიხართ და ჰაერს სუნთქავთ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« აივანი » has a singular and a plural: « აივნები ». Example: აივანი მეორე სართულზეა.",
+      "source": {
+        "entry": "ka:aivani:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/housing.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%90%E1%83%98%E1%83%95%E1%83%90%E1%83%9C%E1%83%98"
+      },
+      "tags": [
+        "housing",
+        "home_fixtures"
       ]
     },
     {
@@ -10293,6 +10340,53 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:leptopi:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ლეპტოპი",
+        "emoji": "💻",
+        "definition": "გადასატანი კომპიუტერი."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ლეპტოპი » has a singular and a plural: « ლეპტოპები ». Example: ლეპტოპი მაგიდაზე დგას.",
+      "source": {
+        "entry": "ka:leptopi:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9A%E1%83%94%E1%83%9E%E1%83%A2%E1%83%9D%E1%83%9E%E1%83%98"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {
@@ -23628,6 +23722,53 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:tableti:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ტაბლეტი",
+        "emoji": "💻",
+        "definition": "ბრტყელი პლანშეტური კომპიუტერი."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ტაბლეტი » has a singular and a plural: « ტაბლეტები ». Example: ტაბლეტი ჩანთაში მიდევს.",
+      "source": {
+        "entry": "ka:tableti:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A2%E1%83%90%E1%83%91%E1%83%9A%E1%83%94%E1%83%A2%E1%83%98"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {

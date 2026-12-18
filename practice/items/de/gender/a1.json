@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "A1",
-  "count": 414,
+  "count": 416,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -9654,6 +9654,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:laptop:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Laptop",
+        "emoji": "💻",
+        "transcription": "/ˈlɛptɔp/",
+        "definition": "Ein kleiner Computer, den man leicht mitnehmen kann.",
+        "example": "Ich schreibe die E-Mail auf dem Laptop."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Laptop » is masculine. Example: Ich schreibe die E-Mail auf dem Laptop.",
+      "source": {
+        "entry": "de:laptop:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Laptop",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:lehrer:noun#gender",
       "owner": "COSYdata",
       "lang": "de",
@@ -15933,6 +15979,52 @@
       "tags": [
         "clothing",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:tablet:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Tablet",
+        "emoji": "💻",
+        "transcription": "/ˈtɛblət/",
+        "definition": "Ein flacher, tragbarer Computer mit Touchscreen.",
+        "example": "Ich lese die Nachrichten auf dem Tablet."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Tablet » is neuter. Example: Ich lese die Nachrichten auf dem Tablet.",
+      "source": {
+        "entry": "de:tablet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/technology.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Tablet",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "technology",
+        "devices_hardware"
       ]
     },
     {

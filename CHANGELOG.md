@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- B2 academic: added 92 B2 entries (Greek 10, Spanish 12, Italian 12, Portuguese 32, Russian 26), moved five C1 entries down to B2, added seven German/French entries, and verified all nine English B2 collocations. All eight languages now cover the requested B2 list at B2 or lower; report in `reports/needs-review/b2-academic-8-languages-2026-12-17.md`.
+
+- A1 core list: moved 21 A2/B1 entries down to A1 and added 74 missing A1 entries across all 14 languages. Every A1 verb now lives in `vocabulary/<lang>/a1/verbs.json` (2,725 verbs moved). The full list passes the A1 check in every language; report in `reports/needs-review/a1-core-list-full-2026-12-17.md`.
+
 - English/French: closed the last C1 academic gaps found by the cross-language check — 12 English words (`curtail`, `distort`, `restrain`, `abundant`, `cumulative`, `deficient`, `divergent`, `influential`, `pertinent`, `reciprocal`, `tedious`, `unanimous`) and 11 French words (`justification`, `défenseur`, `simplifier`, `baser`, `répliquer`, `déformer`, `retenir`, `candide`, `décourageant`, `divergent`, `fastidieux`). All eight in-scope languages now pass the full-list check; summary in `reports/needs-review/c1-academic-programme-2026-12-17.md`.
 
 - German: completed the 126 remaining C1 “other” concepts at B2 (72 nouns, 34 verbs, 31 adjectives, 3 function words), all with `replaces`; removed 8 retired null aliases and fixed two definition-contains-word definitions. German now covers all 227 C1 academic concepts; the batch is recorded in `reports/needs-review/c1-other-terms-de-2026-12-17.md`.
