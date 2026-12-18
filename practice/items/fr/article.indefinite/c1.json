@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.indefinite",
   "level": "C1",
-  "count": 73,
+  "count": 74,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2842,6 +2842,45 @@
       "tags": [
         "Vocabulaire général",
         "Concepts abstraits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:variable:noun#article:indefinite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ variable",
+        "transcription": "/va.ʁjabl/",
+        "definition": "Facteur qui peut changer."
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« variable » is feminine, so « une variable ». Example: La variable indépendante a été manipulée expérimentalement.",
+      "source": {
+        "entry": "fr:variable:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=variable"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Divers"
       ]
     },
     {

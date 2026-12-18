@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "C1",
-  "count": 142,
+  "count": 143,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -6634,6 +6634,53 @@
       "tags": [
         "Philosophie",
         "Éthique et morale"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:variable:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "variable",
+        "transcription": "/va.ʁjabl/",
+        "definition": "Facteur qui peut changer."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« variable » has a singular and a plural: « variables ». Example: La variable indépendante a été manipulée expérimentalement.",
+      "source": {
+        "entry": "fr:variable:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=variable"
+      },
+      "tags": [
+        "Vocabulaire général",
+        "Divers"
       ]
     },
     {
