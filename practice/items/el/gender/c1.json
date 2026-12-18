@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "C1",
-  "count": 112,
+  "count": 113,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2544,6 +2544,54 @@
       "tags": [
         "money",
         "finance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:exagora:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "C1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "εξαγορά",
+        "definition": "Η αγορά μιας εταιρείας.",
+        "example": "Η εξαγορά του ανταγωνιστή εγκρίθηκε."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« εξαγορά » is feminine. Example: Η εξαγορά του ανταγωνιστή εγκρίθηκε.",
+      "source": {
+        "entry": "el:exagora:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%BE%CE%B1%CE%B3%CE%BF%CF%81%CE%AC",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
