@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Collocations: added A2 files for all 14 languages, and B1 and C1 files for German, Greek, English, Spanish, French, Italian, Portuguese and Russian. The C1/C2 advanced list is mapped in `reports/needs-review/collocations-all-levels-2026-12-18.md`.
 - B2 collocations: added `vocabulary/<lang>/b2/collocations.json` for German, Greek, Spanish, French, Italian, Portuguese and Russian, nine collocations each (63 entries).
 - B2 academic: added 127 B2 entries (Greek 16, Spanish 17, Italian 17, Portuguese 37, Russian 32, German 7, French 1), moved five C1 entries down to B2, and verified all nine English B2 collocations. All eight languages now cover the requested B2 list, including the derived adjectives, at B2 or lower; report in `reports/needs-review/b2-academic-8-languages-2026-12-17.md`.
 

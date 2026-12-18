@@ -14,34 +14,34 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 57258 |
+| Entries scanned | 57459 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 1 |
 | Chuvash Latin substitutions | 0 |
 | English-looking strings in non-English entries | 0 |
 | Strings with above-level content words | 3353 |
-| Strings with many unknown words | 15956 |
+| Strings with many unknown words | 16011 |
 | Sentences above the level length limit | 19 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2218 | 0 | 0 | 0 | 0 | 15 | 1228 | 0 |
-| br | 674 | 0 | 0 | 0 | 0 | 0 | 517 | 3 |
-| cv | 753 | 0 | 0 | 0 | 0 | 0 | 9 | 0 |
-| de | 3220 | 0 | 0 | 0 | 0 | 104 | 183 | 6 |
-| el | 3640 | 0 | 1 | 0 | 0 | 55 | 2814 | 0 |
-| en | 18464 | 0 | 0 | 0 | 0 | 2186 | 26 | 5 |
-| es | 2757 | 0 | 0 | 0 | 0 | 109 | 950 | 1 |
-| fr | 7788 | 0 | 0 | 0 | 0 | 259 | 22 | 0 |
-| hy | 1456 | 0 | 0 | 0 | 0 | 5 | 1696 | 0 |
-| it | 4692 | 0 | 0 | 0 | 0 | 448 | 3027 | 4 |
-| ka | 2880 | 0 | 0 | 0 | 0 | 1 | 16 | 0 |
-| pt | 2622 | 0 | 0 | 0 | 0 | 117 | 1060 | 0 |
-| ru | 3893 | 0 | 0 | 0 | 0 | 38 | 4404 | 0 |
-| tt | 2201 | 0 | 0 | 0 | 0 | 16 | 4 | 0 |
+| ba | 2226 | 0 | 0 | 0 | 0 | 15 | 1231 | 0 |
+| br | 682 | 0 | 0 | 0 | 0 | 0 | 519 | 3 |
+| cv | 761 | 0 | 0 | 0 | 0 | 0 | 9 | 0 |
+| de | 3242 | 0 | 0 | 0 | 0 | 104 | 183 | 6 |
+| el | 3663 | 0 | 1 | 0 | 0 | 55 | 2826 | 0 |
+| en | 18468 | 0 | 0 | 0 | 0 | 2186 | 26 | 5 |
+| es | 2780 | 0 | 0 | 0 | 0 | 109 | 955 | 1 |
+| fr | 7808 | 0 | 0 | 0 | 0 | 259 | 23 | 0 |
+| hy | 1463 | 0 | 0 | 0 | 0 | 5 | 1703 | 0 |
+| it | 4713 | 0 | 0 | 0 | 0 | 448 | 3031 | 4 |
+| ka | 2887 | 0 | 0 | 0 | 0 | 1 | 17 | 0 |
+| pt | 2645 | 0 | 0 | 0 | 0 | 117 | 1069 | 0 |
+| ru | 3912 | 0 | 0 | 0 | 0 | 38 | 4414 | 0 |
+| tt | 2209 | 0 | 0 | 0 | 0 | 16 | 5 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
 

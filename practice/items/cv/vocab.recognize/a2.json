@@ -4,8 +4,50 @@
   "lang": "cv",
   "facet": "word.vocab.recognize",
   "level": "A2",
-  "count": 10,
+  "count": 18,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:avtobus-sine-ular:phrase#vocab:recognize",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.vocab.recognize",
+      "format": "choice",
+      "prompt": "What does this mean?",
+      "stimulus": {
+        "text": "автобус ҫине улӑр",
+        "emoji": "🚌"
+      },
+      "options": [
+        {
+          "value": "Кунӑн пӗрремӗш апатне ҫи.",
+          "label": "Кунӑн пӗрремӗш апатне ҫи."
+        },
+        {
+          "value": "Автобуспа ҫӳре.",
+          "label": "Автобуспа ҫӳре."
+        },
+        {
+          "value": "сезонпа ҫыхӑннӑ",
+          "label": "сезонпа ҫыхӑннӑ"
+        }
+      ],
+      "answer": "Автобуспа ҫӳре.",
+      "explain": "« автобус ҫине улӑр » means: Автобуспа ҫӳре. Example: Вӑл станцие автобус ҫине улӑрать.",
+      "source": {
+        "entry": "cv:avtobus-sine-ular:phrase",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/collocations.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B0%D0%B2%D1%82%D0%BE%D0%B1%D1%83%D1%81%20%D2%AB%D0%B8%D0%BD%D0%B5%20%D1%83%D0%BB%D3%91%D1%80"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "cv:cer-kayake:noun#vocab:recognize",
@@ -24,12 +66,12 @@
           "label": "ҫӗрле ҫывӑрмасан ҫӳрекен ҫын"
         },
         {
-          "value": "сезонпа ҫыхӑннӑ",
-          "label": "сезонпа ҫыхӑннӑ"
+          "value": "Ҫумӑр вӑйлӑ ҫӑвать.",
+          "label": "Ҫумӑр вӑйлӑ ҫӑвать."
         },
         {
-          "value": "Шухӑш, ӗҫ тума вӑй.",
-          "label": "Шухӑш, ӗҫ тума вӑй."
+          "value": "Танлаштарнине кӑтартакан сӑмах.",
+          "label": "Танлаштарнине кӑтартакан сӑмах."
         }
       ],
       "answer": "ҫӗрле ҫывӑрмасан ҫӳрекен ҫын",
@@ -61,16 +103,16 @@
       },
       "options": [
         {
-          "value": "сезонпа ҫыхӑннӑ",
-          "label": "сезонпа ҫыхӑннӑ"
+          "value": "Автобуспа ҫӳре.",
+          "label": "Автобуспа ҫӳре."
         },
         {
           "value": "тӗттӗм вӑхӑт",
           "label": "тӗттӗм вӑхӑт"
         },
         {
-          "value": "Шухӑш, ӗҫ тума вӑй.",
-          "label": "Шухӑш, ӗҫ тума вӑй."
+          "value": "ҫутӑ вӑхӑтри ҫутатни",
+          "label": "ҫутӑ вӑхӑтри ҫутатни"
         }
       ],
       "answer": "тӗттӗм вӑхӑт",
@@ -103,16 +145,16 @@
       },
       "options": [
         {
-          "value": "Шухӑш, ӗҫ тума вӑй.",
-          "label": "Шухӑш, ӗҫ тума вӑй."
+          "value": "тӗттӗм вӑхӑт",
+          "label": "тӗттӗм вӑхӑт"
         },
         {
           "value": "Асӑрхатас тесе калаҫҫӗ.",
           "label": "Асӑрхатас тесе калаҫҫӗ."
         },
         {
-          "value": "Танлаштарнине кӑтартакан сӑмах.",
-          "label": "Танлаштарнине кӑтартакан сӑмах."
+          "value": "Каҫхи апат валли апат-ҫимӗҫ хатӗрле.",
+          "label": "Каҫхи апат валли апат-ҫимӗҫ хатӗрле."
         }
       ],
       "answer": "Асӑрхатас тесе калаҫҫӗ.",
@@ -128,6 +170,90 @@
       "tags": [
         "communication",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:irkhi-apat-si:phrase#vocab:recognize",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.vocab.recognize",
+      "format": "choice",
+      "prompt": "What does this mean?",
+      "stimulus": {
+        "text": "ирхи апат ҫи",
+        "emoji": "🍳"
+      },
+      "options": [
+        {
+          "value": "Шкул ӗҫне пурнӑҫла.",
+          "label": "Шкул ӗҫне пурнӑҫла."
+        },
+        {
+          "value": "Ҫумӑр вӑйлӑ ҫӑвать.",
+          "label": "Ҫумӑр вӑйлӑ ҫӑвать."
+        },
+        {
+          "value": "Кунӑн пӗрремӗш апатне ҫи.",
+          "label": "Кунӑн пӗрремӗш апатне ҫи."
+        }
+      ],
+      "answer": "Кунӑн пӗрремӗш апатне ҫи.",
+      "explain": "« ирхи апат ҫи » means: Кунӑн пӗрремӗш апатне ҫи. Example: Эпӗ килте ирхи апат ҫиетӗп.",
+      "source": {
+        "entry": "cv:irkhi-apat-si:phrase",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/collocations.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B8%D1%80%D1%85%D0%B8%20%D0%B0%D0%BF%D0%B0%D1%82%20%D2%AB%D0%B8"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:kashkhi-apat-khaterle:phrase#vocab:recognize",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.vocab.recognize",
+      "format": "choice",
+      "prompt": "What does this mean?",
+      "stimulus": {
+        "text": "каҫхи апат хатӗрле",
+        "emoji": "🍲"
+      },
+      "options": [
+        {
+          "value": "Асӑрхатас тесе калаҫҫӗ.",
+          "label": "Асӑрхатас тесе калаҫҫӗ."
+        },
+        {
+          "value": "Каҫхи апат валли апат-ҫимӗҫ хатӗрле.",
+          "label": "Каҫхи апат валли апат-ҫимӗҫ хатӗрле."
+        },
+        {
+          "value": "Шкул ӗҫне пурнӑҫла.",
+          "label": "Шкул ӗҫне пурнӑҫла."
+        }
+      ],
+      "answer": "Каҫхи апат валли апат-ҫимӗҫ хатӗрле.",
+      "explain": "« каҫхи апат хатӗрле » means: Каҫхи апат валли апат-ҫимӗҫ хатӗрле. Example: Эпир ӗҫ хыҫҫӑн каҫхи апат хатӗрлетпӗр.",
+      "source": {
+        "entry": "cv:kashkhi-apat-khaterle:phrase",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/collocations.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D0%B0%D2%AB%D1%85%D0%B8%20%D0%B0%D0%BF%D0%B0%D1%82%20%D1%85%D0%B0%D1%82%D3%97%D1%80%D0%BB%D0%B5"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
@@ -148,12 +274,12 @@
           "label": "Пӗрле кайма сӗнӳ."
         },
         {
-          "value": "сезонпа ҫыхӑннӑ",
-          "label": "сезонпа ҫыхӑннӑ"
+          "value": "Танлаштарнине кӑтартакан сӑмах.",
+          "label": "Танлаштарнине кӑтартакан сӑмах."
         },
         {
-          "value": "Асӑрхатас тесе калаҫҫӗ.",
-          "label": "Асӑрхатас тесе калаҫҫӗ."
+          "value": "Шухӑш, ӗҫ тума вӑй.",
+          "label": "Шухӑш, ӗҫ тума вӑй."
         }
       ],
       "answer": "Пӗрле кайма сӗнӳ.",
@@ -173,6 +299,48 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:kilti-eshe-tu:phrase#vocab:recognize",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.vocab.recognize",
+      "format": "choice",
+      "prompt": "What does this mean?",
+      "stimulus": {
+        "text": "килти ӗҫе ту",
+        "emoji": "📝"
+      },
+      "options": [
+        {
+          "value": "сезонпа ҫыхӑннӑ",
+          "label": "сезонпа ҫыхӑннӑ"
+        },
+        {
+          "value": "Информаци ыйт.",
+          "label": "Информаци ыйт."
+        },
+        {
+          "value": "Шкул ӗҫне пурнӑҫла.",
+          "label": "Шкул ӗҫне пурнӑҫла."
+        }
+      ],
+      "answer": "Шкул ӗҫне пурнӑҫла.",
+      "explain": "« килти ӗҫе ту » means: Шкул ӗҫне пурнӑҫла. Example: Ывӑлӑм килти ӗҫе кухньӑра тӑвать.",
+      "source": {
+        "entry": "cv:kilti-eshe-tu:phrase",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/collocations.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D0%B8%D0%BB%D1%82%D0%B8%20%D3%97%D2%AB%D0%B5%20%D1%82%D1%83"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:kun-suti:noun#vocab:recognize",
       "owner": "COSYdata",
       "lang": "cv",
@@ -185,12 +353,12 @@
       },
       "options": [
         {
-          "value": "Асӑрхатас тесе калаҫҫӗ.",
-          "label": "Асӑрхатас тесе калаҫҫӗ."
+          "value": "ҫӗрле ҫывӑрмасан ҫӳрекен ҫын",
+          "label": "ҫӗрле ҫывӑрмасан ҫӳрекен ҫын"
         },
         {
-          "value": "Пӗрле кайма сӗнӳ.",
-          "label": "Пӗрле кайма сӗнӳ."
+          "value": "Ҫумӑр вӑйлӑ ҫӑвать.",
+          "label": "Ҫумӑр вӑйлӑ ҫӑвать."
         },
         {
           "value": "ҫутӑ вӑхӑтри ҫутатни",
@@ -230,12 +398,12 @@
           "label": "Танлаштарнине кӑтартакан сӑмах."
         },
         {
-          "value": "Шухӑш, ӗҫ тума вӑй.",
-          "label": "Шухӑш, ӗҫ тума вӑй."
+          "value": "Поезд кайиччен ӑна ӗлкӗр.",
+          "label": "Поезд кайиччен ӑна ӗлкӗр."
         },
         {
-          "value": "ҫӗрле ҫывӑрмасан ҫӳрекен ҫын",
-          "label": "ҫӗрле ҫывӑрмасан ҫӳрекен ҫын"
+          "value": "Асӑрхатас тесе калаҫҫӗ.",
+          "label": "Асӑрхатас тесе калаҫҫӗ."
         }
       ],
       "answer": "Танлаштарнине кӑтартакан сӑмах.",
@@ -255,6 +423,48 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:poezd-sine-elker:phrase#vocab:recognize",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.vocab.recognize",
+      "format": "choice",
+      "prompt": "What does this mean?",
+      "stimulus": {
+        "text": "поезд ҫине ӗлкӗр",
+        "emoji": "🚆"
+      },
+      "options": [
+        {
+          "value": "Поезд кайиччен ӑна ӗлкӗр.",
+          "label": "Поезд кайиччен ӑна ӗлкӗр."
+        },
+        {
+          "value": "Шкул ӗҫне пурнӑҫла.",
+          "label": "Шкул ӗҫне пурнӑҫла."
+        },
+        {
+          "value": "Ҫумӑр вӑйлӑ ҫӑвать.",
+          "label": "Ҫумӑр вӑйлӑ ҫӑвать."
+        }
+      ],
+      "answer": "Поезд кайиччен ӑна ӗлкӗр.",
+      "explain": "« поезд ҫине ӗлкӗр » means: Поезд кайиччен ӑна ӗлкӗр. Example: Хӑвӑрт, унсӑр пуҫне эпир поезд ҫине ӗлкӗреймӗпӗр.",
+      "source": {
+        "entry": "cv:poezd-sine-elker:phrase",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/collocations.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BF%D0%BE%D0%B5%D0%B7%D0%B4%20%D2%AB%D0%B8%D0%BD%D0%B5%20%D3%97%D0%BB%D0%BA%D3%97%D1%80"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:pultaru:noun#vocab:recognize",
       "owner": "COSYdata",
       "lang": "cv",
@@ -267,12 +477,12 @@
       },
       "options": [
         {
-          "value": "тӗттӗм вӑхӑт",
-          "label": "тӗттӗм вӑхӑт"
-        },
-        {
           "value": "ҫӗрле ҫывӑрмасан ҫӳрекен ҫын",
           "label": "ҫӗрле ҫывӑрмасан ҫӳрекен ҫын"
+        },
+        {
+          "value": "Кунӑн пӗрремӗш апатне ҫи.",
+          "label": "Кунӑн пӗрремӗш апатне ҫи."
         },
         {
           "value": "Шухӑш, ӗҫ тума вӑй.",
@@ -308,12 +518,12 @@
       },
       "options": [
         {
-          "value": "Шухӑш, ӗҫ тума вӑй.",
-          "label": "Шухӑш, ӗҫ тума вӑй."
+          "value": "Ҫумӑр вӑйлӑ ҫӑвать.",
+          "label": "Ҫумӑр вӑйлӑ ҫӑвать."
         },
         {
-          "value": "тӗттӗм вӑхӑт",
-          "label": "тӗттӗм вӑхӑт"
+          "value": "Автобуспа ҫӳре.",
+          "label": "Автобуспа ҫӳре."
         },
         {
           "value": "сезонпа ҫыхӑннӑ",
@@ -394,12 +604,12 @@
           "label": "Пӗр-пӗр япала витӗр иртнине кӑтартакан сӑмах."
         },
         {
-          "value": "Асӑрхатас тесе калаҫҫӗ.",
-          "label": "Асӑрхатас тесе калаҫҫӗ."
+          "value": "Танлаштарнине кӑтартакан сӑмах.",
+          "label": "Танлаштарнине кӑтартакан сӑмах."
         },
         {
-          "value": "Мӗн те пулин ыттисенчен уйрӑмлӑ пулнине кӑтартакан сӑмах.",
-          "label": "Мӗн те пулин ыттисенчен уйрӑмлӑ пулнине кӑтартакан сӑмах."
+          "value": "Асӑрхатас тесе калаҫҫӗ.",
+          "label": "Асӑрхатас тесе калаҫҫӗ."
         }
       ],
       "answer": "Пӗр-пӗр япала витӗр иртнине кӑтартакан сӑмах.",
@@ -415,6 +625,132 @@
       "tags": [
         "grammar",
         "prepositions_spatial"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:vayla-sumar:phrase#vocab:recognize",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.vocab.recognize",
+      "format": "choice",
+      "prompt": "What does this mean?",
+      "stimulus": {
+        "text": "вӑйлӑ ҫумӑр",
+        "emoji": "🌧️"
+      },
+      "options": [
+        {
+          "value": "Ҫумӑр вӑйлӑ ҫӑвать.",
+          "label": "Ҫумӑр вӑйлӑ ҫӑвать."
+        },
+        {
+          "value": "Пӗрле кайма сӗнӳ.",
+          "label": "Пӗрле кайма сӗнӳ."
+        },
+        {
+          "value": "Кунӑн пӗрремӗш апатне ҫи.",
+          "label": "Кунӑн пӗрремӗш апатне ҫи."
+        }
+      ],
+      "answer": "Ҫумӑр вӑйлӑ ҫӑвать.",
+      "explain": "« вӑйлӑ ҫумӑр » means: Ҫумӑр вӑйлӑ ҫӑвать. Example: Матч вӑйлӑ ҫумӑр пирки чарӑннӑ.",
+      "source": {
+        "entry": "cv:vayla-sumar:phrase",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/collocations.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B2%D3%91%D0%B9%D0%BB%D3%91%20%D2%AB%D1%83%D0%BC%D3%91%D1%80"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:yanish-tu:phrase#vocab:recognize",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.vocab.recognize",
+      "format": "choice",
+      "prompt": "What does this mean?",
+      "stimulus": {
+        "text": "йӑнӑш ту",
+        "emoji": "❌"
+      },
+      "options": [
+        {
+          "value": "Тӗрӗс мар ту.",
+          "label": "Тӗрӗс мар ту."
+        },
+        {
+          "value": "Кунӑн пӗрремӗш апатне ҫи.",
+          "label": "Кунӑн пӗрремӗш апатне ҫи."
+        },
+        {
+          "value": "тӗттӗм вӑхӑт",
+          "label": "тӗттӗм вӑхӑт"
+        }
+      ],
+      "answer": "Тӗрӗс мар ту.",
+      "explain": "« йӑнӑш ту » means: Тӗрӗс мар ту. Example: Вӗреннӗ чухне пурте йӑнӑш тӑваҫҫӗ.",
+      "source": {
+        "entry": "cv:yanish-tu:phrase",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/collocations.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B9%D3%91%D0%BD%D3%91%D1%88%20%D1%82%D1%83"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:yytu-par:phrase#vocab:recognize",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A2",
+      "facet": "word.vocab.recognize",
+      "format": "choice",
+      "prompt": "What does this mean?",
+      "stimulus": {
+        "text": "ыйту пар",
+        "emoji": "❓"
+      },
+      "options": [
+        {
+          "value": "Шкул ӗҫне пурнӑҫла.",
+          "label": "Шкул ӗҫне пурнӑҫла."
+        },
+        {
+          "value": "Информаци ыйт.",
+          "label": "Информаци ыйт."
+        },
+        {
+          "value": "Пӗрле кайма сӗнӳ.",
+          "label": "Пӗрле кайма сӗнӳ."
+        }
+      ],
+      "answer": "Информаци ыйт.",
+      "explain": "« ыйту пар » means: Информаци ыйт. Example: Ӑнламастӑн пулсан, ыйту пар.",
+      "source": {
+        "entry": "cv:yytu-par:phrase",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a2/collocations.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%8B%D0%B9%D1%82%D1%83%20%D0%BF%D0%B0%D1%80"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     }
   ]
