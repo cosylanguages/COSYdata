@@ -121,9 +121,10 @@ were reused and given `replaces`; new entries live in the language's C1
 | es | research | 17 | 1 | 16 |
 | es | politics | 13 | 2 | 11 |
 | es | general | 15 | 6 | 9 |
+| pt | all groups | 142 | 9 | 133 |
 
-German, Greek, French, Russian, Italian and Spanish now cover the full list.
-The remaining 142 entries are Portuguese.
+German, Greek, French, Russian, Italian, Spanish and Portuguese now cover the
+full list. No entries remain.
 
 Until those batches are written, those two dictionaries do not cover the
 full list. Synonyms and family words must be checked before adding
