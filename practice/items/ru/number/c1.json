@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "C1",
-  "count": 82,
+  "count": 85,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2628,6 +2628,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:razgrom:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "разгром",
+        "definition": "Полная неудача или большое бедствие."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« разгром » has a singular and a plural: « разгромы ». Example: Событие стало разгромом.",
+      "source": {
+        "entry": "ru:razgrom:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%80%D0%B0%D0%B7%D0%B3%D1%80%D0%BE%D0%BC"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:rezonans:noun#number",
       "owner": "COSYdata",
       "lang": "ru",
@@ -2857,6 +2903,52 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:serendipnost:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "серендипность",
+        "definition": "Случайное событие, которое приносит хороший результат."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« серендипность » has a singular and a plural: « серендипности ». Example: Наша встреча была серендипностью.",
+      "source": {
+        "entry": "ru:serendipnost:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D0%B5%D1%80%D0%B5%D0%BD%D0%B4%D0%B8%D0%BF%D0%BD%D0%BE%D1%81%D1%82%D1%8C"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
@@ -3652,6 +3744,52 @@
       "tags": [
         "communication",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:vzaimosvyaz:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "взаимосвязь",
+        "definition": "Тесная связь или общение."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« взаимосвязь » has a singular and a plural: « взаимосвязи ». Example: У них была хорошая взаимосвязь с клиентами.",
+      "source": {
+        "entry": "ru:vzaimosvyaz:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%B7%D0%B0%D0%B8%D0%BC%D0%BE%D1%81%D0%B2%D1%8F%D0%B7%D1%8C"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {
