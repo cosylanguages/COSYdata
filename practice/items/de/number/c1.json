@@ -4,8 +4,102 @@
   "lang": "de",
   "facet": "word.number",
   "level": "C1",
-  "count": 1,
+  "count": 7,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:behauptung:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Behauptung",
+        "transcription": "/Behauptuˈng/",
+        "definition": "Eine Aussage, dass jemand etwas falsch gemacht hat, ohne Beweis."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Behauptung » has a singular and a plural: « Behauptungen ». Example: Der Minister bestritt alle Behauptungen über Korruption.",
+      "source": {
+        "entry": "de:behauptung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Behauptung"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:bestreben:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Bestreben",
+        "transcription": "/Bestrebˈen/",
+        "definition": "Ein Versuch, etwas Schwieriges zu tun."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« Bestreben » has the same form in the singular and the plural. Example: Die Raumfahrt ist das ehrgeizigste Bestreben der Menschheit.",
+      "source": {
+        "entry": "de:bestreben:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Bestreben"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "de:gluecksfall:noun#number",
@@ -47,6 +141,194 @@
       },
       "links": {
         "entry": "vocabulary/de/index.html?word=Gl%C3%BCcksfall"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:paradox:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Paradox",
+        "transcription": "/Paradˈox/",
+        "definition": "Eine Aussage oder Situation, die widersprüchlich erscheint."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Paradox » has a singular and a plural: « Paradoxe ». Example: Es ist ein Paradox, dass das reichste Land die höchste Armutsrate hat.",
+      "source": {
+        "entry": "de:paradox:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Paradox"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:veranlagung:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Veranlagung",
+        "transcription": "/Veranlaguˈng/",
+        "definition": "Der natürliche Charakter oder die Neigung einer Person."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Veranlagung » has a singular and a plural: « Veranlagungen ». Example: Sie hat eine fröhliche Veranlagung.",
+      "source": {
+        "entry": "de:veranlagung:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Veranlagung"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:verlauf:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Verlauf",
+        "transcription": "/Verlaˈuf/",
+        "definition": "Der Weg eines sich bewegenden Objekts; die Richtung der Entwicklung."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Verlauf » has a singular and a plural: « Verläufe ». Example: Der Verlauf des Wachstums deutet auf eine Verdopplung hin.",
+      "source": {
+        "entry": "de:verlauf:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Verlauf"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:widrigkeit:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Widrigkeit",
+        "transcription": "/Widrigkeˈit/",
+        "definition": "Schwierige oder unangenehme Situation."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Widrigkeit » has a singular and a plural: « Widrigkeiten ». Example: Sie zeigte Stärke angesichts der Widrigkeiten.",
+      "source": {
+        "entry": "de:widrigkeit:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Widrigkeit"
       },
       "tags": [
         "general",
