@@ -51,7 +51,7 @@ Every requested word is present at B2 or lower, and
 `have an impact on`, `meet a requirement`, `pose a threat`,
 `raise awareness`, `take into account`, `play a role`.
 
-The other seven languages have no collocation file yet.
+The other seven languages now each have `b2/collocations.json` with the same nine collocations.
 
 ## Review note
 

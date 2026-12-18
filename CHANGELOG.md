@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- B2 collocations: added `vocabulary/<lang>/b2/collocations.json` for German, Greek, Spanish, French, Italian, Portuguese and Russian, nine collocations each (63 entries).
 - B2 academic: added 127 B2 entries (Greek 16, Spanish 17, Italian 17, Portuguese 37, Russian 32, German 7, French 1), moved five C1 entries down to B2, and verified all nine English B2 collocations. All eight languages now cover the requested B2 list, including the derived adjectives, at B2 or lower; report in `reports/needs-review/b2-academic-8-languages-2026-12-17.md`.
 
 - A1 core list: moved 21 A2/B1 entries down to A1 and added 74 missing A1 entries across all 14 languages. Every A1 verb now lives in `vocabulary/<lang>/a1/verbs.json` (2,725 verbs moved). The full list passes the A1 check in every language; report in `reports/needs-review/a1-core-list-full-2026-12-17.md`.
