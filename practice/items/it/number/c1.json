@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "C1",
-  "count": 72,
+  "count": 74,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1875,6 +1875,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:imprevisto:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "imprevisto",
+        "transcription": "/im.preˈvi.sto/",
+        "definition": "Possibile situazione futura."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« imprevisto » has a singular and a plural: « imprevisti ». Example: Abbiamo un piano per ogni imprevisto.",
+      "source": {
+        "entry": "it:imprevisto:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=imprevisto"
+      },
+      "tags": [
+        "business",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:inferenza:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -2780,6 +2827,53 @@
       },
       "tags": [
         "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:revisione:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "revisione",
+        "transcription": "/re.viˈzjo.ne/",
+        "definition": "Ristrutturazione profonda di un sistema."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« revisione » has a singular and a plural: « revisioni ». Example: Il governo vuole una revisione del sistema fiscale.",
+      "source": {
+        "entry": "it:revisione:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/c1/business.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=revisione"
+      },
+      "tags": [
+        "business",
         "general"
       ]
     },

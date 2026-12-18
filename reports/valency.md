@@ -3,7 +3,7 @@
 Generated: 2026-12-18
 
 Entries with `valency`: **6185**
-Entries with a complement-taking transitivity but no `valency`: **798** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **805** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -652,5 +652,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:parfaire:verb` | B2 | `verb` | `transitive` |
 | `fr:s-abstenir:verb` | B2 | `verb` | `prepositional` |
 | `fr:s-abstenir-de:verb` | B2 | `verb` | `prepositional` |
-| … | | | 298 more |
+| … | | | 305 more |
 
