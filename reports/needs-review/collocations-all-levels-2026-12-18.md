@@ -38,9 +38,9 @@ Russian `решать проблему`; English `make a decision`, `pay attenti
 
 Files: `vocabulary/<lang>/c1/collocations.json` for de, el, en, es, fr, it, pt, ru.
 
-## Remaining: C1/C2 advanced list
+## C1/C2 advanced list
 
-Assigned levels for the advanced list. These are not added yet.
+Added for German, Greek, Spanish, French, Italian, Portuguese and Russian: 24 C1 entries and 3 C2 entries per language. English already had these entries in other files, so the English collocation files keep only the entries not covered elsewhere.
 
 ### C1
 
