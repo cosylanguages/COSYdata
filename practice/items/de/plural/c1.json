@@ -4,8 +4,55 @@
   "lang": "de",
   "facet": "word.plural",
   "level": "C1",
-  "count": 6,
+  "count": 7,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:aggregat:noun#plural",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "C1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "Aggregat",
+        "transcription": "/Aggregˈat/",
+        "definition": "Eine Gesamtheit aus vielen einzelnen Teilen."
+      },
+      "options": [
+        {
+          "value": "Verläufe",
+          "label": "Verläufe"
+        },
+        {
+          "value": "Veranlagungen",
+          "label": "Veranlagungen"
+        },
+        {
+          "value": "Behauptungen",
+          "label": "Behauptungen"
+        },
+        {
+          "value": "Aggregate",
+          "label": "Aggregate"
+        }
+      ],
+      "answer": "Aggregate",
+      "explain": "The plural of « Aggregat » is « Aggregate ». Example: Das Aggregat der Daten zeigt einen klaren Trend.",
+      "source": {
+        "entry": "de:aggregat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Aggregat"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "de:behauptung:noun#plural",
@@ -22,20 +69,20 @@
       },
       "options": [
         {
-          "value": "Veranlagungen",
-          "label": "Veranlagungen"
+          "value": "Paradoxe",
+          "label": "Paradoxe"
         },
         {
-          "value": "Verläufe",
-          "label": "Verläufe"
+          "value": "Glücksfälle",
+          "label": "Glücksfälle"
         },
         {
           "value": "Behauptungen",
           "label": "Behauptungen"
         },
         {
-          "value": "Paradoxe",
-          "label": "Paradoxe"
+          "value": "Aggregate",
+          "label": "Aggregate"
         }
       ],
       "answer": "Behauptungen",
@@ -73,16 +120,16 @@
           "label": "Glücksfälle"
         },
         {
-          "value": "Behauptungen",
-          "label": "Behauptungen"
-        },
-        {
-          "value": "Widrigkeiten",
-          "label": "Widrigkeiten"
+          "value": "Veranlagungen",
+          "label": "Veranlagungen"
         },
         {
           "value": "Paradoxe",
           "label": "Paradoxe"
+        },
+        {
+          "value": "Verläufe",
+          "label": "Verläufe"
         }
       ],
       "answer": "Glücksfälle",
@@ -116,20 +163,20 @@
       },
       "options": [
         {
-          "value": "Widrigkeiten",
-          "label": "Widrigkeiten"
+          "value": "Glücksfälle",
+          "label": "Glücksfälle"
         },
         {
-          "value": "Verläufe",
-          "label": "Verläufe"
+          "value": "Aggregate",
+          "label": "Aggregate"
         },
         {
           "value": "Paradoxe",
           "label": "Paradoxe"
         },
         {
-          "value": "Glücksfälle",
-          "label": "Glücksfälle"
+          "value": "Veranlagungen",
+          "label": "Veranlagungen"
         }
       ],
       "answer": "Paradoxe",
@@ -163,20 +210,20 @@
       },
       "options": [
         {
-          "value": "Widrigkeiten",
-          "label": "Widrigkeiten"
+          "value": "Behauptungen",
+          "label": "Behauptungen"
         },
         {
           "value": "Veranlagungen",
           "label": "Veranlagungen"
         },
         {
-          "value": "Paradoxe",
-          "label": "Paradoxe"
-        },
-        {
           "value": "Verläufe",
           "label": "Verläufe"
+        },
+        {
+          "value": "Paradoxe",
+          "label": "Paradoxe"
         }
       ],
       "answer": "Veranlagungen",
@@ -214,16 +261,16 @@
           "label": "Verläufe"
         },
         {
-          "value": "Veranlagungen",
-          "label": "Veranlagungen"
-        },
-        {
-          "value": "Behauptungen",
-          "label": "Behauptungen"
-        },
-        {
           "value": "Glücksfälle",
           "label": "Glücksfälle"
+        },
+        {
+          "value": "Paradoxe",
+          "label": "Paradoxe"
+        },
+        {
+          "value": "Veranlagungen",
+          "label": "Veranlagungen"
         }
       ],
       "answer": "Verläufe",
@@ -261,16 +308,16 @@
           "label": "Widrigkeiten"
         },
         {
-          "value": "Paradoxe",
-          "label": "Paradoxe"
+          "value": "Glücksfälle",
+          "label": "Glücksfälle"
         },
         {
           "value": "Veranlagungen",
           "label": "Veranlagungen"
         },
         {
-          "value": "Verläufe",
-          "label": "Verläufe"
+          "value": "Aggregate",
+          "label": "Aggregate"
         }
       ],
       "answer": "Widrigkeiten",

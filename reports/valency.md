@@ -3,7 +3,7 @@
 Generated: 2026-12-18
 
 Entries with `valency`: **6185**
-Entries with a complement-taking transitivity but no `valency`: **786** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **787** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -258,6 +258,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `de:erodieren:verb` | C1 | `verb` | `transitive` |
 | `de:gruenden:verb` | C1 | `verb` | `transitive` |
 | `de:entkraeften:verb` | C1 | `verb` | `transitive` |
+| `de:verbreiten:verb` | C1 | `verb` | `transitive` |
 | `el:afino:verb` | A1 | `verb` | `transitive` |
 | `el:chairomai:verb` | A1 | `verb` | `prepositional` |
 | `el:etoimazo:verb` | A1 | `verb` | `transitive` |
@@ -651,6 +652,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:s-appuyer:verb` | B2 | `verb` | `prepositional` |
 | `fr:s-en-prendre:verb` | B2 | `verb` | `prepositional` |
 | `fr:s-en-remettre:verb` | B2 | `verb` | `prepositional` |
-| `fr:s-enfuir:verb` | B2 | `verb` | `prepositional` |
-| … | | | 286 more |
+| … | | | 287 more |
 

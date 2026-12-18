@@ -4,8 +4,55 @@
   "lang": "de",
   "facet": "word.number",
   "level": "C1",
-  "count": 7,
+  "count": 8,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:aggregat:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "C1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Aggregat",
+        "transcription": "/Aggregˈat/",
+        "definition": "Eine Gesamtheit aus vielen einzelnen Teilen."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Aggregat » has a singular and a plural: « Aggregate ». Example: Das Aggregat der Daten zeigt einen klaren Trend.",
+      "source": {
+        "entry": "de:aggregat:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/c1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Aggregat"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "de:behauptung:noun#number",
