@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "A1",
-  "count": 419,
+  "count": 420,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3402,6 +3402,51 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:ding:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Ding",
+        "transcription": "/dɪŋ/",
+        "definition": "Ein Gegenstand oder eine Sache.",
+        "example": "Das Ding liegt auf dem Tisch."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Ding » is neuter. Example: Das Ding liegt auf dem Tisch.",
+      "source": {
+        "entry": "de:ding:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Ding",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {

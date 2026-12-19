@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A1",
-  "count": 549,
+  "count": 550,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1362,6 +1362,53 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:antras:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "άντρας",
+        "emoji": "👨",
+        "definition": "ενήλικος άνθρωπος αρσενικού φύλου"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« άντρας » has a singular and a plural: « άντρες ». Example: Ο άντρας είναι δάσκαλος.",
+      "source": {
+        "entry": "el:antras:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%AC%CE%BD%CF%84%CF%81%CE%B1%CF%82"
+      },
+      "tags": [
+        "family",
+        "immediate_family"
       ]
     },
     {

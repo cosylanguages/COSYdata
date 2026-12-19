@@ -4,7 +4,7 @@
   "lang": "tt",
   "facet": "word.number",
   "level": "A1",
-  "count": 471,
+  "count": 472,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -12599,6 +12599,53 @@
       },
       "tags": [
         "education",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:malay:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "малай",
+        "emoji": "👦",
+        "definition": "яшь ир бала"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« малай » has a singular and a plural: « малайлар ». Example: Малай укучы.",
+      "source": {
+        "entry": "tt:malay:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BC%D0%B0%D0%BB%D0%B0%D0%B9"
+      },
+      "tags": [
+        "family",
         "general"
       ]
     },

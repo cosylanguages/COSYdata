@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A1",
-  "count": 659,
+  "count": 660,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -7523,6 +7523,54 @@
       "tags": [
         "sports",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:cosa-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "cosa",
+        "emoji": "📦",
+        "transcription": "/ˈkɔ.za/",
+        "definition": "un oggetto o un fatto"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« cosa » has a singular and a plural: « cose ». Example: Questa cosa è piccola.",
+      "source": {
+        "entry": "it:cosa-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=cosa"
+      },
+      "tags": [
+        "general",
+        "common_things"
       ]
     },
     {

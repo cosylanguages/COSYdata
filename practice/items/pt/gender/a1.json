@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.gender",
   "level": "A1",
-  "count": 454,
+  "count": 455,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5288,6 +5288,51 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:coisa:noun#gender",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "coisa",
+        "transcription": "/ˈkojzɐ/",
+        "definition": "Assunto ou objeto indefinido.",
+        "example": "A coisa é simples."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« coisa » is feminine. Example: A coisa é simples.",
+      "source": {
+        "entry": "pt:coisa:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=coisa",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "objects",
+        "general"
       ]
     },
     {
