@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.gender",
   "level": "A1",
-  "count": 510,
+  "count": 511,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -20621,6 +20621,51 @@
       "tags": [
         "leisure",
         "sports"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:veshch:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "вещь",
+        "emoji": "📦",
+        "definition": "предмет или объект",
+        "example": "Это моя вещь."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« вещь » is feminine. Example: Это моя вещь.",
+      "source": {
+        "entry": "ru:veshch:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%B5%D1%89%D1%8C",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {

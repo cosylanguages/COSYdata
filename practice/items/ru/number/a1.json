@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "A1",
-  "count": 521,
+  "count": 522,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -22009,6 +22009,53 @@
       "tags": [
         "leisure",
         "sports"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:veshch:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "вещь",
+        "emoji": "📦",
+        "definition": "предмет или объект"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« вещь » has a singular and a plural: « вещи ». Example: Это моя вещь.",
+      "source": {
+        "entry": "ru:veshch:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%B5%D1%89%D1%8C"
+      },
+      "tags": [
+        "general",
+        "miscellaneous"
       ]
     },
     {

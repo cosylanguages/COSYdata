@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "A1",
-  "count": 659,
+  "count": 660,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -7209,6 +7209,52 @@
       "tags": [
         "sports",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:cosa-1:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "cosa",
+        "emoji": "📦",
+        "transcription": "/ˈkɔ.za/",
+        "definition": "un oggetto o un fatto",
+        "example": "Questa cosa è piccola."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« cosa » is feminine (la cosa). Example: Questa cosa è piccola.",
+      "source": {
+        "entry": "it:cosa-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=cosa",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "general",
+        "common_things"
       ]
     },
     {

@@ -4,7 +4,7 @@
   "lang": "br",
   "facet": "word.gender",
   "level": "A1",
-  "count": 149,
+  "count": 152,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4926,6 +4926,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:paotr:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "paotr",
+        "emoji": "👦",
+        "transcription": "/ˈpɔːtʁ/",
+        "definition": "ur bugel gourel",
+        "example": "Ar paotr a zo ur skoliad."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« paotr » is masculine. Example: Ar paotr a zo ur skoliad.",
+      "source": {
+        "entry": "br:paotr:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=paotr",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:pasta:noun#gender",
       "owner": "COSYdata",
       "lang": "br",
@@ -5197,6 +5243,52 @@
       },
       "tags": [
         "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:plac-h:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "plac'h",
+        "emoji": "👧",
+        "transcription": "/ˈplɑːx/",
+        "definition": "ur bugel benel",
+        "example": "Ar plac'h a zo ur skoliadez."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« plac'h » is feminine. Example: Ar plac'h a zo ur skoliadez.",
+      "source": {
+        "entry": "br:plac-h:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=plac'h",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "family",
         "general"
       ]
     },
@@ -6440,6 +6532,52 @@
       "tags": [
         "clothing",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:tra:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "tra",
+        "emoji": "📦",
+        "transcription": "/tʁa/",
+        "definition": "un objed",
+        "example": "Ar pezh a zo un dra."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« tra » is masculine. Example: Ar pezh a zo un dra.",
+      "source": {
+        "entry": "br:tra:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=tra",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "general",
+        "common_things"
       ]
     },
     {
