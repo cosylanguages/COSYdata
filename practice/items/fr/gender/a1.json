@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "A1",
-  "count": 852,
+  "count": 855,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -870,6 +870,52 @@
       "tags": [
         "Temps & Calendrier",
         "Périodes"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:animal-de-compagnie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "animal de compagnie",
+        "emoji": "🐾",
+        "transcription": "/a.ni.mal də kɔ̃.pa.ɲi/",
+        "definition": "un animal qui vit avec une personne",
+        "example": "J'ai un animal de compagnie."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« animal de compagnie » is masculine (un animal de compagnie). Example: J'ai un animal de compagnie.",
+      "source": {
+        "entry": "fr:animal-de-compagnie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=animal%20de%20compagnie",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "animals",
+        "general"
       ]
     },
     {
@@ -26611,6 +26657,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:petit-ami:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "petit ami",
+        "emoji": "👨",
+        "transcription": "/pə.ti a.mi/",
+        "definition": "un homme avec qui on a une relation amoureuse",
+        "example": "J'ai un petit ami."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« petit ami » is masculine (le petit ami). Example: J'ai un petit ami.",
+      "source": {
+        "entry": "fr:petit-ami:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=petit%20ami",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:petit-dejeuner:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -26698,6 +26790,52 @@
       "tags": [
         "Logement & Maison",
         "Meubles"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:petite-amie:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "petite amie",
+        "emoji": "👩",
+        "transcription": "/pə.tit a.mi/",
+        "definition": "une femme avec qui on a une relation amoureuse",
+        "example": "J'ai une petite amie."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« petite amie » is feminine (la petite amie). Example: J'ai une petite amie.",
+      "source": {
+        "entry": "fr:petite-amie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=petite%20amie",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {

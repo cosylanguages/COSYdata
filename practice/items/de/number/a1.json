@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "A1",
-  "count": 445,
+  "count": 448,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -6044,6 +6044,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:freund-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Freund",
+        "emoji": "👨",
+        "transcription": "/fʁɔʏnt/",
+        "definition": "ein Mann, mit dem man eine Liebesbeziehung hat"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Freund » has a singular and a plural: « Freunde ». Example: Ich habe einen Freund.",
+      "source": {
+        "entry": "de:freund-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Freund"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:freund:noun#number",
       "owner": "COSYdata",
       "lang": "de",
@@ -6088,6 +6136,54 @@
       "tags": [
         "family",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:freundin-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Freundin",
+        "emoji": "👩",
+        "transcription": "/ˈfʁɔʏndɪn/",
+        "definition": "eine Frau, mit der man eine Liebesbeziehung hat"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Freundin » has a singular and a plural: « Freundinnen ». Example: Ich habe eine Freundin.",
+      "source": {
+        "entry": "de:freundin-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Freundin"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -7715,6 +7811,54 @@
       },
       "tags": [
         "education",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:haustier:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Haustier",
+        "emoji": "🐾",
+        "transcription": "/ˈhaʊ̯sˌtiːɐ̯/",
+        "definition": "ein Tier, das bei Menschen zu Hause lebt"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Haustier » has a singular and a plural: « Haustiere ». Example: Ich habe ein Haustier.",
+      "source": {
+        "entry": "de:haustier:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Haustier"
+      },
+      "tags": [
+        "animals",
         "general"
       ]
     },

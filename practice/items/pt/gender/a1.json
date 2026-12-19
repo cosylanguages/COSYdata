@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.gender",
   "level": "A1",
-  "count": 455,
+  "count": 457,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -781,6 +781,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:amiga:noun#gender",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "amiga",
+        "emoji": "👩",
+        "transcription": "/ɐˈmi.ɣɐ/",
+        "definition": "uma pessoa de quem se gosta",
+        "example": "A minha amiga é simpática."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« amiga » is feminine. Example: A minha amiga é simpática.",
+      "source": {
+        "entry": "pt:amiga:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=amiga",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:amigo:noun#gender",
       "owner": "COSYdata",
       "lang": "pt",
@@ -914,6 +960,52 @@
       "tags": [
         "clothing",
         "everyday_wear"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:animal-de-estimacao:noun#gender",
+      "owner": "COSYdata",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "animal de estimação",
+        "emoji": "🐾",
+        "transcription": "/ɐ.niˈmal dɨ ɨʃ.ti.mɐˈsɐ̃w̃/",
+        "definition": "um animal que vive com uma pessoa",
+        "example": "Tenho um animal de estimação."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« animal de estimação » is masculine. Example: Tenho um animal de estimação.",
+      "source": {
+        "entry": "pt:animal-de-estimacao:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/pt/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=animal%20de%20estima%C3%A7%C3%A3o",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "animals",
+        "general"
       ]
     },
     {

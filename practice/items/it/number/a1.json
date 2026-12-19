@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A1",
-  "count": 660,
+  "count": 664,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -919,6 +919,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:amica:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "amica",
+        "emoji": "👩",
+        "transcription": "/aˈmi.ka/",
+        "definition": "una persona con cui si ha affetto e fiducia"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« amica » has a singular and a plural: « amiche ». Example: La mia amica è simpatica.",
+      "source": {
+        "entry": "it:amica:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=amica"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:amico:noun#number",
       "owner": "COSYdata",
       "lang": "it",
@@ -1055,6 +1103,54 @@
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=anatra"
+      },
+      "tags": [
+        "animals",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:animale-domestico:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "animale domestico",
+        "emoji": "🐾",
+        "transcription": "/a.niˈma.le doˈmɛ.sti.ko/",
+        "definition": "un animale che vive con una persona"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« animale domestico » has a singular and a plural: « animali domestici ». Example: Ho un animale domestico.",
+      "source": {
+        "entry": "it:animale-domestico:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=animale%20domestico"
       },
       "tags": [
         "animals",
@@ -10155,6 +10251,102 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:fidanzata:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "fidanzata",
+        "emoji": "👩",
+        "transcription": "/fi.danˈtsa.ta/",
+        "definition": "una donna con cui si ha una relazione amorosa"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« fidanzata » has a singular and a plural: « fidanzate ». Example: Ho una fidanzata.",
+      "source": {
+        "entry": "it:fidanzata:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=fidanzata"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:fidanzato:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "fidanzato",
+        "emoji": "💑",
+        "transcription": "/fi.dan.ˈtsa.to/",
+        "definition": "La persona con cui si ha una relazione amorosa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« fidanzato » has a singular and a plural: « fidanzati ». Example: Il mio fidanzato abita a Milano.",
+      "source": {
+        "entry": "it:fidanzato:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=fidanzato"
+      },
+      "tags": [
+        "family",
+        "general"
       ]
     },
     {

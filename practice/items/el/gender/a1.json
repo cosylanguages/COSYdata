@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "A1",
-  "count": 550,
+  "count": 553,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -6161,6 +6161,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:fili-1:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "φίλη",
+        "emoji": "👩",
+        "definition": "γυναίκα με την οποία υπάρχει ερωτική σχέση",
+        "example": "Έχω μια φίλη."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« φίλη » is feminine. Example: Έχω μια φίλη.",
+      "source": {
+        "entry": "el:fili-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%86%CE%AF%CE%BB%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:fili:noun#gender",
       "owner": "COSYdata",
       "lang": "el",
@@ -6201,6 +6250,55 @@
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CF%86%CE%AF%CE%BB%CE%B7",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:filos-1:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "φίλος",
+        "emoji": "👨",
+        "definition": "άνδρας με τον οποίο υπάρχει ερωτική σχέση",
+        "example": "Έχω έναν φίλο."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« φίλος » is masculine. Example: Έχω έναν φίλο.",
+      "source": {
+        "entry": "el:filos-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%86%CE%AF%CE%BB%CE%BF%CF%82",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
       },
       "tags": [
@@ -10350,6 +10448,55 @@
       },
       "tags": [
         "objects",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:katoikidio:noun#gender",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "κατοικίδιο",
+        "emoji": "🐾",
+        "definition": "ζώο που ζει στο σπίτι με ανθρώπους",
+        "example": "Έχω ένα κατοικίδιο."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« κατοικίδιο » is neuter. Example: Έχω ένα κατοικίδιο.",
+      "source": {
+        "entry": "el:katoikidio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CF%84%CE%BF%CE%B9%CE%BA%CE%AF%CE%B4%CE%B9%CE%BF",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "animals",
         "general"
       ]
     },

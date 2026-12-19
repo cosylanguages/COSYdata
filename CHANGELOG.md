@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- A1 Week 1 Lesson 3 vocabulary: added family, mother, father, son, daughter, brother, sister, wife, husband, friend, boyfriend, girlfriend, cat, dog and pet across all 14 languages, linked them to the COSYplatform W1 L3 lesson, moved four A2 family/pet entries to A1, and added five family antonym pairs.
 - A1 Week 1 Lesson 2 vocabulary: added man, woman, boy, girl, thing, person, what, who, no problem and nice to meet you across all 14 languages, linked to the COSYplatform W1 L2 lesson, moved five A2 cash/thing entries to A1, and added man/woman and boy/girl antonym pairs.
 - A1 Week 1 Lesson 1 cards: added A1 definitions, three short examples per card, reciprocal antonyms (hello/goodbye, yes/no, thank you/you're welcome, cash/card) and additional synonym links across all 14 languages.
 - A1 Week 1 Lesson 1 vocabulary: linked the 11 greetings and café words in all 14 languages to the COSYplatform A1 W1 L1 lesson, added 32 missing A1 entries, moved 8 cash/card entries from A2 to A1, and added synonym links for hello, goodbye, thank you, yes and no.

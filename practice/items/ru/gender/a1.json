@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.gender",
   "level": "A1",
-  "count": 511,
+  "count": 512,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -12508,6 +12508,51 @@
       },
       "tags": [
         "education",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:pitomets:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "питомец",
+        "emoji": "🐾",
+        "definition": "домашнее животное",
+        "example": "У меня есть питомец."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« питомец » is masculine. Example: У меня есть питомец.",
+      "source": {
+        "entry": "ru:pitomets:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D0%B5%D1%86",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "animals",
         "general"
       ]
     },

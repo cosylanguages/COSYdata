@@ -4,7 +4,7 @@
   "lang": "cv",
   "facet": "word.number",
   "level": "A1",
-  "count": 237,
+  "count": 241,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3063,6 +3063,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:kachcha:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "каччӑ",
+        "emoji": "👨",
+        "definition": "юрату хутшӑнӑвӗ пур ҫамрӑк арçын"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« каччӑ » has a singular and a plural: « каччӑсем ». Example: Манӑн каччӑ пур.",
+      "source": {
+        "entry": "cv:kachcha:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D0%B0%D1%87%D1%87%D3%91"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:kaiak:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -4285,6 +4332,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:kher-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "хӗр",
+        "emoji": "👩",
+        "definition": "юрату хутшӑнӑвӗ пур ҫамрӑк хӗрарӑм"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« хӗр » has a singular and a plural: « хӗрсем ». Example: Манӑн хӗр пур.",
+      "source": {
+        "entry": "cv:kher-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%85%D3%97%D1%80"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:kher:noun#number",
       "owner": "COSYdata",
       "lang": "cv",
@@ -4703,6 +4797,53 @@
       },
       "tags": [
         "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:kil-ti-vylah:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "килти выльӑх",
+        "emoji": "🐾",
+        "definition": "ҫынпа пӗрле килте пурӑнакан чӗрчун"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« килти выльӑх » has a singular and a plural: « килти выльӑхсем ». Example: Манӑн килти выльӑх пур.",
+      "source": {
+        "entry": "cv:kil-ti-vylah:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BA%D0%B8%D0%BB%D1%82%D0%B8%20%D0%B2%D1%8B%D0%BB%D1%8C%D3%91%D1%85"
+      },
+      "tags": [
+        "animals",
         "general"
       ]
     },
@@ -10435,6 +10576,53 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:yamak:noun#number",
+      "owner": "COSYdata",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "йӑмӑк",
+        "emoji": "👧",
+        "definition": "кӗҫӗн хӗр тӑван"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« йӑмӑк » has a singular and a plural: « йӑмӑксем ». Example: Йӑмӑк шкулта вӗренет.",
+      "source": {
+        "entry": "cv:yamak:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/cv/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B9%D3%91%D0%BC%D3%91%D0%BA"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {

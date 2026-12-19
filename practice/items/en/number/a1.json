@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "A1",
-  "count": 924,
+  "count": 925,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -27486,6 +27486,54 @@
       "tags": [
         "family",
         "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:pet:noun#number",
+      "owner": "COSYdata",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "pet",
+        "emoji": "🐾",
+        "transcription": "/pet/",
+        "definition": "An animal that you keep in your home for companionship."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« pet » has a singular and a plural: « pets ». Example: She plays with her pet cat every day.",
+      "source": {
+        "entry": "en:pet:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/en/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=pet"
+      },
+      "tags": [
+        "animals",
+        "general"
       ]
     },
     {

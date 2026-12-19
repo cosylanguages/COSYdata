@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "A1",
-  "count": 420,
+  "count": 423,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5380,6 +5380,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:freund-1:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Freund",
+        "emoji": "👨",
+        "transcription": "/fʁɔʏnt/",
+        "definition": "ein Mann, mit dem man eine Liebesbeziehung hat",
+        "example": "Ich habe einen Freund."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Freund » is masculine. Example: Ich habe einen Freund.",
+      "source": {
+        "entry": "de:freund-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Freund",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:freund:noun#gender",
       "owner": "COSYdata",
       "lang": "de",
@@ -5422,6 +5468,52 @@
       "tags": [
         "family",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:freundin-1:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Freundin",
+        "emoji": "👩",
+        "transcription": "/ˈfʁɔʏndɪn/",
+        "definition": "eine Frau, mit der man eine Liebesbeziehung hat",
+        "example": "Ich habe eine Freundin."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Freundin » is feminine. Example: Ich habe eine Freundin.",
+      "source": {
+        "entry": "de:freundin-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Freundin",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -6844,6 +6936,52 @@
       },
       "tags": [
         "education",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:haustier:noun#gender",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Haustier",
+        "emoji": "🐾",
+        "transcription": "/ˈhaʊ̯sˌtiːɐ̯/",
+        "definition": "ein Tier, das bei Menschen zu Hause lebt",
+        "example": "Ich habe ein Haustier."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Haustier » is neuter. Example: Ich habe ein Haustier.",
+      "source": {
+        "entry": "de:haustier:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Haustier",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "animals",
         "general"
       ]
     },

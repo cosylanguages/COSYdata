@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.number",
   "level": "A1",
-  "count": 455,
+  "count": 457,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -676,6 +676,54 @@
       "tags": [
         "education",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:amiga:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "amiga",
+        "emoji": "👩",
+        "transcription": "/aˈmi.ɣa/",
+        "definition": "una persona con la que se tiene afecto y confianza"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« amiga » has a singular and a plural: « amigas ». Example: Mi amiga es simpática.",
+      "source": {
+        "entry": "es:amiga:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=amiga"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -12335,6 +12383,54 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:mascota:noun#number",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "mascota",
+        "emoji": "🐾",
+        "transcription": "/masˈkota/",
+        "definition": "Animal que se tiene en casa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« mascota » has a singular and a plural: « mascotas ». Example: Mi mascota es un gato.",
+      "source": {
+        "entry": "es:mascota:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=mascota"
+      },
+      "tags": [
+        "animals",
+        "general"
       ]
     },
     {

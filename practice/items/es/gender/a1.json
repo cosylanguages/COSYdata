@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.gender",
   "level": "A1",
-  "count": 455,
+  "count": 457,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -648,6 +648,52 @@
       "tags": [
         "education",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:amiga:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "amiga",
+        "emoji": "👩",
+        "transcription": "/aˈmi.ɣa/",
+        "definition": "una persona con la que se tiene afecto y confianza",
+        "example": "Mi amiga es simpática."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« amiga » is feminine (la amiga). Example: Mi amiga es simpática.",
+      "source": {
+        "entry": "es:amiga:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=amiga",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -11821,6 +11867,52 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:mascota:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "mascota",
+        "emoji": "🐾",
+        "transcription": "/masˈkota/",
+        "definition": "Animal que se tiene en casa.",
+        "example": "Mi mascota es un gato."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« mascota » is feminine (la mascota). Example: Mi mascota es un gato.",
+      "source": {
+        "entry": "es:mascota:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=mascota",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "animals",
+        "general"
       ]
     },
     {

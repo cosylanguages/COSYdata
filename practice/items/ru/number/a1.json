@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "A1",
-  "count": 522,
+  "count": 523,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -13534,6 +13534,53 @@
       },
       "tags": [
         "education",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:pitomets:noun#number",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "питомец",
+        "emoji": "🐾",
+        "definition": "домашнее животное"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« питомец » has a singular and a plural: « питомцы ». Example: У меня есть питомец.",
+      "source": {
+        "entry": "ru:pitomets:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%B8%D1%82%D0%BE%D0%BC%D0%B5%D1%86"
+      },
+      "tags": [
+        "animals",
         "general"
       ]
     },
