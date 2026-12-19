@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "A1",
-  "count": 852,
+  "count": 855,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -908,6 +908,54 @@
       "tags": [
         "Temps & Calendrier",
         "Périodes"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:animal-de-compagnie:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "animal de compagnie",
+        "emoji": "🐾",
+        "transcription": "/a.ni.mal də kɔ̃.pa.ɲi/",
+        "definition": "un animal qui vit avec une personne"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« animal de compagnie » has a singular and a plural: « animaux de compagnie ». Example: J'ai un animal de compagnie.",
+      "source": {
+        "entry": "fr:animal-de-compagnie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=animal%20de%20compagnie"
+      },
+      "tags": [
+        "animals",
+        "general"
       ]
     },
     {
@@ -27779,6 +27827,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:petit-ami:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "petit ami",
+        "emoji": "👨",
+        "transcription": "/pə.ti a.mi/",
+        "definition": "un homme avec qui on a une relation amoureuse"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« petit ami » has a singular and a plural: « petits amis ». Example: J'ai un petit ami.",
+      "source": {
+        "entry": "fr:petit-ami:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=petit%20ami"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:petit-dejeuner:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -27870,6 +27966,54 @@
       "tags": [
         "Logement & Maison",
         "Meubles"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:petite-amie:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "petite amie",
+        "emoji": "👩",
+        "transcription": "/pə.tit a.mi/",
+        "definition": "une femme avec qui on a une relation amoureuse"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« petite amie » has a singular and a plural: « petites amies ». Example: J'ai une petite amie.",
+      "source": {
+        "entry": "fr:petite-amie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=petite%20amie"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {

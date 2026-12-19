@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.definite",
   "level": "A1",
-  "count": 687,
+  "count": 689,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -16933,6 +16933,46 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:petit-ami:noun#article:definite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.article.definite",
+      "format": "choice",
+      "prompt": "Choose the definite article.",
+      "stimulus": {
+        "text": "___ petit ami",
+        "emoji": "👨",
+        "transcription": "/pə.ti a.mi/",
+        "definition": "un homme avec qui on a une relation amoureuse"
+      },
+      "options": [
+        {
+          "value": "le",
+          "label": "le"
+        },
+        {
+          "value": "la",
+          "label": "la"
+        }
+      ],
+      "answer": "le",
+      "explain": "« petit ami » is masculine, so « le petit ami ». Example: J'ai un petit ami.",
+      "source": {
+        "entry": "fr:petit-ami:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=petit%20ami"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:petit-dejeuner:noun#article:definite",
       "owner": "COSYdata",
       "lang": "fr",
@@ -17008,6 +17048,46 @@
       "tags": [
         "Logement & Maison",
         "Meubles"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:petite-amie:noun#article:definite",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.article.definite",
+      "format": "choice",
+      "prompt": "Choose the definite article.",
+      "stimulus": {
+        "text": "___ petite amie",
+        "emoji": "👩",
+        "transcription": "/pə.tit a.mi/",
+        "definition": "une femme avec qui on a une relation amoureuse"
+      },
+      "options": [
+        {
+          "value": "le",
+          "label": "le"
+        },
+        {
+          "value": "la",
+          "label": "la"
+        }
+      ],
+      "answer": "la",
+      "explain": "« petite amie » is feminine, so « la petite amie ». Example: J'ai une petite amie.",
+      "source": {
+        "entry": "fr:petite-amie:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=petite%20amie"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {

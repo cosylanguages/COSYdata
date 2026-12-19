@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A1",
-  "count": 550,
+  "count": 553,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5909,6 +5909,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:fili-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "φίλη",
+        "emoji": "👩",
+        "definition": "γυναίκα με την οποία υπάρχει ερωτική σχέση"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« φίλη » has a singular and a plural: « φίλες ». Example: Έχω μια φίλη.",
+      "source": {
+        "entry": "el:fili-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%86%CE%AF%CE%BB%CE%B7"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:fili:noun#number",
       "owner": "COSYdata",
       "lang": "el",
@@ -5948,6 +5995,53 @@
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CF%86%CE%AF%CE%BB%CE%B7"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:filos-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "φίλος",
+        "emoji": "👨",
+        "definition": "άνδρας με τον οποίο υπάρχει ερωτική σχέση"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« φίλος » has a singular and a plural: « φίλοι ». Example: Έχω έναν φίλο.",
+      "source": {
+        "entry": "el:filos-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%86%CE%AF%CE%BB%CE%BF%CF%82"
       },
       "tags": [
         "family",
@@ -9926,6 +10020,53 @@
       },
       "tags": [
         "objects",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:katoikidio:noun#number",
+      "owner": "COSYdata",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "κατοικίδιο",
+        "emoji": "🐾",
+        "definition": "ζώο που ζει στο σπίτι με ανθρώπους"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« κατοικίδιο » has a singular and a plural: « κατοικίδια ». Example: Έχω ένα κατοικίδιο.",
+      "source": {
+        "entry": "el:katoikidio:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/el/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CF%84%CE%BF%CE%B9%CE%BA%CE%AF%CE%B4%CE%B9%CE%BF"
+      },
+      "tags": [
+        "animals",
         "general"
       ]
     },

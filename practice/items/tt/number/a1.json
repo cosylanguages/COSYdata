@@ -4,7 +4,7 @@
   "lang": "tt",
   "facet": "word.number",
   "level": "A1",
-  "count": 472,
+  "count": 475,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5174,6 +5174,53 @@
       "tags": [
         "society",
         "community"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:eget:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "егет",
+        "emoji": "👨",
+        "definition": "мәхәббәт мөнәсәбәте булган яшь ир"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« егет » has a singular and a plural: « егетләр ». Example: Минем егетем бар.",
+      "source": {
+        "entry": "tt:eget:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B5%D0%B3%D0%B5%D1%82"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -12083,6 +12130,53 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:kyz-1:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "кыз",
+        "emoji": "👩",
+        "definition": "мәхәббәт мөнәсәбәте булган яшь хатын"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« кыз » has a singular and a plural: « кызлар ». Example: Минем кызым бар.",
+      "source": {
+        "entry": "tt:kyz-1:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BA%D1%8B%D0%B7"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {
@@ -21294,6 +21388,53 @@
       },
       "tags": [
         "nature",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:yort-khayvany:noun#number",
+      "owner": "COSYdata",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "йорт хайваны",
+        "emoji": "🐾",
+        "definition": "өйдә кешеләр белән яшәүче хайван"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« йорт хайваны » has a singular and a plural: « йорт хайваннары ». Example: Минем йорт хайваным бар.",
+      "source": {
+        "entry": "tt:yort-khayvany:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/tt/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B9%D0%BE%D1%80%D1%82%20%D1%85%D0%B0%D0%B9%D0%B2%D0%B0%D0%BD%D1%8B"
+      },
+      "tags": [
+        "animals",
         "general"
       ]
     },

@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "A1",
-  "count": 660,
+  "count": 664,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -881,6 +881,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:amica:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "amica",
+        "emoji": "👩",
+        "transcription": "/aˈmi.ka/",
+        "definition": "una persona con cui si ha affetto e fiducia",
+        "example": "La mia amica è simpatica."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« amica » is feminine (la amica). Example: La mia amica è simpatica.",
+      "source": {
+        "entry": "it:amica:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=amica",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:amico:noun#gender",
       "owner": "COSYdata",
       "lang": "it",
@@ -1010,6 +1056,52 @@
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=anatra",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "animals",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:animale-domestico:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "animale domestico",
+        "emoji": "🐾",
+        "transcription": "/a.niˈma.le doˈmɛ.sti.ko/",
+        "definition": "un animale che vive con una persona",
+        "example": "Ho un animale domestico."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« animale domestico » is masculine (l'animale domestico). Example: Ho un animale domestico.",
+      "source": {
+        "entry": "it:animale-domestico:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/animals.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=animale%20domestico",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
       },
       "tags": [
@@ -9731,6 +9823,98 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:fidanzata:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "fidanzata",
+        "emoji": "👩",
+        "transcription": "/fi.danˈtsa.ta/",
+        "definition": "una donna con cui si ha una relazione amorosa",
+        "example": "Ho una fidanzata."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« fidanzata » is feminine (la fidanzata). Example: Ho una fidanzata.",
+      "source": {
+        "entry": "it:fidanzata:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=fidanzata",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:fidanzato:noun#gender",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "fidanzato",
+        "emoji": "💑",
+        "transcription": "/fi.dan.ˈtsa.to/",
+        "definition": "La persona con cui si ha una relazione amorosa.",
+        "example": "Il mio fidanzato abita a Milano."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« fidanzato » is masculine. Example: Il mio fidanzato abita a Milano.",
+      "source": {
+        "entry": "it:fidanzato:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=fidanzato",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "family",
+        "general"
       ]
     },
     {
