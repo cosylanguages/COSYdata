@@ -4,7 +4,7 @@
   "lang": "hy",
   "facet": "word.number",
   "level": "A1",
-  "count": 449,
+  "count": 450,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -8743,6 +8743,53 @@
       "tags": [
         "weather",
         "seasons_atmosphere"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:kankhik:noun#number",
+      "owner": "COSYdata",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "կանխիկ",
+        "emoji": "💵",
+        "definition": "Դրամ թղթադրամներով և մետաղադրամներով։"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« կանխիկ » is uncountable, so it is used in the singular only. Example: Վճարեցի կանխիկ։",
+      "source": {
+        "entry": "hy:kankhik:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/hy/a1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%AF%D5%A1%D5%B6%D5%AD%D5%AB%D5%AF"
+      },
+      "tags": [
+        "shopping",
+        "money_currency"
       ]
     },
     {

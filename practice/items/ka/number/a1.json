@@ -4,7 +4,7 @@
   "lang": "ka",
   "facet": "word.number",
   "level": "A1",
-  "count": 590,
+  "count": 591,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -14130,6 +14130,53 @@
       "tags": [
         "weather",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:naghdi-puli:noun#number",
+      "owner": "COSYdata",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ნაღდი ფული",
+        "emoji": "💵",
+        "definition": "ქაღალდისა და ლითონის ფული."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ნაღდი ფული » is uncountable, so it is used in the singular only. Example: ნაღდი ფული ყოველთვის თან მაქვს.",
+      "source": {
+        "entry": "ka:naghdi-puli:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ka/a1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9C%E1%83%90%E1%83%A6%E1%83%93%E1%83%98%20%E1%83%A4%E1%83%A3%E1%83%9A%E1%83%98"
+      },
+      "tags": [
+        "money",
+        "payments"
       ]
     },
     {

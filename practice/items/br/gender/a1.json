@@ -4,7 +4,7 @@
   "lang": "br",
   "facet": "word.gender",
   "level": "A1",
-  "count": 148,
+  "count": 149,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2946,6 +2946,52 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:kartenn:noun#gender",
+      "owner": "COSYdata",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "kartenn",
+        "emoji": "💳",
+        "transcription": "/ˈkartɛn/",
+        "definition": "Tamm kartoñs pe plastik a servij da baeañ.",
+        "example": "Paeañ a ran gant ar gartenn."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« kartenn » is feminine. Example: Paeañ a ran gant ar gartenn.",
+      "source": {
+        "entry": "br:kartenn:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/br/a1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=kartenn",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/br/genre/"
+      },
+      "tags": [
+        "shopping",
+        "money_currency"
       ]
     },
     {

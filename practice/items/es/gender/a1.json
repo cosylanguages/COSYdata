@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.gender",
   "level": "A1",
-  "count": 454,
+  "count": 455,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5752,6 +5752,52 @@
       "tags": [
         "housing",
         "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:efectivo:noun#gender",
+      "owner": "COSYdata",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "efectivo",
+        "emoji": "💵",
+        "transcription": "/e.fekˈti.βo/",
+        "definition": "Dinero en billetes y monedas.",
+        "example": "Pagué en efectivo."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« efectivo » is masculine. Example: Pagué en efectivo.",
+      "source": {
+        "entry": "es:efectivo:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/es/a1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=efectivo",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "shopping",
+        "money_currency"
       ]
     },
     {

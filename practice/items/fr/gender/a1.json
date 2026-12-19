@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "A1",
-  "count": 851,
+  "count": 852,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -12796,6 +12796,52 @@
       "tags": [
         "Logement & Maison",
         "Pièces et espaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:especes:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "espèces",
+        "emoji": "💵",
+        "transcription": "/ɛs.pɛs/",
+        "definition": "Monnaie en pièces et billets d'argent.",
+        "example": "Je paye mon café en espèces."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« espèces » is feminine (les espèces). Example: Je paye mon café en espèces.",
+      "source": {
+        "entry": "fr:especes:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=esp%C3%A8ces",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Achats & Commerces",
+        "Monnaie et devises"
       ]
     },
     {

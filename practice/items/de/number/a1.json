@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "A1",
-  "count": 442,
+  "count": 444,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1729,6 +1729,54 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:bargeld:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Bargeld",
+        "emoji": "💵",
+        "transcription": "/ˈbaːɐ̯ˌɡɛlt/",
+        "definition": "Geld in Form von Scheinen und Münzen."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« Bargeld » is uncountable, so it is used in the singular only. Example: Ich bezahle lieber mit Bargeld.",
+      "source": {
+        "entry": "de:bargeld:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Bargeld"
+      },
+      "tags": [
+        "money",
+        "banking"
       ]
     },
     {
@@ -9682,6 +9730,54 @@
       "tags": [
         "geography",
         "nationalities_languages"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:karte:noun#number",
+      "owner": "COSYdata",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Karte",
+        "emoji": "💳",
+        "transcription": "/ˈkaʁtə/",
+        "definition": "Ein Zahlungsmittel aus Plastik."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Karte » has a singular and a plural: « Karten ». Example: Die Karte wurde nicht akzeptiert.",
+      "source": {
+        "entry": "de:karte:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/de/a1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Karte"
+      },
+      "tags": [
+        "money",
+        "payments"
       ]
     },
     {
