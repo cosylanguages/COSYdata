@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- A1 Week 1 Lesson 1 cards: added A1 definitions, three short examples per card, reciprocal antonyms (hello/goodbye, yes/no, thank you/you're welcome, cash/card) and additional synonym links across all 14 languages.
 - A1 Week 1 Lesson 1 vocabulary: linked the 11 greetings and café words in all 14 languages to the COSYplatform A1 W1 L1 lesson, added 32 missing A1 entries, moved 8 cash/card entries from A2 to A1, and added synonym links for hello, goodbye, thank you, yes and no.
 
 - A1 core list re-check: added 16 missing A1 entries (de 1, es 1, pt 1, ru 2, el 2, ka 3, hy 2, br 2, ba 1) and moved 3 entries from A2 to A1 (`es:estacion:noun`, `pt:estacao:noun`, `ba:yort:noun`); open items in `reports/needs-review/a1-core-list-recheck-2026-12-18.md`.
