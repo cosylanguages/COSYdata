@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "A1",
-  "count": 851,
+  "count": 852,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -13358,6 +13358,54 @@
       "tags": [
         "Logement & Maison",
         "Pièces et espaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:especes:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "espèces",
+        "emoji": "💵",
+        "transcription": "/ɛs.pɛs/",
+        "definition": "Monnaie en pièces et billets d'argent."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« espèces » is plural only (pluralia tantum). For one item, say « un billet en espèces ». Example: Je paye mon café en espèces.",
+      "source": {
+        "entry": "fr:especes:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=esp%C3%A8ces"
+      },
+      "tags": [
+        "Achats & Commerces",
+        "Monnaie et devises"
       ]
     },
     {

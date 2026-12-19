@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.gender",
   "level": "A1",
-  "count": 509,
+  "count": 510,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -901,6 +901,51 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:bankovskaya-karta:noun#gender",
+      "owner": "COSYdata",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "банковская карта",
+        "emoji": "💳",
+        "definition": "Пластиковая карта для оплаты.",
+        "example": "Я плачу банковской картой."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« банковская карта » is feminine. Example: Я плачу банковской картой.",
+      "source": {
+        "entry": "ru:bankovskaya-karta:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/ru/a1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B1%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "money",
+        "banking"
       ]
     },
     {

@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A1",
-  "count": 658,
+  "count": 659,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -7237,6 +7237,54 @@
       "tags": [
         "work",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:contanti:noun#number",
+      "owner": "COSYdata",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "contanti",
+        "emoji": "💵",
+        "transcription": "/konˈtan.ti/",
+        "definition": "Denaro in monete e banconote usabile direttamente."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« contanti » is plural only (pluralia tantum). For one item, say « una banconota ». Example: Pago la spesa al supermercato in contanti.",
+      "source": {
+        "entry": "it:contanti:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/it/a1/shopping.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=contanti"
+      },
+      "tags": [
+        "money",
+        "payments"
       ]
     },
     {
