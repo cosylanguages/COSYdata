@@ -96,9 +96,34 @@ An item id is the vocabulary entry id plus a facet path:
 ```
 fr:chat:noun#gender
 fr:content:adjective#agreement:fs
-fr:avoir:verb#conjugation:present:1s
+fr:parler:verb#conjugation:indicatif-present
+ru:chitat:verb#conjugation:pres
 fr:avoir-besoin-de:phrase#collocation
 ```
+
+The facet path follows the registry facet id (`taxonomy/practice-facets.json`): drop the domain prefix
+(`word.`, `form.` or `skill.`) and turn the remaining dots into colons.
+
+| Registry facet | Id suffix |
+|---|---|
+| `word.gender` | `#gender` |
+| `word.article.definite` | `#article:definite` |
+| `word.vocab.recognize` | `#vocab:recognize` |
+| `form.conjugation` | `#conjugation:<tense>` |
+| `form.declension` | `#declension:<case>` |
+
+A facet may add a detail after its path. Rules for the details in use:
+
+- Agreement: the gender and number of the form, for example `agreement:fs`.
+- Conjugation: the tense key of the language's own verb dataset (`shared/data/verbs-<lang>.json`),
+  lower-cased with underscores turned into hyphens: `indicatif_present` becomes `indicatif-present`,
+  `pres` stays `pres`. Tense keys belong to one language and are not shared between languages, so the
+  same tense can have a different key in French and in Italian. A person is not part of the id: one
+  card drills one verb in one tense.
+- Declension: the case name.
+
+`scripts/validate-practice.cjs` checks that every published item id follows its registry facet and that
+the id's entry part equals `source.entry`.
 
 The entry id is the stable anchor. COSYdata already publishes it, and COSYtools' conjugation and
 declension data can point at it, so one word has one identity in every surface. The same id is the
