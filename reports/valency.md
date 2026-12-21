@@ -1,6 +1,6 @@
 # Valency audit
 
-Generated: 2026-12-20
+Generated: 2026-12-21
 
 Entries with `valency`: **6185**
 Entries with a complement-taking transitivity but no `valency`: **818** (report-only)
