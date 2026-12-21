@@ -108,6 +108,13 @@ function validateIndex(body, rel, facetById, indexByPath) {
   indexByPath.set(rel, body);
 }
 
+// The item id suffix follows the registry facet id: drop the domain prefix and turn dots into
+// colons ("word.article.definite" -> "article:definite"). A facet may add a detail after it
+// ("agreement:fs"). docs/practice.md ("Item identity") states the rule.
+function facetPathFor(facetId) {
+  return facetId.replace(/^(word|form|skill)\./, '').replace(/\./g, ':');
+}
+
 function validateFeedFile(body, rel, facetById, validateFeed, validateItem, seenIds) {
   if (!validateFeed(body)) {
     for (const error of validateFeed.errors) fail(`${rel}${error.instancePath}: ${error.message}`);
@@ -128,6 +135,12 @@ function validateFeedFile(body, rel, facetById, validateFeed, validateItem, seen
     if (item.lang !== body.lang) fail(`${rel} ${item.id}: lang ${item.lang} but feed lang ${body.lang}`);
     if (item.facet !== body.facet) fail(`${rel} ${item.id}: facet ${item.facet} but feed facet ${body.facet}`);
     if (item.level !== body.level) fail(`${rel} ${item.id}: level ${item.level} but feed level ${body.level}`);
+    const [idEntry, idFacetPath = ''] = item.id.split('#');
+    const expectedPath = facetPathFor(body.facet);
+    if (idFacetPath !== expectedPath && !idFacetPath.startsWith(`${expectedPath}:`)) {
+      fail(`${rel} ${item.id}: id facet path "${idFacetPath}" does not follow registry facet ${body.facet} (expected "${expectedPath}", optionally followed by ":detail")`);
+    }
+    if (idEntry !== item.source.entry) fail(`${rel} ${item.id}: id entry ${idEntry} but source entry ${item.source.entry}`);
     if (seenIds.has(item.id)) fail(`${rel} ${item.id}: duplicate item id`);
     seenIds.add(item.id);
 
