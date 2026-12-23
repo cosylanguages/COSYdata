@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "A1",
-  "count": 855,
+  "count": 859,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -95,6 +95,52 @@
       "tags": [
         "Vocabulaire général",
         "Objets courants"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:actrice:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "actrice",
+        "emoji": "🎭",
+        "transcription": "/ak.tʁis/",
+        "definition": "Une femme qui joue dans un film ou au théâtre.",
+        "example": "L'actrice est très connue."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« actrice » is feminine (l'actrice). Example: L'actrice est très connue.",
+      "source": {
+        "entry": "fr:actrice:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=actrice",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
       ]
     },
     {
@@ -6292,6 +6338,52 @@
       "tags": [
         "Vêtements",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:chanteuse:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "chanteuse",
+        "emoji": "🎙️",
+        "transcription": "/ʃɑ̃.tøz/",
+        "definition": "Une femme qui chante.",
+        "example": "La chanteuse chante sur la scène."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« chanteuse » is feminine (la chanteuse). Example: La chanteuse chante sur la scène.",
+      "source": {
+        "entry": "fr:chanteuse:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=chanteuse",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
       ]
     },
     {
@@ -28478,6 +28570,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:policiere:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "policière",
+        "emoji": "🚓",
+        "transcription": "/pɔ.li.sjɛʁ/",
+        "definition": "Une femme qui protège les gens.",
+        "example": "La policière aide la dame dans la rue."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« policière » is feminine (la policière). Example: La policière aide la dame dans la rue.",
+      "source": {
+        "entry": "fr:policiere:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=polici%C3%A8re",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:pomme-de-terre:noun#gender",
       "owner": "COSYdata",
       "lang": "fr",
@@ -37501,6 +37639,52 @@
       "tags": [
         "Achats & Commerces",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:vendeuse:noun#gender",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "vendeuse",
+        "emoji": "🏬",
+        "transcription": "/vɑ̃.døz/",
+        "definition": "Une femme qui vend des choses dans un magasin.",
+        "example": "La vendeuse plie les chemises."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« vendeuse » is feminine (la vendeuse). Example: La vendeuse plie les chemises.",
+      "source": {
+        "entry": "fr:vendeuse:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=vendeuse",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
       ]
     },
     {

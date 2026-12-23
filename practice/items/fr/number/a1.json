@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "A1",
-  "count": 855,
+  "count": 859,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -99,6 +99,54 @@
       "tags": [
         "Vocabulaire général",
         "Objets courants"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:actrice:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "actrice",
+        "emoji": "🎭",
+        "transcription": "/ak.tʁis/",
+        "definition": "Une femme qui joue dans un film ou au théâtre."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« actrice » has a singular and a plural: « actrices ». Example: L'actrice est très connue.",
+      "source": {
+        "entry": "fr:actrice:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=actrice"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
       ]
     },
     {
@@ -6568,6 +6616,54 @@
       "tags": [
         "Vêtements",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:chanteuse:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "chanteuse",
+        "emoji": "🎙️",
+        "transcription": "/ʃɑ̃.tøz/",
+        "definition": "Une femme qui chante."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« chanteuse » has a singular and a plural: « chanteuses ». Example: La chanteuse chante sur la scène.",
+      "source": {
+        "entry": "fr:chanteuse:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=chanteuse"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
       ]
     },
     {
@@ -29728,6 +29824,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:policiere:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "policière",
+        "emoji": "🚓",
+        "transcription": "/pɔ.li.sjɛʁ/",
+        "definition": "Une femme qui protège les gens."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« policière » has a singular and a plural: « policières ». Example: La policière aide la dame dans la rue.",
+      "source": {
+        "entry": "fr:policiere:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=polici%C3%A8re"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:pomme-de-terre:noun#number",
       "owner": "COSYdata",
       "lang": "fr",
@@ -39147,6 +39291,54 @@
       "tags": [
         "Achats & Commerces",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:vendeuse:noun#number",
+      "owner": "COSYdata",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "vendeuse",
+        "emoji": "🏬",
+        "transcription": "/vɑ̃.døz/",
+        "definition": "Une femme qui vend des choses dans un magasin."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« vendeuse » has a singular and a plural: « vendeuses ». Example: La vendeuse plie les chemises.",
+      "source": {
+        "entry": "fr:vendeuse:noun",
+        "repo": "COSYdata",
+        "path": "vocabulary/fr/a1/work.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=vendeuse"
+      },
+      "tags": [
+        "work",
+        "professions_jobs"
       ]
     },
     {
