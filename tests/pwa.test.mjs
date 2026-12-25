@@ -22,7 +22,7 @@ const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'));
 test('every language has a complete installable manifest', () => {
   for (const entry of DICTIONARIES) {
     const manifest = readJson(path.join(langDir(entry.code), 'manifest.webmanifest'));
-    assert.equal(manifest.name, `COSYdata Pocket: ${entry.title.replace(/\s*—\s*COSYdata$/, '').trim()}`, `${entry.code}: name`);
+    assert.equal(manifest.name, `COSYdictionary Pocket: ${entry.title.replace(/\s*—\s*COSYdictionary$/, '').trim()}`, `${entry.code}: name`);
     assert.equal(manifest.short_name, `COSY ${entry.code.toUpperCase()}`, `${entry.code}: short_name`);
     assert.equal(manifest.lang, entry.code, `${entry.code}: lang`);
     assert.equal(manifest.start_url, './index.html', `${entry.code}: start_url`);

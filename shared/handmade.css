@@ -1,8 +1,8 @@
 /*
-  COSYdata — local layer that keeps the pages inside the COSYlanguages design
+  COSYdictionary — local layer that keeps the pages inside the COSYlanguages design
   system. The ecosystem tokens, the shared component CSS and the vendored
   chrome do the visual work; this file only supplies the global element
-  defaults the page-level stylesheets expect and the few COSYdata-only
+  defaults the page-level stylesheets expect and the few COSYdictionary-only
   classes that have no other home.
 
   Keep this file small. Palette, radii and shadows belong to
@@ -74,7 +74,7 @@ textarea::placeholder {
   }
 }
 
-/* ── COSYdata-only classes ─────────────────────────────────────────────── */
+/* ── COSYdictionary-only classes ─────────────────────────────────────────────── */
 
 .dh-chip-code {
   display: inline-block;

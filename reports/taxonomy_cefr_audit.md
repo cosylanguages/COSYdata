@@ -1,7 +1,7 @@
 # CEFR Taxonomy & Level Alignment Comparative Audit
 
 ## Executive Summary
-This audit provides a comprehensive comparison of all taxonomy specifications across the COSYlanguages ecosystem (`COSYdata`, `COSYplatform`, `COSYlanguages`, `COSYtools`, `COSYmanuals`, `COSYevents`, and `COSYgames`). It evaluates master taxonomy files (`taxonomy/themes.json`, `taxonomy/levels.json`, `taxonomy/tracks.json`, `taxonomy/crosswalk-themes.json`, `taxonomy/languages.json`), schema files (`schemas/themes.json`, `schemas/vocabulary.schema.json`), runtime definitions (`shared/themes.json`), and live datasets.
+This audit provides a comprehensive comparison of all taxonomy specifications across the COSYlanguages ecosystem (`COSYdictionary`, `COSYplatform`, `COSYlanguages`, `COSYtools`, `COSYmanuals`, `COSYevents`, and `COSYgames`). It evaluates master taxonomy files (`taxonomy/themes.json`, `taxonomy/levels.json`, `taxonomy/tracks.json`, `taxonomy/crosswalk-themes.json`, `taxonomy/languages.json`), schema files (`schemas/themes.json`, `schemas/vocabulary.schema.json`), runtime definitions (`shared/themes.json`), and live datasets.
 
 ---
 
@@ -64,7 +64,7 @@ Evaluating the consistency between `taxonomy/themes.json`, `schemas/themes.json`
 
 To maintain a clean separation of concerns across the COSYlanguages ecosystem, taxonomy domains are assigned clear ownership across repositories:
 
-* **COSYdata (Vocabulary & Lexical Units):**
+* **COSYdictionary (Vocabulary & Lexical Units):**
   - **Owned Domains:** `V01–V24` (Vocabulary Themes) and `LT01–LT04` (Lexical Types).
   - **Responsibilities:** Central repository for raw headword entries, phonetics, definitions, examples, search indexes, and functional phrase datasets (`functional-phrases/`).
   - **Boundary Rule:** Detailed grammar explanations or lesson curriculums are **not** stored here; instead, entries link to `COSYmanuals` or `COSYtools`.

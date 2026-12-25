@@ -1,4 +1,4 @@
-# Agent instructions for COSYdata
+# Agent instructions for COSYdictionary
 
 ## Repo facts
 - Vocabulary lives in `vocabulary/<lang>/<level>/*.json` (each file is a JSON array of entries). Levels: a1, a2, b1, b2, c1, c2. Languages: ba br cv de el en es fr hy it ka pt ru tt.
@@ -128,8 +128,8 @@ For policies, sources, domain rules, allowed forms, counting rules, and parity t
 - **Idiom definitions must not contain the headword**, and examples should contain it (or a natural inflected core). Check both before writing; `test:quality` only catches the "definition equals word" case.
 - **`npm run build:daily` refreshes every existing month, not just the default horizon.** After removing an entry, a plain run updates the older `daily/**/YYYY-MM.json` files and `validate` no longer fails with `entry no longer exists`. Do not widen `--from/--months` to reach old files: that creates months that never existed (400 of them, in one attempt). `--repair-from YYYY-MM-DD` only changes which days may be re-picked; leave it at the default in normal work.
 - **Verb and verb-prep calendars are own-level only.** `buildPools` publishes only entries whose `level` matches the band and drops the band when fewer than `minPool` own-level verbs exist. This removed lower-level cards such as `choose` (A1) from every verb band. Do not reintroduce a lower-level fallback; if a language needs more verb cards, add drillable verbs to COSYtools and refresh `shared/cosytools-verbs.json`.
-- **A new calendar slot or language must be linked in two places.** `daily/manifest.json` is generated here and validated, but the daily directory and board read the hand-maintained registry in `COSYtools/shared/js/daily-manifest.json`. Add the matching element (owner `COSYdata`, the calendar URL template, languages, bands, `render.host`) and the slot in the `data` directory host there too, or the new calendar is published but never shown.
-- **COSYtools owns the full grammar engines; COSYdata only links to them.** Full conjugation paradigms, gender/declension, preposition regimes, syntax and speaking tools live in `COSYtools/tools/<lang>/...`. `shared/cosytools-catalog.json` is a pinned snapshot of `COSYtools/catalog.json` (33 tools across 14 languages). Do not copy tables into COSYdata. Refresh the snapshot with `npm run sync:cosytools-catalog ../COSYtools` after a COSYtools catalog change; `npm run check:cosytools-catalog` (part of `validate`) requires every dictionary language to have at least one tool and a conjugation tool. The dictionary footer lists each language's tools, and expanded verb/noun/adjective cards link to the matching tool.
+- **A new calendar slot or language must be linked in two places.** `daily/manifest.json` is generated here and validated, but the daily directory and board read the hand-maintained registry in `COSYtools/shared/js/daily-manifest.json`. Add the matching element (owner `COSYdictionary`, the calendar URL template, languages, bands, `render.host`) and the slot in the `data` directory host there too, or the new calendar is published but never shown.
+- **COSYtools owns the full grammar engines; COSYdictionary only links to them.** Full conjugation paradigms, gender/declension, preposition regimes, syntax and speaking tools live in `COSYtools/tools/<lang>/...`. `shared/cosytools-catalog.json` is a pinned snapshot of `COSYtools/catalog.json` (33 tools across 14 languages). Do not copy tables into COSYdictionary. Refresh the snapshot with `npm run sync:cosytools-catalog ../COSYtools` after a COSYtools catalog change; `npm run check:cosytools-catalog` (part of `validate`) requires every dictionary language to have at least one tool and a conjugation tool. The dictionary footer lists each language's tools, and expanded verb/noun/adjective cards link to the matching tool.
 - **Playwright Chromium must be installed in a fresh environment.** `test:conjugation`, `test:top10`, `test:dictionary` and `test:pwa` launch a headless browser; without `npx playwright install chromium` they fail with `browserType.launch: Executable doesn't exist`. Install it before running the full `test:*` set.
 - **Idiom duplicates hide behind different headwords.** The same idiom recurs as base form plus object (`it:toccare-con-mano` / `it:toccare-con-mano-la-realtà`), as a spelling variant (`verres`/`vers`, `clef`/`clé`, `8-ball`/`eight ball`), and as a singular/plural variant. Comparing normalised definitions finds these; comparing words does not.
 - **Reclassifying a single-token idiom can collide with an existing word entry.** `it:sbrigarsi:idiom` and `it:riposarsi:idiom` duplicated `it:sbrigarsi:verb` and `it:riposarsi:verb` in another file. Check the target ID before changing `form`; if the word entry exists, merge the missing grammar fields into it, delete the duplicate, and alias the old ID to the existing one.
@@ -160,11 +160,11 @@ agreement. Use `products/word-lab/?lang=<code>` for a language-specific deck. Th
 link to Word Lab and Practice Studio for their language.
 
 
-Practice is split by the question each repository answers: COSYdata owns word knowledge
+Practice is split by the question each repository answers: COSYdictionary owns word knowledge
 (`word.*`), COSYtools owns form (`form.*`), COSYpractice owns skill (`skill.*`). The ownership
 table is `taxonomy/practice-facets.json`; the contract is `docs/practice.md`.
 
-Word Lab (`products/word-lab/`) is the COSYdata drill host. It renders generated items from
+Word Lab (`products/word-lab/`) is the COSYdictionary drill host. It renders generated items from
 `practice/items/<lang>/<facet>/<level>.json`, never hand-written questions. Vocabulary recognition
 covers A1–A2 in all 14 languages; number and plural cover every language; gender covers the eight
 languages with gendered nouns; French also has articles and adjective agreement. Regenerate and

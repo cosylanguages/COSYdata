@@ -3,7 +3,7 @@
  * Snapshots the COSYtools tool catalog.
  *
  * COSYtools owns the full conjugation, gender/declension and preposition
- * engines. COSYdata does not copy those tables; it records which tools exist,
+ * engines. COSYdictionary does not copy those tables; it records which tools exist,
  * links to them from the dictionary, and keeps the snapshot honest.
  *
  *   node scripts/sync-cosytools-catalog.cjs ../COSYtools

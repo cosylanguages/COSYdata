@@ -44,7 +44,7 @@ async function verifyToolsCatalogCoverage() {
 }
 
 async function run() {
-  console.log('=== COSYdata Taxonomy Validation ===\n');
+  console.log('=== COSYdictionary Taxonomy Validation ===\n');
 
   // Validate levels.json
   validateFileAgainstSchema('taxonomy/levels.json', 'schemas/taxonomy-levels.schema.json');

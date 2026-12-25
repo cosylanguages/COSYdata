@@ -414,7 +414,7 @@ function main() {
 
   // Console output
   console.log('====================================================');
-  console.log('         COSYdata A1 PARITY REPORT                 ');
+  console.log('         COSYdictionary A1 PARITY REPORT                 ');
   console.log('====================================================\n');
 
   if (targetData && targetData.target) {

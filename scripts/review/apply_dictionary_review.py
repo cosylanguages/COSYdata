@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Applies a returned dictionary review workbook (made by make_dictionary_review.py) to a COSYdata checkout.
+Applies a returned dictionary review workbook (made by make_dictionary_review.py) to a COSYdictionary checkout.
 
   python scripts/review/apply_dictionary_review.py dictionary-review-fr.xlsx --data .           # dry run
   python scripts/review/apply_dictionary_review.py dictionary-review-fr.xlsx --data . --write
@@ -38,7 +38,7 @@ def norm(s):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('workbook')
-    ap.add_argument('--data', required=True, help='COSYdata checkout')
+    ap.add_argument('--data', required=True, help='COSYdictionary checkout')
     ap.add_argument('--write', action='store_true')
     a = ap.parse_args()
     today = datetime.date.today().isoformat()

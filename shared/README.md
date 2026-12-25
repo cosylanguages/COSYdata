@@ -12,7 +12,7 @@ Include the script using an ES module `<script type="module">` tag pointing to t
 
 ```html
 <script type="module">
-  import { resolveVocab, hydrateVocabElements } from 'https://cosylanguages.github.io/COSYdata/shared/vocab-resolver.js';
+  import { resolveVocab, hydrateVocabElements } from 'https://cosylanguages.github.io/COSYdictionary/shared/vocab-resolver.js';
 
   // Example 1: Programmatic resolution
   const entry = await resolveVocab('en:animals:cat');
@@ -41,7 +41,7 @@ Resolves a vocabulary reference string into a full vocabulary entry object.
   - `"language:theme:word-slug"` (e.g., `"en:animals:cat"`) - Fetches theme file directly.
   - `"language:word-slug"` (e.g., `"en:cat"`) - Looks up theme file in `vocabulary/<lang>/index.json` first.
 - **`options`** *(Object, optional)*:
-  - **`baseUrl`** *(string)*: Overrides base URL (default: `https://cosylanguages.github.io/COSYdata/`). Useful for local development or staging.
+  - **`baseUrl`** *(string)*: Overrides base URL (default: `https://cosylanguages.github.io/COSYdictionary/`). Useful for local development or staging.
   - **`ttlMs`** *(number)*: Cache TTL in milliseconds (default: `86400000` = 24 hours).
 
 #### Returns
@@ -72,8 +72,8 @@ Finds all elements with a `data-vocab` attribute under `root`, resolves each ref
 
 ## Caching & Error Handling
 
-- **Caching**: Theme files and `index.json` lookups are automatically cached in browser `localStorage` under keys prefixed with `cosydata:` (e.g. `cosydata:en:animals`) with a 24-hour default TTL. Falls back to in-memory caching if `localStorage` is disabled.
-- **Error Handling**: Network failures, 404s, or malformed JSON log a console warning (`[COSYdata]`) and leave element text untouched without throwing unhandled exceptions.
+- **Caching**: Theme files and `index.json` lookups are automatically cached in browser `localStorage` under keys prefixed with `cosydictionary:` (e.g. `cosydictionary:en:animals`) with a 24-hour default TTL. Falls back to in-memory caching if `localStorage` is disabled.
+- **Error Handling**: Network failures, 404s, or malformed JSON log a console warning (`[COSYdictionary]`) and leave element text untouched without throwing unhandled exceptions.
 
 ---
 
@@ -96,11 +96,11 @@ Each language folder contains `flat-index.json`, a pre-computed map from lowerca
 
 ```html
 <script type="module">
-  import { resolveVocab } from 'https://cosylanguages.github.io/COSYdata/shared/vocab-resolver.js';
-  import { hydrate, createCosyDictionary } from 'https://cosylanguages.github.io/COSYdata/shared/cosy-word-popup.js';
+  import { resolveVocab } from 'https://cosylanguages.github.io/COSYdictionary/shared/vocab-resolver.js';
+  import { hydrate, createCosyDictionary } from 'https://cosylanguages.github.io/COSYdictionary/shared/cosy-word-popup.js';
 
   // 1. Fetch flat index for language
-  const res = await fetch('https://cosylanguages.github.io/COSYdata/vocabulary/en/flat-index.json');
+  const res = await fetch('https://cosylanguages.github.io/COSYdictionary/vocabulary/en/flat-index.json');
   const flatIndex = await res.json();
 
   // 2. Define matchWord backed by flatIndex

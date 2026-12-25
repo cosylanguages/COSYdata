@@ -72,7 +72,7 @@ These need a native-speaker check of definition, example or IPA:
   examples and register.
 - [Jouitteau’s Breton grammar material / HAL paper on Breton expressives](https://hal.science/hal-03831093/document)
   for `aiou` and `siwazh`.
-- Existing COSYdata language conventions for level, theme, ID slugs and definitions.
+- Existing COSYdictionary language conventions for level, theme, ID slugs and definitions.
 
 ## Remaining work
 

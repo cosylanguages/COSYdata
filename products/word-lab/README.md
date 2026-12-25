@@ -32,7 +32,7 @@ shared/vendor/css/ecosystem-strip.css      ecosystem strip styling
 shared/vendor/js/ecosystem-strip.js        ecosystem strip
 shared/vendor/practice-kit/scheduler.js    canonical SRS scheduler from COSYpractice
 shared/vendor/practice-kit/store.js        canonical study store (cosy_study_v1)
-practice/manifest.json                     what COSYdata publishes
+practice/manifest.json                     what COSYdictionary publishes
 practice/items/<lang>/gender/index.json        gender levels and counts
 practice/items/<lang>/gender/<level>.json      gender shards (a1..c2)
 practice/items/<lang>/number/index.json        number levels and counts
@@ -91,6 +91,6 @@ npm run test:products      # this folder still honours the product contract
 ## Ownership
 
 `word.gender`, `word.number`, `word.plural`, `word.article.*`, `word.agreement` and
-`word.vocab.recognize` belong to COSYdata. Conjugation, verb + preposition, phrasal verbs,
+`word.vocab.recognize` belong to COSYdictionary. Conjugation, verb + preposition, phrasal verbs,
 declension and collocations belong to COSYtools; speaking, writing and mixed review belong to
 COSYpractice. The full contract is in [`docs/practice.md`](../../docs/practice.md).

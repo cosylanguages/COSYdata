@@ -51,7 +51,7 @@ function buildTrans(lang, lemma, opts = {}) {
   const pos = opts.pos || "verb";
   const rel = opts.translation_relationship || "exact_equivalent";
 
-  // Find matching CosyData entry IDs
+  // Find matching CosyDictionary entry IDs
   let matchedIds = opts.ids || findIds(lang, lemma);
   if (matchedIds.length === 0) {
     // try fallback search without diacritics/articles
@@ -67,7 +67,7 @@ function buildTrans(lang, lemma, opts = {}) {
     },
     provenance: {
       status: opts.status || "verified",
-      source: opts.source || "CosyData Canonical Multilingual Lexicon & Grammars"
+      source: opts.source || "CosyDictionary Canonical Multilingual Lexicon & Grammars"
     }
   };
 
@@ -81,7 +81,7 @@ function buildTrans(lang, lemma, opts = {}) {
   if (opts.conjugation_group) obj.grammar.conjugation_group = opts.conjugation_group;
 
   if (matchedIds && matchedIds.length > 0) {
-    obj.cosydata_entry_ids = matchedIds;
+    obj.cosydictionary_entry_ids = matchedIds;
   }
 
   if (opts.pattern) {

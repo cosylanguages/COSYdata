@@ -312,7 +312,7 @@ Other senses can be added later as separate entries if the EVP list or learner d
 
 - English Vocabulary Profile / Oxford 3000–5000 B2 noun rows.
 - Wiktionary English entries for IPA and spelling.
-- Existing COSYdata themes and sub-themes for classification.
+- Existing COSYdictionary themes and sub-themes for classification.
 
 No verbs were added, so no COSYtools conjugation or valency data was required.
 
@@ -345,7 +345,7 @@ No verbs were added, so no COSYtools conjugation or valency data was required.
 
 - English Vocabulary Profile / Oxford 3000–5000 B2 noun rows.
 - Wiktionary English entries for IPA and spelling.
-- Existing COSYdata themes and sub-themes for classification.
+- Existing COSYdictionary themes and sub-themes for classification.
 
 No verbs were added, so no COSYtools conjugation or valency data was required.
 
@@ -378,7 +378,7 @@ No verbs were added, so no COSYtools conjugation or valency data was required.
 
 - English Vocabulary Profile / Oxford 3000–5000 B2 noun rows.
 - Wiktionary English entries for IPA and spelling.
-- Existing COSYdata themes and sub-themes for classification.
+- Existing COSYdictionary themes and sub-themes for classification.
 
 No verbs were added, so no COSYtools conjugation or valency data was required.
 
@@ -404,7 +404,7 @@ No verbs were added, so no COSYtools conjugation or valency data was required.
 
 - English Vocabulary Profile / Oxford 3000–5000 C1 noun rows.
 - Wiktionary English entries for IPA and spelling.
-- Existing COSYdata themes and sub-themes for classification.
+- Existing COSYdictionary themes and sub-themes for classification.
 
 No verbs were added, so no COSYtools conjugation or valency data was required.
 
@@ -424,7 +424,7 @@ No verbs were added, so no COSYtools conjugation or valency data was required.
 
 - English Vocabulary Profile / Oxford 3000–5000 C2 noun rows.
 - Wiktionary English entries for IPA and spelling.
-- Existing COSYdata themes and sub-themes for classification.
+- Existing COSYdictionary themes and sub-themes for classification.
 
 No verbs were added, so no COSYtools conjugation or valency data was required.
 

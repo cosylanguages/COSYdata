@@ -1,8 +1,8 @@
 /**
- * COSYdata Dictionary UI Engine
+ * COSYdictionary Dictionary UI Engine
  *
  * Framework-free, reusable ES module for rendering an Oxford/Cambridge-style
- * dictionary browsing experience for any language dataset in COSYdata.
+ * dictionary browsing experience for any language dataset in COSYdictionary.
  *
  * Search-first architecture:
  * - On initial load, loads ONLY vocabulary/<lang>/search-index.json (lightweight metadata).
@@ -2583,7 +2583,7 @@ function formatNumberTypeLabel(str, lang) {
   return localizedSlug(getI18n(lang).numberTypes, str);
 }
 
-const DEFAULT_BASE_URL = 'https://cosylanguages.github.io/COSYdata/';
+const DEFAULT_BASE_URL = 'https://cosylanguages.github.io/COSYdictionary/';
 const ALL_CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const KNOWN_DOMAINS = [
   'general',
@@ -2647,7 +2647,7 @@ const ECOSYSTEM_REPOS = [
 function getFavorites(lang) {
   try {
     if (typeof window !== 'undefined' && window.localStorage) {
-      const stored = window.localStorage.getItem(`cosydata:favorites:${lang}`);
+      const stored = window.localStorage.getItem(`cosydictionary:favorites:${lang}`);
       if (stored) {
         const parsed = JSON.parse(stored);
         if (Array.isArray(parsed)) return new Set(parsed);
@@ -2662,7 +2662,7 @@ function getFavorites(lang) {
 function saveFavorites(lang, favoritesSet) {
   try {
     if (typeof window !== 'undefined' && window.localStorage) {
-      window.localStorage.setItem(`cosydata:favorites:${lang}`, JSON.stringify(Array.from(favoritesSet)));
+      window.localStorage.setItem(`cosydictionary:favorites:${lang}`, JSON.stringify(Array.from(favoritesSet)));
     }
   } catch (err) {
     // Ignore storage error
@@ -2673,7 +2673,7 @@ function saveFavorites(lang, favoritesSet) {
 function getRecentlyViewed(lang) {
   try {
     if (typeof window !== 'undefined' && window.localStorage) {
-      const stored = window.localStorage.getItem(`cosydata:recently-viewed:${lang}`);
+      const stored = window.localStorage.getItem(`cosydictionary:recently-viewed:${lang}`);
       if (stored) {
         const parsed = JSON.parse(stored);
         if (Array.isArray(parsed)) return parsed;
@@ -2688,7 +2688,7 @@ function getRecentlyViewed(lang) {
 function saveRecentlyViewed(lang, list) {
   try {
     if (typeof window !== 'undefined' && window.localStorage) {
-      window.localStorage.setItem(`cosydata:recently-viewed:${lang}`, JSON.stringify(list.slice(0, 30)));
+      window.localStorage.setItem(`cosydictionary:recently-viewed:${lang}`, JSON.stringify(list.slice(0, 30)));
     }
   } catch (err) {
     // Ignore storage error
@@ -2705,7 +2705,7 @@ function addRecentlyViewed(lang, entryId) {
 function getVariety(lang) {
   try {
     if (typeof window !== 'undefined' && window.localStorage) {
-      return window.localStorage.getItem(`cosydata:variety:${lang}`) || null;
+      return window.localStorage.getItem(`cosydictionary:variety:${lang}`) || null;
     }
   } catch (err) {
     // Ignore storage error
@@ -2716,7 +2716,7 @@ function getVariety(lang) {
 function saveVariety(lang, code) {
   try {
     if (typeof window !== 'undefined' && window.localStorage) {
-      window.localStorage.setItem(`cosydata:variety:${lang}`, code);
+      window.localStorage.setItem(`cosydictionary:variety:${lang}`, code);
     }
   } catch (err) {
     // Ignore storage error
@@ -2790,7 +2790,7 @@ async function loadSearchIndex(lang, baseUrl) {
   try {
     const res = await fetch(searchIndexUrl);
     if (!res.ok) {
-      console.warn(`[COSYdata UI] Failed to load search-index.json for '${lang}' (${res.status})`);
+      console.warn(`[COSYdictionary UI] Failed to load search-index.json for '${lang}' (${res.status})`);
       return { entries: [], entryMap: new Map(), letters: [], categories: [], levels: [], domains: [] };
     }
 
@@ -2860,7 +2860,7 @@ async function loadSearchIndex(lang, baseUrl) {
 
     return { entries, entryMap, letters, categories, subCategoryMap, levels, levelThemeMap, domains };
   } catch (err) {
-    console.warn(`[COSYdata UI] Error loading search index for '${lang}':`, err);
+    console.warn(`[COSYdictionary UI] Error loading search index for '${lang}':`, err);
     return { entries: [], entryMap: new Map(), letters: [], categories: [], subCategoryMap: new Map(), levels: [], levelThemeMap: new Map(), domains: [] };
   }
 }
@@ -2873,12 +2873,12 @@ async function loadRegionalForms(baseUrl) {
   try {
     const res = await fetch(`${normalizedBaseUrl}shared/regional-forms.json`);
     if (!res.ok) {
-      console.warn(`[COSYdata UI] Failed to load regional-forms.json (${res.status})`);
+      console.warn(`[COSYdictionary UI] Failed to load regional-forms.json (${res.status})`);
       return null;
     }
     return await res.json();
   } catch (err) {
-    console.warn('[COSYdata UI] Error loading regional-forms.json:', err);
+    console.warn('[COSYdictionary UI] Error loading regional-forms.json:', err);
     return null;
   }
 }
@@ -2891,12 +2891,12 @@ async function loadOpenMojiMap(baseUrl) {
   try {
     const res = await fetch(`${normalizedBaseUrl}shared/emoji/openmoji/map.json`);
     if (!res.ok) {
-      console.warn(`[COSYdata UI] Failed to load OpenMoji map (${res.status})`);
+      console.warn(`[COSYdictionary UI] Failed to load OpenMoji map (${res.status})`);
       return null;
     }
     return await res.json();
   } catch (err) {
-    console.warn('[COSYdata UI] Error loading OpenMoji map:', err);
+    console.warn('[COSYdictionary UI] Error loading OpenMoji map:', err);
     return null;
   }
 }
@@ -2910,12 +2910,12 @@ async function loadCosytoolsCatalog(baseUrl) {
   try {
     const res = await fetch(`${normalizedBaseUrl}shared/cosytools-catalog.json`);
     if (!res.ok) {
-      console.warn(`[COSYdata UI] Failed to load cosytools-catalog.json (${res.status})`);
+      console.warn(`[COSYdictionary UI] Failed to load cosytools-catalog.json (${res.status})`);
       return null;
     }
     return await res.json();
   } catch (err) {
-    console.warn('[COSYdata UI] Error loading cosytools-catalog.json:', err);
+    console.warn('[COSYdictionary UI] Error loading cosytools-catalog.json:', err);
     return null;
   }
 }
@@ -2978,7 +2978,7 @@ function renderCosytoolsLinks(catalog, tools, title, lang) {
 export async function initDictionaryUI(container, options = {}) {
   const targetEl = typeof container === 'string' ? document.querySelector(container) : container;
   if (!targetEl) {
-    console.error('[COSYdata UI] Target container not found.');
+    console.error('[COSYdictionary UI] Target container not found.');
     return;
   }
   if (targetEl.getAttribute('data-dictionary-initialized') === 'true') return;
@@ -3262,7 +3262,7 @@ export async function initDictionaryUI(container, options = {}) {
           return definitionIndex;
         })
         .catch((err) => {
-          console.warn('[COSYdata UI] Failed to load definition index:', err);
+          console.warn('[COSYdictionary UI] Failed to load definition index:', err);
           definitionIndexError = true;
           definitionIndex = new Map();
           return definitionIndex;
@@ -3594,7 +3594,7 @@ export async function initDictionaryUI(container, options = {}) {
       <div class="cosy-dict-tools">
         <div class="cosy-dict-tools-title">Word Lab</div>
         <div class="cosy-dict-tools-list">
-          <a class="cosy-dict-tool-link" href="https://cosylanguages.github.io/COSYdata/products/word-lab/?lang=${lang}" target="_blank" rel="noopener noreferrer">
+          <a class="cosy-dict-tool-link" href="https://cosylanguages.github.io/COSYdictionary/products/word-lab/?lang=${lang}" target="_blank" rel="noopener noreferrer">
             <span class="cosy-dict-tool-name">Word Lab</span>
             <span class="cosy-dict-tool-meta">${escapeHtml(languageName)}</span>
           </a>
@@ -3705,7 +3705,7 @@ ${wotdIpa ? `<span class="cosy-dict-ipa">${escapeHtml(wotdIpa)}</span>` : (fullW
           }
         })
         .catch((err) => {
-          console.warn('[COSYdata UI] Failed to resolve full Word of the Day entry:', err);
+          console.warn('[COSYdictionary UI] Failed to resolve full Word of the Day entry:', err);
           const wotdCardBody = wotdSection.querySelector('#cosy-wotd-card-body');
           if (wotdCardBody) {
             const loadingEl = wotdCardBody.querySelector('.cosy-dict-wotd-loading');
@@ -4233,7 +4233,7 @@ ${wotdIpa ? `<span class="cosy-dict-ipa">${escapeHtml(wotdIpa)}</span>` : (fullW
         const url = URL.createObjectURL(blob);
         const link = document.createElement('a');
         link.setAttribute('href', url);
-        link.setAttribute('download', `cosydata_favorites_${lang}.csv`);
+        link.setAttribute('download', `cosydictionary_favorites_${lang}.csv`);
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);

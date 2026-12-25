@@ -30,7 +30,7 @@ test('each page carries its language, title and heading', () => {
     assert.match(html, new RegExp(`<html lang="${entry.code}">`), `${entry.code}: html lang`);
     assert.match(html, new RegExp(`data-dictionary-lang="${entry.code}"`), `${entry.code}: app lang`);
     assert.match(html, new RegExp(`initDictionaryUI\\('#dictionary-app', \\{ lang: '${entry.code}'`), `${entry.code}: init call`);
-    assert.match(html, new RegExp(`href="https://cosylanguages.github.io/COSYdata/vocabulary/${entry.code}/"`), `${entry.code}: canonical`);
+    assert.match(html, new RegExp(`href="https://cosylanguages.github.io/COSYdictionary/vocabulary/${entry.code}/"`), `${entry.code}: canonical`);
     assert.ok(html.includes(entry.heading.replace(/&/g, '&amp;')), `${entry.code}: heading`);
     assert.ok(html.includes(entry.title.replace(/&/g, '&amp;')), `${entry.code}: title`);
   }
@@ -50,7 +50,7 @@ test('every language with vocabulary files has a page', () => {
 test('generated pages hold no page-level styles and no sibling-repository assets', () => {
   // Navigation links are allowed by docs/independence.md; asset URLs are not.
   const allowedExternal = [
-    'https://cosylanguages.github.io/COSYdata',
+    'https://cosylanguages.github.io/COSYdictionary',
     'https://openmoji.org',
     'https://creativecommons.org/licenses/by-sa/4.0/'
   ];

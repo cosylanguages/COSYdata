@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tableaux de conjugaison des verbes essentiels — COSYdata</title>
+  <title>Tableaux de conjugaison des verbes essentiels — COSYdictionary</title>
   <meta name="description" id="page-description" content="Tableaux au présent simple pour 40 verbes essentiels dans 14 langues (parties 1 à 3)." />
-  <link rel="canonical" href="https://cosylanguages.github.io/COSYdata/top10-verbs.html" />
+  <link rel="canonical" href="https://cosylanguages.github.io/COSYdictionary/top10-verbs.html" />
   <link rel="icon" href="./images/cosylanguages-192.png" type="image/png" sizes="192x192" />
 
   <script src="./shared/cosy-theme.js?v=20261210-4"></script>
@@ -17,7 +17,7 @@
 </head>
 <body>
   <header class="hero">
-    <span class="hero-badge" id="hero-badge">COSYdata · 03</span>
+    <span class="hero-badge" id="hero-badge">COSYdictionary · 03</span>
     <h1 class="hero-title" id="hero-title">Tableaux de conjugaison des verbes essentiels</h1>
     <p class="hero-subtitle" id="hero-subtitle">
       Tableaux au présent simple pour 40 verbes essentiels dans 14 langues (parties 1 à 3).
@@ -310,7 +310,7 @@
       const lang = document.getElementById('lang-select').value;
       const t = UI[lang] || UI.en;
       document.documentElement.lang = lang;
-      document.title = `${t.title} — COSYdata`;
+      document.title = `${t.title} — COSYdictionary`;
       document.getElementById('page-description').setAttribute('content', t.subtitle);
       document.getElementById('hero-title').textContent = t.title;
       document.getElementById('hero-subtitle').textContent = t.subtitle;

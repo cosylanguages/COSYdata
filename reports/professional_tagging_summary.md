@@ -10,7 +10,7 @@
 | `legal-english` | 76 | 52 | 48 | 44 | 2 | **222** |
 | `academic-english` | 73 | 62 | 31 | 17 | 0 | **183** |
 
-## 2. Level Mismatches (Source Level vs COSYdata Entry Level)
+## 2. Level Mismatches (Source Level vs COSYdictionary Entry Level)
 
 Total Mismatches Recorded: 1244
 

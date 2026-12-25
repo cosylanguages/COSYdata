@@ -2,7 +2,7 @@
 
 ## Executive Summary
 
-This report establishes the domain classification, architectural placement, ecosystem overlap, minority language provenance, and empty theme intake inventory for all legacy datasets residing in **COSYlanguages** (`vocabulary/` and `practice/data/vocabulary/`) relative to **COSYdata** and downstream applications (**COSYgames**, **COSYmanuals**, **COSYplatform**, **COSYevents**).
+This report establishes the domain classification, architectural placement, ecosystem overlap, minority language provenance, and empty theme intake inventory for all legacy datasets residing in **COSYlanguages** (`vocabulary/` and `practice/data/vocabulary/`) relative to **COSYdictionary** and downstream applications (**COSYgames**, **COSYmanuals**, **COSYplatform**, **COSYevents**).
 
 ---
 
@@ -12,13 +12,13 @@ Legacy files across `COSYlanguages` fall into four distinct structural categorie
 
 | Structural Class | File Criteria & Pattern | Canonical Home Repository | Rationale |
 | :--- | :--- | :--- | :--- |
-| **`dictionary-word`** | `vocabulary.js`, `verbs.js`, `adjectives.js`, `locations.js`, `people.js`, `law/`, `philosophy/`, `aesthetics/`, `discour/`, `epistem/` | **COSYdata** | Single headwords, compound nouns, and domain vocabulary containing formal dictionary metadata (part of speech, IPA, definitions, examples, level). |
-| **`phrase/idiom`** | `idioms.js`, `phrases.js`, `collocations.js` | **COSYdata** | Fixed expressions, figurative idioms, and multi-word collocations with literal translations and paraphrased meanings. |
+| **`dictionary-word`** | `vocabulary.js`, `verbs.js`, `adjectives.js`, `locations.js`, `people.js`, `law/`, `philosophy/`, `aesthetics/`, `discour/`, `epistem/` | **COSYdictionary** | Single headwords, compound nouns, and domain vocabulary containing formal dictionary metadata (part of speech, IPA, definitions, examples, level). |
+| **`phrase/idiom`** | `idioms.js`, `phrases.js`, `collocations.js` | **COSYdictionary** | Fixed expressions, figurative idioms, and multi-word collocations with literal translations and paraphrased meanings. |
 | **`speaking-prompt`** | `debates.js`, `fluency.js`, `opinions.js`, `speaking.js`, `quotes.js`, `practice/data/vocabulary/*` | **COSYgames / COSYevents / COSYmanuals Practice** | Conversational prompts, debate topic starters, opinion discussion prompts, and practice confusion sets. These represent interactive activity assets rather than dictionary headwords. |
 | **`other`** | Manifests, metadata indices, index.json | **Local Build Pipeline** | Structural indices and metadata mappings used during static deployment. |
 
 ### Domain Allocation Policy
-- **COSYdata**: Hosts `dictionary-word` and `phrase/idiom` classes exclusively.
+- **COSYdictionary**: Hosts `dictionary-word` and `phrase/idiom` classes exclusively.
 - **COSYgames**: Consumes `speaking-prompt` entries (opinions, debates, fluency starters, quote prompts) for game board mechanics.
 - **COSYevents**: Utilizes `speaking-prompt` entries for speaking club topic agendas.
 - **COSYmanuals**: Integrates practice confusion sets (`practice/data/vocabulary/`) into lesson drill modules.
@@ -38,7 +38,7 @@ A cross-comparison between `COSYlanguages` speaking-prompt files and `COSYgames/
   - `storychain.js`
   - `action.js`
 - **Content Alignment**: Over 85% of opinion starters and debate prompts in `COSYlanguages/vocabulary/<lang>/<level>/opinions.js` match arrays in `COSYgames/data/<lang>/opinions.js`.
-- **Architectural Decision**: Speaking prompts are game and activity assets. They should NOT be ingested into COSYdata as dictionary entries, but should remain maintained in **COSYgames** and **COSYevents**.
+- **Architectural Decision**: Speaking prompts are game and activity assets. They should NOT be ingested into COSYdictionary as dictionary entries, but should remain maintained in **COSYgames** and **COSYevents**.
 
 ---
 
@@ -67,7 +67,7 @@ An exhaustive audit of the 5 minority/regional languages (**Bashkir `ba`**, **Br
 3. **Template Source Origin**: All 5 datasets were generated from a single master English/Russian baseline syllabus and translated into `ba`, `br`, `tt`, `hy`, and `ka`.
 4. **Native Speaker Review Requirement**:
    - Because these entries originate from translated master lists, certain headwords and figurative idioms exhibit literal translation artifacts.
-   - **Action Required**: Prior to upstream ingestion into COSYdata, native speaker review is required for:
+   - **Action Required**: Prior to upstream ingestion into COSYdictionary, native speaker review is required for:
      * `ba` (Bashkir): `B2/verbs.js`, `C2/adjectives.js`
      * `br` (Breton): `B2/verbs.js`, `C2/adjectives.js`
      * `tt` (Tatar): `B2/verbs.js`, `C2/adjectives.js`
@@ -76,16 +76,16 @@ An exhaustive audit of the 5 minority/regional languages (**Bashkir `ba`**, **Br
 
 ---
 
-## 4. Inventory of Empty Theme Files in COSYdata (`fr`, `it`, `ru`, `el` for B1–C2)
+## 4. Inventory of Empty Theme Files in COSYdictionary (`fr`, `it`, `ru`, `el` for B1–C2)
 
-Below is the list of empty JSON theme files in COSYdata created during schema scaffolding. These files are ready for intake from `COSYlanguages`:
+Below is the list of empty JSON theme files in COSYdictionary created during schema scaffolding. These files are ready for intake from `COSYlanguages`:
 
 ### Summary Count of Empty Theme Files
 - **French (`fr`)**: B1 (36 empty), B2 (42 empty), C1 (43 empty), C2 (27 empty) — Total: **148 empty files**
 - **Italian (`it`)**: B1 (27 empty), B2 (46 empty), C1 (43 empty), C2 (27 empty) — Total: **143 empty files**
 - **Russian (`ru`)**: B1 (47 empty), B2 (46 empty), C1 (43 empty), C2 (27 empty) — Total: **163 empty files**
 - **Greek (`el`)**: B1 (47 empty), B2 (46 empty), C1 (43 empty), C2 (27 empty) — Total: **163 empty files**
-- **Grand Total**: **617 empty theme files** in COSYdata ready for dataset ingestion.
+- **Grand Total**: **617 empty theme files** in COSYdictionary ready for dataset ingestion.
 
 ### Full Path Listing of Empty Theme Files
 

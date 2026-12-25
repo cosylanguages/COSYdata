@@ -1,8 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const cosyDataDir = path.resolve(__dirname, '..');
-const elDir = path.join(cosyDataDir, 'vocabulary', 'el');
+const cosyDictionaryDir = path.resolve(__dirname, '..');
+const elDir = path.join(cosyDictionaryDir, 'vocabulary', 'el');
 const targetA1Dir = path.join(elDir, 'a1');
 
 // Helper to generate Greek slugs
@@ -1055,11 +1055,11 @@ const entriesToMigrate = [
 function runMigration() {
   console.log(`Starting migration of Greek gap entries...`);
 
-  const targetDir = path.join(cosyDataDir, 'vocabulary', 'el', 'a1');
+  const targetDir = path.join(cosyDictionaryDir, 'vocabulary', 'el', 'a1');
   const allExistingIds = new Set();
-  const subdirs = fs.readdirSync(path.join(cosyDataDir, 'vocabulary', 'el')).filter(d => fs.statSync(path.join(cosyDataDir, 'vocabulary', 'el', d)).isDirectory());
+  const subdirs = fs.readdirSync(path.join(cosyDictionaryDir, 'vocabulary', 'el')).filter(d => fs.statSync(path.join(cosyDictionaryDir, 'vocabulary', 'el', d)).isDirectory());
   subdirs.forEach(subdir => {
-    const levelDir = path.join(cosyDataDir, 'vocabulary', 'el', subdir);
+    const levelDir = path.join(cosyDictionaryDir, 'vocabulary', 'el', subdir);
     const files = fs.readdirSync(levelDir).filter(f => f.endsWith('.json') && f !== 'index.json' && f !== 'flat-index.json');
     files.forEach(f => {
       const content = JSON.parse(fs.readFileSync(path.join(levelDir, f), 'utf8'));

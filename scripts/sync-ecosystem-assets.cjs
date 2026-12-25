@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Vendors the ecosystem presentation assets COSYdata needs, so that no COSYdata
+ * Vendors the ecosystem presentation assets COSYdictionary needs, so that no COSYdictionary
  * page loads CSS, JavaScript or fonts from a sibling repository at runtime.
  *
  *   node scripts/sync-ecosystem-assets.cjs --update           # download, rewrite ASSETS.json
@@ -66,7 +66,7 @@ const ASSETS = [
   {
     dest: 'js/daily-strip.js',
     source: `${LANGUAGES}/js/daily-strip.js`,
-    note: 'Daily strip renderer. Its vocabulary calendars are COSYdata/daily/ data, so it belongs here.'
+    note: 'Daily strip renderer. Its vocabulary calendars are COSYdictionary/daily/ data, so it belongs here.'
   },
   {
     dest: 'language-menu.js',

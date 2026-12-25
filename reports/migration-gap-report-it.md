@@ -1,9 +1,9 @@
 # Italian (A1/A1) Vocabulary Migration Gap Report
 
 ## Executive Summary
-This report documents the resolution of the Italian (`it`) A1/A1 vocabulary migration gap between legacy COSYlanguages JS datasets (`vocabulary/it/A1/*.js`) and canonical COSYdata JSON datasets (`vocabulary/it/a1/*.json`).
+This report documents the resolution of the Italian (`it`) A1/A1 vocabulary migration gap between legacy COSYlanguages JS datasets (`vocabulary/it/A1/*.js`) and canonical COSYdictionary JSON datasets (`vocabulary/it/a1/*.json`).
 
-Prior to migration, COSYlanguages contained 1,154 unique terms in A1, whereas COSYdata contained only 513 unique terms in `vocabulary/it/a1/` (517 total entries).
+Prior to migration, COSYlanguages contained 1,154 unique terms in A1, whereas COSYdictionary contained only 513 unique terms in `vocabulary/it/a1/` (517 total entries).
 
 Through this migration effort:
 - **475 missing terms** were directly added as new schema-compliant JSON entries in `vocabulary/it/a1/`.
@@ -54,8 +54,8 @@ Work was executed incrementally in 6 logical batches by theme, running validatio
 
 | Metric | Pre-Migration | Post-Migration | Delta |
 | :--- | :---: | :---: | :---: |
-| **COSYdata A1/A1 Total Entries** | 517 | 992 | +475 |
-| **COSYdata A1/A1 Unique Terms** | 513 | 988 | +475 |
+| **COSYdictionary A1/A1 Total Entries** | 517 | 992 | +475 |
+| **COSYdictionary A1/A1 Unique Terms** | 513 | 988 | +475 |
 | **Multi-level Annotations Updated (A2/B1/B2)** | 38 | 289 | +251 |
 | **Schema Validation** | PASS | PASS | - |
 | **Index Mapping Check** | PASS | PASS | - |

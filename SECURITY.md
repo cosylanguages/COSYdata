@@ -1,6 +1,6 @@
-# Security Policy: COSYdata
+# Security Policy: COSYdictionary
 
-COSYdata is the canonical static vocabulary and phrase dataset for the
+COSYdictionary is the canonical static vocabulary and phrase dataset for the
 COSYlanguages ecosystem. It ships JSON data, generated indexes and static
 dictionary pages. There is no backend, authentication, user account or visitor
 data collection in this repository.
@@ -35,5 +35,5 @@ Dependabot checks GitHub Actions and npm weekly.
 
 ## Scope
 
-This policy covers the COSYdata repository and the static pages generated from
+This policy covers the COSYdictionary repository and the static pages generated from
 it. Hosted products in the wider ecosystem have their own security policies.

@@ -1,6 +1,6 @@
-# Contributing to COSYdata
+# Contributing to COSYdictionary
 
-COSYdata is the canonical vocabulary and phrase dataset for the COSYlanguages
+COSYdictionary is the canonical vocabulary and phrase dataset for the COSYlanguages
 ecosystem: 14 languages, CEFR levels A1 to C2, themes, concepts, examples,
 transcriptions and generated dictionary pages.
 

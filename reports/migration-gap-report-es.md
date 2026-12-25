@@ -1,12 +1,12 @@
-# COSYdata vs COSYlanguages Spanish A1 Vocabulary Migration Gap Report
+# COSYdictionary vs COSYlanguages Spanish A1 Vocabulary Migration Gap Report
 
 ## Executive Summary
 
-This report documents the migration gap audit and reconciliation for Spanish A1 vocabulary between **COSYlanguages** (legacy UI application repo) and **COSYdata** (canonical static data repository).
+This report documents the migration gap audit and reconciliation for Spanish A1 vocabulary between **COSYlanguages** (legacy UI application repo) and **COSYdictionary** (canonical static data repository).
 
 - **Source Dataset:** `COSYlanguages/vocabulary/es/A1/**/*.js` (391 unique terms).
-- **Initial Target Dataset:** `COSYdata/vocabulary/es/a1/*.json` (123 existing entries across 12 files).
-- **Migrated Dataset:** `COSYdata/vocabulary/es/a1/*.json` (482 canonical entries across 17 thematic files).
+- **Initial Target Dataset:** `COSYdictionary/vocabulary/es/a1/*.json` (123 existing entries across 12 files).
+- **Migrated Dataset:** `COSYdictionary/vocabulary/es/a1/*.json` (482 canonical entries across 17 thematic files).
 - **CEFR Reference Framework:** Instituto Cervantes Plan Curricular del Instituto Cervantes (Nivel A1 / DELE A1).
 
 ---
@@ -15,11 +15,11 @@ This report documents the migration gap audit and reconciliation for Spanish A1 
 
 | Category | Count | Percentage | Description / Examples |
 | :--- | :---: | :---: | :--- |
-| **Initial COSYdata ES Entries** | 123 | — | Baseline vocabulary set prior to intake. |
+| **Initial COSYdictionary ES Entries** | 123 | — | Baseline vocabulary set prior to intake. |
 | **COSYlanguages ES Unique Words** | 391 | 100.00% | Total unique Spanish A1 terms extracted from JS files. |
-| **Existing Overlaps Skipped** | 32 | 8.18% | Terms already present in COSYdata (`gato`, `perro`, `madre`, `padre`, `llave`, `silla`, `coche`, `libro`, `bolígrafo`, `sol`, `lluvia`, etc.). |
-| **Newly Converted & Migrated Entries** | **359** | **91.82%** | **New qualifying entries converted and integrated into COSYdata.** |
-| **Final COSYdata ES Entries** | **482** | — | **Total canonical Spanish A1/A1 vocabulary entries.** |
+| **Existing Overlaps Skipped** | 32 | 8.18% | Terms already present in COSYdictionary (`gato`, `perro`, `madre`, `padre`, `llave`, `silla`, `coche`, `libro`, `bolígrafo`, `sol`, `lluvia`, etc.). |
+| **Newly Converted & Migrated Entries** | **359** | **91.82%** | **New qualifying entries converted and integrated into COSYdictionary.** |
+| **Final COSYdictionary ES Entries** | **482** | — | **Total canonical Spanish A1/A1 vocabulary entries.** |
 
 ---
 
@@ -55,7 +55,7 @@ This report documents the migration gap audit and reconciliation for Spanish A1 
    - Core beginner terms retain primary `level: "A1"` or `"A1"`.
    - Multi-level senses (e.g. `alto`, `bajo`, `bueno`, `malo`, `grande`, `sol`, `lluvia`) are annotated using the `levels` array property (`levels: ["A1", "A2"]`).
 2. **Peninsular Spanish Conventions:**
-   - Consistent with existing COSYdata Spanish entries, Peninsular Spanish terms and spelling variants were preserved as dominant (e.g. `coche` over `carro`, `autobús` over `colectivo`, `ordenador` over `computadora`).
+   - Consistent with existing COSYdictionary Spanish entries, Peninsular Spanish terms and spelling variants were preserved as dominant (e.g. `coche` over `carro`, `autobús` over `colectivo`, `ordenador` over `computadora`).
 3. **Noun Countability & Articles:**
    - Nouns include `article` (`el`, `la`, `los`, `las`), `gender` (`masculine`, `feminine`), and `plural_form`.
    - Proper nouns and geographic terms (`España`, `Francia`, `Barcelona`, `Madrid`, `México`) set `countability: "invariable"` or `"uncountable"` and omit `plural_form`.
@@ -70,4 +70,4 @@ This report documents the migration gap audit and reconciliation for Spanish A1 
 - `node scripts/audit_vocabulary.cjs`: Passed (updated `reports/content-audit.md`).
 - `node scripts/compare_a1_migration_gap.cjs`: Passed (updated `reports/migration-gap-report.md`).
 
-Conclusion: Spanish A1/A1 vocabulary migration is complete, validated, and fully compliant with COSYdata repository standards.
+Conclusion: Spanish A1/A1 vocabulary migration is complete, validated, and fully compliant with COSYdictionary repository standards.

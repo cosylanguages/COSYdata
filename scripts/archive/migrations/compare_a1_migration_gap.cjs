@@ -17,7 +17,7 @@ function findCosyLanguagesDir() {
   throw new Error('COSYlanguages repository directory not found.');
 }
 
-const cosyDataDir = path.resolve(__dirname, '..');
+const cosyDictionaryDir = path.resolve(__dirname, '..');
 const cosyLanguagesDir = findCosyLanguagesDir();
 
 function stripDiacritics(str) {
@@ -134,9 +134,9 @@ function extractCosyLanguagesA1Words(lang) {
   return wordMap;
 }
 
-// Extract words from COSYdata JSON files
-function extractCosyDataA1Words(lang) {
-  const langDir = path.join(cosyDataDir, 'vocabulary', lang, 'a1');
+// Extract words from COSYdictionary JSON files
+function extractCosyDictionaryA1Words(lang) {
+  const langDir = path.join(cosyDictionaryDir, 'vocabulary', lang, 'a1');
   const wordMap = new Map(); // word -> array of file origins
   if (!fs.existsSync(langDir)) return wordMap;
 
@@ -151,7 +151,7 @@ function extractCosyDataA1Words(lang) {
             const word = item.word.trim();
             if (word) {
               if (!wordMap.has(word)) wordMap.set(word, []);
-              wordMap.get(word).push(path.relative(cosyDataDir, fullPath));
+              wordMap.get(word).push(path.relative(cosyDictionaryDir, fullPath));
             }
           }
         }
@@ -166,7 +166,7 @@ function extractCosyDataA1Words(lang) {
 
 function analyzeLanguage(lang) {
   const jsWordMap = extractCosyLanguagesA1Words(lang);
-  const jsonWordMap = extractCosyDataA1Words(lang);
+  const jsonWordMap = extractCosyDictionaryA1Words(lang);
 
   const jsWords = new Set(jsWordMap.keys());
   const jsonWords = new Set(jsonWordMap.keys());
@@ -196,16 +196,16 @@ function analyzeLanguage(lang) {
 
   if (lang === 'en') {
     classification = 'SuperSet / Complete Migration (Already Exceeds)';
-    classificationReason = `COSYdata already contains ${jsonWords.size} unique words compared to COSYlanguages's ${jsWords.size} words. COSYdata is a superset for English.`;
+    classificationReason = `COSYdictionary already contains ${jsonWords.size} unique words compared to COSYlanguages's ${jsWords.size} words. COSYdictionary is a superset for English.`;
   } else if (jsonWords.size <= 100 && jsWords.size > 300) {
     classification = '(b) Incomplete Migration';
-    classificationReason = `COSYdata contains only a placeholder / baseline set of ${jsonWords.size} words (e.g. basic numbers/colors/family), whereas COSYlanguages contains ${jsWords.size} words. This indicates an unmigrated or barely started migration gap.`;
+    classificationReason = `COSYdictionary contains only a placeholder / baseline set of ${jsonWords.size} words (e.g. basic numbers/colors/family), whereas COSYlanguages contains ${jsWords.size} words. This indicates an unmigrated or barely started migration gap.`;
   } else if (jsonWords.size > 100 && jsWords.size > jsonWords.size) {
     classification = '(b) Incomplete Migration';
-    classificationReason = `COSYdata contains ${jsonWords.size} words vs ${jsWords.size} in COSYlanguages. While substantial core vocabulary was migrated (${exactOverlap.size} exact overlap), significant vocabulary (${onlyJs.size} words) remains in COSYlanguages awaiting intake.`;
+    classificationReason = `COSYdictionary contains ${jsonWords.size} words vs ${jsWords.size} in COSYlanguages. While substantial core vocabulary was migrated (${exactOverlap.size} exact overlap), significant vocabulary (${onlyJs.size} words) remains in COSYlanguages awaiting intake.`;
   } else if (jsonWords.size > jsWords.size) {
-    classification = '(a) Curated Subset by Design (COSYdata Expanded)';
-    classificationReason = `COSYdata has ${jsonWords.size} words vs ${jsWords.size} in COSYlanguages. COSYdata was expanded with additional language-specific core vocabulary.`;
+    classification = '(a) Curated Subset by Design (COSYdictionary Expanded)';
+    classificationReason = `COSYdictionary has ${jsonWords.size} words vs ${jsWords.size} in COSYlanguages. COSYdictionary was expanded with additional language-specific core vocabulary.`;
   } else {
     classification = '(a) Curated Subset by Design';
     classificationReason = `Word counts are aligned or curated.`;
@@ -225,10 +225,10 @@ function analyzeLanguage(lang) {
 }
 
 function analyzeFunctionalPhrases() {
-  const cosyDataPhrasesDir = path.join(cosyDataDir, 'functional-phrases', 'en');
-  const cosyDataPhrases = [];
+  const cosyDictionaryPhrasesDir = path.join(cosyDictionaryDir, 'functional-phrases', 'en');
+  const cosyDictionaryPhrases = [];
 
-  if (fs.existsSync(cosyDataPhrasesDir)) {
+  if (fs.existsSync(cosyDictionaryPhrasesDir)) {
     function walkJson(dir) {
       for (const f of fs.readdirSync(dir)) {
         const full = path.join(dir, f);
@@ -236,12 +236,12 @@ function analyzeFunctionalPhrases() {
         else if (f.endsWith('.json') && f !== 'index.json') {
           const content = JSON.parse(fs.readFileSync(full, 'utf8'));
           if (Array.isArray(content)) {
-            content.forEach(p => cosyDataPhrases.push({ ...p, file: path.relative(cosyDataDir, full) }));
+            content.forEach(p => cosyDictionaryPhrases.push({ ...p, file: path.relative(cosyDictionaryDir, full) }));
           }
         }
       }
     }
-    walkJson(cosyDataPhrasesDir);
+    walkJson(cosyDictionaryPhrasesDir);
   }
 
   // Check COSYlanguages content
@@ -255,25 +255,25 @@ function analyzeFunctionalPhrases() {
   ];
 
   return {
-    cosyDataPhraseCount: cosyDataPhrases.length,
-    cosyDataBreakdownByLevel: cosyDataPhrases.reduce((acc, p) => {
+    cosyDictionaryPhraseCount: cosyDictionaryPhrases.length,
+    cosyDictionaryBreakdownByLevel: cosyDictionaryPhrases.reduce((acc, p) => {
       acc[p.level] = (acc[p.level] || 0) + 1;
       return acc;
     }, {}),
     langFilesChecked,
-    summary: `COSYdata contains ${cosyDataPhrases.length} structured functional phrases for English across A1 to C1_C2 levels (e.g. 18 in A1, 36 in A2, 29 in B1, 44 in B2, 15 in C1_C2).
+    summary: `COSYdictionary contains ${cosyDictionaryPhrases.length} structured functional phrases for English across A1 to C1_C2 levels (e.g. 18 in A1, 36 in A2, 29 in B1, 44 in B2, 15 in C1_C2).
 In contrast, COSYlanguages does NOT have a standalone structured functional phrase dataset.
 In COSYlanguages:
 - \`communication/\` contains only high-level documentation (\`COMMUNICATION_STANDARD.md\`) and JSON schema (\`communication.schema.json\`).
 - \`practice/types/\` contains interactive UI renderer code for writing and concept check widgets, but no phrase bank.
 - \`vocabulary/en/A1/\` contains a small set of social/opinion phrases stored as standard vocabulary entries in \`vocabulary/en/A1/Other_POS/COMMUNICATION/Expressions/Social_Phrases.js\`.
-Conclusion: COSYdata's \`functional-phrases/en\` is the advanced single source of truth for functional phrases, while COSYlanguages relies on embedded vocabulary entries and manual HTML topic guides.`
+Conclusion: COSYdictionary's \`functional-phrases/en\` is the advanced single source of truth for functional phrases, while COSYlanguages relies on embedded vocabulary entries and manual HTML topic guides.`
   };
 }
 
 function runAudit() {
-  const dataLangs = fs.readdirSync(path.join(cosyDataDir, 'vocabulary'))
-    .filter(f => fs.statSync(path.join(cosyDataDir, 'vocabulary', f)).isDirectory());
+  const dataLangs = fs.readdirSync(path.join(cosyDictionaryDir, 'vocabulary'))
+    .filter(f => fs.statSync(path.join(cosyDictionaryDir, 'vocabulary', f)).isDirectory());
 
   const langLangs = fs.readdirSync(path.join(cosyLanguagesDir, 'vocabulary'))
     .filter(f => !f.startsWith('_') && fs.statSync(path.join(cosyLanguagesDir, 'vocabulary', f)).isDirectory());
@@ -286,19 +286,19 @@ function runAudit() {
   const functionalPhrasesAnalysis = analyzeFunctionalPhrases();
 
   // Generate Markdown Report
-  let md = `# COSYdata vs COSYlanguages A1 Vocabulary Migration Gap & Functional Phrases Parity Audit
+  let md = `# COSYdictionary vs COSYlanguages A1 Vocabulary Migration Gap & Functional Phrases Parity Audit
 
-This report presents a comprehensive per-language audit comparing A1 level vocabulary and functional phrases between **COSYlanguages** (legacy UI repo) and **COSYdata** (canonical data repository).
+This report presents a comprehensive per-language audit comparing A1 level vocabulary and functional phrases between **COSYlanguages** (legacy UI repo) and **COSYdictionary** (canonical data repository).
 
 - **COSYlanguages Source Directory:** \`vocabulary/<lang>/A1/**/*.js\` (parsed from IIFE arrays)
-- **COSYdata Target Directory:** \`vocabulary/<lang>/a1/*.json\`
-- **Functional Phrases Source/Target:** \`COSYdata/functional-phrases/en\` vs COSYlanguages \`communication/\`, \`practice/types/\`, and \`vocabulary/en/A1/\`
+- **COSYdictionary Target Directory:** \`vocabulary/<lang>/a1/*.json\`
+- **Functional Phrases Source/Target:** \`COSYdictionary/functional-phrases/en\` vs COSYlanguages \`communication/\`, \`practice/types/\`, and \`vocabulary/en/A1/\`
 
 ---
 
 ## Executive Summary Table
 
-| Language | Code | COSYlanguages A1 Words | COSYdata A1/A1 Words | Exact Overlap | Candidates to Migrate (Only in COSYlanguages) | Kept / Extra in COSYdata | Likely Near-Duplicates | Classification |
+| Language | Code | COSYlanguages A1 Words | COSYdictionary A1/A1 Words | Exact Overlap | Candidates to Migrate (Only in COSYlanguages) | Kept / Extra in COSYdictionary | Likely Near-Duplicates | Classification |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 `;
 
@@ -314,10 +314,10 @@ This report presents a comprehensive per-language audit comparing A1 level vocab
 ### Summary
 ${functionalPhrasesAnalysis.summary}
 
-### COSYdata Functional Phrases Breakdown
-- **Total Functional Phrases in COSYdata:** ${functionalPhrasesAnalysis.cosyDataPhraseCount}
+### COSYdictionary Functional Phrases Breakdown
+- **Total Functional Phrases in COSYdictionary:** ${functionalPhrasesAnalysis.cosyDictionaryPhraseCount}
 - **Level Breakdown:**
-${Object.entries(functionalPhrasesAnalysis.cosyDataBreakdownByLevel).map(([lvl, count]) => `  - **${lvl}:** ${count} phrases`).join('\n')}
+${Object.entries(functionalPhrasesAnalysis.cosyDictionaryBreakdownByLevel).map(([lvl, count]) => `  - **${lvl}:** ${count} phrases`).join('\n')}
 
 ### COSYlanguages Comparison Check Points
 - **\`communication/\` directory:** Evaluated. Found \`COMMUNICATION_STANDARD.md\` and \`communication.schema.json\`. No phrase data files exist.
@@ -334,10 +334,10 @@ ${Object.entries(functionalPhrasesAnalysis.cosyDataBreakdownByLevel).map(([lvl, 
     md += `### ${a.lang.toUpperCase()} (\`${a.lang}\`)
 
 - **COSYlanguages A1 Word Count:** ${a.jsTotal}
-- **COSYdata A1/A1 Word Count:** ${a.jsonTotal}
+- **COSYdictionary A1/A1 Word Count:** ${a.jsonTotal}
 - **Exact Overlap Count:** ${a.exactOverlapTotal}
 - **Candidates to Migrate (Only in COSYlanguages):** ${a.onlyJsWords.length} words
-- **COSYdata Unique Words (To Keep):** ${a.onlyJsonWords.length} words
+- **COSYdictionary Unique Words (To Keep):** ${a.onlyJsonWords.length} words
 - **Likely Near-Duplicates:** ${a.nearDuplicates.length} pairs
 - **Migration Classification:** **${a.classification}**
 - **Rationale:** ${a.classificationReason}
@@ -346,7 +346,7 @@ ${Object.entries(functionalPhrasesAnalysis.cosyDataBreakdownByLevel).map(([lvl, 
 
     if (a.nearDuplicates.length > 0) {
       md += `#### Likely Near-Duplicates (${a.nearDuplicates.length} pairs)
-| Candidate (COSYlanguages) | Existing (COSYdata) | Match Type |
+| Candidate (COSYlanguages) | Existing (COSYdictionary) | Match Type |
 | :--- | :--- | :--- |
 `;
       a.nearDuplicates.forEach(nd => {
@@ -367,12 +367,12 @@ ${a.onlyJsWords.join(', ')}
 
 `;
     } else {
-      md += `*No words only in COSYlanguages. All words are present in COSYdata.*\n\n`;
+      md += `*No words only in COSYlanguages. All words are present in COSYdictionary.*\n\n`;
     }
 
     if (a.onlyJsonWords.length > 0) {
       md += `<details>
-<summary><strong>COSYdata Unique Words List (${a.onlyJsonWords.length} words)</strong></summary>
+<summary><strong>COSYdictionary Unique Words List (${a.onlyJsonWords.length} words)</strong></summary>
 
 \`\`\`
 ${a.onlyJsonWords.join(', ')}
@@ -386,7 +386,7 @@ ${a.onlyJsonWords.join(', ')}
     md += `---\n\n`;
   });
 
-  const reportPath = path.join(cosyDataDir, 'reports', 'migration-gap-report.md');
+  const reportPath = path.join(cosyDictionaryDir, 'reports', 'migration-gap-report.md');
   fs.mkdirSync(path.dirname(reportPath), { recursive: true });
   fs.writeFileSync(reportPath, md, 'utf8');
   console.log(`Successfully generated migration gap report at ${reportPath}`);

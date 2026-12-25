@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://cosylanguages.github.io/COSYdata/schemas/practice-item.schema.json",
+  "$id": "https://cosylanguages.github.io/COSYdictionary/schemas/practice-item.schema.json",
   "title": "COSY practice item",
   "description": "One question in a practice session. The id is the vocabulary entry id plus a facet path, so the same word keeps one identity across every COSY practice surface.",
   "type": "object",
@@ -15,7 +15,7 @@
       "description": "Vocabulary entry id plus #facet, for example fr:chat:noun#gender."
     },
     "owner": {
-      "enum": ["COSYdata", "COSYtools", "COSYpractice"]
+      "enum": ["COSYdictionary", "COSYtools", "COSYpractice"]
     },
     "lang": {
       "type": "string",
@@ -81,7 +81,7 @@
       "required": ["entry", "repo"],
       "properties": {
         "entry": { "type": "string" },
-        "repo": { "enum": ["COSYdata", "COSYtools", "COSYpractice"] },
+        "repo": { "enum": ["COSYdictionary", "COSYtools", "COSYpractice"] },
         "path": { "type": "string" }
       },
       "additionalProperties": false

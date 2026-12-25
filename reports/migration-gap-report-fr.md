@@ -2,20 +2,20 @@
 
 ## Executive Summary
 
-This report documents the reconciliation and migration gap closure for French (`fr`) A1 core vocabulary between intake candidate sources and **COSYdata** (canonical static data repository).
+This report documents the reconciliation and migration gap closure for French (`fr`) A1 core vocabulary between intake candidate sources and **COSYdictionary** (canonical static data repository).
 
-Prior to this reconciliation, `COSYdata/vocabulary/fr/a1/` contained 966 entries (964 unique words). Following a comprehensive extraction and diffing of candidate A1/A1 vocabulary lists (including `intake/a1_fr_it_ru_el/french.csv` and previous intake iterations) against `COSYdata/vocabulary/fr/a1/*.json` and all level directories:
+Prior to this reconciliation, `COSYdictionary/vocabulary/fr/a1/` contained 966 entries (964 unique words). Following a comprehensive extraction and diffing of candidate A1/A1 vocabulary lists (including `intake/a1_fr_it_ru_el/french.csv` and previous intake iterations) against `COSYdictionary/vocabulary/fr/a1/*.json` and all level directories:
 - **12 missing candidate terms** were extracted from the intake dataset.
 - **12 terms** were evaluated against the **DELF A1 (France Éducation International)** reference standard.
-- All qualifying candidate entries were converted to schema-compliant entries and added to `COSYdata/vocabulary/fr/a1/*.json`.
+- All qualifying candidate entries were converted to schema-compliant entries and added to `COSYdictionary/vocabulary/fr/a1/*.json`.
 
-Following this reconciliation, `COSYdata/vocabulary/fr/a1/` contains **978 total entries** (976 unique words), achieving complete coverage with zero schema errors or linter failures.
+Following this reconciliation, `COSYdictionary/vocabulary/fr/a1/` contains **978 total entries** (976 unique words), achieving complete coverage with zero schema errors or linter failures.
 
 ---
 
 ## 1. Candidate Extraction & Gap Analysis
 
-The candidate list from `intake/a1_fr_it_ru_el/french.csv` was diffed against `COSYdata/vocabulary/fr/a1/*.json`. Out of 516 rows, 504 terms already existed in COSYdata A1/A1. The remaining 12 terms were evaluated across all French level directories to check for duplicates, level placement, or multi-level scope.
+The candidate list from `intake/a1_fr_it_ru_el/french.csv` was diffed against `COSYdictionary/vocabulary/fr/a1/*.json`. Out of 516 rows, 504 terms already existed in COSYdictionary A1/A1. The remaining 12 terms were evaluated across all French level directories to check for duplicates, level placement, or multi-level scope.
 
 ---
 

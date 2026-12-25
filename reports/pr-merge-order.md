@@ -1,6 +1,6 @@
 # Open Pull Requests Audit and Safe Merge Order
 
-This document provides a comprehensive audit of all 12 open Pull Requests in `cosylanguages/COSYdata` as of September 2026. It categorizes each PR by touched files, identifies overlaps, tests mergeability against current `main`, flags duplicate/empty PRs, and establishes a recommended safe merge order.
+This document provides a comprehensive audit of all 12 open Pull Requests in `cosylanguages/COSYdictionary` as of September 2026. It categorizes each PR by touched files, identifies overlaps, tests mergeability against current `main`, flags duplicate/empty PRs, and establishes a recommended safe merge order.
 
 ---
 
@@ -50,7 +50,7 @@ Due to recent PR merges on `main` (e.g. PRs #129–#137), many open PRs now have
 | **#43** | Verify A1/A1 vocabulary entries | `main-11112415848536471443` | **empty** | 0 |
 | **#47** | Consolidate idioms/phrasal verbs and add game classification themes | `jules-14783597798940735684-...` | **en** | 82 (`vocabulary/en/*`) |
 | **#79** | Update Regional Variants Audit Report v2 | `jules/regional-audit-v2-...` | **reports-only** | 1 (`reports/theme-domain-regional-audit-v2.md`) |
-| **#83** | Update flat index files and present vocabulary comparison report | `jules-17614876148155145487-...` | **reports-only** | 1 (`reports/cosylanguages-vs-cosydata-audit.md`) |
+| **#83** | Update flat index files and present vocabulary comparison report | `jules-17614876148155145487-...` | **reports-only** | 1 (`reports/cosylanguages-vs-cosydictionary-audit.md`) |
 | **#90** | Tag English vocabulary entries for exam course domain (Phase 3a) | `tag-english-vocab-exam-domain-...` | **en** | 210 (`vocabulary/en/*`, script, report) |
 | **#104**| Audit A1 vocabulary migration gap and functional phrases parity | `audit-a1-migration-gap-...` | **reports-only** | 2 (`reports/migration-gap-report.md`, script) |
 | **#105**| Audit A1 vocabulary migration gap and functional phrases parity | `jules-16371583711923486657-...` | **empty (duplicate of #104)**| 0 |

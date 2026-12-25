@@ -1,12 +1,12 @@
 /**
- * COSYdata Vocabulary Resolver
+ * COSYdictionary Vocabulary Resolver
  *
  * Client-side helper module to resolve vocabulary references into rendered content.
  *
  * Usage Example:
  * --------------
  * <script type="module">
- *   import { resolveVocab, hydrateVocabElements } from 'https://cosylanguages.github.io/COSYdata/shared/vocab-resolver.js';
+ *   import { resolveVocab, hydrateVocabElements } from 'https://cosylanguages.github.io/COSYdictionary/shared/vocab-resolver.js';
  *
  *   // 1. Programmatic resolution
  *   const entry = await resolveVocab('en:animals:cat'); // theme explicitly provided
@@ -19,9 +19,9 @@
  * </script>
  */
 
-const DEFAULT_BASE_URL = 'https://cosylanguages.github.io/COSYdata/';
+const DEFAULT_BASE_URL = 'https://cosylanguages.github.io/COSYdictionary/';
 const DEFAULT_TTL_MS = 24 * 60 * 60 * 1000; // 24 hours
-const CACHE_PREFIX = 'cosydata:';
+const CACHE_PREFIX = 'cosydictionary:';
 
 const memoryCache = new Map();
 const inFlightRequests = new Map();
@@ -93,12 +93,12 @@ async function fetchJson(url) {
     try {
       const res = await fetch(url);
       if (!res.ok) {
-        console.warn(`[COSYdata] Fetch failed (${res.status} ${res.statusText}): ${url}`);
+        console.warn(`[COSYdictionary] Fetch failed (${res.status} ${res.statusText}): ${url}`);
         return null;
       }
       return await res.json();
     } catch (err) {
-      console.warn(`[COSYdata] Network or parsing error fetching ${url}: ${err.message}`);
+      console.warn(`[COSYdictionary] Network or parsing error fetching ${url}: ${err.message}`);
       return null;
     } finally {
       inFlightRequests.delete(url);
@@ -111,7 +111,7 @@ async function fetchJson(url) {
 
 function handleFailure(message, options, error = null) {
   const err = error || new Error(message);
-  console.warn(`[COSYdata] ${message}`);
+  console.warn(`[COSYdictionary] ${message}`);
   if (options && typeof options.onError === 'function') {
     options.onError(err);
   }
@@ -131,7 +131,7 @@ function handleFailure(message, options, error = null) {
  *
  * @param {string} ref - Vocabulary reference string
  * @param {Object} [options]
- * @param {string} [options.baseUrl] - Base URL for COSYdata repo
+ * @param {string} [options.baseUrl] - Base URL for COSYdictionary repo
  * @param {number} [options.ttlMs] - Cache TTL in milliseconds
  * @param {any} [options.fallback] - Optional fallback return value when entry cannot be resolved
  * @param {Function} [options.onError] - Optional error handler callback
@@ -392,7 +392,7 @@ export async function hydrateVocabElements(root = typeof document !== 'undefined
         }
       }
     } catch (err) {
-      console.warn(`[COSYdata] Failed to hydrate element for ref '${ref}': ${err.message}`);
+      console.warn(`[COSYdictionary] Failed to hydrate element for ref '${ref}': ${err.message}`);
       let fallbackVal = typeof el.getAttribute === 'function' ? el.getAttribute('data-vocab-fallback') : null;
       if (fallbackVal === null && options.fallback !== undefined) {
         fallbackVal = typeof options.fallback === 'function' ? options.fallback(ref, field) : options.fallback;

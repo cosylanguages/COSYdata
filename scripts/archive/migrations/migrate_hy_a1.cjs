@@ -18,8 +18,8 @@ function findCosyLanguagesDir() {
 
 const cosyLanguagesDir = findCosyLanguagesDir();
 const cosyLangDir = path.join(cosyLanguagesDir, 'vocabulary/hy/A1');
-const cosyDataHyDir = path.resolve(__dirname, '../vocabulary/hy');
-const cosyDataA1Dir = path.join(cosyDataHyDir, 'a1');
+const cosyDictionaryHyDir = path.resolve(__dirname, '../vocabulary/hy');
+const cosyDictionaryA1Dir = path.join(cosyDictionaryHyDir, 'a1');
 
 function transliterate(text) {
   const map = {
@@ -223,7 +223,7 @@ function getAllExistingHyWordsAndIds() {
       }
     });
   }
-  scan(cosyDataHyDir);
+  scan(cosyDictionaryHyDir);
   return { existingWords, existingIds };
 }
 
@@ -701,8 +701,8 @@ function processHyMigration() {
 
   console.log(`Strict non-duplicate candidates to convert: ${candidateItems.length}`);
 
-  if (!fs.existsSync(cosyDataA1Dir)) {
-    fs.mkdirSync(cosyDataA1Dir, { recursive: true });
+  if (!fs.existsSync(cosyDictionaryA1Dir)) {
+    fs.mkdirSync(cosyDictionaryA1Dir, { recursive: true });
   }
 
   const convertedByFile = {};
@@ -807,7 +807,7 @@ function processHyMigration() {
   // 5. Append or write converted entries
   for (const [file, entries] of Object.entries(convertedByFile)) {
     if (entries.length === 0) continue;
-    const filePath = path.join(cosyDataA1Dir, file);
+    const filePath = path.join(cosyDictionaryA1Dir, file);
     let existingContent = [];
     if (fs.existsSync(filePath)) {
       existingContent = JSON.parse(fs.readFileSync(filePath, 'utf8'));

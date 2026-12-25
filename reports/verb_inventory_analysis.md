@@ -1,4 +1,4 @@
-# Analysis Report: Ambiguous, Irregular, and Multiword Verbs in CosyData & CosyTools
+# Analysis Report: Ambiguous, Irregular, and Multiword Verbs in CosyDictionary & CosyTools
 
 ## Executive Overview
 
@@ -135,9 +135,9 @@ Example reference link structure:
 ```json
 {
   "lemma": "être",
-  "cosydata_entry_ids": ["fr:etre:verb"],
+  "cosydictionary_entry_ids": ["fr:etre:verb"],
   "cosytools_conjugation_pattern": "COSYtools:fr-verb:etre"
 }
 ```
 
-This guarantees seamless inter-operability between **CosyData** (lexical dictionary storage) and **CosyTools** (verb conjugation tables and practice engines).
+This guarantees seamless inter-operability between **CosyDictionary** (lexical dictionary storage) and **CosyTools** (verb conjugation tables and practice engines).

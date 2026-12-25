@@ -23,7 +23,7 @@ function formatIpa(transcription) {
 const clDir = '/tmp/COSYlanguages/vocabulary/it/A1';
 const cdDir = path.join(__dirname, '../vocabulary/it/a1');
 
-// Index ALL IDs and words across ALL COSYdata files in ALL levels
+// Index ALL IDs and words across ALL COSYdictionary files in ALL levels
 const allDataIds = new Map();
 const allDataWords = new Map();
 

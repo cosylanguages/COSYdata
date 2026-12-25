@@ -152,7 +152,7 @@ function renderManifest(entry) {
   const code = entry.code;
   return `${JSON.stringify({
     id: './',
-    name: `COSYdata Pocket: ${entry.title.replace(/\s*—\s*COSYdata$/, '').trim()}`,
+    name: `COSYdictionary Pocket: ${entry.title.replace(/\s*—\s*COSYdictionary$/, '').trim()}`,
     short_name: `COSY ${code.toUpperCase()}`,
     description: entry.description,
     lang: code,
@@ -224,9 +224,9 @@ async function cacheUrls(cache, urls, event, label) {
       try {
         const response = await fetch(url, { cache: 'no-store' });
         if (response.ok) await cache.put(url, response.clone());
-        else console.warn('[COSYdata PWA] ' + label + ' failed for ' + url + ': ' + response.status);
+        else console.warn('[COSYdictionary PWA] ' + label + ' failed for ' + url + ': ' + response.status);
       } catch (error) {
-        console.warn('[COSYdata PWA] ' + label + ' failed for ' + url + ': ' + error.message);
+        console.warn('[COSYdictionary PWA] ' + label + ' failed for ' + url + ': ' + error.message);
       }
     }
     done += 1;

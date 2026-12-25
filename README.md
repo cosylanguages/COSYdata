@@ -1,10 +1,10 @@
-# COSYdata
+# COSYdictionary
 
-COSYdata is the canonical, machine-readable data repository and vocabulary hub for the COSY Languages ecosystem, serving standardized dictionary entries, functional phrases, and curriculum competencies across multiple languages via GitHub Pages.
+COSYdictionary is the canonical, machine-readable data repository and vocabulary hub for the COSY Languages ecosystem, serving standardized dictionary entries, functional phrases, and curriculum competencies across multiple languages via GitHub Pages.
 
 Chuvash (`cv`), Tatar (`tt`), Bashkir (`ba`) and Breton (`br`) currently stop at B2; C1/C2 are intentionally not maintained for those four languages yet.
 
-- **Live Site**: [COSYdata Vocabulary Hub](https://cosylanguages.github.io/COSYdata/)
+- **Live Site**: [COSYdictionary Vocabulary Hub](https://cosylanguages.github.io/COSYdictionary/)
 - **Main Site**: [COSYlanguages Platform](https://cosylanguages.github.io/COSYlanguages/)
 
 ---
@@ -12,7 +12,7 @@ Chuvash (`cv`), Tatar (`tt`), Bashkir (`ba`) and Breton (`br`) currently stop at
 ## Repository Structure
 
 ```
-COSYdata/
+COSYdictionary/
 ├── vocabulary/               # Vocabulary datasets by language
 │   ├── <lang>/               # ISO language directory (en, fr, it, ru, el, es, de, pt, hy, ka, ba, br, cv, tt)
 │   │   ├── a1/            # Beginner/A1 vocabulary entries (JSON files by theme)
@@ -150,22 +150,22 @@ out to them.
 
 | Element | Owner |
 |---|---|
-| Word, noun, adjective, verb, verb + preposition, phrasal verb and idiom of the day | [COSYdata](https://github.com/cosylanguages/COSYdata) (`daily/<lang>/calendar/<slot>/YYYY-MM.json`, `daily/<lang>/idioms.json`) |
+| Word, noun, adjective, verb, verb + preposition, phrasal verb and idiom of the day | [COSYdictionary](https://github.com/cosylanguages/COSYdictionary) (`daily/<lang>/calendar/<slot>/YYYY-MM.json`, `daily/<lang>/idioms.json`) |
 | Verb conjugation and preposition drills | [COSYtools](https://github.com/cosylanguages/COSYtools) |
 | Speaking and writing prompts, Daily Challenge | [COSYpractice](https://github.com/cosylanguages/COSYpractice) |
 | Fun fact and the hub daily strip | [COSYlanguages](https://github.com/cosylanguages/COSYlanguages) |
 | Cultural spotlights | [COSYevents](https://github.com/cosylanguages/COSYevents) |
 
 `daily/manifest.json` is the machine-readable version of this table: every calendar slot declares its
-owner, URL template, languages, levels, and the repository that renders it (COSYdata or COSYtools).
+owner, URL template, languages, levels, and the repository that renders it (COSYdictionary or COSYtools).
 The ecosystem registry that the daily directory reads lives in
 [`COSYtools/shared/js/daily-manifest.json`](https://github.com/cosylanguages/COSYtools/blob/main/shared/js/daily-manifest.json).
 
-COSYdata and COSYtools are linked in both directions. COSYtools reads the vocabulary calendars above;
-COSYdata keeps a pinned snapshot of the COSYtools tool catalog in `shared/cosytools-catalog.json`.
+COSYdictionary and COSYtools are linked in both directions. COSYtools reads the vocabulary calendars above;
+COSYdictionary keeps a pinned snapshot of the COSYtools tool catalog in `shared/cosytools-catalog.json`.
 Every dictionary page lists the COSYtools conjugation, gender/declension, preposition, syntax and
 speaking tools for its language, and verb, noun and adjective cards link to the matching tool. The
-full paradigms stay in COSYtools; COSYdata records where they are. Refresh the snapshot with
+full paradigms stay in COSYtools; COSYdictionary records where they are. Refresh the snapshot with
 `npm run sync:cosytools-catalog` after a COSYtools catalog change.
 
 The page loads the shared hub strip and directory from COSYlanguages
@@ -180,16 +180,16 @@ German capitalises every noun and the picker cannot tell a place name from a com
 
 ## Practice
 
-Practice is split by the question each repository answers. COSYdata owns word knowledge, COSYtools
+Practice is split by the question each repository answers. COSYdictionary owns word knowledge, COSYtools
 owns form, and COSYpractice owns skill.
 
 | Question | Owner | Surface |
 |---|---|---|
-| What is this word? | COSYdata | [Word Lab](./products/word-lab/) |
+| What is this word? | COSYdictionary | [Word Lab](./products/word-lab/) |
 | How does this word change? | COSYtools | [Form Lab](https://cosylanguages.github.io/COSYtools/practice/) |
 | Can I use it? | COSYpractice | [Practice Studio](https://cosylanguages.github.io/COSYpractice/) |
 
-Word Lab is the COSYdata drill host. Vocabulary recognition covers A1–A2 in all 14 languages;
+Word Lab is the COSYdictionary drill host. Vocabulary recognition covers A1–A2 in all 14 languages;
 number and plural cover every language, and gender covers the eight languages with gendered nouns.
 French also has definite/indefinite/partitive articles and adjective agreement. Questions are
 generated from `vocabulary/<lang>/` into `practice/items/<lang>/<facet>/<level>.json`, and the page

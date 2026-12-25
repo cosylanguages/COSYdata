@@ -1,8 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const cosyDataDir = path.resolve(__dirname, '..');
-const ptDir = path.join(cosyDataDir, 'vocabulary', 'pt');
+const cosyDictionaryDir = path.resolve(__dirname, '..');
+const ptDir = path.join(cosyDictionaryDir, 'vocabulary', 'pt');
 const targetA1Dir = path.join(ptDir, 'a1');
 
 function slugify(text) {

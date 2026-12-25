@@ -3,7 +3,7 @@ const path = require('path');
 const vm = require('vm');
 
 const rootDir = path.resolve(__dirname, '..');
-const cosyDataBaDir = path.join(rootDir, 'vocabulary/ba/a1');
+const cosyDictionaryBaDir = path.join(rootDir, 'vocabulary/ba/a1');
 const sourceJsDir = '/tmp/COSYlanguages/vocabulary/ba/A1';
 
 function cyrillicToAsciiSlug(text) {
@@ -124,9 +124,9 @@ const existingWords = new Set();
 const existingIds = new Set();
 
 // Clean up previous run files in vocabulary/ba/a1/
-for (const file of fs.readdirSync(cosyDataBaDir)) {
+for (const file of fs.readdirSync(cosyDictionaryBaDir)) {
   if (file.endsWith('.json') && file !== 'index.json') {
-    const filePath = path.join(cosyDataBaDir, file);
+    const filePath = path.join(cosyDictionaryBaDir, file);
     // Remove newly created files or restore baseline
     if (['adverbs_connectors.json', 'colors.json', 'daily_verbs.json', 'expressions.json', 'general_adjectives.json', 'nationalities.json', 'numbers.json', 'pronouns.json', 'weather.json'].includes(file)) {
       fs.unlinkSync(filePath);
@@ -134,10 +134,10 @@ for (const file of fs.readdirSync(cosyDataBaDir)) {
   }
 }
 
-// Re-read existing COSYdata baseline entries
-for (const file of fs.readdirSync(cosyDataBaDir)) {
+// Re-read existing COSYdictionary baseline entries
+for (const file of fs.readdirSync(cosyDictionaryBaDir)) {
   if (file.endsWith('.json') && file !== 'index.json') {
-    const filePath = path.join(cosyDataBaDir, file);
+    const filePath = path.join(cosyDictionaryBaDir, file);
     const content = JSON.parse(fs.readFileSync(filePath, 'utf8'));
     // Filter out any migrated items if any remained
     const baseline = content.filter(item => !item.id.includes('-gap') && !['ba:besei:noun'].includes(item.id));
@@ -361,7 +361,7 @@ for (const [word, { originFile, item }] of jsItemsMap.entries()) {
 console.log(`Migrated ${migratedCount} new entries across ${Object.keys(newEntriesByThemeFile).length} theme files.`);
 
 for (const [themeFile, newEntries] of Object.entries(newEntriesByThemeFile)) {
-  const filePath = path.join(cosyDataBaDir, themeFile);
+  const filePath = path.join(cosyDictionaryBaDir, themeFile);
   let existing = [];
   if (fs.existsSync(filePath)) {
     existing = JSON.parse(fs.readFileSync(filePath, 'utf8'));

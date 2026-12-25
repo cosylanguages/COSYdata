@@ -1,10 +1,10 @@
 {
   "version": 1,
   "owners": {
-    "COSYdata": {
+    "COSYdictionary": {
       "domain": "word",
       "surface": "Word Lab",
-      "url": "https://cosylanguages.github.io/COSYdata/products/word-lab/",
+      "url": "https://cosylanguages.github.io/COSYdictionary/products/word-lab/",
       "question": "What is this word?"
     },
     "COSYtools": {
@@ -24,7 +24,7 @@
     {
       "id": "word.gender",
       "title": "Noun gender",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "status": "pilot",
       "formats": ["classify", "choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:article"],
@@ -34,7 +34,7 @@
     {
       "id": "word.number",
       "title": "Noun number",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "status": "pilot",
       "formats": ["choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:countability", "vocabulary/<lang>/<level>/*.json:plural_form", "vocabulary/<lang>/<level>/*.json:singular_workaround"],
@@ -44,7 +44,7 @@
     {
       "id": "word.plural",
       "title": "Noun plurals",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "status": "pilot",
       "formats": ["choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:plural_form"],
@@ -54,7 +54,7 @@
     {
       "id": "word.agreement",
       "title": "Adjective agreement",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "status": "pilot",
       "formats": ["choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:feminine", "vocabulary/<lang>/<level>/*.json:masculine_plural", "vocabulary/<lang>/<level>/*.json:feminine_plural", "vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:article"],
@@ -64,7 +64,7 @@
     {
       "id": "word.article.definite",
       "title": "Definite articles",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "status": "pilot",
       "formats": ["choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:article", "vocabulary/<lang>/<level>/*.json:countability"],
@@ -74,7 +74,7 @@
     {
       "id": "word.article.indefinite",
       "title": "Indefinite articles",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "status": "pilot",
       "formats": ["choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:countability"],
@@ -84,7 +84,7 @@
     {
       "id": "word.article.partitive",
       "title": "Partitive articles",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "status": "pilot",
       "formats": ["choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:gender", "vocabulary/<lang>/<level>/*.json:countability", "vocabulary/<lang>/<level>/*.json:partitive"],
@@ -94,7 +94,7 @@
     {
       "id": "word.quantifier",
       "title": "Quantifiers",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "status": "planned",
       "formats": ["choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:countability", "vocabulary/<lang>/<level>/*.json:plural_form"],
@@ -104,7 +104,7 @@
     {
       "id": "word.vocab.recognize",
       "title": "Vocabulary recognition",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "status": "pilot",
       "formats": ["choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:definitions", "vocabulary/<lang>/<level>/*.json:emoji", "vocabulary/<lang>/<level>/*.json:transcription", "vocabulary/<lang>/<level>/*.json:theme"],
@@ -114,7 +114,7 @@
     {
       "id": "word.vocab.recall",
       "title": "Vocabulary recall",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "status": "planned",
       "formats": ["type", "blank"],
       "source": ["vocabulary/<lang>/<level>/*.json:definitions", "vocabulary/<lang>/<level>/*.json:examples"],
@@ -124,7 +124,7 @@
     {
       "id": "word.families",
       "title": "Word families",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "status": "planned",
       "formats": ["match", "choice"],
       "source": ["vocabulary/<lang>/<level>/*.json:derivatives"],
@@ -134,12 +134,12 @@
     {
       "id": "word.relations",
       "title": "Synonyms and antonyms",
-      "owner": "COSYdata",
+      "owner": "COSYdictionary",
       "status": "planned",
       "formats": ["choice", "match"],
       "source": ["vocabulary/<lang>/<level>/*.json:synonyms", "vocabulary/<lang>/<level>/*.json:antonyms", "shared/data/vocabulary-relations.json"],
       "languages": [],
-      "notes": "Choose the synonym or the opposite. Uses the relations built from COSYdata entries."
+      "notes": "Choose the synonym or the opposite. Uses the relations built from COSYdictionary entries."
     },
     {
       "id": "form.conjugation",
@@ -237,7 +237,7 @@
       "owner": "COSYpractice",
       "status": "planned",
       "formats": ["choice", "type", "blank"],
-      "source": ["COSYmanuals reference audio", "COSYdata transcriptions"],
+      "source": ["COSYmanuals reference audio", "COSYdictionary transcriptions"],
       "languages": [],
       "notes": "Hear a word or sentence and answer. Owned by COSYpractice."
     },
@@ -257,7 +257,7 @@
       "owner": "COSYpractice",
       "status": "planned",
       "formats": ["mixed"],
-      "source": ["shared progress store across COSYdata and COSYtools facets"],
+      "source": ["shared progress store across COSYdictionary and COSYtools facets"],
       "languages": [],
       "notes": "One due queue across every facet the learner has met. Reads the shared progress store; owns no item bank."
     }

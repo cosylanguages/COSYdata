@@ -4,7 +4,7 @@ Superseded by reports/a1_parity.md (see docs/a1-policy.md)
 
 ## Executive Summary
 
-This report provides a comprehensive comparative audit of all **A1 level vocabulary data** across all 14 supported languages in `COSYdata`, using **English (`en`)** as the primary benchmark and reference baseline.
+This report provides a comprehensive comparative audit of all **A1 level vocabulary data** across all 14 supported languages in `COSYdictionary`, using **English (`en`)** as the primary benchmark and reference baseline.
 
 ### Dataset Overview Across 14 Languages
 

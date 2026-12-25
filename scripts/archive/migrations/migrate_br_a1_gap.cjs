@@ -3,8 +3,8 @@ const path = require('path');
 const https = require('https');
 const vm = require('vm');
 
-const cosyDataDir = path.resolve(__dirname, '..');
-const brDir = path.join(cosyDataDir, 'vocabulary', 'br');
+const cosyDictionaryDir = path.resolve(__dirname, '..');
+const brDir = path.join(cosyDictionaryDir, 'vocabulary', 'br');
 const targetA1Dir = path.join(brDir, 'a1');
 
 function fetchRaw(url) {
@@ -58,7 +58,7 @@ const feminineNouns = new Set([
   "skeudenn", "pennad", "strollad", "floch", "vrec'h", "gazetenn", "vro", "gêr"
 ]);
 
-// Map file/_file or item.theme to target COSYdata theme file
+// Map file/_file or item.theme to target COSYdictionary theme file
 function determineThemeFile(item, word, form) {
   const f = item._file;
   const th = item.theme;
@@ -179,7 +179,7 @@ async function runMigration() {
     }
   }
 
-  console.log(`Loaded ${existingWords.size} baseline unique words in COSYdata/vocabulary/br/a1.`);
+  console.log(`Loaded ${existingWords.size} baseline unique words in COSYdictionary/vocabulary/br/a1.`);
 
   // Load existing target theme files and preserve only baseline original 62 items
   const themeFilesMap = {};

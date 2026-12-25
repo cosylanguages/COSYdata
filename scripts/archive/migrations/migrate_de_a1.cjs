@@ -18,7 +18,7 @@ function findCosyLanguagesDir() {
 }
 
 const cosyLangDir = findCosyLanguagesDir();
-const cosyDataDeDir = path.resolve(__dirname, '../vocabulary/de');
+const cosyDictionaryDeDir = path.resolve(__dirname, '../vocabulary/de');
 
 function slugify(text) {
   return text
@@ -329,7 +329,7 @@ function mapToThemeFile(item, wordLower, form) {
 function processGermanMigration() {
   console.log(`Starting German A1 vocabulary migration from ${cosyLangDir}...`);
 
-  // Read existing German entries in COSYdata across all levels
+  // Read existing German entries in COSYdictionary across all levels
   const existingWordsMap = new Map();
   const existingIdsSet = new Set();
 
@@ -353,7 +353,7 @@ function processGermanMigration() {
     });
   }
 
-  scanDataDirs(cosyDataDeDir);
+  scanDataDirs(cosyDictionaryDeDir);
 
   // Read COSYlanguages DE A1 JS files
   function loadJs(filePath) {
@@ -399,7 +399,7 @@ function processGermanMigration() {
 
   console.log(`Unique candidate words to convert: ${uniqueCandidatesMap.size}`);
 
-  const targetA1Dir = path.join(cosyDataDeDir, 'a1');
+  const targetA1Dir = path.join(cosyDictionaryDeDir, 'a1');
   if (!fs.existsSync(targetA1Dir)) fs.mkdirSync(targetA1Dir, { recursive: true });
 
   const convertedByFile = {};

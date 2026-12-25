@@ -947,17 +947,17 @@ function main() {
       }
     }
     for (const e of actualManifest.elements) {
-      if (e.owner !== 'COSYdata' || e.mode !== 'calendar') {
+      if (e.owner !== 'COSYdictionary' || e.mode !== 'calendar') {
         hasError = true;
-        console.error(`\n[CALENDAR ERROR] daily/manifest.json ${e.id}: owner must be COSYdata and mode must be calendar`);
+        console.error(`\n[CALENDAR ERROR] daily/manifest.json ${e.id}: owner must be COSYdictionary and mode must be calendar`);
       }
       if (!String(e.url || '').includes(`/calendar/${e.id}/{month}.json`)) {
         hasError = true;
         console.error(`\n[CALENDAR ERROR] daily/manifest.json ${e.id}: url does not point at its calendar`);
       }
-      if (!['COSYdata', 'COSYtools'].includes(e.render && e.render.host)) {
+      if (!['COSYdictionary', 'COSYtools'].includes(e.render && e.render.host)) {
         hasError = true;
-        console.error(`\n[CALENDAR ERROR] daily/manifest.json ${e.id}: render host must be COSYdata or COSYtools`);
+        console.error(`\n[CALENDAR ERROR] daily/manifest.json ${e.id}: render host must be COSYdictionary or COSYtools`);
       }
     }
   }

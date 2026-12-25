@@ -7,7 +7,7 @@ Builds one native-speaker review workbook per language from the COSY daily conte
 
 Content reviewed (the texts the daily strip shows to learners):
   speaking / writing prompts   COSYpractice  data/daily/<lang>/{speaking,writing}.json
-  idioms (legacy list)         COSYdata      daily/<lang>/idioms.json
+  idioms (legacy list)         COSYdictionary      daily/<lang>/idioms.json
 
 Fun facts are owned by COSYlanguages (`data/daily/<lang>/facts.json`) and reviewed
 there (`data/daily/TODO.md`); they are not collected here.
@@ -119,7 +119,7 @@ def instructions(ws, lang, n_items):
         c.alignment = Alignment(horizontal='left')
         r += 1
     r += 1
-    ws.cell(r, 1, f'Generated from the live COSY data: {n_items} items. Reviewer name / date:').font = Font(name=FONT, size=9, italic=True, color='666666')
+    ws.cell(r, 1, f'Generated from the live COSY dictionary: {n_items} items. Reviewer name / date:').font = Font(name=FONT, size=9, italic=True, color='666666')
     ws.cell(r, 3).fill = INPUT_FILL
     ws.cell(r, 4).fill = INPUT_FILL
 

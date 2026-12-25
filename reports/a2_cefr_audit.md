@@ -37,7 +37,7 @@ This audit evaluates the assigned CEFR levels across **EN (2183), FR (415), IT (
 > **Root Cause Analysis**:
 > 1. **Headword-Level CEFR Aggregation vs. Word-Sense Level**: Oxford 3000/5000 assigns a single CEFR badge to headwords based on global frequency/curriculum milestones (e.g., `connection` = B1, `account` = B1, `worse` adverb = B1, `absolutely` = B1, `install` = B2, `browser` = C1), whereas ELT curricula for pre-intermediate learners (A2) introduce core digital/technology, daily service, comparative adverbs, and phrasal expressions earlier in specific situational/thematic contexts.
 > 2. **Explicit JSON Attribute Overrides**: 9 entries in `lifestyle.json` and `shopping.json` explicitly specify `level: "B1"` on the entry itself.
-> 3. **Multi-Level `levels` Array Alignment**: 140 entries maintain multi-level coverage via the `levels` array in `COSYdata` (e.g., `levels: ["A2", "B1"]` or `levels: ["A2", "B2"]`).
+> 3. **Multi-Level `levels` Array Alignment**: 140 entries maintain multi-level coverage via the `levels` array in `COSYdictionary` (e.g., `levels: ["A2", "B1"]` or `levels: ["A2", "B2"]`).
 > 4. **Methodology Limit Enforced**: Because the flagged ratio (26.5%) exceeds the ~15% threshold, this report highlights the structural methodology difference instead of recommending a blanket removal of essential A2 pre-intermediate vocabulary.
 
 #### Over-Level Entries Flagged against Oxford 3000 / 5000 (Sample Audit Citations)

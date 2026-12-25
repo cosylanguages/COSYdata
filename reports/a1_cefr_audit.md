@@ -49,7 +49,7 @@ This audit evaluates the assigned CEFR levels across **EN (1727), FR (516), IT (
 > ⚠️ **METHODOLOGY WARNING**: **401 out of 1,727 English entries (23.5%)** are flagged as Oxford 3000/5000 A2, B1, or B2 headwords.
 > **Root Cause Analysis**:
 > 1. **Headword-Level CEFR Aggregation vs. Word-Sense Level**: Oxford 3000 assigns a single CEFR badge to headwords based on global frequency/curriculum milestones (e.g., `single` = A2, `low` = A2, `while` = A2, `heavy` = A2), whereas ELT curricula for absolute beginners (A1/A1) introduce core lexical items earlier in specific communicative contexts (e.g. `single` as marital status, `low` as basic descriptor, `heavy` vs `light`).
-> 2. **Multi-Level `levels` Array Alignment**: Many of these entries already maintain multi-level coverage via the `levels` array in `COSYdata` (e.g., `levels: ["A1", "B1"]` or `levels: ["A1", "A2"]`).
+> 2. **Multi-Level `levels` Array Alignment**: Many of these entries already maintain multi-level coverage via the `levels` array in `COSYdictionary` (e.g., `levels: ["A1", "B1"]` or `levels: ["A1", "A2"]`).
 > 3. **Methodology Limit Enforced**: Because the flagged ratio (23.5%) exceeds the ~15% threshold, this report highlights the structural methodology difference instead of recommending a blanket removal of core A1 vocabulary.
 
 #### Over-Level Entries Flagged against Oxford 3000 / 5000 (Sample Audit Citations)

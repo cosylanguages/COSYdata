@@ -1,4 +1,4 @@
-# COSYdata Home Topic Audit Report (`vocabulary/en`)
+# COSYdictionary Home Topic Audit Report (`vocabulary/en`)
 
 ## Executive Summary
 An exhaustive audit of the **Home / Housing** topic in `vocabulary/en` was conducted across all 30 dedicated files under `vocabulary/en/<level>/home/` (totaling **298 entries**) as well as non-home files across levels A1 through B2.
@@ -220,7 +220,7 @@ The following terms represent regional variants (US vs. UK English) in the Home 
 ## Task 6: Audit of Common Home Vocabulary
 Checking presence or absence of standard beginner and intermediate Home vocabulary items:
 
-| Term | Status in COSYdata | Audit Finding & Action Recommendation |
+| Term | Status in COSYdictionary | Audit Finding & Action Recommendation |
 | --- | --- | --- |
 | **bedside table** | missing | Add to `vocabulary/en/a1/home/furniture/bedroom.json` (A1). |
 | **bunk bed** | missing | Add to `vocabulary/en/a2/home/furniture/bedroom.json` (A2). |

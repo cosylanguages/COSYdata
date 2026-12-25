@@ -33,7 +33,7 @@ Please update COSYplatform course curriculums and lesson activities to enforce e
 
 1. Repository Domain Scope:
    - COSYplatform owns interactive course roadmaps, lesson activities, situational scenarios (SIT01–SIT16), receptive skills (R01–R03), culture (C01–C07), and mediation strategies (M01–M02).
-   - Ensure lesson files link to COSYdata vocabulary entry IDs (e.g. en:apartment:noun) and COSYmanuals grammar/communication URLs rather than duplicating raw headword datasets.
+   - Ensure lesson files link to COSYdictionary vocabulary entry IDs (e.g. en:apartment:noun) and COSYmanuals grammar/communication URLs rather than duplicating raw headword datasets.
 
 2. Three-Tier Category Navigation:
    - Structure course drill selections by Level 1: CEFR Level (A1–C2), Level 2: Primary Lexical/Functional Theme, and Level 3: Sub-Theme.
@@ -42,7 +42,7 @@ Please update COSYplatform course curriculums and lesson activities to enforce e
    - Ensure lesson interface controls, category tags, and feedback messages render in the target language.
 
 4. Verification:
-   - Test lesson loading and confirm that vocabulary terms resolve against COSYdata search-index.json.
+   - Test lesson loading and confirm that vocabulary terms resolve against COSYdictionary search-index.json.
 ```
 
 ---
@@ -59,7 +59,7 @@ Please verify and update COSYtools conjugators and reference tables:
    - Ensure all tool IDs match the canonical catalog in COSYtools catalog.json (e.g. COSYtools:<tool-id>:<headword>).
 
 3. Integration & Embedding:
-   - Ensure lookup tools expose embeddable ES modules and clean iframe/JSON endpoints for COSYdata and COSYlanguages practice views.
+   - Ensure lookup tools expose embeddable ES modules and clean iframe/JSON endpoints for COSYdictionary and COSYlanguages practice views.
 
 4. Verification:
    - Run COSYtools test suite to verify conjugation accuracy across target languages.
@@ -77,7 +77,7 @@ Please update COSYevents session definitions and export scripts:
 
 2. Vocabulary Exporting:
    - Ensure new session vocabularies are tagged with canonical primary themes and sub-themes from taxonomy/themes.json.
-   - Run the export script or verify compatibility with COSYdata's scripts/import-events-vocab.cjs.
+   - Run the export script or verify compatibility with COSYdictionary's scripts/import-events-vocab.cjs.
 
 3. Verification:
    - Confirm session vocabulary IDs follow the canonical pattern <lang>:<slug>:<form>.
@@ -94,7 +94,7 @@ Please update COSYgames practice games and flashcard drills:
    - COSYgames owns gamified practice engines, speed drills, and flashcard practice games.
 
 2. Data Consumption:
-   - Fetch vocabulary data dynamically from COSYdata search-index.json (https://cosylanguages.github.io/COSYdata/vocabulary/<lang>/search-index.json).
+   - Fetch vocabulary data dynamically from COSYdictionary search-index.json (https://cosylanguages.github.io/COSYdictionary/vocabulary/<lang>/search-index.json).
    - Organize game level selection by CEFR Level (A1–C2) first, followed by primary lexical themes and sub-themes.
 
 3. Verification:

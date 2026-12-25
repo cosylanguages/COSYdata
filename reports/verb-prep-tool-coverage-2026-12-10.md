@@ -1,6 +1,6 @@
 # Verb + preposition coverage in COSYtools — 2026-12-10
 
-COSYdata stores `transitivity: prepositional` on the verb but not the governed
+COSYdictionary stores `transitivity: prepositional` on the verb but not the governed
 preposition; the preposition itself lives in the COSYtools drill tools. This
 report records how far those tools reach and what was added.
 
@@ -16,7 +16,7 @@ report records how far those tools reach and what was added.
 
 ## Coverage against the dictionary
 
-| Language | Prepositional verbs in COSYdata | Missing from the tool before | Added | Still missing |
+| Language | Prepositional verbs in COSYdictionary | Missing from the tool before | Added | Still missing |
 | --- | ---: | ---: | ---: | ---: |
 | English | 730 (valency with a preposition) | 467 | 450 | 17 (verb + noun collocations without a preposition) |
 | German | 55 | 7 | 7 | 0 |

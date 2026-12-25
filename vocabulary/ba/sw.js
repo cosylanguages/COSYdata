@@ -2,7 +2,7 @@
 'use strict';
 
 const LANG = "ba";
-const VERSION = "96c0a83d92ed";
+const VERSION = "8dc4c7a1b15c";
 const CACHE_PREFIX = "cosy-pwa-ba-";
 const SHELL_CACHE = CACHE_PREFIX + 'shell-' + VERSION;
 const PACK_CACHE = CACHE_PREFIX + 'pack-' + VERSION;
@@ -30,9 +30,9 @@ async function cacheUrls(cache, urls, event, label) {
       try {
         const response = await fetch(url, { cache: 'no-store' });
         if (response.ok) await cache.put(url, response.clone());
-        else console.warn('[COSYdata PWA] ' + label + ' failed for ' + url + ': ' + response.status);
+        else console.warn('[COSYdictionary PWA] ' + label + ' failed for ' + url + ': ' + response.status);
       } catch (error) {
-        console.warn('[COSYdata PWA] ' + label + ' failed for ' + url + ': ' + error.message);
+        console.warn('[COSYdictionary PWA] ' + label + ' failed for ' + url + ': ' + error.message);
       }
     }
     done += 1;

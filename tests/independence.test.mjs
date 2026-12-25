@@ -1,7 +1,7 @@
 /**
  * Repository independence tests
  * -----------------------------
- * COSYdata must render with nothing but its own files. Two checks:
+ * COSYdictionary must render with nothing but its own files. Two checks:
  *
  *  1. Static: no page loads CSS, JS, a font or an image from a sibling
  *     repository (scripts/check-no-cross-repo-assets.cjs).
@@ -26,7 +26,7 @@ const ASSET_TYPES = new Set(['stylesheet', 'script', 'font', 'image', 'media']);
 function isSiblingAsset(url) {
   const parsed = new URL(url);
   if (parsed.hostname !== 'cosylanguages.github.io') return false;
-  return !(parsed.pathname === '/COSYdata' || parsed.pathname.startsWith('/COSYdata/'));
+  return !(parsed.pathname === '/COSYdictionary' || parsed.pathname.startsWith('/COSYdictionary/'));
 }
 
 test('no page references a sibling repository asset', () => {

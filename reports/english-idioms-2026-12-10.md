@@ -186,7 +186,7 @@ its own entry and its own level-appropriate definition and example.
   meaning and register for individual items.
 - English Wiktionary, used for IPA and for the meaning of less common
   idioms.
-- The existing COSYdata English dictionary, used as the dedupe baseline.
+- The existing COSYdictionary English dictionary, used as the dedupe baseline.
 
 ## Remaining backlog
 

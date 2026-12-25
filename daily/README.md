@@ -1,10 +1,10 @@
-# COSYdata Daily Strip Datasets
+# COSYdictionary Daily Strip Datasets
 
 This directory contains standardized, static daily content strips for language learning, designed to be fetched directly by the **COSYlanguages** web application and other ecosystem clients via GitHub Pages.
 
 ## Overview
 
-COSYdata holds **vocabulary only**, so what lives here is what the dictionary generates or still backs:
+COSYdictionary holds **vocabulary only**, so what lives here is what the dictionary generates or still backs:
 
 - `calendar/<slot>/YYYY-MM.json`: the dictionary-backed word, noun, adjective, verb, verb + preposition,
   phrasal verb and idiom of the day (see below). This is the current source.
@@ -30,12 +30,12 @@ owns its surface. `daily/manifest.json` (written by `npm run build:daily`) is th
 
 | Slot | Data owner | Rendered in |
 |---|---|---|
-| `word`, `noun`, `adjective`, `idiom` | [COSYdata](https://github.com/cosylanguages/COSYdata) | COSYdata homepage (`https://cosylanguages.github.io/COSYdata/`) |
-| `verb`, `verb-prep`, `phrasal-verb` | [COSYdata](https://github.com/cosylanguages/COSYdata) | [COSYtools](https://github.com/cosylanguages/COSYtools) daily drills (`https://cosylanguages.github.io/COSYtools/#daily`) |
+| `word`, `noun`, `adjective`, `idiom` | [COSYdictionary](https://github.com/cosylanguages/COSYdictionary) | COSYdictionary homepage (`https://cosylanguages.github.io/COSYdictionary/`) |
+| `verb`, `verb-prep`, `phrasal-verb` | [COSYdictionary](https://github.com/cosylanguages/COSYdictionary) | [COSYtools](https://github.com/cosylanguages/COSYtools) daily drills (`https://cosylanguages.github.io/COSYtools/#daily`) |
 
-Each element carries `owner: "COSYdata"`, the URL template
-`https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/<slot>/{month}.json`, the published
-`languages` and `levels`, the `months` range, and `render.host` (`COSYdata` or `COSYtools`). The
+Each element carries `owner: "COSYdictionary"`, the URL template
+`https://cosylanguages.github.io/COSYdictionary/daily/{lang}/calendar/<slot>/{month}.json`, the published
+`languages` and `levels`, the `months` range, and `render.host` (`COSYdictionary` or `COSYtools`). The
 ecosystem-wide registry that the daily directory and board read is
 [`COSYtools/shared/js/daily-manifest.json`](https://github.com/cosylanguages/COSYtools/blob/main/shared/js/daily-manifest.json);
 adding a slot or language here also needs the matching element and directory slot there. Consumers fetch
@@ -161,8 +161,8 @@ Each day carries a ready-to-show card, so a client needs one small request (abou
 ## CORS & Hosting
 
 All JSON files in this directory are hosted statically via GitHub Pages at
-`https://cosylanguages.github.io/COSYdata/daily/<lang>/<type>.json` (legacy files) and
-`https://cosylanguages.github.io/COSYdata/daily/<lang>/calendar/<slot>/<month>.json` (calendars).
+`https://cosylanguages.github.io/COSYdictionary/daily/<lang>/<type>.json` (legacy files) and
+`https://cosylanguages.github.io/COSYdictionary/daily/<lang>/calendar/<slot>/<month>.json` (calendars).
 
 GitHub Pages automatically serves static assets with `Access-Control-Allow-Origin: *` headers, ensuring seamless client-side `fetch()` capabilities across all COSY web applications without proxy requirements.
 

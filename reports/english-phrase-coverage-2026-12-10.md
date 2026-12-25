@@ -74,7 +74,7 @@ The batch added the missing family members of existing headwords: `based`,
 
 Two new verbs (`come from`, `work on`) already have `en-verb-prep` governance
 records and were linked through `related_forms`. The other 24 verbs carry
-transitivity and valency in COSYdata but have no English governance record in
+transitivity and valency in COSYdictionary but have no English governance record in
 COSYtools `a621001`; they are listed in
 `reports/needs-review/en-phrases-cosytools-2026-12-10.md`.
 

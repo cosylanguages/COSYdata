@@ -159,7 +159,7 @@ def build(lang, data, out_dir, start, end):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('--data', required=True, help='COSYdata checkout')
+    ap.add_argument('--data', required=True, help='COSYdictionary checkout')
     ap.add_argument('--out', default='dictionary-review')
     ap.add_argument('--days', type=int, default=14)
     ap.add_argument('--from', dest='start', help='first day, YYYY-MM-DD (default: today)')

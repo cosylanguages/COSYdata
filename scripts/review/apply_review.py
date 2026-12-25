@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Applies a returned review workbook (made by make_review_sheets.py) to the COSY data files.
+Applies a returned review workbook (made by make_review_sheets.py) to the COSY dictionary files.
 
   python apply_review.py review-fr.xlsx --practice ../COSYpractice --data .          # dry run
   python apply_review.py review-fr.xlsx --practice ... --data ... --write            # apply

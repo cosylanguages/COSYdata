@@ -8,7 +8,7 @@ contract behind `taxonomy/practice-facets.json`.
 
 | Repository | Question it answers | Surface | Domain |
 | --- | --- | --- | --- |
-| COSYdata | What is this word? | Word Lab | `word.*` |
+| COSYdictionary | What is this word? | Word Lab | `word.*` |
 | COSYtools | How does this word change? | Form Lab | `form.*` |
 | COSYpractice | Can I use it? | Practice Studio | `skill.*` |
 | COSYgames | Can I play with it? | Games | none; consumes feeds |
@@ -25,7 +25,7 @@ Two rules keep the split honest:
 - **Knowledge** — the fact being tested: a gender, a plural, a conjugated form, a governed
   preposition. It lives in the repository that owns the data for that facet.
 - **Engine** — the scheduler, grading, session shape, progress store and item contract. It is
-  COSYpractice's `practice-kit`, vendored by COSYdata's Word Lab. COSYtools' existing Form Lab
+  COSYpractice's `practice-kit`, vendored by COSYdictionary's Word Lab. COSYtools' existing Form Lab
   still runs its older practice engine and is the next migration. No repository writes a private
   scheduler for a new surface.
 - **Surface** — the page a learner opens. It belongs to the repository that owns the facet, and it
@@ -38,7 +38,7 @@ engine, and it does not publish another repository's facets.
 
 | Surface | Owner | Facets | Where the data comes from |
 | --- | --- | --- | --- |
-| Word Lab | COSYdata | `word.gender`, `word.number`, `word.plural`, `word.article.definite`, `word.article.indefinite`, `word.article.partitive`, `word.agreement`, `word.vocab.recognize`, `word.relations` (planned) | `vocabulary/<lang>/` |
+| Word Lab | COSYdictionary | `word.gender`, `word.number`, `word.plural`, `word.article.definite`, `word.article.indefinite`, `word.article.partitive`, `word.agreement`, `word.vocab.recognize`, `word.relations` (planned) | `vocabulary/<lang>/` |
 | Form Lab | COSYtools | `form.conjugation`, `form.verb-preposition`, `form.phrasal-verb`, `form.collocation`; `form.declension` and `form.case-government` are live for Russian; `form.error-correction` is planned | `shared/data/verbs-<lang>.json`, `tools/<lang>/<tool>/data/*.json` |
 | Practice Studio | COSYpractice | `skill.speaking`, `skill.writing`, `skill.mixed-review` | COSYpractice prompts plus the published feeds |
 | Games | COSYgames | none; it consumes feeds | the published item feeds |
@@ -51,7 +51,7 @@ A surface may link to a facet it does not own. It must not build a second item b
 `taxonomy/practice-facets.json` is the single ownership table. Every facet has one owner, and the
 prefix must match the owner's domain:
 
-- `word.*` belongs to COSYdata.
+- `word.*` belongs to COSYdictionary.
 - `form.*` belongs to COSYtools.
 - `skill.*` belongs to COSYpractice.
 
@@ -63,10 +63,10 @@ The boundary between the two grammar families is deliberate:
 
 | Question | Facet | Owner |
 | --- | --- | --- |
-| Which form agrees with this noun in the nominative? | `word.agreement` | COSYdata |
+| Which form agrees with this noun in the nominative? | `word.agreement` | COSYdictionary |
 | What is the genitive feminine of this adjective? | `form.declension` | COSYtools |
-| Which number does this noun have? | `word.number` | COSYdata |
-| Which article does this noun take? | `word.article.definite`, `word.article.indefinite`, `word.article.partitive` | COSYdata |
+| Which number does this noun have? | `word.number` | COSYdictionary |
+| Which article does this noun take? | `word.article.definite`, `word.article.indefinite`, `word.article.partitive` | COSYdictionary |
 | Which preposition does this verb govern? | `form.verb-preposition` | COSYtools |
 | Which particle does this phrasal verb take? | `form.phrasal-verb` | COSYtools |
 | Which preposition belongs in this verb + noun pattern? | `form.collocation` | COSYtools |
@@ -125,18 +125,18 @@ A facet may add a detail after its path. Rules for the details in use:
 `scripts/validate-practice.cjs` checks that every published item id follows its registry facet and that
 the id's entry part equals `source.entry`.
 
-The entry id is the stable anchor. COSYdata already publishes it, and COSYtools' conjugation and
+The entry id is the stable anchor. COSYdictionary already publishes it, and COSYtools' conjugation and
 declension data can point at it, so one word has one identity in every surface. The same id is the
 key in the shared progress store.
 
 ## Lexical metadata
 
-COSYdata owns the lexical facts: headword, form, level, definitions, examples, transcription,
+COSYdictionary owns the lexical facts: headword, form, level, definitions, examples, transcription,
 synonyms/antonyms, gender, plural, transitivity, valency and governed case. A Form Lab surface may
-consume a generated snapshot of those fields, keyed by the COSYdata entry id. It must not use the
+consume a generated snapshot of those fields, keyed by the COSYdictionary entry id. It must not use the
 snapshot to move drill rules out of COSYtools: government patterns, grammar rules, common mistakes,
 phrasal flags and collocation patterns stay with the Form Lab owner. Local examples may remain alongside the canonical ones so a drill keeps a sentence that
-contains the target form. When COSYdata has no entry for a drill key, the Form Lab keeps its
+contains the target form. When COSYdictionary has no entry for a drill key, the Form Lab keeps its
 local definition and examples as an explicit fallback.
 
 ## Item shape
@@ -147,7 +147,7 @@ The machine-readable definition is `schemas/practice-item.schema.json`. A minima
 {
   "schema": "cosy.practice.item/1",
   "id": "fr:chat:noun#gender",
-  "owner": "COSYdata",
+  "owner": "COSYdictionary",
   "lang": "fr",
   "level": "A1",
   "facet": "word.gender",
@@ -166,7 +166,7 @@ The machine-readable definition is `schemas/practice-item.schema.json`. A minima
   ],
   "answer": "masculine",
   "explain": "« chat » is masculine (le chat). Example: Le chat dort au soleil près de la fenêtre.",
-  "source": { "entry": "fr:chat:noun", "repo": "COSYdata", "path": "vocabulary/fr/a1/animals.json" },
+  "source": { "entry": "fr:chat:noun", "repo": "COSYdictionary", "path": "vocabulary/fr/a1/animals.json" },
   "links": {
     "entry": "vocabulary/fr/index.html?word=chat",
     "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
@@ -184,7 +184,7 @@ An agreement item uses the same shape with four adjective forms:
 {
   "schema": "cosy.practice.item/1",
   "id": "fr:petit:adjective#agreement:fs",
-  "owner": "COSYdata",
+  "owner": "COSYdictionary",
   "lang": "fr",
   "level": "A1",
   "facet": "word.agreement",
@@ -203,7 +203,7 @@ An agreement item uses the same shape with four adjective forms:
   ],
   "answer": "petite",
   "explain": "« l'invitation » is feminine singular, so « petit » becomes « petite ».",
-  "source": { "entry": "fr:petit:adjective", "repo": "COSYdata", "path": "vocabulary/fr/a1/descriptors.json" },
+  "source": { "entry": "fr:petit:adjective", "repo": "COSYdictionary", "path": "vocabulary/fr/a1/descriptors.json" },
   "links": { "entry": "vocabulary/fr/index.html?word=petit" }
 }
 ```
@@ -249,7 +249,7 @@ Portuguese, German, Russian, Greek and Breton). Articles and adjective agreement
 
 The canonical store is COSYpractice's study store (`cosy_study_v1`), keyed by item id. Every COSY
 site is served from `cosylanguages.github.io`, so the same `localStorage` record is visible from
-COSYdata, COSYtools and COSYpractice. A learner who reviews `fr:chat:noun#gender` in Word Lab sees
+COSYdictionary, COSYtools and COSYpractice. A learner who reviews `fr:chat:noun#gender` in Word Lab sees
 that item scheduled in Practice Studio.
 
 The scheduler is COSYpractice's `_engine/study/scheduler.js`: boxes 0–5, four grades (`again`,
@@ -262,7 +262,7 @@ Older keys are migration inputs, not a second engine:
 
 | Key | Where it lives now | Status |
 | --- | --- | --- |
-| `cosy_study_v1` | COSYpractice `_engine/study/store.js`; vendored by COSYdata Word Lab | Canonical. Every new item writes here. |
+| `cosy_study_v1` | COSYpractice `_engine/study/store.js`; vendored by COSYdictionary Word Lab | Canonical. Every new item writes here. |
 | `cosy_srs_data` | COSYpractice `_engine/core.js` | Legacy SM-2 map. The study store imports it once; `_engine/core.js` still writes it for the old course practice and should be migrated. |
 | `cosy-progress-v1` | COSYpractice `_engine/progress.js` | Legacy cross-course dashboard. It records course-level review, not item scheduling; migrate its records before removing the key. |
 
@@ -273,11 +273,11 @@ reader; keeping a writer alive recreates the duplicate engine.
 
 COSYpractice owns the practice kit: the pure scheduler, the study modes, the progress store and the
 optional session UI. A surface that adopts the kit vendors a pinned copy under
-`shared/vendor/practice-kit/` and records the source commit and SHA-256, the same way COSYdata
-already pins COSYlanguages assets. COSYdata's Word Lab is the first adopter; COSYtools now vendors
+`shared/vendor/practice-kit/` and records the source commit and SHA-256, the same way COSYdictionary
+already pins COSYlanguages assets. COSYdictionary's Word Lab is the first adopter; COSYtools now vendors
 the same scheduler and store as flat `shared/vendor/practice-kit-*.js` files and writes
 `cosy_study_v1` through a compatibility adapter. Its cards are tool-namespaced until the tool
-datasets carry COSYdata entry ids, so mixed review cannot schedule them yet. Its Form Lab session
+datasets carry COSYdictionary entry ids, so mixed review cannot schedule them yet. Its Form Lab session
 UI still uses `shared/engines/practice-engine.js`; that is a separate migration.
 
 The kit is a dependency bump, not a fork. A local change to a vendored file fails the hash check.
@@ -289,14 +289,14 @@ split:
 
 | Daily slot | Drilled in |
 | --- | --- |
-| `word`, `noun`, `adjective` | COSYdata Word Lab |
+| `word`, `noun`, `adjective` | COSYdictionary Word Lab |
 | `verb`, `verb-prep`, `phrasal-verb` | COSYtools Form Lab |
-| `idiom` | COSYdata Word Lab (meaning and usage) |
+| `idiom` | COSYdictionary Word Lab (meaning and usage) |
 | `speaking`, `writing` | COSYpractice Practice Studio |
 
 ## What each repository must not do
 
-- COSYdata must not build a second flashcard or SRS engine, and must not drill conjugation or case.
+- COSYdictionary must not build a second flashcard or SRS engine, and must not drill conjugation or case.
 - COSYtools must not own a gender or vocabulary item bank, and must not fetch a sibling's script.
 - COSYpractice must not generate its own word facts; it runs the feeds and owns the skills.
 - COSYgames must not own a canonical item bank; it builds decks from the feeds.

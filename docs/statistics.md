@@ -4,7 +4,7 @@
 committed, and served at:
 
 ```
-https://cosylanguages.github.io/COSYdata/stats.json
+https://cosylanguages.github.io/COSYdictionary/stats.json
 ```
 
 Consumers can use it instead of walking `vocabulary/` themselves: COSYlanguages
@@ -75,7 +75,7 @@ npm run test:stats      # reproducibility, internal consistency, counting-rule a
 ## The page
 
 `products/statistics/` renders this file for humans at
-`https://cosylanguages.github.io/COSYdata/products/statistics/`. It is the first
+`https://cosylanguages.github.io/COSYdictionary/products/statistics/`. It is the first
 product in the `products/` layout: its own HTML, CSS and JavaScript, no shared
 code beyond the design tokens, and it resolves `stats.json` relative to its own
 module, so the folder can be copied elsewhere without edits.

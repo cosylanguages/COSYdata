@@ -1,4 +1,4 @@
-# COSYdata Repository Audit Report
+# COSYdictionary Repository Audit Report
 
 **Audit date:** 2026-11-26
 **Revision:** `3502aa4` (`main`, shallow clone)
@@ -227,7 +227,7 @@ The validator's "placeholder definitions and examples" check only checks values 
 ### C2 - Stored-XSS surface in the dictionary UI (Medium)
 - P13 escaped all data-derived `emoji`, `form`, `level` and entry-ID values inserted into `innerHTML` in `dictionary-ui.js`; previously these fields were interpolated raw at lines 1279, 1281, 1435, 1437, 1438, 1456, 1459 and 1460.
 - `emoji` and `form` remain unconstrained strings in the schema, so the UI must keep escaping them. Current data contains no `<script>`/`onerror`/`javascript:` payloads. P3 replaced the two HTML-unsafe `<`/`>` values; 5 entries still use safe symbols (`%`, `=`).
-- `index.html` loads three external scripts from `https://cosylanguages.github.io/...` with no SRI and no CSP meta tag: `daily-strip.js`, `daily-directory.js`, `ecosystem-strip.js`. A compromise of the COSYlanguages Pages repo would execute in COSYdata consumers.
+- `index.html` loads three external scripts from `https://cosylanguages.github.io/...` with no SRI and no CSP meta tag: `daily-strip.js`, `daily-directory.js`, `ecosystem-strip.js`. A compromise of the COSYlanguages Pages repo would execute in COSYdictionary consumers.
 - `top10-verbs.html` previously inserted values from `shared/top10-verbs.json` into HTML without escaping. P4 added `escapeHtml` around every interpolated verb/conjugation field.
 
 ### C3 - Parity tool undercounted and covers only five languages (High; recursion fixed in P2)

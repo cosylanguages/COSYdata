@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
  * Import vocabulary entries that exist only in the legacy COSYlanguages repository
- * into COSYdata.
+ * into COSYdictionary.
  *
- * COSYdata/reports/LEGACY_CLASSIFICATION.md classifies this content as dictionary-word
- * or phrase/idiom and names COSYdata as the canonical home, but the import was never
+ * COSYdictionary/reports/LEGACY_CLASSIFICATION.md classifies this content as dictionary-word
+ * or phrase/idiom and names COSYdictionary as the canonical home, but the import was never
  * completed. scripts/migrate-cosylanguages-levels.cjs only merges CEFR level metadata
  * for entries that already exist; it does not add missing entries.
  *
@@ -204,7 +204,7 @@ function readSourceEntries(sourceRoot) {
           const collected = [];
           // Source files publish onto window.<name>[language] = [...]. Collect from the
           // dictionary windows only. speakingData holds speaking prompts, which
-          // LEGACY_CLASSIFICATION.md assigns to COSYgames and COSYevents, not COSYdata.
+          // LEGACY_CLASSIFICATION.md assigns to COSYgames and COSYevents, not COSYdictionary.
           const SKIP_WINDOWS = new Set(['speakingData']);
           const harvest = (value) => {
             if (Array.isArray(value)) {
@@ -375,8 +375,8 @@ function main() {
   }
 
   console.log(`Source entries (deduped by language|word|form): ${seenSource.size}`);
-  console.log(`Already present in COSYdata: ${existing.length}`);
-  console.log(`Missing from COSYdata: ${missing.length}`);
+  console.log(`Already present in COSYdictionary: ${existing.length}`);
+  console.log(`Missing from COSYdictionary: ${missing.length}`);
   console.log('By language:', JSON.stringify(byLanguage));
   console.log('By level:', JSON.stringify(byLevel));
 

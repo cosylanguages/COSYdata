@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://cosylanguages.github.io/COSYdata/schemas/multilingual-verb-inventory.schema.json",
+  "$id": "https://cosylanguages.github.io/COSYdictionary/schemas/multilingual-verb-inventory.schema.json",
   "title": "Multilingual Verb Inventory Schema",
-  "description": "Schema for CosyData and CosyTools canonical multilingual verb inventory and verb senses across 14 languages.",
+  "description": "Schema for CosyDictionary and CosyTools canonical multilingual verb inventory and verb senses across 14 languages.",
   "type": "object",
   "required": [
     "schema_version",
@@ -185,13 +185,13 @@
             }
           }
         },
-        "cosydata_entry_ids": {
+        "cosydictionary_entry_ids": {
           "type": "array",
           "items": {
             "type": "string",
             "pattern": "^[a-z]{2}:[^:]+:[^:]+$"
           },
-          "description": "Array of matching CosyData entry IDs in vocabulary/<lang>/*.json"
+          "description": "Array of matching CosyDictionary entry IDs in vocabulary/<lang>/*.json"
         },
         "cosytools_conjugation_pattern": {
           "type": "string",
