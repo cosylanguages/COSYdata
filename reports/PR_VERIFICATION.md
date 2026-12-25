@@ -1,8 +1,8 @@
-# COSYdata Pull Request Verification & CI Validation Report
+# COSYdictionary Pull Request Verification & CI Validation Report
 
 ## Executive Summary
 
-This report presents a thorough, read-only verification of all 23 open Pull Requests in `cosylanguages/COSYdata` as of October 2026. For every open PR, the head commit was fetched (`refs/pull/<N>/head`), diffed against its merge base on `origin/main`, audited for overlap against current `main`, tested for git merge conflicts against `origin/main`, and evaluated for CI validation compliance (`node scripts/validate.cjs`).
+This report presents a thorough, read-only verification of all 23 open Pull Requests in `cosylanguages/COSYdictionary` as of October 2026. For every open PR, the head commit was fetched (`refs/pull/<N>/head`), diffed against its merge base on `origin/main`, audited for overlap against current `main`, tested for git merge conflicts against `origin/main`, and evaluated for CI validation compliance (`node scripts/validate.cjs`).
 
 > ⚠️ **IMPORTANT DIRECTIVE**: No Pull Requests were merged, rebased, pushed, or closed during this verification. This report provides actionable recommendations (`merge` / `rebase` / `close`) backed by exact git and file evidence.
 
@@ -27,14 +27,14 @@ This report presents a thorough, read-only verification of all 23 open Pull Requ
 | **#145**| feat(en): populate COSYtools related_forms and fix validation errors | `google-labs-jules[bot]` | `jules-4933975161012294873-...` | 77 | 3 | ✅ Clean | ❌ Failed | **Rebase & Merge** |
 | **#146**| [EN] Migrate and adapt English vocabulary data from COSYlanguages across all levels | `google-labs-jules[bot]` | `jules/migrate-en-vocab-all-levels-...` | 66 | 1 | ✅ Clean | ❌ Failed | **Close (Superseded)** |
 | **#154**| Update README layout documentation and create COSYevents session intake template | `google-labs-jules[bot]` | `jules-12702333567308526818-...` | 8 | 0 | ✅ Clean | ❌ Failed | **Rebase & Merge** |
-| **#157**| Add COSYdata repository audit report | `google-labs-jules[bot]` | `audit-repo-findings-...` | 1 | 0 | ✅ Clean | ✅ Passed | **Close (Superseded)** |
+| **#157**| Add COSYdictionary repository audit report | `google-labs-jules[bot]` | `audit-repo-findings-...` | 1 | 0 | ✅ Clean | ✅ Passed | **Close (Superseded)** |
 | **#168**| feat: add idiom schema support and ingest idiom entries from COSYlanguages audit | `google-labs-jules[bot]` | `feat/idiom-schema-support-...` | 2 | 0 | ✅ Clean | ✅ Passed | **Rebase & Merge** |
 | **#178**| Audit A1 vocabulary coverage and ensure theme file parity across EN, FR, IT, RU, EL | `google-labs-jules[bot]` | `jules/a1-multilingual-audit-...` | 16 | 0 | ✅ Clean | ❌ Failed | **Close (Superseded)** |
 | **#182**| [P2-fr] French A1 level audit, partitives, contractions, and domain tagging | `cosylanguages` | `jules/p1b-partitives-contractions-...` | 50 | 0 | ✅ Clean | ❌ Failed | **Rebase & Merge** |
 | **#201**| Add vocabulary audit report in reports/vocabulary-audit.md | `google-labs-jules[bot]` | `jules-4647664532026367309-...` | 1 | 0 | ✅ Clean | ✅ Passed | **Close (Superseded)** |
 | **#204**| Fix schema errors, merge duplicate IDs, and standardize concepts | `google-labs-jules[bot]` | `fix-schema-errors-and-duplicate-ids-...` | 514 | 9 | ❌ Conflict | ❌ Failed | **Close (Superseded)** |
 | **#205**| Refine UI CSS styles and remove redundant DOM elements | `google-labs-jules[bot]` | `clean-ui-css-and-dom-...` | 133 | 55 | ✅ Clean | ❌ Failed | **Rebase & Merge** |
-| **#206**| docs: add COSYdata repository audit report in AUDIT.md | `google-labs-jules[bot]` | `jules-15629603135453185673-...` | 1 | 0 | ✅ Clean | ✅ Passed | **Close (Superseded)** |
+| **#206**| docs: add COSYdictionary repository audit report in AUDIT.md | `google-labs-jules[bot]` | `jules-15629603135453185673-...` | 1 | 0 | ✅ Clean | ✅ Passed | **Close (Superseded)** |
 
 ---
 

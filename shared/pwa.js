@@ -253,7 +253,7 @@ async function setup() {
     requestStatus();
     navigator.serviceWorker.addEventListener('controllerchange', requestStatus);
   } catch (error) {
-    console.warn('[COSYdata PWA] Service worker registration failed:', error.message);
+    console.warn('[COSYdictionary PWA] Service worker registration failed:', error.message);
   }
 
   if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});

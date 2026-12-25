@@ -2,7 +2,7 @@
 
 ## Scope
 
-The 14 COSYdata languages do not all have a postposition class. Standard descriptions give a productive postposition system for **Bashkir, Chuvash, Tatar, Georgian, Armenian, German and English**. The other seven — **Breton, Greek, Spanish, French, Italian, Portuguese and Russian** — use prepositions, case suffixes and particles; no postposition entries were invented for them.
+The 14 COSYdictionary languages do not all have a postposition class. Standard descriptions give a productive postposition system for **Bashkir, Chuvash, Tatar, Georgian, Armenian, German and English**. The other seven — **Breton, Greek, Spanish, French, Italian, Portuguese and Russian** — use prepositions, case suffixes and particles; no postposition entries were invented for them.
 
 ## Bashkir
 

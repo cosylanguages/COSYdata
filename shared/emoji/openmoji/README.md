@@ -1,7 +1,7 @@
 # OpenMoji subset
 
 This directory contains the OpenMoji 17.0.0 SVG graphics used by the
-COSYdata dictionary. The files are unmodified copies of `color/svg/*.svg` from
+COSYdictionary dictionary. The files are unmodified copies of `color/svg/*.svg` from
 the [OpenMoji npm package](https://www.npmjs.com/package/openmoji/v/17.0.0).
 
 - Source: https://github.com/hfg-gmuend/openmoji/tree/17.0.0

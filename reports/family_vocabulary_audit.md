@@ -1,10 +1,10 @@
 # Family Members Vocabulary Audit Report across 14 Languages
 
 ## 1. Executive Summary
-An exhaustive audit of family and kinship vocabulary was conducted across all **14 supported languages** in COSYdata:
+An exhaustive audit of family and kinship vocabulary was conducted across all **14 supported languages** in COSYdictionary:
 - English (`en`), French (`fr`), Italian (`it`), Greek (`el`), Russian (`ru`), German (`de`), Spanish (`es`), Portuguese (`pt`), Armenian (`hy`), Georgian (`ka`), Bashkir (`ba`), Breton (`br`), Chuvash (`cv`), and Tatar (`tt`).
 
-All family vocabulary entries in COSYdata are organized under the primary theme `"family"` in level-specific files following the repository standard `vocabulary/<lang>/<level>/family.json`.
+All family vocabulary entries in COSYdictionary are organized under the primary theme `"family"` in level-specific files following the repository standard `vocabulary/<lang>/<level>/family.json`.
 
 ---
 

@@ -2,12 +2,12 @@
 
 ## Executive Summary
 
-This report provides a comprehensive cross-linguistic audit across all **14 supported languages** (`ba`, `br`, `cv`, `de`, `el`, `en`, `es`, `fr`, `hy`, `it`, `ka`, `pt`, `ru`, `tt`) in COSYdata.
+This report provides a comprehensive cross-linguistic audit across all **14 supported languages** (`ba`, `br`, `cv`, `de`, `el`, `en`, `es`, `fr`, `hy`, `it`, `ka`, `pt`, `ru`, `tt`) in COSYdictionary.
 
 The audit evaluates the presence of essential core verbs and multi-word verbal constructions requested by the user:
 - **Core Verbs**: *be, have, think, know, like, adore, love, hate, dislike, want, would like, work, study, rest, go, can, be able to, eat, drink, do, make, understand, speak, talk, say, look, watch, see, tell, need, ask, answer, take, give, get, must, have to, wait, live, listen, hear.*
 
-> **Status**: All 39 core verb concepts and verbal expressions are **100% present and covered** across all 14 target languages in COSYdata.
+> **Status**: All 39 core verb concepts and verbal expressions are **100% present and covered** across all 14 target languages in COSYdictionary.
 
 ---
 
@@ -919,7 +919,7 @@ In non-English languages, basic verbs are often rendered as multi-word verbal ex
   - Portuguese: `pt:ter-de:phrase` (*ter de*)
 
 ### 2. Complete Coverage Achieved
-All 14 language datasets in COSYdata now have complete 100% coverage for the essential 39 verb concepts and expressions.
+All 14 language datasets in COSYdictionary now have complete 100% coverage for the essential 39 verb concepts and expressions.
 
 ---
-*Report generated automatically by COSYdata audit suite.*
+*Report generated automatically by COSYdictionary audit suite.*

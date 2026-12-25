@@ -1,5 +1,5 @@
 /**
- * COSYdata Click-to-Define & Personal Dictionary Module
+ * COSYdictionary Click-to-Define & Personal Dictionary Module
  *
  * Dependency-free ES module for auto-detecting vocabulary words, rendering
  * floating popup cards with pronunciations and definitions, and managing a
@@ -8,7 +8,7 @@
 
 import { viewDefinitions, viewExamples } from './cefr-views.js';
 
-const DICT_STORAGE_PREFIX = 'cosydata:dictionary:';
+const DICT_STORAGE_PREFIX = 'cosydictionary:dictionary:';
 const STYLE_ELEMENT_ID = 'cosy-word-popup-styles';
 
 function getLocalStorage() {
@@ -68,7 +68,7 @@ export function createCosyDictionary(namespace = 'default') {
       try {
         listener(items);
       } catch (err) {
-        console.error('[COSYdata] Error in dictionary listener:', err);
+        console.error('[COSYdictionary] Error in dictionary listener:', err);
       }
     }
   }
@@ -119,7 +119,7 @@ export function createCosyDictionary(namespace = 'default') {
           return true;
         }
       } catch (err) {
-        console.warn('[COSYdata] Failed to parse dictionary JSON:', err.message);
+        console.warn('[COSYdictionary] Failed to parse dictionary JSON:', err.message);
       }
       return false;
     },
@@ -647,7 +647,7 @@ export function attachPopupHandler(root = typeof document !== 'undefined' ? docu
       popup.style.top = `${top}px`;
       popup.style.left = `${left}px`;
     } catch (err) {
-      console.warn('[COSYdata] Error resolving entry for popup:', err.message);
+      console.warn('[COSYdictionary] Error resolving entry for popup:', err.message);
     }
   };
 

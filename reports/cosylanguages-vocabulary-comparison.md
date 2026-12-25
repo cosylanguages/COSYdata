@@ -1,10 +1,10 @@
 # COSYlanguages Local Vocabulary Audit & Comparison Report
 
-This report provides a full audit of all entries in COSYlanguages local `vocabulary/{lang}/` files compared against COSYdata master datasets.
+This report provides a full audit of all entries in COSYlanguages local `vocabulary/{lang}/` files compared against COSYdictionary master datasets.
 
 ## Executive Summary
 
-1. **English Migration**: All genuine B1, C1, and C2 idioms and A1 core vocabulary terms (such as `thanks` and `repeat`) have been migrated into `COSYdata/vocabulary/en/` in compliance with `schemas/vocabulary.schema.json`.
+1. **English Migration**: All genuine B1, C1, and C2 idioms and A1 core vocabulary terms (such as `thanks` and `repeat`) have been migrated into `COSYdictionary/vocabulary/en/` in compliance with `schemas/vocabulary.schema.json`.
 2. **COSYlanguages Local Directory Audit**: Across COSYlanguages' 683 local files, remaining unmigrated items are categorized into:
    - **Core Vocabulary Terms**: High-level or regional terms.
    - **Idioms**: French, Italian, and Russian idiom lists.
@@ -12,7 +12,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 
 ### Summary Table by Language
 
-| Language | Local Files | COSYdata Surface Words | Missing Vocab Terms | Missing Idioms | Missing Prompts | Total Missing |
+| Language | Local Files | COSYdictionary Surface Words | Missing Vocab Terms | Missing Idioms | Missing Prompts | Total Missing |
 |---|---|---|---|---|---|---|
 | **ba** | 32 | 479 | 325 | 0 | 115 | 440 |
 | **br** | 32 | 513 | 337 | 0 | 115 | 452 |
@@ -36,7 +36,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `ba`
 
 - **COSYlanguages Local Files**: 32
-- **COSYdata Master Surface Words**: 479
+- **COSYdictionary Master Surface Words**: 479
 - **Unmigrated Vocabulary Terms**: 325
 - **Unmigrated Idioms**: 0
 - **Unmigrated Discussion Prompts**: 115
@@ -100,7 +100,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `br`
 
 - **COSYlanguages Local Files**: 32
-- **COSYdata Master Surface Words**: 513
+- **COSYdictionary Master Surface Words**: 513
 - **Unmigrated Vocabulary Terms**: 337
 - **Unmigrated Idioms**: 0
 - **Unmigrated Discussion Prompts**: 115
@@ -164,7 +164,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `cv`
 
 - **COSYlanguages Local Files**: 18
-- **COSYdata Master Surface Words**: 568
+- **COSYdictionary Master Surface Words**: 568
 - **Unmigrated Vocabulary Terms**: 3
 - **Unmigrated Idioms**: 0
 - **Unmigrated Discussion Prompts**: 10
@@ -190,7 +190,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `de`
 
 - **COSYlanguages Local Files**: 18
-- **COSYdata Master Surface Words**: 654
+- **COSYdictionary Master Surface Words**: 654
 - **Unmigrated Vocabulary Terms**: 193
 - **Unmigrated Idioms**: 0
 - **Unmigrated Discussion Prompts**: 184
@@ -254,7 +254,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `el`
 
 - **COSYlanguages Local Files**: 50
-- **COSYdata Master Surface Words**: 1374
+- **COSYdictionary Master Surface Words**: 1374
 - **Unmigrated Vocabulary Terms**: 244
 - **Unmigrated Idioms**: 0
 - **Unmigrated Discussion Prompts**: 323
@@ -318,7 +318,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `en`
 
 - **COSYlanguages Local Files**: 232
-- **COSYdata Master Surface Words**: 14172
+- **COSYdictionary Master Surface Words**: 14172
 - **Unmigrated Vocabulary Terms**: 1754
 - **Unmigrated Idioms**: 0
 - **Unmigrated Discussion Prompts**: 0
@@ -382,7 +382,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `es`
 
 - **COSYlanguages Local Files**: 18
-- **COSYdata Master Surface Words**: 614
+- **COSYdictionary Master Surface Words**: 614
 - **Unmigrated Vocabulary Terms**: 134
 - **Unmigrated Idioms**: 0
 - **Unmigrated Discussion Prompts**: 184
@@ -446,7 +446,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `fr`
 
 - **COSYlanguages Local Files**: 57
-- **COSYdata Master Surface Words**: 2405
+- **COSYdictionary Master Surface Words**: 2405
 - **Unmigrated Vocabulary Terms**: 251
 - **Unmigrated Idioms**: 643
 - **Unmigrated Discussion Prompts**: 655
@@ -510,7 +510,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `hy`
 
 - **COSYlanguages Local Files**: 32
-- **COSYdata Master Surface Words**: 495
+- **COSYdictionary Master Surface Words**: 495
 - **Unmigrated Vocabulary Terms**: 322
 - **Unmigrated Idioms**: 0
 - **Unmigrated Discussion Prompts**: 115
@@ -574,7 +574,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `it`
 
 - **COSYlanguages Local Files**: 56
-- **COSYdata Master Surface Words**: 2907
+- **COSYdictionary Master Surface Words**: 2907
 - **Unmigrated Vocabulary Terms**: 265
 - **Unmigrated Idioms**: 632
 - **Unmigrated Discussion Prompts**: 654
@@ -638,7 +638,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `ka`
 
 - **COSYlanguages Local Files**: 32
-- **COSYdata Master Surface Words**: 494
+- **COSYdictionary Master Surface Words**: 494
 - **Unmigrated Vocabulary Terms**: 326
 - **Unmigrated Idioms**: 0
 - **Unmigrated Discussion Prompts**: 115
@@ -702,7 +702,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `pt`
 
 - **COSYlanguages Local Files**: 18
-- **COSYdata Master Surface Words**: 609
+- **COSYdictionary Master Surface Words**: 609
 - **Unmigrated Vocabulary Terms**: 181
 - **Unmigrated Idioms**: 0
 - **Unmigrated Discussion Prompts**: 184
@@ -766,7 +766,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `ru`
 
 - **COSYlanguages Local Files**: 56
-- **COSYdata Master Surface Words**: 2149
+- **COSYdictionary Master Surface Words**: 2149
 - **Unmigrated Vocabulary Terms**: 315
 - **Unmigrated Idioms**: 631
 - **Unmigrated Discussion Prompts**: 655
@@ -830,7 +830,7 @@ This report provides a full audit of all entries in COSYlanguages local `vocabul
 ### Language: `tt`
 
 - **COSYlanguages Local Files**: 32
-- **COSYdata Master Surface Words**: 489
+- **COSYdictionary Master Surface Words**: 489
 - **Unmigrated Vocabulary Terms**: 321
 - **Unmigrated Idioms**: 0
 - **Unmigrated Discussion Prompts**: 115

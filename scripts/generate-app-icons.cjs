@@ -70,7 +70,7 @@ function iconHtml(entry, size) {
 </head>
 <body>
   <div class="frame">
-    <div class="cosy">COSYdata</div>
+    <div class="cosy">COSYdictionary</div>
     <div class="code">${entry.code.toUpperCase()}</div>
     <div class="name">${entry.app_name}</div>
   </div>

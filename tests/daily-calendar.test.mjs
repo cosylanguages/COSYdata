@@ -224,21 +224,21 @@ test('every configured slot and language is published for the current month', ()
 
 test('the daily manifest links every calendar to its owner and render host', () => {
   const manifest = JSON.parse(fs.readFileSync(path.join(ROOT, 'daily', 'manifest.json'), 'utf8'));
-  assert.equal(manifest.owner, 'COSYdata', 'manifest owner');
-  assert.equal(manifest.repository, 'https://github.com/cosylanguages/COSYdata', 'manifest repository');
-  assert.equal(manifest.site, 'https://cosylanguages.github.io/COSYdata/', 'manifest site');
+  assert.equal(manifest.owner, 'COSYdictionary', 'manifest owner');
+  assert.equal(manifest.repository, 'https://github.com/cosylanguages/COSYdictionary', 'manifest repository');
+  assert.equal(manifest.site, 'https://cosylanguages.github.io/COSYdictionary/', 'manifest site');
   const byId = Object.fromEntries(manifest.elements.map((e) => [e.id, e]));
   assert.deepEqual(Object.keys(byId).sort(), Object.keys(config).sort(), 'one element per configured slot');
   const expectedHost = {
-    word: 'COSYdata', noun: 'COSYdata', adjective: 'COSYdata', idiom: 'COSYdata',
+    word: 'COSYdictionary', noun: 'COSYdictionary', adjective: 'COSYdictionary', idiom: 'COSYdictionary',
     verb: 'COSYtools', 'verb-prep': 'COSYtools', 'phrasal-verb': 'COSYtools'
   };
   const month = TODAY.slice(0, 7);
   for (const [slot, { languages }] of Object.entries(config)) {
     const e = byId[slot];
     assert.equal(e.mode, 'calendar', `${slot}: mode`);
-    assert.equal(e.owner, 'COSYdata', `${slot}: owner`);
-    assert.equal(e.url, `https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/${slot}/{month}.json`, `${slot}: url template`);
+    assert.equal(e.owner, 'COSYdictionary', `${slot}: owner`);
+    assert.equal(e.url, `https://cosylanguages.github.io/COSYdictionary/daily/{lang}/calendar/${slot}/{month}.json`, `${slot}: url template`);
     assert.equal(e.render.host, expectedHost[slot], `${slot}: render host`);
     const union = new Set();
     for (const lang of languages) {
@@ -266,8 +266,8 @@ test('the daily manifest is up to date with the calendars', () => {
 
 test('the legacy idiom index counts match the idiom files', () => {
   const index = JSON.parse(fs.readFileSync(path.join(ROOT, 'daily', 'index.json'), 'utf8'));
-  assert.equal(index.owner, 'COSYdata', 'index owner');
-  assert.equal(index.repository, 'https://github.com/cosylanguages/COSYdata', 'index repository');
+  assert.equal(index.owner, 'COSYdictionary', 'index owner');
+  assert.equal(index.repository, 'https://github.com/cosylanguages/COSYdictionary', 'index repository');
   assert.equal(index.manifest, 'manifest.json', 'index manifest');
   assert.ok(fs.existsSync(path.join(ROOT, 'daily', index.manifest)), 'index manifest exists');
   for (const [lang, counts] of Object.entries(index.counts)) {

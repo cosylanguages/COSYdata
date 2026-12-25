@@ -3,7 +3,7 @@ const path = require('path');
 const vm = require('vm');
 
 const cosyLangDir = '/tmp/COSYlanguages/vocabulary/ru/A1';
-const cosyDataRuDir = path.resolve(__dirname, '../vocabulary/ru/a1');
+const cosyDictionaryRuDir = path.resolve(__dirname, '../vocabulary/ru/a1');
 
 function walk(dir) {
   let results = [];
@@ -32,10 +32,10 @@ function stripStress(str) {
   return str.normalize('NFD').replace(/[\u0300-\u036f\u0301]/g, '').replace(/ё/g, 'е').replace(/Ё/g, 'Е').toLowerCase().trim();
 }
 
-const jsonFiles = fs.readdirSync(cosyDataRuDir).filter(f => f.endsWith('.json') && f !== 'index.json');
+const jsonFiles = fs.readdirSync(cosyDictionaryRuDir).filter(f => f.endsWith('.json') && f !== 'index.json');
 const allRuEntries = [];
 jsonFiles.forEach(file => {
-  const content = JSON.parse(fs.readFileSync(path.join(cosyDataRuDir, file), 'utf8'));
+  const content = JSON.parse(fs.readFileSync(path.join(cosyDictionaryRuDir, file), 'utf8'));
   content.forEach(e => allRuEntries.push({ ...e, _file: file }));
 });
 
@@ -47,17 +47,17 @@ let md = `# Russian (\`ru\`) A1 Vocabulary Migration Gap Report
 
 ## Executive Summary
 
-This report documents the completed migration of Russian (\`ru\`) A1 vocabulary from **COSYlanguages** (\`vocabulary/ru/A1/**/*.js\`) into **COSYdata** (\`vocabulary/ru/a1/*.json\`).
+This report documents the completed migration of Russian (\`ru\`) A1 vocabulary from **COSYlanguages** (\`vocabulary/ru/A1/**/*.js\`) into **COSYdictionary** (\`vocabulary/ru/a1/*.json\`).
 
 ### Dataset Comparison Overview
 
 | Metric | Count | Notes |
 | :--- | :---: | :--- |
 | **COSYlanguages A1 Words** | **465** | Parsed from 19 IIFE JavaScript source files in \`COSYlanguages/vocabulary/ru/A1/\` |
-| **COSYdata A1/A1 Baseline Words** | **545** | Initial baseline set in \`COSYdata/vocabulary/ru/a1/*.json\` |
+| **COSYdictionary A1/A1 Baseline Words** | **545** | Initial baseline set in \`COSYdictionary/vocabulary/ru/a1/*.json\` |
 | **Exact Overlap** | **133** | Unique words present in both repositories prior to migration |
 | **Migrated Gap Candidate Items** | **332** | Qualifying unique words present only in COSYlanguages |
-| **Total Post-Migration COSYdata Words** | **880** | Full canonical Russian A1/A1 vocabulary set in COSYdata |
+| **Total Post-Migration COSYdictionary Words** | **880** | Full canonical Russian A1/A1 vocabulary set in COSYdictionary |
 
 ---
 

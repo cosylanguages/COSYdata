@@ -7,7 +7,7 @@ Date: 2026-12-10
 - Oxford Phrasal Academic Lexicon (OPAL), written and spoken phrase lists.
 - CSV mirror used for parsing: `data/oxford-opal.csv` from `github.com/nalgeon/words`, 2,096 rows with `word`, `level`, `pos`, `definition_url`, `voice_url`.
 - OPAL PDFs downloaded for cross-checking the written and spoken lists (`opal_written.pdf`, `opal_spoken.pdf`).
-- Existing COSYdata English entries and collocations were the coverage baseline.
+- Existing COSYdictionary English entries and collocations were the coverage baseline.
 
 ## Coverage
 
@@ -61,15 +61,15 @@ Added 97 records to `COSYtools/tools/en/verb-prep/data/verbs.json`:
 
 - 80 records for the 84 unique EnglishCue phrasal forms; 4 already existed.
 - 17 records for the remaining Oxford Phrase List verbs.
-- All 159 English phrasal/prepositional forms in COSYdata now have a COSYtools record.
+- All 159 English phrasal/prepositional forms in COSYdictionary now have a COSYtools record.
 - 76 phrasal records and 21 prepositional records in the new batch.
 - Each record has `is_phrasal`, `separability` (where phrasal), `particle`, `transitivity`, `transitivity_code`, `prepositions`, `pattern`, `level`, `definition`, `grammar_rule`, `examples`, `common_mistake`, `synonyms`, `antonyms`, `preposition_structure` and `particle_count`.
-- Definitions and examples come from the matching COSYdata entries; multi-sense forms combine their senses.
-- Regenerated `COSYtools/shared/data/cosydata-lexicon-en.json` and `COSYtools/shared/data/form-entry-ids-en.js`.
+- Definitions and examples come from the matching COSYdictionary entries; multi-sense forms combine their senses.
+- Regenerated `COSYtools/shared/data/cosydictionary-lexicon-en.json` and `COSYtools/shared/data/form-entry-ids-en.js`.
 
 ## Verification
 
-COSYdata:
+COSYdictionary:
 
 - `npm run build` — pass.
 - `npm run build:pwa` — pass.
@@ -80,7 +80,7 @@ COSYdata:
 
 COSYtools:
 
-- `validate:linguistic`, `test:english-gaps`, `test:daily-modules`, `test:tool-contract`, `test:validation`, `check:cosydata-ids`, `test:engine-base`, `test:form-entry-ids`, `test:cosydata-lexicon`, `check:shared-data`, `validate:catalog`, `test:multilingual`, `test:practice-pages` — pass.
+- `validate:linguistic`, `test:english-gaps`, `test:daily-modules`, `test:tool-contract`, `test:validation`, `check:cosydictionary-ids`, `test:engine-base`, `test:form-entry-ids`, `test:cosydictionary-lexicon`, `check:shared-data`, `validate:catalog`, `test:multilingual`, `test:practice-pages` — pass.
 - `test:srs-canonical` — pass after the migration fixture was changed to use yesterday's date instead of the hard-coded `2026-12-09`.
 
 ## Remaining items

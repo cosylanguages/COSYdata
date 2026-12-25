@@ -1,5 +1,5 @@
 /**
- * COSYdata Ecosystem Type Definitions
+ * COSYdictionary Ecosystem Type Definitions
  * TypeScript interfaces and declarations for data models and client API wrappers.
  */
 

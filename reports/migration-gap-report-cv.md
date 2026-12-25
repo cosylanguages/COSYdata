@@ -2,17 +2,17 @@
 
 ## Executive Summary
 
-This report documents the completed migration and reconciliation of Chuvash (`cv`) A1 vocabulary from **COSYlanguages** (`vocabulary/cv/A1/**/*.js`) into **COSYdata** (`vocabulary/cv/a1/*.json`).
+This report documents the completed migration and reconciliation of Chuvash (`cv`) A1 vocabulary from **COSYlanguages** (`vocabulary/cv/A1/**/*.js`) into **COSYdictionary** (`vocabulary/cv/a1/*.json`).
 
 ### Dataset Comparison Overview
 
 | Metric | Count | Notes |
 | :--- | :---: | :--- |
 | **COSYlanguages cv A1 Unique Words** | **445** | Extracted from 8 JS source files in `COSYlanguages/vocabulary/cv/A1/` |
-| **COSYdata cv A1/A1 Pre-Migration Entries** | **132** | Initial baseline set in `COSYdata/vocabulary/cv/a1/*.json` |
+| **COSYdictionary cv A1/A1 Pre-Migration Entries** | **132** | Initial baseline set in `COSYdictionary/vocabulary/cv/a1/*.json` |
 | **Exact Word Overlap** | **132** | All 132 baseline entries were present in COSYlanguages |
 | **Migrated Gap Candidate Terms** | **313** | Distinct unique words present only in COSYlanguages converted and merged |
-| **Total Post-Migration COSYdata Entries** | **445** | Canonical Chuvash A1/A1 vocabulary entries in COSYdata |
+| **Total Post-Migration COSYdictionary Entries** | **445** | Canonical Chuvash A1/A1 vocabulary entries in COSYdictionary |
 
 ---
 

@@ -2,11 +2,11 @@
 
 ## Executive Summary
 
-This report documents the migration of German A1 vocabulary from **COSYlanguages** (`vocabulary/de/A1/*.js`) to **COSYdata** (`vocabulary/de/a1/*.json`).
+This report documents the migration of German A1 vocabulary from **COSYlanguages** (`vocabulary/de/A1/*.js`) to **COSYdictionary** (`vocabulary/de/a1/*.json`).
 
-Prior to this migration, `COSYdata/vocabulary/de/a1/` contained only a baseline placeholder set of 61 entries across 11 files. Following this migration, **432 new candidate entries** have been converted, schema-validated, and integrated, bringing the total German A1/A1 dataset to **494 entries across 21 theme files**.
+Prior to this migration, `COSYdictionary/vocabulary/de/a1/` contained only a baseline placeholder set of 61 entries across 11 files. Following this migration, **432 new candidate entries** have been converted, schema-validated, and integrated, bringing the total German A1/A1 dataset to **494 entries across 21 theme files**.
 
-All 479 unique German words present in the legacy `COSYlanguages` codebase are now fully covered and reconciled in `COSYdata`.
+All 479 unique German words present in the legacy `COSYlanguages` codebase are now fully covered and reconciled in `COSYdictionary`.
 
 ---
 
@@ -16,10 +16,10 @@ All 479 unique German words present in the legacy `COSYlanguages` codebase are n
 | :--- | :---: | :--- |
 | **Source Raw JS Items** | 504 | Extracted from 31 JS files in `COSYlanguages/vocabulary/de/A1/*.js` |
 | **Source Unique Words** | 479 | Case-insensitive unique headwords in source JS files |
-| **Pre-Migration COSYdata A1/A1 Entries** | 61 | Initial placeholder set in `COSYdata/vocabulary/de/a1/*.json` |
-| **New Entries Migrated** | 432 | Converted and written to `COSYdata/vocabulary/de/a1/*.json` |
-| **Post-Migration COSYdata A1/A1 Total** | 494 | Total canonical entries in `vocabulary/de/a1/` |
-| **Exact Word Overlap** | 454 | Words present in both COSYlanguages and post-migration COSYdata |
+| **Pre-Migration COSYdictionary A1/A1 Entries** | 61 | Initial placeholder set in `COSYdictionary/vocabulary/de/a1/*.json` |
+| **New Entries Migrated** | 432 | Converted and written to `COSYdictionary/vocabulary/de/a1/*.json` |
+| **Post-Migration COSYdictionary A1/A1 Total** | 494 | Total canonical entries in `vocabulary/de/a1/` |
+| **Exact Word Overlap** | 454 | Words present in both COSYlanguages and post-migration COSYdictionary |
 | **Remaining COSYlanguages Only Words** | 0 | 100% of unique COSYlanguages words are covered |
 | **CEFR Framework Alignment** | Goethe A1 | Audited against Goethe-Institut A1 (Start Deutsch 1 / Profile deutsch) |
 | **Multi-Level Tagged Entries** | 19 (3.8%) | Annotated with `levels: ["A1", "A2"]` for multi-level senses |
@@ -32,7 +32,7 @@ All 479 unique German words present in the legacy `COSYlanguages` codebase are n
 All migrated German entries were verified against the **Goethe-Institut A1 (Start Deutsch 1 / Profile deutsch A1)** vocabulary standard.
 
 - **Compliant A1 Core Lexicon**: All 494 entries correspond to foundational communicative requirements at level A1 (greetings, family, numbers, food, housing, daily routines, weather, basic travel, and core verbs/adjectives).
-- **Multi-Level Sense Tagging**: 19 entries (e.g. `Katze`, `Hund`, `Brot`, `Apfel`, `Bus`, `Zug`, `Schlüssel`, `Sonne`) represent core A1 concrete nouns with extended A2/B1 usages in German dictionaries. In accordance with COSYdata conventions, these retain primary `level: "A1"` while incorporating `levels: ["A1", "A2"]`.
+- **Multi-Level Sense Tagging**: 19 entries (e.g. `Katze`, `Hund`, `Brot`, `Apfel`, `Bus`, `Zug`, `Schlüssel`, `Sonne`) represent core A1 concrete nouns with extended A2/B1 usages in German dictionaries. In accordance with COSYdictionary conventions, these retain primary `level: "A1"` while incorporating `levels: ["A1", "A2"]`.
 
 ---
 

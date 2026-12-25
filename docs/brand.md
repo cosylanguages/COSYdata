@@ -1,6 +1,6 @@
 # Brand and colour rules
 
-COSYdata is part of the COSY Languages ecosystem but a separate repository. It
+COSYdictionary is part of the COSY Languages ecosystem but a separate repository. It
 carries the ecosystem palette and adds nothing of its own.
 
 ## The two brand colours

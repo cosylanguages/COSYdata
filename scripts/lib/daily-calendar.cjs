@@ -193,7 +193,7 @@ function relatedCardFields(e, level, maxRelations = 4) {
 }
 
 // Nouns, adjectives and adverbs share one card shape and one set of quality rules. `word` keeps the
-// mixed pool; `noun` and `adjective` are the split slots the COSYdata homepage mounts.
+// mixed pool; `noun` and `adjective` are the split slots the COSYdictionary homepage mounts.
 function collectWordEntries(lang, forms) {
   const out = [];
   for (const f of vocabFiles(lang)) {
@@ -495,16 +495,16 @@ function buildPools(slotName, lang, minPool) {
 
 // ---- daily manifest ----------------------------------------------------------------------------------------
 // Machine-readable link between each calendar and the repository that owns and renders it. The ecosystem
-// registry (COSYtools/shared/js/daily-manifest.json) is hand-maintained; this file is the COSYdata fragment
+// registry (COSYtools/shared/js/daily-manifest.json) is hand-maintained; this file is the COSYdictionary fragment
 // it should carry, generated from the calendars so the URL, languages and levels can never drift.
 const ELEMENT_META = {
-  word: { title: 'Word of the Day', icon: '📖', render: { host: 'COSYdata', route: '/' }, notes: 'nouns, adjectives, adverbs' },
-  noun: { title: 'Noun of the Day', icon: '📖', render: { host: 'COSYdata', route: '/' }, notes: 'nouns only; homepage tab' },
-  adjective: { title: 'Adjective of the Day', icon: '🎨', render: { host: 'COSYdata', route: '/' }, notes: 'adjectives only; homepage tab' },
+  word: { title: 'Word of the Day', icon: '📖', render: { host: 'COSYdictionary', route: '/' }, notes: 'nouns, adjectives, adverbs' },
+  noun: { title: 'Noun of the Day', icon: '📖', render: { host: 'COSYdictionary', route: '/' }, notes: 'nouns only; homepage tab' },
+  adjective: { title: 'Adjective of the Day', icon: '🎨', render: { host: 'COSYdictionary', route: '/' }, notes: 'adjectives only; homepage tab' },
   verb: { title: 'Verb of the Day', icon: '🔤', render: { host: 'COSYtools', route: '/#daily' }, notes: 'drilled in COSYtools' },
   'verb-prep': { title: 'Verb + Preposition', icon: '🧩', render: { host: 'COSYtools', route: '/#daily' }, notes: 'drilled in COSYtools' },
   'phrasal-verb': { title: 'Phrasal Verb of the Day', icon: '🔗', render: { host: 'COSYtools', route: '/#daily' }, notes: 'English only; drilled in COSYtools' },
-  idiom: { title: 'Idiom of the Day', icon: '💬', render: { host: 'COSYdata', route: '/' }, notes: 'en, fr, it, ru calendars; legacy lists for the other 10 languages' }
+  idiom: { title: 'Idiom of the Day', icon: '💬', render: { host: 'COSYdictionary', route: '/' }, notes: 'en, fr, it, ru calendars; legacy lists for the other 10 languages' }
 };
 const ELEMENT_ORDER = ['word', 'noun', 'adjective', 'verb', 'verb-prep', 'phrasal-verb', 'idiom'];
 
@@ -535,10 +535,10 @@ function buildManifest(config) {
       id: slot,
       title: meta.title,
       icon: meta.icon,
-      owner: 'COSYdata',
+      owner: 'COSYdictionary',
       mode: 'calendar',
       status: 'live',
-      url: `https://cosylanguages.github.io/COSYdata/daily/{lang}/calendar/${slot}/{month}.json`,
+      url: `https://cosylanguages.github.io/COSYdictionary/daily/{lang}/calendar/${slot}/{month}.json`,
       languages,
       bands: ['a1', 'a2', 'b1-b2', 'c1-c2'],
       levels: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].filter((l) => levels.has(l)),
@@ -551,9 +551,9 @@ function buildManifest(config) {
   }
   return {
     version: 1,
-    owner: 'COSYdata',
-    repository: 'https://github.com/cosylanguages/COSYdata',
-    site: 'https://cosylanguages.github.io/COSYdata/',
+    owner: 'COSYdictionary',
+    repository: 'https://github.com/cosylanguages/COSYdictionary',
+    site: 'https://cosylanguages.github.io/COSYdictionary/',
     elements
   };
 }

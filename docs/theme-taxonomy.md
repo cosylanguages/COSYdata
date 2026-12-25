@@ -1,4 +1,4 @@
-# Theme & Sub-Theme Taxonomy for COSYdata Vocabulary
+# Theme & Sub-Theme Taxonomy for COSYdictionary Vocabulary
 
 This document presents a proposed canonical theme and `sub_theme` taxonomy for vocabulary datasets (specifically targeting A1 core vocabulary, such as `vocabulary/en/a1/*.json`).
 

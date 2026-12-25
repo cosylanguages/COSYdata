@@ -1,7 +1,7 @@
 # Dictionary UI Performance Report & Search-First Redesign Audit
 
 ## Overview
-This report evaluates the performance impact and data loading architecture of the search-first redesign of `shared/dictionary-ui.js` and `shared/dictionary-ui.css` across COSYdata language datasets, focusing on English (`vocabulary/en/`) as the largest dataset (10,840+ words) and French (`vocabulary/fr/`) as a benchmark smaller dataset.
+This report evaluates the performance impact and data loading architecture of the search-first redesign of `shared/dictionary-ui.js` and `shared/dictionary-ui.css` across COSYdictionary language datasets, focusing on English (`vocabulary/en/`) as the largest dataset (10,840+ words) and French (`vocabulary/fr/`) as a benchmark smaller dataset.
 
 ---
 

@@ -2,11 +2,11 @@
 
 ## Executive Summary
 
-This report documents the reconciliation and migration gap closure for Tatar (`tt`) A1 core vocabulary between **COSYlanguages** (`vocabulary/tt/A1/**/*.js`) and **COSYdata** (`vocabulary/tt/a1/*.json`).
+This report documents the reconciliation and migration gap closure for Tatar (`tt`) A1 core vocabulary between **COSYlanguages** (`vocabulary/tt/A1/**/*.js`) and **COSYdictionary** (`vocabulary/tt/a1/*.json`).
 
-Prior to this migration, `COSYdata/vocabulary/tt/a1/` contained a baseline placeholder set of 61 entries across 11 files. Following this migration, **316 new qualifying candidate entries** have been converted, schema-validated, and integrated, bringing the total Tatar A1/A1 dataset to **377 unique entries across 17 theme files**.
+Prior to this migration, `COSYdictionary/vocabulary/tt/a1/` contained a baseline placeholder set of 61 entries across 11 files. Following this migration, **316 new qualifying candidate entries** have been converted, schema-validated, and integrated, bringing the total Tatar A1/A1 dataset to **377 unique entries across 17 theme files**.
 
-All 377 unique Tatar words present in the legacy `COSYlanguages` codebase are now fully covered and reconciled in `COSYdata`.
+All 377 unique Tatar words present in the legacy `COSYlanguages` codebase are now fully covered and reconciled in `COSYdictionary`.
 
 ---
 
@@ -25,10 +25,10 @@ Tatar has no official EU CEFR certifying body. To ensure rigorous, objective lev
 | :--- | :---: | :--- |
 | **Source Raw JS Items** | 453 | Extracted from JS files in `COSYlanguages/vocabulary/tt/A1/**/*.js` |
 | **Source Unique Words** | 377 | Case-insensitive unique headwords in source JS files |
-| **Pre-Migration COSYdata A1/A1 Entries** | 61 | Initial placeholder set in `COSYdata/vocabulary/tt/a1/*.json` |
-| **New Entries Migrated** | 316 | Converted and written to `COSYdata/vocabulary/tt/a1/*.json` |
-| **Post-Migration COSYdata A1/A1 Total** | 377 | Total canonical entries in `vocabulary/tt/a1/` |
-| **Exact Word Overlap** | 377 | Words present in both COSYlanguages and post-migration COSYdata |
+| **Pre-Migration COSYdictionary A1/A1 Entries** | 61 | Initial placeholder set in `COSYdictionary/vocabulary/tt/a1/*.json` |
+| **New Entries Migrated** | 316 | Converted and written to `COSYdictionary/vocabulary/tt/a1/*.json` |
+| **Post-Migration COSYdictionary A1/A1 Total** | 377 | Total canonical entries in `vocabulary/tt/a1/` |
+| **Exact Word Overlap** | 377 | Words present in both COSYlanguages and post-migration COSYdictionary |
 | **Remaining COSYlanguages Only Words** | 0 | 100% of unique COSYlanguages words are covered |
 | **CEFR Framework Alignment** | ИЯЛИ АН РТ | Audited against ИЯЛИ АН РТ A1 Lexical Minimum |
 | **Schema Validation Pass Rate** | 100% | Validated via `scripts/validate.cjs` (0 errors, 0 duplicate IDs) |

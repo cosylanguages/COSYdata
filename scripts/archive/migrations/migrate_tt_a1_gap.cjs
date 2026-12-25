@@ -146,30 +146,30 @@ function getTargetThemeFile(item) {
 }
 
 const langDir = '/tmp/COSYlanguages/vocabulary/tt/A1';
-const cosyDataDir = path.resolve('vocabulary/tt/a1');
+const cosyDictionaryDir = path.resolve('vocabulary/tt/a1');
 
 // Clean out previous generated theme files to perform clean migration
-const existingFiles = fs.readdirSync(cosyDataDir).filter(f => f.endsWith('.json'));
+const existingFiles = fs.readdirSync(cosyDictionaryDir).filter(f => f.endsWith('.json'));
 
 // Load initial baseline 61 entries
 const baselineWords = new Set();
 const baselineEntries = {};
 
 existingFiles.forEach(f => {
-  const content = JSON.parse(fs.readFileSync(path.join(cosyDataDir, f), 'utf8'));
+  const content = JSON.parse(fs.readFileSync(path.join(cosyDictionaryDir, f), 'utf8'));
   const baselineInFile = content.filter(e => e.updated !== '2025-01-15');
   if (baselineInFile.length > 0) {
     baselineEntries[f] = baselineInFile;
     baselineInFile.forEach(e => baselineWords.add(e.word.trim().toLowerCase()));
   } else {
     // Delete script-generated files if they had no baseline entries
-    fs.unlinkSync(path.join(cosyDataDir, f));
+    fs.unlinkSync(path.join(cosyDictionaryDir, f));
   }
 });
 
 // Restore baseline files
 Object.keys(baselineEntries).forEach(f => {
-  fs.writeFileSync(path.join(cosyDataDir, f), JSON.stringify(baselineEntries[f], null, 2) + '\n', 'utf8');
+  fs.writeFileSync(path.join(cosyDictionaryDir, f), JSON.stringify(baselineEntries[f], null, 2) + '\n', 'utf8');
 });
 
 const existingIds = new Set();
@@ -301,7 +301,7 @@ newItems.forEach(item => {
 
 let totalAdded = 0;
 for (const [filename, entries] of Object.entries(themeFileEntries)) {
-  const targetPath = path.join(cosyDataDir, filename);
+  const targetPath = path.join(cosyDictionaryDir, filename);
   let existingContent = [];
   if (fs.existsSync(targetPath)) {
     existingContent = JSON.parse(fs.readFileSync(targetPath, 'utf8'));

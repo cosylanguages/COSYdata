@@ -217,7 +217,7 @@ function main() {
       reasons.push('Unable to construct a valid entry ID');
     } else if (existingIds.has(constructedId)) {
       const existingFile = existingIds.get(constructedId);
-      reasons.push(`Entry ID '${constructedId}' already exists in COSYdata (${existingFile})`);
+      reasons.push(`Entry ID '${constructedId}' already exists in COSYdictionary (${existingFile})`);
     } else if (idAliases[constructedId]) {
       reasons.push(`Entry ID '${constructedId}' is retired; use '${idAliases[constructedId]}'`);
     }

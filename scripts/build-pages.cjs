@@ -16,7 +16,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '..');
-const SITE_URL = 'https://cosylanguages.github.io/COSYdata';
+const SITE_URL = 'https://cosylanguages.github.io/COSYdictionary';
 
 const PAGES = [
   {

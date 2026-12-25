@@ -1,7 +1,7 @@
 # Native-speaker review of the daily content
 
 Spreadsheet workflow for reviewing the short texts the daily strip shows, which live in two repositories:
-speaking/writing prompts (COSYpractice `data/daily`) and the legacy idiom lists (COSYdata `daily/<lang>/idioms.json`).
+speaking/writing prompts (COSYpractice `data/daily`) and the legacy idiom lists (COSYdictionary `daily/<lang>/idioms.json`).
 Fun facts are owned by COSYlanguages (`data/daily/<lang>/facts.json`) and reviewed there. Needs Python 3 and
 `openpyxl`. Run from this repository with the other cloned beside it.
 
@@ -14,7 +14,7 @@ Fun facts are owned by COSYlanguages (`data/daily/<lang>/facts.json`) and review
    `python scripts/review/apply_review.py review-fr.xlsx --practice ../COSYpractice --data .`
    A row is skipped when its text changed after the sheet was made, so newer edits are never overwritten.
 3. **Check and commit in each repo that changed:** `node scripts/validate-daily-prompts.js` (COSYpractice, also keeps a curated
-   prompt for every level band), `npm run build && npm run validate` (COSYdata).
+   prompt for every level band), `npm run build && npm run validate` (COSYdictionary).
 
 ## Dictionary entries scheduled as word / verb / phrasal verb / idiom of the day
 

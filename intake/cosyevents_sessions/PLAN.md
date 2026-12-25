@@ -1,12 +1,12 @@
 # Intake Plan: COSYevents Session Vocabulary Batch
 
-This document establishes the intake specification, data file layout, schema alignment rules, and ingestion pipeline for incorporating vocabulary surfaced during interactive **COSYevents** live sessions into `COSYdata`.
+This document establishes the intake specification, data file layout, schema alignment rules, and ingestion pipeline for incorporating vocabulary surfaced during interactive **COSYevents** live sessions into `COSYdictionary`.
 
 ## 1. Batch Overview & Source Description
 
 - **Batch Source**: Vocabulary items, key phrases, and domain-specific terms introduced or surfaced during live community events, workshops, and interactive practice sessions hosted on `COSYevents`.
 - **Primary Objective**: Provide a structured intake staging workflow to capture real-time vocabulary generated during events, enrich them with standard metadata (IPA transcriptions, CEFR level, definitions, examples, emoji, and course track tagging), and integrate them into canonical `vocabulary/<lang>/<level>/<theme>.json` files.
-- **Batch Status (2026-11-28)**: Executed. 1,597 unique English terms were harvested from 12 COSYevents club folders (Speaking Clubs, Cinema Club, Karaoke Club, Long Reads, Keeping Up with Science, Mind Matters, I Couldn't Help But Wonder, The Greatest Quotes, Let's Celebrate, Debatable & Relatable, My Life With & Without, If You Were), using structured Markdown frontmatter and HTML vocabulary cards. 869 were already present in COSYdata, 27 non-unit or metadata cards were skipped, and 701 new entries were added. Provenance and the machine-readable batch are in `cosyevents-vocabulary.json`; the human-editable export is `english.csv`.
+- **Batch Status (2026-11-28)**: Executed. 1,597 unique English terms were harvested from 12 COSYevents club folders (Speaking Clubs, Cinema Club, Karaoke Club, Long Reads, Keeping Up with Science, Mind Matters, I Couldn't Help But Wonder, The Greatest Quotes, Let's Celebrate, Debatable & Relatable, My Life With & Without, If You Were), using structured Markdown frontmatter and HTML vocabulary cards. 869 were already present in COSYdictionary, 27 non-unit or metadata cards were skipped, and 701 new entries were added. Provenance and the machine-readable batch are in `cosyevents-vocabulary.json`; the human-editable export is `english.csv`.
 
 ---
 
@@ -92,7 +92,7 @@ Enrichment sources: session definitions/examples first; Wiktionary (English sect
 
 ### Multilingual batch (2026-11-28)
 
-The same harvest was extended to the non-English club cards. After removing duplicates, non-units and terms already present in COSYdata, 481 entries were added across five languages:
+The same harvest was extended to the non-English club cards. After removing duplicates, non-units and terms already present in COSYdictionary, 481 entries were added across five languages:
 
 - French: 223
 - Russian: 125

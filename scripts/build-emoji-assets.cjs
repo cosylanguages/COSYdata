@@ -57,7 +57,7 @@ function readTarEntry(entry) {
 }
 
 function extractSvgs(hexcodes) {
-  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cosydata-openmoji-'));
+  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cosydictionary-openmoji-'));
   const listFile = path.join(tempDir, 'files.txt');
   fs.writeFileSync(
     listFile,
@@ -89,7 +89,7 @@ function readme() {
   return `# OpenMoji subset
 
 This directory contains the OpenMoji ${OPENMOJI_VERSION} SVG graphics used by the
-COSYdata dictionary. The files are unmodified copies of \`color/svg/*.svg\` from
+COSYdictionary dictionary. The files are unmodified copies of \`color/svg/*.svg\` from
 the [OpenMoji npm package](${OPENMOJI_SOURCE}).
 
 - Source: https://github.com/hfg-gmuend/openmoji/tree/${OPENMOJI_VERSION}

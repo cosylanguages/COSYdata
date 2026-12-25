@@ -162,7 +162,7 @@ function isUncountable(word) {
   return uncountableSet.has(lower);
 }
 
-// Helper to load all COSYdata files
+// Helper to load all COSYdictionary files
 function getJsonFiles(dir) {
   let results = [];
   if (!fs.existsSync(dir)) return results;
@@ -177,23 +177,23 @@ function getJsonFiles(dir) {
   return results;
 }
 
-const cosydataFiles = getJsonFiles("vocabulary/en");
-const cosydataByFile = new Map();
-const cosydataById = new Map();
-const cosydataByWordForm = new Map();
+const cosydictionaryFiles = getJsonFiles("vocabulary/en");
+const cosydictionaryByFile = new Map();
+const cosydictionaryById = new Map();
+const cosydictionaryByWordForm = new Map();
 const allUsedIds = new Set();
 
-for (const f of cosydataFiles) {
+for (const f of cosydictionaryFiles) {
   const content = JSON.parse(fs.readFileSync(f, "utf8"));
-  cosydataByFile.set(f, content);
+  cosydictionaryByFile.set(f, content);
   for (const item of content) {
     if (item.id) {
-      cosydataById.set(item.id, { item, file: f });
+      cosydictionaryById.set(item.id, { item, file: f });
       allUsedIds.add(item.id);
     }
     const key = `${(item.word || "").toLowerCase().trim()}:${item.form}`;
-    if (!cosydataByWordForm.has(key)) cosydataByWordForm.set(key, []);
-    cosydataByWordForm.get(key).push({ item, file: f });
+    if (!cosydictionaryByWordForm.has(key)) cosydictionaryByWordForm.set(key, []);
+    cosydictionaryByWordForm.get(key).push({ item, file: f });
   }
 }
 
@@ -226,7 +226,7 @@ for (const f of cosylangFiles) {
 
 const cosylangEntries = context.window.vocabularyData && context.window.vocabularyData.en ? context.window.vocabularyData.en : [];
 
-console.log(`Loaded ${cosydataFiles.length} COSYdata files, total used IDs: ${allUsedIds.size}`);
+console.log(`Loaded ${cosydictionaryFiles.length} COSYdictionary files, total used IDs: ${allUsedIds.size}`);
 console.log(`Loaded ${cosylangEntries.length} COSYlanguages entries from ${cosylangDir}.`);
 
 let enrichedCount = 0;
@@ -274,7 +274,7 @@ for (const cItem of cosylangEntries) {
   if (formNormalizeMap[form]) form = formNormalizeMap[form];
 
   const key = `${wordClean.toLowerCase()}:${form}`;
-  let match = (cItem.id && cosydataById.get(cItem.id)) || (cosydataByWordForm.has(key) && cosydataByWordForm.get(key)[0]);
+  let match = (cItem.id && cosydictionaryById.get(cItem.id)) || (cosydictionaryByWordForm.has(key) && cosydictionaryByWordForm.get(key)[0]);
 
   if (match) {
     // ENRICH EXISTING ITEM
@@ -446,11 +446,11 @@ for (const cItem of cosylangEntries) {
   }
 }
 
-console.log(`Enriched ${enrichedCount} existing COSYdata entries.`);
-console.log(`Created ${newCreatedCount} new COSYdata entries across ${newEntriesByFile.size} files.`);
+console.log(`Enriched ${enrichedCount} existing COSYdictionary entries.`);
+console.log(`Created ${newCreatedCount} new COSYdictionary entries across ${newEntriesByFile.size} files.`);
 
 // Write updated existing files
-for (const [f, content] of cosydataByFile.entries()) {
+for (const [f, content] of cosydictionaryByFile.entries()) {
   fs.writeFileSync(f, JSON.stringify(content, null, 2) + "\n", "utf8");
 }
 

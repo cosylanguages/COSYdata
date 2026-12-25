@@ -505,7 +505,7 @@ function main() {
 
   // Build stdout human-readable report
   console.log('====================================================');
-  console.log('         COSYdata A1 DATA AUDIT REPORT           ');
+  console.log('         COSYdictionary A1 DATA AUDIT REPORT           ');
   console.log('====================================================\n');
 
   langsToProcess.forEach((lang) => {

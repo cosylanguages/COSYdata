@@ -1,6 +1,6 @@
 # Notifying the consumer repositories
 
-COSYdata is the data layer. The rest of the ecosystem reads it, so when the data
+COSYdictionary is the data layer. The rest of the ecosystem reads it, so when the data
 changes the consumers need to know. That wire is
 `.github/workflows/notify-consumers.yml`.
 
@@ -42,7 +42,7 @@ repository, because `repository_dispatch` is a write operation.
 Set or replace it with:
 
 ```bash
-gh secret set GH_PAT --repo cosylanguages/COSYdata
+gh secret set GH_PAT --repo cosylanguages/COSYdictionary
 ```
 
 ## How the workflow behaves
@@ -78,7 +78,7 @@ curl -s -o /dev/null -w '%{http_code}\n' -X POST \
   -d '{"event_type":"vocabulary_updated"}'
 
 # or just re-run the workflow
-gh workflow run notify-consumers.yml --repo cosylanguages/COSYdata
+gh workflow run notify-consumers.yml --repo cosylanguages/COSYdictionary
 ```
 
 ## History worth knowing

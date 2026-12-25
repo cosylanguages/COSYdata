@@ -1395,7 +1395,7 @@ if (require.main === module) {
     reportMd += `| \`${track}\` | ${levels.A2} | ${levels.B1} | ${levels.B2} | ${levels.C1} | ${levels.C2} | **${total}** |\n`;
   }
 
-  reportMd += `\n## 2. Level Mismatches (Source Level vs COSYdata Entry Level)\n\n`;
+  reportMd += `\n## 2. Level Mismatches (Source Level vs COSYdictionary Entry Level)\n\n`;
   reportMd += `Total Mismatches Recorded: ${res.levelMismatches.length}\n\n`;
   reportMd += `| Word | Entry ID | Source Level | Existing Level | Track |\n`;
   reportMd += `| --- | --- | --- | --- | --- |\n`;

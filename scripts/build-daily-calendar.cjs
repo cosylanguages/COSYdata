@@ -172,7 +172,7 @@ function main() {
       console.log(`daily calendar [${slotName}/${lang}] levels ${r.levels.join(',')}: ${r.created} picked, ${r.repointed} re-pointed, ${r.repicked} replaced, ${r.dupRepairs} same-day repair(s), ${r.rewritten} month file(s) rewritten${skip}`);
     }
   }
-  // The COSYdata fragment of the ecosystem daily registry: owner, URL template, languages and render host
+  // The COSYdictionary fragment of the ecosystem daily registry: owner, URL template, languages and render host
   // for every calendar slot. Generated from the files so a new slot/language is linked automatically.
   const manifestPath = path.join(root, 'daily', 'manifest.json');
   const manifest = buildManifest(config);

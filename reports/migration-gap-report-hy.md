@@ -2,7 +2,7 @@
 
 ## Executive Summary
 
-This report documents the completed migration of Armenian (`hy`) A1 vocabulary from **COSYlanguages** (`vocabulary/hy/A1/*.js`) into **COSYdata** (`vocabulary/hy/a1/*.json`).
+This report documents the completed migration of Armenian (`hy`) A1 vocabulary from **COSYlanguages** (`vocabulary/hy/A1/*.js`) into **COSYdictionary** (`vocabulary/hy/a1/*.json`).
 
 Because Armenian has no official EU CEFR certifying body, vocabulary difficulty alignment and curriculum bounds are evaluated against the **Ministry of Education, Science, Culture and Sports of RA (Armenian as a Foreign Language A1 Standard)** and **Yerevan State University AFL A1 Syllabus**.
 
@@ -12,16 +12,16 @@ Because Armenian has no official EU CEFR certifying body, vocabulary difficulty 
 | :--- | :---: | :--- |
 | **COSYlanguages A1 Raw Extracted Items** | **451** | Extracted from 32 JavaScript source files in `COSYlanguages/vocabulary/hy/A1/` |
 | **COSYlanguages A1 Unique Words** | **391** | Distinct Armenian words present in COSYlanguages A1 files |
-| **COSYdata A1/A1 Baseline Words** | **61** | Baseline placeholder set in `COSYdata/vocabulary/hy/a1/*.json` prior to migration |
+| **COSYdictionary A1/A1 Baseline Words** | **61** | Baseline placeholder set in `COSYdictionary/vocabulary/hy/a1/*.json` prior to migration |
 | **Exact Overlap** | **61** | Unique words present in both repositories prior to migration |
-| **Migrated Gap Candidate Items** | **330** | Qualifying unique words migrated from COSYlanguages into COSYdata |
-| **Total Post-Migration COSYdata Words** | **391** | Full canonical Armenian A1/A1 vocabulary set in COSYdata |
+| **Migrated Gap Candidate Items** | **330** | Qualifying unique words migrated from COSYlanguages into COSYdictionary |
+| **Total Post-Migration COSYdictionary Words** | **391** | Full canonical Armenian A1/A1 vocabulary set in COSYdictionary |
 
 ---
 
 ## Thematic Distribution of Migrated Gap Items
 
-The 330 migrated items were converted to COSYdata schema format and mapped into theme files under `vocabulary/hy/a1/`:
+The 330 migrated items were converted to COSYdictionary schema format and mapped into theme files under `vocabulary/hy/a1/`:
 
 | Target Theme JSON File | Added Entries Count | Total File Entries Count | Primary POS / Domain |
 | :--- | :---: | :---: | :--- |

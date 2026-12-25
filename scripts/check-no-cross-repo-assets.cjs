@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Fails when COSYdata loads a CSS, JavaScript, font or image asset from a
+ * Fails when COSYdictionary loads a CSS, JavaScript, font or image asset from a
  * sibling repository at runtime, or references a local asset that does not exist.
  *
  * Navigation links (<a href>) and canonical/OG metadata are allowed: they point
@@ -35,7 +35,7 @@ function isSiblingAsset(url) {
   }
   if (parsed.hostname !== 'cosylanguages.github.io') return false;
   const p = parsed.pathname;
-  return !(p === '/COSYdata' || p.startsWith('/COSYdata/'));
+  return !(p === '/COSYdictionary' || p.startsWith('/COSYdictionary/'));
 }
 
 function lineOf(source, index) {

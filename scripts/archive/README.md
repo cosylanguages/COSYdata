@@ -2,7 +2,7 @@
 
 These scripts are preserved for historical reference and record-keeping only. They were used during initial dataset extractions, multi-stage schema migrations, one-off bug fixes, batch processing, and early audit passes.
 
-For active maintenance, validation, and dataset updates in COSYdata, use the active scripts located at the `scripts/` root directory:
+For active maintenance, validation, and dataset updates in COSYdictionary, use the active scripts located at the `scripts/` root directory:
 
 * `scripts/validate.cjs` – Main repository validator enforcing JSON schemas, ID uniqueness, theme taxonomy alignment, ID alias resolution, and index freshness. Executed in CI (`.github/workflows/validate-vocabulary.yml`).
 * `scripts/audit-a1.cjs` – Linter and audit tool evaluating CEFR A1/A1 data quality and field coverage across all 14 languages (`npm run audit`).
@@ -18,7 +18,7 @@ For active maintenance, validation, and dataset updates in COSYdata, use the act
 ### `archive/migrations/`
 Contains per-language and batch migration scripts used during initial extractions to convert legacy COSYlanguages dataset structures into schema-compliant JSON theme files under `vocabulary/`.
 
-* `compare_a1_migration_gap.cjs` – Evaluated coverage gaps between legacy COSYlanguages JS datasets and migrated COSYdata A1 JSON files.
+* `compare_a1_migration_gap.cjs` – Evaluated coverage gaps between legacy COSYlanguages JS datasets and migrated COSYdictionary A1 JSON files.
 * `migrate_ba_a1_gap.cjs` – Migrated missing Bashkir A1 vocabulary entries into `vocabulary/ba/a1/` JSON files.
 * `migrate_ba_a2.cjs` – Extracted and converted Bashkir A2 vocabulary entries into `vocabulary/ba/a2/` JSON files.
 * `migrate_batch1.cjs` – Converted Batch 1 legacy vocabulary items into schema-compliant JSON theme files.
@@ -62,7 +62,7 @@ Contains dataset assembly, batch generation, transformation, and parsing scripts
 * `build_relocation_stage2.cjs` – Generated relocation domain vocabulary entries for Stage 2 language tracks.
 * `build_ru_a2.py` – Built Russian A2 vocabulary JSON files from Python data definitions (`data_a2/`).
 * `build_ru_all.py` – Built Russian A1 vocabulary JSON files from Python data definitions (`data/`).
-* `convert-all.cjs` – Converted legacy JS dataset files across multiple languages into COSYdata schema JSON format.
+* `convert-all.cjs` – Converted legacy JS dataset files across multiple languages into COSYdictionary schema JSON format.
 * `data/` – Python module package containing raw Russian A1 vocabulary definitions broken down by thematic parts (`part1` through `part8`).
 * `data_a2/` – Python module package containing raw Russian A2 vocabulary definitions broken down by thematic parts (`part1` through `part8`).
 * `dataset_batch1.cjs` – Generated Batch 1 themed vocabulary JSON files from raw source items.

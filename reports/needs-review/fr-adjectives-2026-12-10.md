@@ -33,7 +33,7 @@ The eighth pass adds 50 B2 adjectives (`croyable`, `distant`, `allègre`, `suppl
 - **FLELex / CEFRLex** (Université catholique de Louvain, `https://cental.uclouvain.be/cefrlex/flelex/`): CEFR-graded French lexicon. The ADJ rows supplied candidate lemmas, CEFR levels and frequency. 3,015 adjective lemmas were compared with the existing dictionary.
 - **Lexique 3.83** (Université de Lille, `http://www.lexique.org/`): 11,559 adjective lemmas with lemma frequency. Used for the completeness audit, for high-frequency words missing from FLELex, and for inflected forms and phonemic transcriptions converted to IPA.
 - **Morphalou 3.1** (ATILF/CNRS, `http://www.cnrtl.fr/lexiques/morphalou/`): used in the first two passes for inflection tables and phonemic transcriptions. It was not re-run after the third pass, so its coverage row is marked as stale.
-- **Existing COSYdata French dictionary**: every definition and example was written in French and checked against the dictionary's own CEFR index so that no content word is above the entry level. Definitions never contain the headword.
+- **Existing COSYdictionary French dictionary**: every definition and example was written in French and checked against the dictionary's own CEFR index so that no content word is above the entry level. Definitions never contain the headword.
 
 ## Level policy
 

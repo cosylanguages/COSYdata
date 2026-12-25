@@ -510,7 +510,7 @@ test('a learner can choose a regional variety and see that variety first', async
     await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'US');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:en')), 'US');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:en')), 'US');
 
     await page.fill('.cosy-dict-search-input', 'flat');
     await page.waitForTimeout(500);
@@ -519,7 +519,7 @@ test('a learner can choose a regional variety and see that variety first', async
     assert.ok(usWords.map((w) => w.toLowerCase()).includes('apartment'), `US variety shows 'apartment', got: ${usWords.join(' | ')}`);
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'UK');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:en')), 'UK');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:en')), 'UK');
 
     await page.fill('.cosy-dict-search-input', 'apartment');
     await page.waitForTimeout(500);
@@ -547,7 +547,7 @@ test('Quebec French shows the Quebec form instead of the France form', async () 
     await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'QC');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:fr')), 'QC');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:fr')), 'QC');
 
     await page.fill('.cosy-dict-search-input', 'parking');
     await page.waitForTimeout(500);
@@ -559,7 +559,7 @@ test('Quebec French shows the Quebec form instead of the France form', async () 
     );
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'FR');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:fr')), 'FR');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:fr')), 'FR');
 
     await page.fill('.cosy-dict-search-input', 'stationnement');
     await page.waitForTimeout(500);
@@ -590,7 +590,7 @@ test('Brazilian Portuguese shows the Brazilian form instead of the Portugal form
     await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'BR');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:pt')), 'BR');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:pt')), 'BR');
 
     await page.fill('.cosy-dict-search-input', 'autocarro');
     await page.waitForTimeout(500);
@@ -602,7 +602,7 @@ test('Brazilian Portuguese shows the Brazilian form instead of the Portugal form
     );
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'PT');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:pt')), 'PT');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:pt')), 'PT');
 
     await page.fill('.cosy-dict-search-input', 'ônibus');
     await page.waitForTimeout(500);
@@ -633,7 +633,7 @@ test('Latin American Spanish shows the Latin American form instead of the Spain 
     await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'LATAM');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:es')), 'LATAM');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:es')), 'LATAM');
 
     await page.fill('.cosy-dict-search-input', 'coche');
     await page.waitForTimeout(500);
@@ -645,7 +645,7 @@ test('Latin American Spanish shows the Latin American form instead of the Spain 
     );
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'ES');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:es')), 'ES');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:es')), 'ES');
 
     await page.fill('.cosy-dict-search-input', 'carro');
     await page.waitForTimeout(500);
@@ -676,7 +676,7 @@ test('Austrian German shows the Austrian form instead of the Germany form', asyn
     await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'AT');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:de')), 'AT');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:de')), 'AT');
 
     await page.fill('.cosy-dict-search-input', 'Kartoffel');
     await page.waitForTimeout(500);
@@ -688,7 +688,7 @@ test('Austrian German shows the Austrian form instead of the Germany form', asyn
     );
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'DE');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:de')), 'DE');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:de')), 'DE');
 
     await page.fill('.cosy-dict-search-input', 'Erdapfel');
     await page.waitForTimeout(500);
@@ -719,7 +719,7 @@ test('American English shows the American spelling instead of the British spelli
     await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'US');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:en')), 'US');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:en')), 'US');
 
     await page.fill('.cosy-dict-search-input', 'behaviour');
     await page.waitForTimeout(500);
@@ -731,7 +731,7 @@ test('American English shows the American spelling instead of the British spelli
     );
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'UK');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:en')), 'UK');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:en')), 'UK');
 
     await page.fill('.cosy-dict-search-input', 'behavior');
     await page.waitForTimeout(500);
@@ -762,7 +762,7 @@ test('Swiss Italian shows the Swiss form instead of the Italy form', async () =>
     await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'CH');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:it')), 'CH');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:it')), 'CH');
 
     await page.fill('.cosy-dict-search-input', 'parcheggio');
     await page.waitForTimeout(500);
@@ -774,7 +774,7 @@ test('Swiss Italian shows the Swiss form instead of the Italy form', async () =>
     );
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'IT');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:it')), 'IT');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:it')), 'IT');
 
     await page.fill('.cosy-dict-search-input', 'posteggio');
     await page.waitForTimeout(500);
@@ -805,7 +805,7 @@ test('Western Armenian shows the Western month name instead of the Eastern one',
     await page.waitForSelector('.cosy-dict-variety-switcher select', { timeout: 20000 });
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'WA');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:hy')), 'WA');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:hy')), 'WA');
 
     await page.fill('.cosy-dict-search-input', 'հունվար');
     await page.waitForTimeout(500);
@@ -817,7 +817,7 @@ test('Western Armenian shows the Western month name instead of the Eastern one',
     );
 
     await page.selectOption('.cosy-dict-variety-switcher select', 'EA');
-    assert.equal(await page.evaluate(() => localStorage.getItem('cosydata:variety:hy')), 'EA');
+    assert.equal(await page.evaluate(() => localStorage.getItem('cosydictionary:variety:hy')), 'EA');
 
     await page.fill('.cosy-dict-search-input', 'յունուար');
     await page.waitForTimeout(500);

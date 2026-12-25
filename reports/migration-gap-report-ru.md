@@ -2,17 +2,17 @@
 
 ## Executive Summary
 
-This report documents the completed migration of Russian (`ru`) A1 vocabulary from **COSYlanguages** (`vocabulary/ru/A1/**/*.js`) into **COSYdata** (`vocabulary/ru/a1/*.json`).
+This report documents the completed migration of Russian (`ru`) A1 vocabulary from **COSYlanguages** (`vocabulary/ru/A1/**/*.js`) into **COSYdictionary** (`vocabulary/ru/a1/*.json`).
 
 ### Dataset Comparison Overview
 
 | Metric | Count | Notes |
 | :--- | :---: | :--- |
 | **COSYlanguages A1 Words** | **465** | Parsed from 19 IIFE JavaScript source files in `COSYlanguages/vocabulary/ru/A1/` |
-| **COSYdata A1/A1 Baseline Words** | **545** | Initial baseline set in `COSYdata/vocabulary/ru/a1/*.json` |
+| **COSYdictionary A1/A1 Baseline Words** | **545** | Initial baseline set in `COSYdictionary/vocabulary/ru/a1/*.json` |
 | **Exact Overlap** | **133** | Unique words present in both repositories prior to migration |
 | **Migrated Gap Candidate Items** | **332** | Qualifying unique words present only in COSYlanguages |
-| **Total Post-Migration COSYdata Words** | **880** | Full canonical Russian A1/A1 vocabulary set in COSYdata |
+| **Total Post-Migration COSYdictionary Words** | **880** | Full canonical Russian A1/A1 vocabulary set in COSYdictionary |
 
 ---
 

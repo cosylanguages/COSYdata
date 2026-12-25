@@ -1,11 +1,11 @@
 # Independence rules
 
-COSYdata is a standalone repository that the rest of the COSY ecosystem consumes.
+COSYdictionary is a standalone repository that the rest of the COSY ecosystem consumes.
 It must never need a sibling repository in order to render.
 
 ## The rule
 
-Every file the browser fetches to draw a COSYdata page lives in this repository.
+Every file the browser fetches to draw a COSYdictionary page lives in this repository.
 
 - **Forbidden:** `<link rel="stylesheet">`, `<script src>`, `<img src>`, `<source>`,
   `@import`, `url()` or a JavaScript asset URL that points at
@@ -17,7 +17,7 @@ Every file the browser fetches to draw a COSYdata page lives in this repository.
 The boundary is deliberately **build-time**, not origin-time. Every COSY site is
 served from `cosylanguages.github.io`, so they share `localStorage` (including the
 `cosy.theme` and `cosy-auth` keys). That is a platform feature. What we control is
-whether a COSYlanguages deploy can break a COSYdata page, and it cannot.
+whether a COSYlanguages deploy can break a COSYdictionary page, and it cannot.
 
 ## Adding or updating a shared asset
 
@@ -54,7 +54,7 @@ never to a broken page.
 | Surface | Endpoint | Owner | Behaviour when unavailable |
 | --- | --- | --- | --- |
 | Hub daily strip (speaking, writing prompts, fun facts) | `COSYpractice/data/daily/`, `COSYlanguages/data/daily/` | COSYpractice, COSYlanguages | Slot stays empty |
-| Hub daily strip (vocabulary calendars) | `COSYdata/daily/` | this repository | Slot stays empty |
+| Hub daily strip (vocabulary calendars) | `COSYdictionary/daily/` | this repository | Slot stays empty |
 | Ecosystem strip sign-in state | `localStorage["cosy-auth"]` | shared platform key | Signed-in-only links stay hidden |
 
 ## Relations
@@ -89,8 +89,8 @@ and displays a fixed set of tables; it never derives a form from a rule.
 | Gender/declension, preposition, syntax and speaking tools | COSYtools | `COSYtools/tools/<lang>/…/index.html` |
 | Which tools exist for each language | COSYtools, snapshotted here | `shared/cosytools-catalog.json` (`source`, `commit`) |
 | Which verbs are drillable, and their preposition/case governance | COSYtools, snapshotted here | `shared/cosytools-verbs.json` (`source`, `commit`) |
-| Core present-simple tables (40 concepts) shown on this site | COSYdata | `shared/top10-verbs.json` |
-| Stable ids for those tables (`conj:<lang>:<verb-slug>:<form>`) | COSYdata, derived | `shared/conjugation-registry.json`, `shared/conjugation-index.json` |
+| Core present-simple tables (40 concepts) shown on this site | COSYdictionary | `shared/top10-verbs.json` |
+| Stable ids for those tables (`conj:<lang>:<verb-slug>:<form>`) | COSYdictionary, derived | `shared/conjugation-registry.json`, `shared/conjugation-index.json` |
 
 Rules:
 

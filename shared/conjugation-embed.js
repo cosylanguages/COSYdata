@@ -1,5 +1,5 @@
 /**
- * COSYdata Conjugation Embed
+ * COSYdictionary Conjugation Embed
  * --------------------------
  * Renders a verb conjugation table by id, so any repo can show a table without
  * copying it. Tables live in shared/conjugation-index.json and carry a stable id
@@ -23,7 +23,7 @@
 (function () {
   'use strict';
 
-  const DEFAULT_BASE = 'https://cosylanguages.github.io/COSYdata/';
+  const DEFAULT_BASE = 'https://cosylanguages.github.io/COSYdictionary/';
   const INDEX_PATH = 'shared/conjugation-index.json';
   const FLAGS = {
     en: '🇬🇧', fr: '🇫🇷', it: '🇮🇹', de: '🇩🇪', ru: '🇷🇺', el: '🇬🇷', es: '🇪🇸',
@@ -93,7 +93,7 @@
         '</div>' +
         (entry.notes ? '<p class="conj-notes">' + escapeHtml(entry.notes) + '</p>' : '') +
         '<table class="conj-table"><tbody>' + rows + '</tbody></table>' +
-        '<div class="conj-src">COSYdata · ' + escapeHtml(entry.id) + '</div>' +
+        '<div class="conj-src">COSYdictionary · ' + escapeHtml(entry.id) + '</div>' +
       '</div>';
   }
 

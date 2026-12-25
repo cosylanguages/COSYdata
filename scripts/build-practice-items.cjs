@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Builds the practice item feeds COSYdata owns.
+ * Builds the practice item feeds COSYdictionary owns.
  *
  *   node scripts/build-practice-items.cjs           # write practice/items/**
  *   node scripts/build-practice-items.cjs --check   # fail when a feed is stale
@@ -140,7 +140,7 @@ function genderItem(entry, file, genders) {
   return {
     schema: 'cosy.practice.item/1',
     id: `${entry.id}#gender`,
-    owner: 'COSYdata',
+    owner: 'COSYdictionary',
     lang: entry.language || 'fr',
     level: entry.level,
     facet: 'word.gender',
@@ -150,7 +150,7 @@ function genderItem(entry, file, genders) {
     options: genders.map((value) => ({ value, label: GENDER_LABELS[value] })),
     answer: gender,
     explain: `« ${word} » is ${GENDER_LABELS[gender].toLowerCase()}${phrase}.${exampleLine}`.trim(),
-    source: { entry: entry.id, repo: 'COSYdata', path: relative(file) },
+    source: { entry: entry.id, repo: 'COSYdictionary', path: relative(file) },
     links: {
       entry: `vocabulary/${entry.language || 'fr'}/index.html?word=${encodeURIComponent(word)}`,
       tool: `https://cosylanguages.github.io/COSYtools/tools/${entry.language || 'fr'}/genre/`
@@ -198,7 +198,7 @@ function agreementItems(entry, file, nounPools) {
     items.push({
       schema: 'cosy.practice.item/1',
       id: `${entry.id}#agreement:${suffix}`,
-      owner: 'COSYdata',
+      owner: 'COSYdictionary',
       lang: entry.language || 'fr',
       level: entry.level,
       facet: 'word.agreement',
@@ -208,7 +208,7 @@ function agreementItems(entry, file, nounPools) {
       options,
       answer,
       explain: explanation,
-      source: { entry: entry.id, repo: 'COSYdata', path: relative(file) },
+      source: { entry: entry.id, repo: 'COSYdictionary', path: relative(file) },
       links: {
         entry: `vocabulary/${entry.language || 'fr'}/index.html?word=${encodeURIComponent(word)}`
       },
@@ -277,7 +277,7 @@ function vocabularyItem(entry, file, pool) {
   return {
     schema: 'cosy.practice.item/1',
     id: `${entry.id}#vocab:recognize`,
-    owner: 'COSYdata',
+    owner: 'COSYdictionary',
     lang: entry.language || 'fr',
     level: entry.level,
     facet: 'word.vocab.recognize',
@@ -287,7 +287,7 @@ function vocabularyItem(entry, file, pool) {
     options,
     answer: definition,
     explain: `« ${word} » means: ${definition}${exampleLine}`,
-    source: { entry: entry.id, repo: 'COSYdata', path: relative(file) },
+    source: { entry: entry.id, repo: 'COSYdictionary', path: relative(file) },
     links: {
       entry: `vocabulary/${entry.language || 'fr'}/index.html?word=${encodeURIComponent(word)}`
     },
@@ -344,7 +344,7 @@ function numberItem(entry, file) {
   return {
     schema: 'cosy.practice.item/1',
     id: `${entry.id}#number`,
-    owner: 'COSYdata',
+    owner: 'COSYdictionary',
     lang: entry.language || 'fr',
     level: entry.level,
     facet: 'word.number',
@@ -354,7 +354,7 @@ function numberItem(entry, file) {
     options,
     answer: number,
     explain,
-    source: { entry: entry.id, repo: 'COSYdata', path: relative(file) },
+    source: { entry: entry.id, repo: 'COSYdictionary', path: relative(file) },
     links: {
       entry: `vocabulary/${entry.language || 'fr'}/index.html?word=${encodeURIComponent(word)}`
     },
@@ -400,7 +400,7 @@ function pluralItem(entry, file, pool) {
   return {
     schema: 'cosy.practice.item/1',
     id: `${entry.id}#plural`,
-    owner: 'COSYdata',
+    owner: 'COSYdictionary',
     lang: entry.language || 'fr',
     level: entry.level,
     facet: 'word.plural',
@@ -410,7 +410,7 @@ function pluralItem(entry, file, pool) {
     options,
     answer: plural,
     explain: `The plural of « ${word} » is « ${plural} ».${exampleLine}`,
-    source: { entry: entry.id, repo: 'COSYdata', path: relative(file) },
+    source: { entry: entry.id, repo: 'COSYdictionary', path: relative(file) },
     links: {
       entry: `vocabulary/${entry.language || 'fr'}/index.html?word=${encodeURIComponent(word)}`
     },
@@ -467,7 +467,7 @@ function articleItem(entry, file, kind) {
   return {
     schema: 'cosy.practice.item/1',
     id: `${entry.id}#article:${kind}`,
-    owner: 'COSYdata',
+    owner: 'COSYdictionary',
     lang: entry.language || 'fr',
     level: entry.level,
     facet: `word.article.${kind}`,
@@ -477,7 +477,7 @@ function articleItem(entry, file, kind) {
     options,
     answer,
     explain: `${explain}${exampleLine}`,
-    source: { entry: entry.id, repo: 'COSYdata', path: relative(file) },
+    source: { entry: entry.id, repo: 'COSYdictionary', path: relative(file) },
     links: {
       entry: `vocabulary/${entry.language || 'fr'}/index.html?word=${encodeURIComponent(word)}`
     },
@@ -506,7 +506,7 @@ function feedFor(lang, facet, byLevel) {
         `${level.toLowerCase()}.json`,
         {
           schema: 'cosy.practice.feed/1',
-          owner: 'COSYdata',
+          owner: 'COSYdictionary',
           lang,
           facet,
           level,
@@ -680,7 +680,7 @@ function manifestFor(builds) {
   }
   return {
     schema: 'cosy.practice.manifest/1',
-    owner: 'COSYdata',
+    owner: 'COSYdictionary',
     surface: 'word-lab',
     entry: 'products/word-lab/index.html',
     facets: [...facets.values()]
@@ -695,7 +695,7 @@ function plannedFiles(builds) {
       path.join(base, 'index.json'),
       {
         schema: 'cosy.practice.index/1',
-        owner: 'COSYdata',
+        owner: 'COSYdictionary',
         lang: build.lang,
         facet: build.facet,
         total: build.total,

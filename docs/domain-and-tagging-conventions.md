@@ -1,6 +1,6 @@
 # Domain and Tagging Conventions
 
-This document outlines the conventions and observed practices for the `domain` and `sub_theme` fields across COSYdata vocabulary and functional phrase datasets.
+This document outlines the conventions and observed practices for the `domain` and `sub_theme` fields across COSYdictionary vocabulary and functional phrase datasets.
 
 ---
 

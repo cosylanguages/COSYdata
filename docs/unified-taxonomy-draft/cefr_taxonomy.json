@@ -3134,37 +3134,37 @@
    "id": "general",
    "name": "General",
    "scope": "Standard CEFR course vocabulary and skills, A1–C2",
-   "source": "COSYlanguages README / COSYdata domain"
+   "source": "COSYlanguages README / COSYdictionary domain"
   },
   {
    "id": "spoken",
    "name": "Spoken",
    "scope": "Conversation-focused course, A1–C2",
-   "source": "COSYlanguages README / COSYdata domain"
+   "source": "COSYlanguages README / COSYdictionary domain"
   },
   {
    "id": "professional",
    "name": "Professional",
    "scope": "Work and business contexts; not used for A1 vocabulary",
-   "source": "COSYlanguages README; COSYdata policy"
+   "source": "COSYlanguages README; COSYdictionary policy"
   },
   {
    "id": "travel",
    "name": "Travelling",
    "scope": "Practical travel language; allowed at A1",
-   "source": "COSYlanguages README; COSYdata policy"
+   "source": "COSYlanguages README; COSYdictionary policy"
   },
   {
    "id": "relocation",
    "name": "Relocation",
    "scope": "Moving abroad, residency, civic life; not used for A1",
-   "source": "COSYlanguages README; COSYdata policy"
+   "source": "COSYlanguages README; COSYdictionary policy"
   },
   {
    "id": "exam",
    "name": "Exam Prep",
    "scope": "Preparation for certification exams; not used for A1",
-   "source": "COSYlanguages README; COSYdata policy"
+   "source": "COSYlanguages README; COSYdictionary policy"
   }
  ],
  "course_formats": [
@@ -3174,7 +3174,7 @@
   "introductory diagnostic (A1–C2)"
  ],
  "level_rules": [
-  "A1 (Pre-A1) is a real level in COSYdata; A1 and A1 share one folder (`a1`).",
+  "A1 (Pre-A1) is a real level in COSYdictionary; A1 and A1 share one folder (`a1`).",
   "Non-transparent idioms and proverbs are NOT A1: moved to A2 (Russian) or B1 (English, Italian) in the changelog.",
   "Historical figures and over-level proper names go to A2 or higher.",
   "Russian aspect pairs are stored as one headword (imperfective) with `aspect_pair`; motion verbs carry `motion_type`.",
@@ -3187,7 +3187,7 @@
  "repo_map": [
   {
    "domain": "Vocabulary (V*) and lexical types (LT*)",
-   "repo": "COSYdata",
+   "repo": "COSYdictionary",
    "structure": "vocabulary/<lang>/<level>/<theme>.json",
    "also": "COSYlanguages practise, COSYgames, COSYmanuals, COSYplatform"
   },

@@ -2,7 +2,7 @@
 /**
  * Compiles the antonym and synonym lexicon from our own entries.
  *
- * COSYdata owns the vocabulary, so it owns the relations: the lexicon used to be
+ * COSYdictionary owns the vocabulary, so it owns the relations: the lexicon used to be
  * compiled by COSYtools and vendored back in here, which meant a tool repository
  * was the source of truth for data that lives in this one. This script inverts
  * that. The output keeps the shape the COSYtools loader already understands

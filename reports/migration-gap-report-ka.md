@@ -2,10 +2,10 @@
 
 ## Executive Summary
 
-This report documents the resolution of the A1 vocabulary migration gap for **Georgian (`ka`)** between **COSYlanguages** (legacy UI application repo) and **COSYdata** (canonical static data repository).
+This report documents the resolution of the A1 vocabulary migration gap for **Georgian (`ka`)** between **COSYlanguages** (legacy UI application repo) and **COSYdictionary** (canonical static data repository).
 
 - **COSYlanguages Source Directory:** `COSYlanguages/vocabulary/ka/A1/**/*.js`
-- **COSYdata Target Directory:** `COSYdata/vocabulary/ka/a1/*.json`
+- **COSYdictionary Target Directory:** `COSYdictionary/vocabulary/ka/a1/*.json`
 - **Reference Standard:** **National Center for Educational Quality Enhancement & Center for Assessment and Examinations (Georgian as a Foreign Language A1 Standard / ქართული ენა როგორც უცხოური ენა A1)**.
 
 ---
@@ -15,10 +15,10 @@ This report documents the resolution of the A1 vocabulary migration gap for **Ge
 | Metric | Count |
 | :--- | :---: |
 | **COSYlanguages A1 Unique Headwords** | 387 |
-| **COSYdata Baseline A1/A1 Headwords (Pre-Migration)** | 61 |
+| **COSYdictionary Baseline A1/A1 Headwords (Pre-Migration)** | 61 |
 | **Exact Overlap Baseline** | 61 |
 | **Migrated Gap Entries** | 326 |
-| **COSYdata Final A1/A1 Headwords (Post-Migration)** | 387 |
+| **COSYdictionary Final A1/A1 Headwords (Post-Migration)** | 387 |
 | **Duplicate / Skipped Count** | 0 |
 | **Target Standard Compliance Ratio** | 100.0% |
 
@@ -26,7 +26,7 @@ This report documents the resolution of the A1 vocabulary migration gap for **Ge
 
 ## Technical & Schema Transformation Discipline
 
-Each migrated entry strictly follows COSYdata's JSON schema directives (`schemas/vocabulary.schema.json`):
+Each migrated entry strictly follows COSYdictionary's JSON schema directives (`schemas/vocabulary.schema.json`):
 
 1. **ID Convention**: `ka:<slug>:<form>` generated using ASCII transliteration of Georgian characters (e.g. `კატა` -> `ka:kata:noun`, `ყოფნა` -> `ka:qopna:verb`, `მაღალი` -> `ka:magali:adjective`).
 2. **Plain String Definitions**: Converted from nested object definitions into plain-string arrays (`definitions: ["..."]`).

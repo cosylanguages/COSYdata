@@ -1,6 +1,6 @@
 # Intake Plan: French, Italian, Russian, and Greek A1 Vocabulary
 
-This document establishes the dataset structure, sheet layout analysis, theme mapping table, CEFR level assignments, and ambiguity review items for incorporating French (`fr`), Italian (`it`), Russian (`ru`), and Greek (`el`) A1 core vocabulary datasets into `COSYdata`.
+This document establishes the dataset structure, sheet layout analysis, theme mapping table, CEFR level assignments, and ambiguity review items for incorporating French (`fr`), Italian (`it`), Russian (`ru`), and Greek (`el`) A1 core vocabulary datasets into `COSYdictionary`.
 
 ## 1. Sheet Tab Column Layouts
 
@@ -583,7 +583,7 @@ During data analysis, the following structural and linguistic ambiguities were i
 3. **Pronominal & Form Variations**:
    - `you (sg)` vs `you (pl)`: French `tu` (informal singular) / `vous` (plural/formal); Italian `tu` / `voi`; Russian `ты` / `вы`; Greek `εσύ` / `εσείς`. Entries will be distinct in target language files.
 4. **Transliterations**:
-   - Russian and Greek tabs include a `Transliteration` column. Transliterations are auxiliary pronunciation guides for non-Latin script beginner entries. Primary phonetics in `COSYdata` will use IPA transcriptions (`transcription` field) per schema rules.
+   - Russian and Greek tabs include a `Transliteration` column. Transliterations are auxiliary pronunciation guides for non-Latin script beginner entries. Primary phonetics in `COSYdictionary` will use IPA transcriptions (`transcription` field) per schema rules.
 5. **Concepts Lacking Direct Standalone English A1 Match**:
    - `wolf` (#381) and `fox` (#382): Common beginner animal concepts. Assigned level `A1` under `animals.json`.
    - `to enter` (#189): Core motion verb (`entrer`, `entrare`, `входить`, `μπαίνω`). Assigned level `A1` under `daily_verbs.json`.

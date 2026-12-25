@@ -27,7 +27,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SOURCE = path.join(ROOT, 'shared', 'top10-verbs.json');
 const REGISTRY = path.join(ROOT, 'shared', 'conjugation-registry.json');
 const INDEX = path.join(ROOT, 'shared', 'conjugation-index.json');
-const BASE_URL = 'https://cosylanguages.github.io/COSYdata/';
+const BASE_URL = 'https://cosylanguages.github.io/COSYdictionary/';
 
 // Minimal transliteration for the scripts present in the dataset.
 const MAP = {

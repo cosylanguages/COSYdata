@@ -73,7 +73,7 @@ for (const relative of FILES) {
           console.error(`${relative}: ${entry.id} is missing "covered"`);
           failed = true;
         } else if (entry.covered !== actual) {
-          console.error(`${relative}: ${entry.id} says covered=${entry.covered} but COSYdata has ${actual}`);
+          console.error(`${relative}: ${entry.id} says covered=${entry.covered} but COSYdictionary has ${actual}`);
           failed = true;
         }
       }

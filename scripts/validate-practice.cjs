@@ -163,7 +163,7 @@ function checkManifest(indexByPath) {
   if (!fs.existsSync(file)) return fail('practice/manifest.json is missing');
   const manifest = readJson(file);
   if (manifest.schema !== 'cosy.practice.manifest/1') fail('practice/manifest.json: wrong schema');
-  if (manifest.owner !== 'COSYdata') fail('practice/manifest.json: owner must be COSYdata');
+  if (manifest.owner !== 'COSYdictionary') fail('practice/manifest.json: owner must be COSYdictionary');
   for (const facet of manifest.facets || []) {
     for (const [lang, info] of Object.entries(facet.languages || {})) {
       if (!indexByPath.has(info.index)) fail(`practice/manifest.json: ${facet.id}/${lang} points at missing ${info.index}`);
@@ -173,7 +173,7 @@ function checkManifest(indexByPath) {
 
 function checkOwnedFacets(registry, indexByPath) {
   for (const facet of registry.facets) {
-    if (facet.owner !== 'COSYdata') continue;
+    if (facet.owner !== 'COSYdictionary') continue;
     if (facet.status === 'planned') continue;
     if (!facet.languages.length) fail(`registry ${facet.id}: a live facet must list at least one language`);
     for (const lang of facet.languages) {

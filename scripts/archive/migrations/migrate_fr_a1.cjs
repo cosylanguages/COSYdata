@@ -3,7 +3,7 @@ const path = require('path');
 const vm = require('vm');
 
 const cosyLangDir = '/tmp/COSYlanguages/vocabulary/fr/A1';
-const cosyDataFrDir = path.resolve(__dirname, '../vocabulary/fr');
+const cosyDictionaryFrDir = path.resolve(__dirname, '../vocabulary/fr');
 
 function slugify(text) {
   return text
@@ -49,7 +49,7 @@ function isProperNoun(word) {
   return properNounSet.has(norm);
 }
 
-// Map COSYlanguages theme/POS to COSYdata target file
+// Map COSYlanguages theme/POS to COSYdictionary target file
 function mapToThemeFile(item) {
   const form = (item.form || '').toLowerCase();
   const theme = (item.theme || '').toLowerCase();
@@ -98,7 +98,7 @@ function mapToThemeFile(item) {
 function processFrenchMigration() {
   console.log('Starting refined French A1 vocabulary migration...');
 
-  // 1. Read all existing COSYdata FR entries across ALL levels
+  // 1. Read all existing COSYdictionary FR entries across ALL levels
   const dataWordMap = new Map();
   const dataNormalizedMap = new Map();
   const existingIdsMap = new Map();
@@ -125,9 +125,9 @@ function processFrenchMigration() {
     });
   }
 
-  scanLevelDirs(cosyDataFrDir);
+  scanLevelDirs(cosyDictionaryFrDir);
 
-  console.log(`Existing COSYdata FR words count (across all levels): ${dataWordMap.size}`);
+  console.log(`Existing COSYdictionary FR words count (across all levels): ${dataWordMap.size}`);
 
   const nearDuplicatesToSkip = new Set([
     'sûr', 'salé', 'la', 'ou', 'un jour', 's asseoir', "s'asseoir", 'food_drink',
@@ -191,8 +191,8 @@ function processFrenchMigration() {
 
   console.log(`Refined candidate items to convert and migrate: ${candidateItems.length}`);
 
-  // 4. Convert candidate items to COSYdata schema
-  const targetA1Dir = path.join(cosyDataFrDir, 'a1');
+  // 4. Convert candidate items to COSYdictionary schema
+  const targetA1Dir = path.join(cosyDictionaryFrDir, 'a1');
   const a1Files = fs.readdirSync(targetA1Dir).filter(f => f.endsWith('.json') && f !== 'index.json');
 
   const convertedByFile = {};
@@ -341,7 +341,7 @@ function processFrenchMigration() {
     convertedByFile[targetFile].push(newEntry);
   });
 
-  // 5. Append new converted entries to COSYdata files
+  // 5. Append new converted entries to COSYdictionary files
   let totalAdded = 0;
   for (const [file, entries] of Object.entries(convertedByFile)) {
     if (entries.length === 0) continue;

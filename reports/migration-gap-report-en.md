@@ -1,13 +1,13 @@
-# COSYdata vs COSYlanguages English A1 Vocabulary Migration Gap Report
+# COSYdictionary vs COSYlanguages English A1 Vocabulary Migration Gap Report
 
 ## Executive Summary
 
-This report documents the migration gap audit and reconciliation for English A1 vocabulary between **COSYlanguages** (legacy UI application repo) and **COSYdata** (canonical data repository).
+This report documents the migration gap audit and reconciliation for English A1 vocabulary between **COSYlanguages** (legacy UI application repo) and **COSYdictionary** (canonical data repository).
 
 - **Source Dataset:** `COSYlanguages/vocabulary/en/A1/**/*.js` (1,298 unique words extracted from `window.vocabularyData['en']`, `window.A1_MANUAL_CANON_ADDITIONS`, `window.speakingData`, and `module.exports`).
-- **Target Dataset:** `COSYdata/vocabulary/en/a1/*.json` (1,727 canonical entries across 22 thematic JSON files).
-- **Audit Outcome:** COSYdata's `vocabulary/en/a1` dataset is a complete superset of COSYlanguages's `vocabulary/en/A1`. All 1,298 unique words from COSYlanguages are fully accounted for in COSYdata. Zero genuine vocabulary gaps were found.
-- **Actions Applied:** Added `synonyms` fields to existing COSYdata entries for alternate spelling, accent, and component variants (`cafe`, `yoghurt`, `fries`, `mall`, `shopping center`). Rebuilt repository indexes and verified dataset schemas.
+- **Target Dataset:** `COSYdictionary/vocabulary/en/a1/*.json` (1,727 canonical entries across 22 thematic JSON files).
+- **Audit Outcome:** COSYdictionary's `vocabulary/en/a1` dataset is a complete superset of COSYlanguages's `vocabulary/en/A1`. All 1,298 unique words from COSYlanguages are fully accounted for in COSYdictionary. Zero genuine vocabulary gaps were found.
+- **Actions Applied:** Added `synonyms` fields to existing COSYdictionary entries for alternate spelling, accent, and component variants (`cafe`, `yoghurt`, `fries`, `mall`, `shopping center`). Rebuilt repository indexes and verified dataset schemas.
 
 ---
 
@@ -15,11 +15,11 @@ This report documents the migration gap audit and reconciliation for English A1 
 
 | Category | Word Count | Percentage | Description / Examples |
 | :--- | :---: | :---: | :--- |
-| **Exact Matches** | 1,274 | 98.15% | Words matching identically between COSYlanguages and COSYdata. |
-| **Capitalization Variants** | 19 | 1.46% | Proper nouns and social phrases lowercase in COSYlanguages, properly capitalized in COSYdata (e.g. `africa` -> `Africa`, `the usa` -> `the USA`, `tv` -> `TV`, `excuse me` -> `Excuse me`). |
-| **Composite / Slash Variants** | 3 | 0.23% | Terms represented in COSYdata as slash combinations (`fries` in `chips / fries`, `mall` and `shopping center` in `shopping center / mall`). |
+| **Exact Matches** | 1,274 | 98.15% | Words matching identically between COSYlanguages and COSYdictionary. |
+| **Capitalization Variants** | 19 | 1.46% | Proper nouns and social phrases lowercase in COSYlanguages, properly capitalized in COSYdictionary (e.g. `africa` -> `Africa`, `the usa` -> `the USA`, `tv` -> `TV`, `excuse me` -> `Excuse me`). |
+| **Composite / Slash Variants** | 3 | 0.23% | Terms represented in COSYdictionary as slash combinations (`fries` in `chips / fries`, `mall` and `shopping center` in `shopping center / mall`). |
 | **Spelling / Accent Variants** | 2 | 0.15% | Alternate spellings (`cafe` vs `café`, `yoghurt` vs `yogurt`). |
-| **Genuine Missing Gaps** | **0** | **0.00%** | **Zero missing vocabulary entries in COSYdata.** |
+| **Genuine Missing Gaps** | **0** | **0.00%** | **Zero missing vocabulary entries in COSYdictionary.** |
 | **Total Analyzed** | **1,298** | **100.00%** | **All unique words in COSYlanguages A1.** |
 
 ---
@@ -27,7 +27,7 @@ This report documents the migration gap audit and reconciliation for English A1 
 ## Detailed Variant Analysis and Mapping
 
 ### 1. Capitalization & Formatting Variants (19 Terms)
-In COSYlanguages, proper nouns and expressions were stored in lower case. In COSYdata, these entries follow standard capitalization conventions:
+In COSYlanguages, proper nouns and expressions were stored in lower case. In COSYdictionary, these entries follow standard capitalization conventions:
 
 - **Proper Nouns / Geographical Names:**
   - `africa` -> `Africa` (`en:africa:noun` in `geography.json`)
@@ -53,12 +53,12 @@ In COSYlanguages, proper nouns and expressions were stored in lower case. In COS
   - `thank you` -> `Thank you` (`en:thank-you:phrase` in `expressions.json`)
 
 ### 2. Spelling & Accent Variants (2 Terms)
-- `cafe` -> COSYdata entry `en:cafe:noun` in `places_transport.json` uses the canonical accented word `café`. Updated with `"synonyms": ["cafe"]`.
-- `yoghurt` -> COSYdata entry `en:yogurt:noun` in `food_drink.json` uses the American spelling `yogurt`. Updated with `"synonyms": ["yoghurt"]`.
+- `cafe` -> COSYdictionary entry `en:cafe:noun` in `places_transport.json` uses the canonical accented word `café`. Updated with `"synonyms": ["cafe"]`.
+- `yoghurt` -> COSYdictionary entry `en:yogurt:noun` in `food_drink.json` uses the American spelling `yogurt`. Updated with `"synonyms": ["yoghurt"]`.
 
 ### 3. Slash / Option Variants (3 Terms)
-- `fries` -> COSYdata entry `en:chips-fries:noun` in `food_drink.json` uses `chips / fries`. Updated with `"synonyms": ["chips", "fries"]`.
-- `mall` & `shopping center` -> COSYdata entry `en:shopping-center-mall:noun` in `money_shopping.json` uses `shopping center / mall`. Updated with `"synonyms": ["shopping center", "mall"]`.
+- `fries` -> COSYdictionary entry `en:chips-fries:noun` in `food_drink.json` uses `chips / fries`. Updated with `"synonyms": ["chips", "fries"]`.
+- `mall` & `shopping center` -> COSYdictionary entry `en:shopping-center-mall:noun` in `money_shopping.json` uses `shopping center / mall`. Updated with `"synonyms": ["shopping center", "mall"]`.
 
 ---
 
@@ -83,4 +83,4 @@ In COSYlanguages, proper nouns and expressions were stored in lower case. In COS
 - `node scripts/compare_a1_migration_gap.cjs`: Passed (generated `reports/migration-gap-report.md`).
 - `node scripts/audit_vocabulary.cjs`: Passed (generated `reports/content-audit.md`).
 
-Conclusion: COSYdata `vocabulary/en/a1` is complete, fully validated, and ready for production use across consumer applications.
+Conclusion: COSYdictionary `vocabulary/en/a1` is complete, fully validated, and ready for production use across consumer applications.

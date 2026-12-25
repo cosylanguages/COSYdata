@@ -807,23 +807,23 @@ Companion to `CEFR_Unified_Reference.md`. Use this to tag lessons, exercises and
 
 ## 12. Course tracks (COSY ecosystem)
 
-Every vocabulary entry, lesson and event can be tagged with one or more tracks. Source: COSYlanguages README and COSYdata policy.
+Every vocabulary entry, lesson and event can be tagged with one or more tracks. Source: COSYlanguages README and COSYdictionary policy.
 
 | Track | Name | Scope | Source |
 |---|---|---|---|
-| `general` | General | Standard CEFR course vocabulary and skills, A1–C2 | COSYlanguages README / COSYdata domain |
-| `spoken` | Spoken | Conversation-focused course, A1–C2 | COSYlanguages README / COSYdata domain |
-| `professional` | Professional | Work and business contexts; not used for A1 vocabulary | COSYlanguages README; COSYdata policy |
-| `travel` | Travelling | Practical travel language; allowed at A1 | COSYlanguages README; COSYdata policy |
-| `relocation` | Relocation | Moving abroad, residency, civic life; not used for A1 | COSYlanguages README; COSYdata policy |
-| `exam` | Exam Prep | Preparation for certification exams; not used for A1 | COSYlanguages README; COSYdata policy |
+| `general` | General | Standard CEFR course vocabulary and skills, A1–C2 | COSYlanguages README / COSYdictionary domain |
+| `spoken` | Spoken | Conversation-focused course, A1–C2 | COSYlanguages README / COSYdictionary domain |
+| `professional` | Professional | Work and business contexts; not used for A1 vocabulary | COSYlanguages README; COSYdictionary policy |
+| `travel` | Travelling | Practical travel language; allowed at A1 | COSYlanguages README; COSYdictionary policy |
+| `relocation` | Relocation | Moving abroad, residency, civic life; not used for A1 | COSYlanguages README; COSYdictionary policy |
+| `exam` | Exam Prep | Preparation for certification exams; not used for A1 | COSYlanguages README; COSYdictionary policy |
 
 Other course formats on COSYplatform: grammar course; phrasal verbs course; vocabulary practice course; introductory diagnostic (A1–C2).
 
 
-## 13. Level-assignment rules already used in COSYdata
+## 13. Level-assignment rules already used in COSYdictionary
 
-- A1 (Pre-A1) is a real level in COSYdata; A1 and A1 share one folder (`a1`).
+- A1 (Pre-A1) is a real level in COSYdictionary; A1 and A1 share one folder (`a1`).
 - Non-transparent idioms and proverbs are NOT A1: moved to A2 (Russian) or B1 (English, Italian) in the changelog.
 - Historical figures and over-level proper names go to A2 or higher.
 - Russian aspect pairs are stored as one headword (imperfective) with `aspect_pair`; motion verbs carry `motion_type`.
@@ -837,7 +837,7 @@ Other course formats on COSYplatform: grammar course; phrasal verbs course; voca
 
 | Taxonomy domain | Primary repo | Structure | Also used by |
 |---|---|---|---|
-| Vocabulary (V*) and lexical types (LT*) | COSYdata | vocabulary/<lang>/<level>/<theme>.json | COSYlanguages practise, COSYgames, COSYmanuals, COSYplatform |
+| Vocabulary (V*) and lexical types (LT*) | COSYdictionary | vocabulary/<lang>/<level>/<theme>.json | COSYlanguages practise, COSYgames, COSYmanuals, COSYplatform |
 | Grammar (G*) reference tables | COSYtools | one engine per feature (conjugation, gender/case, prepositional regimes) | COSYlanguages grammar manuals, COSYmanuals |
 | Grammar manuals, vocabulary manuals, communication manuals | COSYmanuals | manual per language/course/level | COSYplatform (grammar manuals reused) |
 | Speaking (S*), Writing (W*), Situational (SIT*) | COSYplatform | curriculums + roadmaps + lessons | COSYmanuals (communication manuals) |

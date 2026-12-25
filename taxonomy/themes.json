@@ -3668,7 +3668,7 @@
     "introductory diagnostic (A1–C2)"
   ],
   "level_rules": [
-    "A1 (Pre-A1) is a real level in COSYdata; A1 and A1 share one folder (`a1`).",
+    "A1 (Pre-A1) is a real level in COSYdictionary; A1 and A1 share one folder (`a1`).",
     "Non-transparent idioms and proverbs are NOT A1: moved to A2 (Russian) or B1 (English, Italian) in the changelog.",
     "Historical figures and over-level proper names go to A2 or higher.",
     "Russian aspect pairs are stored as one headword (imperfective) with `aspect_pair`; motion verbs carry `motion_type`.",
@@ -3681,7 +3681,7 @@
   "repo_map": [
     {
       "domain": "Vocabulary lexical sets (V*) and lexical types (LT*)",
-      "repo": "COSYdata",
+      "repo": "COSYdictionary",
       "scope": "Central repository for raw vocabulary datasets, headwords, search indexes, and functional phrase entries.",
       "structure": "vocabulary/<lang>/<level>/<theme>.json and functional-phrases/<lang>/<level>/<situation>.json",
       "consumers": "COSYlanguages dictionary & practice, COSYplatform course vocabulary, COSYgames, COSYmanuals"
@@ -3705,14 +3705,14 @@
       "repo": "COSYtools",
       "scope": "Framework-free web engines and tools for conjugation, declension, verb prepositions, and phonetic lookups.",
       "structure": "tools/<tool-id>/",
-      "consumers": "COSYdata vocabulary related_forms, COSYlanguages portal"
+      "consumers": "COSYdictionary vocabulary related_forms, COSYlanguages portal"
     },
     {
       "domain": "Speaking session vocabulary & conversation topics",
       "repo": "COSYevents",
       "scope": "Conversation club session guides and speaking topic vocabularies.",
       "structure": "sessions/<session-id>/",
-      "consumers": "COSYdata (imported via scripts/import-events-vocab.cjs)"
+      "consumers": "COSYdictionary (imported via scripts/import-events-vocab.cjs)"
     },
     {
       "domain": "Interactive games, flashcard drills & vocabulary games",
