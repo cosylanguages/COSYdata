@@ -536,7 +536,7 @@
     var entries = state.chosen.map(byId).filter(Boolean);
     if (!entries.length) return;
     state.flash = { queue: shuffle(entries), index: 0, flipped: false, correct: 0, startedAt: Date.now() };
-    $('ss-stage-mode').textContent = 'Flashcards';
+    $('ss-stage-mode').textContent = t('flash');
     drawFlash();
     openStage();
   }
@@ -564,11 +564,11 @@
     $('ss-stage-body').innerHTML =
       '<div class="ss-card" id="ss-card" tabindex="0" role="button" aria-label="Turn the card over">' + face + '</div>' +
       '<div class="ss-actions">' +
-      '<button type="button" class="ss-btn" id="ss-flip">Turn over</button>' +
-      '<button type="button" class="ss-btn" id="ss-again">Again</button>' +
-      '<button type="button" class="ss-btn is-primary" id="ss-good">Good</button>' +
+      '<button type="button" class="ss-btn" id="ss-flip">' + t('turn') + '</button>' +
+      '<button type="button" class="ss-btn" id="ss-again">' + t('again') + '</button>' +
+      '<button type="button" class="ss-btn is-primary" id="ss-good">' + t('good') + '</button>' +
       '</div>' +
-      '<p class="ss-status" style="text-align:center">Grade yourself honestly: “again” brings the word back sooner.</p>';
+      '';
 
     var flip = function () {
       flash.flipped = !flash.flipped;
@@ -749,6 +749,34 @@
 
   var quick = { level: '', theme: '', deck: '' };
 
+  /* Practice wording in the language being practised. Languages without a
+     reviewed row fall back to English. */
+  var UI_KEYS = 'title lang level theme deck flash learn write match browse all math allNumbers left finished check next correct accents answer first redo turn again good'.split(' ');
+  var UI = {
+    en: 'Practise a deck|Language|Level|Theme|Deck|Flashcards|Learn|Write|Match|Word list|All words|Mathematics|All numbers|left|finished|Check|Next|Correct:|Check the accents:|The answer is|right first time:|Practise again|Turn over|Again|Good',
+    fr: 'S’entraîner|Langue|Niveau|Thème|Série|Cartes|Apprendre|Écrire|Associer|Liste de mots|Tous les mots|Mathématiques|Tous les nombres|à faire|terminé|Vérifier|Suivant|Bravo :|Attention aux accents :|La réponse est|réussis du premier coup :|Recommencer|Retourner|À revoir|Je sais',
+    es: 'Practicar|Idioma|Nivel|Tema|Mazo|Tarjetas|Aprender|Escribir|Relacionar|Lista de palabras|Todas las palabras|Matemáticas|Todos los números|pendientes|terminado|Comprobar|Siguiente|Correcto:|Revisa las tildes:|La respuesta es|aciertos a la primera:|Practicar otra vez|Dar la vuelta|Repetir|Bien',
+    it: 'Esercitati|Lingua|Livello|Tema|Mazzo|Schede|Impara|Scrivi|Abbina|Elenco di parole|Tutte le parole|Matematica|Tutti i numeri|da fare|finito|Controlla|Avanti|Giusto:|Controlla gli accenti:|La risposta è|giuste al primo tentativo:|Ricomincia|Gira|Ripeti|Bene',
+    de: 'Üben|Sprache|Niveau|Thema|Kartenset|Karteikarten|Lernen|Schreiben|Zuordnen|Wortliste|Alle Wörter|Mathematik|Alle Zahlen|übrig|fertig|Prüfen|Weiter|Richtig:|Achte auf die Sonderzeichen:|Die Antwort ist|beim ersten Versuch richtig:|Noch einmal üben|Umdrehen|Nochmal|Gut',
+    pt: 'Praticar|Língua|Nível|Tema|Baralho|Cartões|Aprender|Escrever|Associar|Lista de palavras|Todas as palavras|Matemática|Todos os números|por fazer|concluído|Verificar|Seguinte|Certo:|Atenção aos acentos:|A resposta é|certas à primeira:|Praticar outra vez|Virar|Repetir|Bom',
+    ru: 'Тренировка|Язык|Уровень|Тема|Набор|Карточки|Учить|Писать|Пары|Список слов|Все слова|Математика|Все числа|осталось|готово|Проверить|Дальше|Верно:|Проверьте буквы:|Правильный ответ:|с первой попытки:|Ещё раз|Перевернуть|Повторить|Знаю',
+    el: 'Εξάσκηση|Γλώσσα|Επίπεδο|Θέμα|Σετ|Κάρτες|Μάθηση|Γραφή|Αντιστοίχιση|Λίστα λέξεων|Όλες οι λέξεις|Μαθηματικά|Όλοι οι αριθμοί|απομένουν|τέλος|Έλεγχος|Επόμενο|Σωστά:|Πρόσεξε τους τόνους:|Η απάντηση είναι|σωστά με την πρώτη:|Ξανά από την αρχή|Γύρισμα|Πάλι|Καλά'
+  };
+
+  function t(key) {
+    return (UI[state.lang] || UI.en).split('|')[UI_KEYS.indexOf(key)];
+  }
+
+  /* Theme names come from the dictionary pages' own translations. */
+  var labels = null;
+  import('../../shared/dictionary-ui.js').then(function (module) {
+    labels = module;
+    if (state.entries.length) renderQuick();
+  }).catch(function () { /* raw theme keys still work */ });
+
+  function themeName(value) { return labels ? labels.formatThemeLabel(value, state.lang) : pretty(value); }
+  function subName(value) { return labels ? labels.formatSubThemeLabel(value, state.lang) : pretty(value); }
+
   function pretty(value) { return value.replace(/_/g, ' '); }
 
   function fillSelect(id, options, wanted) {
@@ -762,32 +790,38 @@
   }
 
   function quickDecks(pool) {
-    var all = { value: 'all', label: 'All words (' + pool.length + ')', ids: pool.map(function (e) { return e.id; }) };
+    var all = { value: 'all', label: t('all') + ' (' + pool.length + ')', ids: pool.map(function (e) { return e.id; }) };
     var curated = [];
     ((state.decks && state.decks.categories) || []).forEach(function (category) {
       var first = category.sets[0] && byId(category.sets[0].ids[0]);
       if (!first || first.theme !== quick.theme) return;
       category.sets.forEach(function (set) {
         var ids = set.ids.filter(function (id) { var e = byId(id); return e && e.level === quick.level; });
-        if (ids.length) curated.push({ value: set.id, label: set.label + ' (' + ids.length + ')', ids: ids });
+        if (ids.length) curated.push({ value: set.id, label: (set.id === 'numbers:math' ? t('math') : set.id === 'numbers:all' ? t('allNumbers') : set.label) + ' (' + ids.length + ')', ids: ids });
       });
     });
     if (curated.length) return [all].concat(curated);
     return [all].concat(uniqueSorted(pool.map(function (e) { return e.sub; })).map(function (name) {
       var ids = pool.filter(function (e) { return e.sub === name; }).map(function (e) { return e.id; });
-      return { value: 'sub:' + name, label: pretty(name) + ' (' + ids.length + ')', ids: ids };
+      return { value: 'sub:' + name, label: subName(name) + ' (' + ids.length + ')', ids: ids };
     }));
   }
 
   function renderQuick() {
+    var shown = UI[state.lang] ? state.lang : 'en';
+    $('ss-quick').lang = shown;
+    $('ss-stage').lang = shown;
+    $('ss-quick-title').textContent = t('title');
+    ['lang', 'level', 'theme', 'deck'].forEach(function (key) { $('ss-q-' + key).previousElementSibling.textContent = t(key); });
+    Array.prototype.forEach.call($('ss-q-modes').children, function (node) { node.textContent = t(node.dataset.quick); });
     $('ss-q-lang').innerHTML = $('ss-lang').innerHTML;
     $('ss-q-lang').value = state.lang;
     quick.level = fillSelect('ss-q-level', (state.levelChoices || []).map(function (l) {
       return { value: l, label: l };
     }), quick.level);
     var atLevel = state.entries.filter(function (e) { return e.level === quick.level; });
-    quick.theme = fillSelect('ss-q-theme', uniqueSorted(atLevel.map(function (e) { return e.theme; })).map(function (t) {
-      return { value: t, label: pretty(t) };
+    quick.theme = fillSelect('ss-q-theme', uniqueSorted(atLevel.map(function (e) { return e.theme; })).map(function (theme) {
+      return { value: theme, label: themeName(theme) };
     }), quick.theme);
     var decks = quickDecks(atLevel.filter(function (e) { return e.theme === quick.theme; }));
     quick.deck = fillSelect('ss-q-deck', decks, quick.deck);
@@ -832,7 +866,7 @@
     var entries = state.chosen.map(byId).filter(function (e) { return e && e.def; });
     if (!entries.length) return;
     state.drill = { mode: mode, all: entries, queue: shuffle(entries), total: entries.length, first: 0, missed: {}, startedAt: Date.now() };
-    $('ss-stage-mode').textContent = mode === 'learn' ? 'Learn' : 'Write';
+    $('ss-stage-mode').textContent = t(mode);
     drawDrill();
     openStage();
   }
@@ -842,7 +876,7 @@
     var entry = drill.queue[0];
     var body = $('ss-stage-body');
     if (!entry) return finishDrill();
-    $('ss-stage-progress').textContent = drill.queue.length + ' left';
+    $('ss-stage-progress').textContent = t('left') + ': ' + drill.queue.length;
     var answer;
     if (drill.mode === 'learn') {
       var others = shuffle(drill.all).concat(shuffle(state.entries.filter(function (e) {
@@ -856,8 +890,8 @@
         return '<button type="button" class="ss-btn" data-word="' + escapeHtml(w) + '">' + escapeHtml(w) + '</button>';
       }).join('') + '</div>';
     } else {
-      answer = '<div class="ss-write"><input id="ss-answer" type="text" lang="' + state.lang + '" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Your answer" />' +
-        '<button type="button" class="ss-btn is-primary" id="ss-check">Check</button></div>' +
+      answer = '<div class="ss-write"><input id="ss-answer" type="text" lang="' + state.lang + '" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="' + t('write') + '" />' +
+        '<button type="button" class="ss-btn is-primary" id="ss-check">' + t('check') + '</button></div>' +
         '<div class="ss-keys" id="ss-keys">' + extraLetters().map(function (c) {
           return '<button type="button" class="ss-key">' + escapeHtml(c) + '</button>';
         }).join('') + '</div>';
@@ -883,9 +917,9 @@
         state.store.grade({ id: entry.id + '#vocab:recognize', lang: state.lang, level: entry.level, kind: 'vocabulary', theme: entry.theme }, right ? 'good' : 'again');
       }
       var accent = !right && plainKey(given) === plainKey(entry.word);
-      $('ss-feedback').textContent = right ? 'Correct: ' + entry.word : (accent ? 'Check the accents: ' : 'The answer is ') + entry.word;
+      $('ss-feedback').textContent = t(right ? 'correct' : accent ? 'accents' : 'answer') + ' ' + entry.word;
       Array.prototype.forEach.call(body.querySelectorAll('.ss-choices button, #ss-check, #ss-answer, .ss-key'), function (n) { n.disabled = true; });
-      $('ss-next').innerHTML = '<button type="button" class="ss-btn is-primary">Next</button>';
+      $('ss-next').innerHTML = '<button type="button" class="ss-btn is-primary">' + t('next') + '</button>';
       $('ss-next').firstChild.addEventListener('click', drawDrill);
       $('ss-next').firstChild.focus();
     }
@@ -916,9 +950,9 @@
       state.store.recordSession({ kind: drill.mode, startedAt: drill.startedAt, durationMs: Date.now() - drill.startedAt,
         total: drill.total, correct: drill.first, meta: { lang: state.lang, mode: drill.mode } });
     }
-    $('ss-stage-progress').textContent = 'finished';
-    $('ss-stage-body').innerHTML = '<p class="ss-card-def ss-clue">' + drill.first + ' of ' + drill.total + ' right first time.</p>' +
-      '<div class="ss-actions"><button type="button" class="ss-btn is-primary" id="ss-redo">Practise again</button></div>';
+    $('ss-stage-progress').textContent = t('finished');
+    $('ss-stage-body').innerHTML = '<p class="ss-card-def ss-clue">' + t('first') + ' ' + drill.first + ' / ' + drill.total + '</p>' +
+      '<div class="ss-actions"><button type="button" class="ss-btn is-primary" id="ss-redo">' + t('redo') + '</button></div>';
     $('ss-redo').addEventListener('click', function () { startDrill(drill.mode); });
   }
 

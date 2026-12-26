@@ -2975,6 +2975,8 @@ function renderCosytoolsLinks(catalog, tools, title, lang) {
 /**
  * Initializes the Dictionary UI Engine on a target container.
  */
+export { formatThemeLabel, formatSubThemeLabel };
+
 export async function initDictionaryUI(container, options = {}) {
   const targetEl = typeof container === 'string' ? document.querySelector(container) : container;
   if (!targetEl) {
