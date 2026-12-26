@@ -12,12 +12,17 @@
  */
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 import { startStaticServer } from './helpers/static-server.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const HEADINGS = Object.fromEntries(
+  JSON.parse(fs.readFileSync(path.join(ROOT, 'templates/dictionaries.json'), 'utf8'))
+    .map((dictionary) => [dictionary.code, dictionary.heading.replace(/\s*—\s*COSYdictionary\s*$/, '')])
+);
 
 test('the dictionary page renders and its browse modes work', async () => {
   const { base, close } = await startStaticServer(ROOT);
@@ -99,7 +104,7 @@ test('the level rail switches levels and opens the brainstorm mosaic', async () 
 
     await page.locator('[data-level-rail="BRAINSTORM"]').click();
     await page.waitForSelector('.cosy-dict-brainstorm-grid', { timeout: 10000 });
-    assert.equal(await page.locator('.cosy-dict-brainstorm-tile').count(), 36, 'six words from each level');
+    assert.equal(await page.locator('.cosy-dict-brainstorm-tile').count(), 48, 'eight words from each level');
     assert.equal(await page.locator('.cosy-dict-brainstorm-level-group').count(), 6, 'the mosaic is divided into six CEFR levels');
     const levelHeadings = await page.locator('.cosy-dict-brainstorm-level-title').allInnerTexts();
     assert.deepEqual(levelHeadings, ['Level A1', 'Level A2', 'Level B1', 'Level B2', 'Level C1', 'Level C2']);
@@ -113,6 +118,55 @@ test('the level rail switches levels and opens the brainstorm mosaic', async () 
     await page.locator('.cosy-dict-brainstorm-tile').first().click();
     await page.waitForSelector('.cosy-dict-card.is-expanded', { timeout: 10000 });
     assert.deepEqual(errors, [], 'the rail and brainstorm raise no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('every dictionary language groups Brainstorm by its available levels without English count labels', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({
+    headless: true,
+    executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined
+  });
+  const languages = ['ba', 'br', 'cv', 'de', 'el', 'en', 'es', 'fr', 'hy', 'it', 'ka', 'pt', 'ru', 'tt'];
+
+  try {
+    const context = await browser.newContext();
+    for (const language of languages) {
+      const page = await context.newPage();
+      await page.goto(`${base}vocabulary/${language}/?brainstorm=1`, { waitUntil: 'networkidle' });
+      await page.waitForSelector('.cosy-dict-brainstorm-level-group', { timeout: 20000 });
+
+      const groups = await page.locator('.cosy-dict-brainstorm-level-group').count();
+      assert.ok(groups > 0 && groups <= 6, `${language}: renders one group per non-empty CEFR level`);
+
+      const labels = await page.locator('.cosy-dict-brainstorm-level-count').allInnerTexts();
+      for (const label of labels) {
+        const count = Number.parseInt(label, 10);
+        assert.ok(count >= 1 && count <= 8, `${language}: group count stays between one and eight`);
+        if (language === 'en') assert.equal(count, 8, 'English shows eight words at every CEFR level');
+        if (language !== 'en') assert.doesNotMatch(label, /^\d+\s+word$/i, `${language}: count label is localized`);
+      }
+
+      const headings = await page.locator('.cosy-dict-brainstorm-level-title').allInnerTexts();
+      if (language !== 'en') {
+        assert.ok(headings.every((heading) => !heading.startsWith('Level ')), `${language}: level headings are localized`);
+      }
+
+      const subtitle = await page.locator('.cosy-dict-brainstorm-subtitle').innerText();
+      assert.doesNotMatch(subtitle, /every level/i, `${language}: subtitle does not promise levels that have no words`);
+
+      const heading = await page.locator('.cosy-dict-title').innerText();
+      assert.ok(heading.startsWith(HEADINGS[language]), `${language}: keeps its localized heading after rendering`);
+
+      const searchLabel = await page.locator('.cosy-dict-definition-search').innerText();
+      if (language !== 'en') {
+        assert.doesNotMatch(searchLabel, /Search definitions/i, `${language}: search label is localized`);
+      }
+      await page.close();
+    }
   } finally {
     await browser.close();
     await close();
@@ -1292,7 +1346,7 @@ test('selecting an autocomplete suggestion loads the full entry', async () => {
   }
 });
 
-test('dictionary pages link to the language COSYtools tools and to the matching entry tool', async () => {
+test('dictionary pages keep sibling-site tools out of the footer and entry details', async () => {
   const { base, close } = await startStaticServer(ROOT);
   const browser = await chromium.launch({ headless: true });
 
@@ -1301,22 +1355,18 @@ test('dictionary pages link to the language COSYtools tools and to the matching 
     await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
     await page.waitForSelector('.cosy-dict-footer .cosy-dict-tool-link', { timeout: 20000 });
 
-    const footerLinks = await page.locator('.cosy-dict-footer .cosy-dict-tool-link').allInnerTexts();
-    assert.ok(footerLinks.some((text) => /Verb conjugation/.test(text)), 'the footer lists the conjugation tool');
-    assert.ok(footerLinks.some((text) => /Prepositions/.test(text)), 'the footer lists the preposition tool');
-    const href = await page.locator('.cosy-dict-footer .cosy-dict-tool-link').first().getAttribute('href');
-    assert.match(href, /^https:\/\/cosylanguages\.github\.io\/COSYtools\/tools\/en\//);
+    const footerLinks = page.locator('.cosy-dict-footer .cosy-dict-tool-link');
+    assert.equal(await footerLinks.count(), 1, 'the footer only offers Word Lab');
+    assert.match(await footerLinks.first().innerText(), /Word Lab/);
+    assert.equal(await footerLinks.first().getAttribute('href'), '../../products/word-lab/?lang=en');
+    assert.equal(await page.locator('.cosy-dict-footer a[href*="cosylanguages.github.io/COSY"]').count(), 0);
 
-    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
-    await page.waitForSelector('.cosy-dict-search-input', { timeout: 20000 });
     await page.fill('.cosy-dict-search-input', 'develop');
     await page.keyboard.press('Enter');
     const card = page.locator('.cosy-dict-card[data-entry-id="en:develop:verb"]');
     await card.locator('.cosy-dict-expand-btn').click();
-    await card.locator('.cosy-dict-tools').waitFor({ state: 'visible', timeout: 20000 });
-    const entryText = await card.locator('.cosy-dict-tools').innerText();
-    assert.match(entryText, /Practise in COSYtools/i);
-    assert.match(entryText, /Verb conjugation/);
+    await page.waitForTimeout(300);
+    assert.equal(await card.locator('.cosy-dict-tools').count(), 0, 'entry details carry no COSYtools section');
   } finally {
     await browser.close();
     await close();

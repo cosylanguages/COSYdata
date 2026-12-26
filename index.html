@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>COSYdictionary — Machine-Readable Vocabulary &amp; Data</title>
-  <meta name="description" content="Explore machine-readable vocabulary datasets, functional phrases, and language dictionaries for the COSYlanguages ecosystem." />
+  <meta name="description" content="Explore machine-readable vocabulary datasets, functional phrases, and language dictionaries." />
   <link rel="canonical" href="https://cosylanguages.github.io/COSYdictionary/" />
   <link rel="icon" href="./images/cosylanguages-192.png" type="image/png" sizes="192x192" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="COSYdictionary — Machine-Readable Vocabulary &amp; Data" />
-  <meta property="og:description" content="Explore machine-readable vocabulary datasets, functional phrases, and language dictionaries for the COSYlanguages ecosystem." />
+  <meta property="og:description" content="Explore machine-readable vocabulary datasets, functional phrases, and language dictionaries." />
   <meta property="og:url" content="https://cosylanguages.github.io/COSYdictionary/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
@@ -18,7 +18,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="COSYdictionary — Machine-Readable Vocabulary &amp; Data" />
-  <meta name="twitter:description" content="Explore machine-readable vocabulary datasets, functional phrases, and language dictionaries for the COSYlanguages ecosystem." />
+  <meta name="twitter:description" content="Explore machine-readable vocabulary datasets, functional phrases, and language dictionaries." />
 
   <script src="./shared/cosy-theme.js?v=20261210-4"></script>
   <link rel="stylesheet" href="./shared/vendor/css/fonts.css" />
@@ -26,7 +26,6 @@
   <link rel="stylesheet" href="./shared/dictionary-ui.css?v=20261211-1" />
   <link rel="stylesheet" href="./shared/hero.css?v=20261210-4" />
   <link rel="stylesheet" href="./shared/vendor/css/daily-strip.css?v=20261203-1" />
-  <link rel="stylesheet" href="./shared/vendor/css/daily-directory.css?v=20261202-3" />
   <link rel="stylesheet" href="./shared/home.css?v=20261210-4" />
   <link rel="stylesheet" href="./shared/handmade.css?v=20261210-4" />
   <link rel="stylesheet" href="./shared/site-nav.css?v=20261226-2" />
@@ -98,7 +97,7 @@
     <div class="dh-hero-inner">
       <div class="dh-hero-copy">
         <p class="dh-eyebrow">COSYdictionary · Vol. I</p>
-        <h1 class="dh-title">The dictionary behind <em>COSYlanguages.</em></h1>
+        <h1 class="dh-title">The dictionary behind <em>your learning.</em></h1>
         <div class="dh-actions">
           <a href="#dictionaries" class="dh-btn dh-btn-primary">Browse the dictionaries</a>
           <a href="./products/study-sets/" class="dh-btn dh-btn-secondary">Build a study set</a>
@@ -132,12 +131,30 @@
   </main>
 
   <footer class="hub-footer">
-    <p>Copyright (c) 2025-2026 COSY Languages. All rights reserved.</p>
+    <p>Copyright (c) 2025-2026 COSYdictionary. All rights reserved.</p>
   </footer>
 
-  <!-- Daily strip component, shared with the COSYlanguages hub. It must load before the script below. -->
+  <!-- Daily strip component. It must load before the script below. -->
+  <script>
+    // The vendored strip still contains sibling-site URLs. This page runs it against
+    // local daily data only: map its own calendar requests to ./daily/ and return
+    // empty data for the sibling UI/band sources it would otherwise fetch.
+    (() => {
+      const originalFetch = window.fetch.bind(window);
+      const emptyJson = () => ({ ok: true, json: async () => ({}) });
+      window.fetch = (input, init) => {
+        const url = typeof input === 'string' ? input : (input && input.url) || '';
+        if (url.startsWith('https://cosylanguages.github.io/COSYdictionary/')) {
+          return originalFetch(url.replace('https://cosylanguages.github.io/COSYdictionary/', './'), init);
+        }
+        if (/^https:\/\/cosylanguages\.github\.io\/COSY(languages|practice|games)\//.test(url)) {
+          return Promise.resolve(emptyJson());
+        }
+        return originalFetch(input, init);
+      };
+    })();
+  </script>
   <script src="./shared/vendor/js/daily-strip.js?v=20261203-1" defer></script>
-  <script src="./shared/vendor/js/daily-directory.js" defer></script>
   <script>
     // "Today in the dictionary": noun, verb, adjective and idiom of the day. Which languages and slots exist comes from
     // daily/calendar-config.json, so adding a language there adds it to this picker. If the strip script or the
@@ -165,18 +182,28 @@
       try { pinned = localStorage.getItem('cosy.pinnedLang'); } catch (err) { /* storage unavailable */ }
       const initial = langs.indexOf(pinned) > -1 ? pinned : (langs.indexOf('en') > -1 ? 'en' : langs[0]);
 
+      function localizeStrip() {
+        host.querySelectorAll('.daily-strip-all-link').forEach((link) => link.remove());
+        host.querySelectorAll('a[href]').forEach((link) => {
+          if (/cosylanguages\.github\.io\/COSY(languages|practice|games|tools)\//.test(link.href)) link.remove();
+        });
+        host.querySelectorAll('.daily-strip-streak').forEach((el) => el.setAttribute('title', 'Your current practice streak'));
+      }
+
       function show(code) {
         Array.prototype.forEach.call(picker.querySelectorAll('button'), (b) => {
           b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === code));
         });
         if (host.__dailyStripInstance && host.__dailyStripInstance.destroy) host.__dailyStripInstance.destroy();
+        if (host.__localStripObserver) host.__localStripObserver.disconnect();
         host.innerHTML = '';
         host.setAttribute('data-lang', code);
         host.setAttribute('data-slots', slotOrder.filter((slot) => langsFor(slot).indexOf(code) > -1).join(','));
         host.setAttribute('data-compact', 'true');
-        host.setAttribute('data-directory', 'true');
-        host.setAttribute('data-directory-self', 'data');
         host.__dailyStripInstance = new window.COSY_DailyStrip(host);
+        localizeStrip();
+        host.__localStripObserver = new MutationObserver(localizeStrip);
+        host.__localStripObserver.observe(host, { childList: true, subtree: true });
       }
 
       langs.forEach((code) => {

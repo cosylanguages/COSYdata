@@ -63,7 +63,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Word of the Day",
     idiomOfTheDay: "Idiom of the Day",
     brainstorm: "Brainstorm",
-    brainstormSubtitle: "A random handful of words from every level.",
+    brainstormSubtitle: "A random selection from every CEFR level.",
     brainstormHint: "Pick a word to open it.",
     shuffle: "Shuffle",
     fetchingDefinition: "Fetching definition...",
@@ -80,7 +80,7 @@ const TAXONOMY_LOCALIZATIONS = {
     filterResults: "Filter Results:",
     allLevels: "All CEFR Levels",
     allForms: "All Parts of Speech",
-    noMatchingWords: "No matching words found for this selection.",
+    noMatchingWords: "No words match your search or filters.",
     showMore: "Show More",
     remaining: "remaining",
     subThemesCount: "sub-themes",
@@ -205,7 +205,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Mot du jour",
     idiomOfTheDay: "Expression du jour",
     brainstorm: "Remue-méninges",
-    brainstormSubtitle: "Une poignée de mots au hasard dans tous les niveaux.",
+    brainstormSubtitle: "Une sélection aléatoire dans chaque niveau CECRL.",
     brainstormHint: "Choisissez un mot pour l’ouvrir.",
     shuffle: "Mélanger",
     fetchingDefinition: "Chargement de la définition...",
@@ -546,7 +546,9 @@ const TAXONOMY_LOCALIZATIONS = {
   ru: {
     titleSuffix: "Словарь",
     words: "слов",
+    wordSingular: "слово",
     searchPlaceholder: "Поиск слов...",
+    searchDefinitionsLabel: "Поиск по определениям и связанным словам",
     language: "Язык",
     primaryCategoryTitle: "🎯 Основная категория: Уровень владения CEFR",
     primaryCategorySubtitle: "Выберите уровень для практики лексики вашего этапа обучения:",
@@ -559,7 +561,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Слово дня",
     idiomOfTheDay: "Идиома дня",
     brainstorm: "Мозговой штурм",
-    brainstormSubtitle: "Случайная подборка слов со всех уровней.",
+    brainstormSubtitle: "Случайная подборка слов из словаря.",
     brainstormHint: "Выберите слово, чтобы открыть его.",
     shuffle: "Перемешать",
     fetchingDefinition: "Загрузка определения...",
@@ -793,7 +795,9 @@ const TAXONOMY_LOCALIZATIONS = {
   es: {
     titleSuffix: "Diccionario",
     words: "palabras",
+    wordSingular: "palabra",
     searchPlaceholder: "Buscar palabras...",
+    searchDefinitionsLabel: "Buscar en definiciones y palabras relacionadas",
     language: "Idioma",
     primaryCategoryTitle: "🎯 Categoría principal: Nivel de competencia MCER",
     primaryCategorySubtitle: "Seleccione un nivel para practicar el vocabulario de su etapa de aprendizaje:",
@@ -806,7 +810,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Palabra del día",
     idiomOfTheDay: "Expresión del día",
     brainstorm: "Lluvia de ideas",
-    brainstormSubtitle: "Un puñado de palabras al azar de todos los niveles.",
+    brainstormSubtitle: "Una selección aleatoria de cada nivel MCER.",
     brainstormHint: "Elige una palabra para abrirla.",
     shuffle: "Mezclar",
     fetchingDefinition: "Cargando definición...",
@@ -968,7 +972,9 @@ const TAXONOMY_LOCALIZATIONS = {
   pt: {
     titleSuffix: "Dicionário",
     words: "palavras",
+    wordSingular: "palavra",
     searchPlaceholder: "Pesquisar palavras...",
+    searchDefinitionsLabel: "Pesquisar em definições e palavras relacionadas",
     language: "Idioma",
     primaryCategoryTitle: "🎯 Categoria principal: Nível de proficiência QCE",
     primaryCategorySubtitle: "Selecione um nível para praticar o vocabulário adequado à sua etapa de aprendizagem:",
@@ -981,7 +987,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Palavra do dia",
     idiomOfTheDay: "Expressão do dia",
     brainstorm: "Chuva de ideias",
-    brainstormSubtitle: "Um punhado de palavras aleatórias de todos os níveis.",
+    brainstormSubtitle: "Uma seleção aleatória de cada nível QECR.",
     brainstormHint: "Escolha uma palavra para abri-la.",
     shuffle: "Misturar",
     fetchingDefinition: "A carregar definição...",
@@ -1150,7 +1156,9 @@ const TAXONOMY_LOCALIZATIONS = {
   de: {
     titleSuffix: "Wörterbuch",
     words: "Wörter",
+    wordSingular: "Wort",
     searchPlaceholder: "Wörter suchen...",
+    searchDefinitionsLabel: "Definitionen und verwandte Wörter durchsuchen",
     language: "Sprache",
     primaryCategoryTitle: "🎯 Hauptkategorie: GER-Kompetenzstufe",
     primaryCategorySubtitle: "Wählen Sie eine Stufe, um den Wortschatz Ihrer Lernphase zu üben:",
@@ -1163,7 +1171,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Wort des Tages",
     idiomOfTheDay: "Redewendung des Tages",
     brainstorm: "Brainstorming",
-    brainstormSubtitle: "Eine zufällige Auswahl von Wörtern aus allen Stufen.",
+    brainstormSubtitle: "Eine zufällige Auswahl von Wörtern aus dem Wörterbuch.",
     brainstormHint: "Wähle ein Wort, um es zu öffnen.",
     shuffle: "Mischen",
     fetchingDefinition: "Definition wird geladen...",
@@ -1315,7 +1323,9 @@ const TAXONOMY_LOCALIZATIONS = {
   it: {
     titleSuffix: "Dizionario",
     words: "parole",
+    wordSingular: "parola",
     searchPlaceholder: "Cerca parole...",
+    searchDefinitionsLabel: "Cerca nelle definizioni e parole correlate",
     language: "Lingua",
     primaryCategoryTitle: "🎯 Categoria principale: Livello di competenza QCER",
     primaryCategorySubtitle: "Seleziona un livello per praticare il vocabolario adatto alla tua fase di apprendimento:",
@@ -1328,7 +1338,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Parola del giorno",
     idiomOfTheDay: "Espressione del giorno",
     brainstorm: "Brainstorming",
-    brainstormSubtitle: "Una manciata di parole casuali da tutti i livelli.",
+    brainstormSubtitle: "Una selezione casuale da ogni livello QCER.",
     brainstormHint: "Scegli una parola per aprirla.",
     shuffle: "Mescola",
     fetchingDefinition: "Caricamento definizione...",
@@ -1500,7 +1510,9 @@ const TAXONOMY_LOCALIZATIONS = {
   hy: {
     titleSuffix: "Բառարան",
     words: "բառ",
+    wordSingular: "բառ",
     searchPlaceholder: "Որոնել բառեր...",
+    searchDefinitionsLabel: "Փնտրել սահմանումներում և հարակից բառերում",
     language: "Լեզու",
     primaryCategoryTitle: "🎯 Հիմնական կատեգորիա՝ CEFR իմացության մակարդակ",
     primaryCategorySubtitle: "Ընտրեք մակարդակը՝ ձեր ուսումնական փուլին համապատասխան բառապաշար պրակտիկա անելու համար․",
@@ -1513,7 +1525,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Օրվա բառը",
     idiomOfTheDay: "Օրվա արտահայտությունը",
     brainstorm: "Մտքերի փոթորիկ",
-    brainstormSubtitle: "Պատահական բառեր բոլոր մակարդակներից։",
+    brainstormSubtitle: "Պատահական բառեր բառարանից։",
     brainstormHint: "Ընտրեք բառը՝ այն բացելու համար։",
     shuffle: "Խառնել",
     fetchingDefinition: "Բացատրության բեռնում...",
@@ -1666,7 +1678,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "დღის სიტყვა",
     idiomOfTheDay: "დღის იდიომა",
     brainstorm: "იდეების შტორმი",
-    brainstormSubtitle: "შემთხვევითი სიტყვები ყველა დონიდან.",
+    brainstormSubtitle: "შემთხვევითი სიტყვები ლექსიკონიდან.",
     brainstormHint: "აირჩიეთ სიტყვა გასახსნელად.",
     shuffle: "არევა",
     fetchingDefinition: "განმარტების ჩატვირთვა...",
@@ -1713,7 +1725,7 @@ const TAXONOMY_LOCALIZATIONS = {
     entries: "ჩანაწერი",
     open: "გახსნა",
     transliteration: "ტრანსლიტერაცია",
-    copyright: "საავტორო უფლებები (c) 2025-2026 COSY Languages. ყველა უფლება დაცულია.",
+    copyright: "საავტორო უფლებები (c) 2025-2026 COSYdictionary. ყველა უფლება დაცულია.",
     formFilters: {
       ALL: "მეტყველების ყველა ნაწილი",
       noun: "არსებითი სახელი",
@@ -1922,7 +1934,9 @@ const TAXONOMY_LOCALIZATIONS = {
   br: {
     titleSuffix: "Geriadur",
     words: "ger",
+    wordSingular: "ger",
     searchPlaceholder: "Klask gerioù...",
+    searchDefinitionsLabel: "Klask en termenadurioù hag e gerioù liammet",
     language: "Yezh",
     primaryCategoryTitle: "🎯 Rann bennañ: Live ampartiz CECRL",
     primaryCategorySubtitle: "Pabait ul live evit pleustriñ war ar geriaoueg dereat evit ho pazenn deskiñ:",
@@ -1935,7 +1949,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Ger an deiz",
     idiomOfTheDay: "Tro-lavar an deiz",
     brainstorm: "Stern-brez",
-    brainstormSubtitle: "Un dornad gerioù dre zegouezh eus an holl liveoù.",
+    brainstormSubtitle: "Un dornad gerioù dre zegouezh eus ar geriadur.",
     brainstormHint: "Dibabit ur ger evit e zigeriñ.",
     shuffle: "Meskañ",
     fetchingDefinition: "Kargañ an termenadur...",
@@ -2029,7 +2043,9 @@ const TAXONOMY_LOCALIZATIONS = {
   el: {
     titleSuffix: "Λεξικό",
     words: "λέξεις",
+    wordSingular: "λέξη",
     searchPlaceholder: "Αναζήτηση λέξεων...",
+    searchDefinitionsLabel: "Αναζήτηση σε ορισμούς και σχετικές λέξεις",
     language: "Γλώσσα",
     primaryCategoryTitle: "🎯 Κύρια κατηγορία: Επίπεδο γλωσσομάθειας CEFR",
     primaryCategorySubtitle: "Επιλέξτε ένα επίπεδο για να εξασκηθείτε στο λεξιλόγιο του σταδίου εκμάθησής σας:",
@@ -2042,7 +2058,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Λέξη της ημέρας",
     idiomOfTheDay: "Ιδιωματισμός της ημέρας",
     brainstorm: "Ιδεοθύελλα",
-    brainstormSubtitle: "Μια τυχαία χούφτα λέξεων από όλα τα επίπεδα.",
+    brainstormSubtitle: "Μια τυχαία επιλογή από κάθε επίπεδο γλωσσομάθειας.",
     brainstormHint: "Επιλέξτε μια λέξη για να την ανοίξετε.",
     shuffle: "Ανακάτεμα",
     fetchingDefinition: "Φόρτωση ορισμού...",
@@ -2221,7 +2237,9 @@ const TAXONOMY_LOCALIZATIONS = {
   ba: {
     titleSuffix: "Hүҙлек",
     words: "һүҙ",
+    wordSingular: "һүҙ",
     searchPlaceholder: "Һүҙҙәрҙе эҙләү...",
+    searchDefinitionsLabel: "Аңлатмаларҙы һәм бәйле һүҙҙәрҙе эҙләү",
     language: "Тел",
     primaryCategoryTitle: "🎯 Төп категория: CEFR белем дәрәжәһе",
     primaryCategorySubtitle: "Уҡыу дәрәжәгеҙгә туры килгән һүҙҙәрҙе һайлап өйрәнегеҙ:",
@@ -2234,7 +2252,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Көн һүҙе",
     idiomOfTheDay: "Көн идиомаһы",
     brainstorm: "Фекер һөжүме",
-    brainstormSubtitle: "Бөтә кимәлдәрҙән осраҡлы һүҙҙәр.",
+    brainstormSubtitle: "Һүҙлектән осраҡлы һүҙҙәр.",
     brainstormHint: "Һүҙҙе асыу өсөн һайлағыҙ.",
     shuffle: "Ҡатнаштырыу",
     fetchingDefinition: "Аңлатма йөкләнә...",
@@ -2291,7 +2309,9 @@ const TAXONOMY_LOCALIZATIONS = {
   cv: {
     titleSuffix: "Сăмахсар",
     words: "сăмах",
+    wordSingular: "сăмах",
     searchPlaceholder: "Сăмахсене шырав...",
+    searchDefinitionsLabel: "Палăртавсемпе çыхăннă сăмахсене шыра",
     language: "Чĕлхе",
     primaryCategoryTitle: "🎯 Тĕп категори: CEFR пĕлӳ шайĕ",
     primaryCategorySubtitle: "Вĕренӳ шайне тивĕçлĕ сăмахсене суйласа вĕренĕр:",
@@ -2304,7 +2324,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Кун сăмахĕ",
     idiomOfTheDay: "Кун идиоми",
     brainstorm: "Шухăшсен çаврашки",
-    brainstormSubtitle: "Тĕрлĕ шайри случайлă сăмахсем.",
+    brainstormSubtitle: "Словарьтен случайлă сăмахсем.",
     brainstormHint: "Сăмаха уçма суйлăр.",
     shuffle: "Хутăштар",
     fetchingDefinition: "Ăнлантарăва тиевĕ...",
@@ -2362,7 +2382,9 @@ const TAXONOMY_LOCALIZATIONS = {
   tt: {
     titleSuffix: "Сүзлек",
     words: "сүз",
+    wordSingular: "сүз",
     searchPlaceholder: "Сүзләрне эзләү...",
+    searchDefinitionsLabel: "Аңлатмаларны һәм бәйле сүзләрне эзләү",
     language: "Тел",
     primaryCategoryTitle: "🎯 Төп категория: CEFR белем дәрәҗәсе",
     primaryCategorySubtitle: "Бүгенге белем дәрәҗәгезгә туры килгән сүзләрне сайлап өйрәнегез:",
@@ -2375,7 +2397,7 @@ const TAXONOMY_LOCALIZATIONS = {
     wordOfTheDay: "Көн сүзе",
     idiomOfTheDay: "Көн идиомасы",
     brainstorm: "Фикер һөҗүме",
-    brainstormSubtitle: "Барлык дәрәҗәләрдән очраклы сүзләр.",
+    brainstormSubtitle: "Сүзлектән очраклы сүзләр.",
     brainstormHint: "Сүзне ачу өчен сайлагыз.",
     shuffle: "Кушарга",
     fetchingDefinition: "Аныклама йөкләнә...",
@@ -2473,7 +2495,7 @@ function formatSlugLabelLocalized(str, lang, kind) {
 }
 
 function pluralLabel(count, singular, plural) {
-  return count > 1 ? plural : singular;
+  return count === 1 ? singular : plural;
 }
 
 function localizedSlug(map, str) {
@@ -3046,6 +3068,12 @@ export async function initDictionaryUI(container, options = {}) {
   if (targetEl.getAttribute('data-dictionary-initialized') === 'true') return;
   targetEl.setAttribute('data-dictionary-initialized', 'true');
 
+  // The generated page already carries a localized H1; keep it instead of rebuilding
+  // the title from English-only i18n fields.
+  const staticTitle = (targetEl.querySelector('.cosy-dict-title')?.textContent || '')
+    .replace(/\s*—\s*COSYdictionary\s*$/, '')
+    .trim();
+
   const lang = options.lang || targetEl.getAttribute('data-dictionary-lang') || targetEl.getAttribute('data-lang') || 'en';
 
   // English lexical verbs are displayed with the infinitive marker; the stored
@@ -3071,7 +3099,6 @@ export async function initDictionaryUI(container, options = {}) {
   }
 
   const baseUrl = options.baseUrl || targetEl.getAttribute('data-base-url') || defaultRelativeBase;
-  const cosytoolsCatalog = await loadCosytoolsCatalog(baseUrl);
   const i18n = getI18n(lang);
   const languageName = i18n.languageName || (SUPPORTED_LANGUAGES.find((item) => item.code === lang) || {}).name || lang.toUpperCase();
 
@@ -3368,7 +3395,7 @@ export async function initDictionaryUI(container, options = {}) {
     neuter_plural: 'Neuter plural',
     plural: 'Plural'
   };
-  titleEl.textContent = (i18n.titleTemplate || '{language} Dictionary').replace('{language}', i18n.languageName || langObj.name);
+  titleEl.textContent = staticTitle || (i18n.titleTemplate || '{language} Dictionary').replace('{language}', i18n.languageName || langObj.name);
 
   const wordCountBadge = document.createElement('span');
   wordCountBadge.className = 'cosy-dict-word-count';
@@ -3661,26 +3688,16 @@ export async function initDictionaryUI(container, options = {}) {
   footerEl.setAttribute('role', 'contentinfo');
   footerEl.innerHTML = `
     <div class="cosy-dict-footer-content">
-      ${renderCosytoolsLinks(cosytoolsCatalog, cosytoolsToolsForLanguage(cosytoolsCatalog, lang), `${i18n.cosytoolsFor || 'COSYtools for'} ${languageName}`, lang)}
       <div class="cosy-dict-tools">
         <div class="cosy-dict-tools-title">Word Lab</div>
         <div class="cosy-dict-tools-list">
-          <a class="cosy-dict-tool-link" href="https://cosylanguages.github.io/COSYdictionary/products/word-lab/?lang=${lang}" target="_blank" rel="noopener noreferrer">
+          <a class="cosy-dict-tool-link" href="${baseUrl}products/word-lab/?lang=${lang}">
             <span class="cosy-dict-tool-name">Word Lab</span>
             <span class="cosy-dict-tool-meta">${escapeHtml(languageName)}</span>
           </a>
         </div>
       </div>
-      <div class="cosy-dict-tools">
-        <div class="cosy-dict-tools-title">COSYpractice</div>
-        <div class="cosy-dict-tools-list">
-          <a class="cosy-dict-tool-link" href="https://cosylanguages.github.io/COSYpractice/practice/${lang}/" target="_blank" rel="noopener noreferrer">
-            <span class="cosy-dict-tool-name">Practice Studio</span>
-            <span class="cosy-dict-tool-meta">${escapeHtml(languageName)}</span>
-          </a>
-        </div>
-      </div>
-      <p style="margin-top: 24px; font-size: 13px; color: var(--cosy-dict-text-muted, #666);">${escapeHtml(i18n.copyright || "Copyright (c) 2025-2026 COSY Languages. All rights reserved.")}</p>
+      <p style="margin-top: 24px; font-size: 13px; color: var(--cosy-dict-text-muted, #666);">${escapeHtml(i18n.copyright || "Copyright (c) 2025-2026 COSYdictionary. All rights reserved.")}</p>
     </div>
   `;
   targetEl.appendChild(footerEl);
@@ -4109,11 +4126,10 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
       return copy;
     };
 
-    const seen = new Set();
+    const wordsPerLevel = 8;
     const levelGroups = ALL_CEFR_LEVELS.map((level) => {
-      const pool = entries.filter((entry) => entry && entry.word && entryLevels(entry).includes(level) && !seen.has(entry.id));
-      const picks = seededShuffle(pool, seed + level.charCodeAt(0) * 97 + level.charCodeAt(1)).slice(0, 6);
-      picks.forEach((entry) => seen.add(entry.id));
+      const pool = entries.filter((entry) => entry && entry.word && entryLevels(entry).includes(level));
+      const picks = seededShuffle(pool, seed + level.charCodeAt(0) * 97 + level.charCodeAt(1)).slice(0, wordsPerLevel);
       return { level, picks };
     }).filter((group) => group.picks.length > 0);
 
@@ -4125,7 +4141,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
         <div class="cosy-dict-brainstorm-heading">
           <button type="button" class="cosy-dict-back-btn" id="cosy-brainstorm-back">${escapeHtml(i18n.backToHome || '← Back to Dictionary Home')}</button>
           <h2 class="cosy-dict-brainstorm-title">${escapeHtml(brainstormLabel)}</h2>
-          <p class="cosy-dict-brainstorm-subtitle">${escapeHtml(i18n.brainstormSubtitle || 'A random handful of words from every level.')}</p>
+          <p class="cosy-dict-brainstorm-subtitle">${escapeHtml(i18n.brainstormSubtitle || 'A random selection from every CEFR level.')}</p>
         </div>
         <button type="button" class="cosy-dict-brainstorm-shuffle" id="cosy-brainstorm-shuffle">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3l3 5 3-5h3" /><path d="M4 17h3l3-5 3 5h3" /><path d="m16 4 4 3-4 3" /><path d="m16 14 4 3-4 3" /></svg>
@@ -4537,7 +4553,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
     if (filtered.length === 0) {
       const emptyEl = document.createElement('div');
       emptyEl.className = 'cosy-dict-empty';
-      emptyEl.textContent = i18n.noMatchingWords || 'No matching words found for this selection.';
+      emptyEl.textContent = i18n.noMatchingWords || 'No words match your search or filters.';
       mainEl.appendChild(emptyEl);
       return;
     }
@@ -5034,11 +5050,6 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
             }
           }
           html += `</div></div>`;
-        }
-
-        const entryTools = cosytoolsToolsForEntry(cosytoolsCatalog, lang, fullEntry.form || fullEntry.pos);
-        if (entryTools.length) {
-          html += renderCosytoolsLinks(cosytoolsCatalog, entryTools, i18n.practiseInCosytools || 'Practise in COSYtools', lang);
         }
 
         detailsBox.innerHTML = html;

@@ -994,10 +994,6 @@ body { background-color: var(--cosy-dict-bg); }
 }
 
 .cosy-dict-brainstorm-def {
-  display: -webkit-box;
-  overflow: hidden;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
   font-size: 13px;
   line-height: 1.45;
   opacity: 0.9;
@@ -1053,6 +1049,13 @@ body { background-color: var(--cosy-dict-bg); }
 
   .cosy-dict-brainstorm-word {
     font-size: 18px;
+  }
+}
+
+@media (max-width: 374px) {
+  .cosy-dict-level-rail-track {
+    flex-wrap: wrap;
+    overflow-x: visible;
   }
 }
 

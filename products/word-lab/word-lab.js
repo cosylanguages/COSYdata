@@ -196,10 +196,6 @@
     link.href = item.links && item.links.entry ? repoUrl(item.links.entry) : '../../index.html';
     link.textContent = 'Open the dictionary entry';
 
-    var toolLink = $('wl-tool-link');
-    toolLink.hidden = !(item.links && item.links.tool);
-    if (!toolLink.hidden) toolLink.href = item.links.tool;
-
     if (focus) {
       var target = $('wl-options').querySelector('input, button');
       if (target) target.focus();

@@ -76,3 +76,28 @@ test('pages render without loading sibling repository assets', async () => {
     await close();
   }
 });
+
+test('hub daily strip reads local data and exposes no sibling links', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  let browser;
+
+  try {
+    browser = await chromium.launch({ headless: true });
+    const page = await (await browser.newContext()).newPage();
+    const requests = [];
+    page.on('request', (request) => {
+      if (/^https:\/\/cosylanguages\.github\.io\/COSY(languages|practice|games|tools)\//.test(request.url())) {
+        requests.push(request.url());
+      }
+    });
+
+    await page.goto(base, { waitUntil: 'networkidle' });
+    await page.waitForSelector('#today-strip .daily-strip-tab', { timeout: 20000 });
+    await page.waitForTimeout(500);
+    assert.deepEqual(requests, [], 'the daily strip does not fetch sibling data');
+    assert.equal(await page.locator('#today-strip a[href*="cosylanguages.github.io/COSY"]').count(), 0);
+  } finally {
+    if (browser) await browser.close();
+    await close();
+  }
+});
