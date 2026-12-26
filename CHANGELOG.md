@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Numbers: added ordinals 11–20 (fr, es, it, de, pt, ru, el) and en sixteenth/seventeenth, plus missing million/billion words (fr, es, it, de, pt, ru, el). Rewrote grammatical quantity definitions as meaning clues and fixed Greek ordinal example agreement. Forms checked with num2words except es and el.
 - Numbers decks: merged into 0–9, 10–99 and Large numbers; added Ordinal numbers and an A1 Quantities deck. Added 38 quantity determiners (en 1, fr 4, es 10, it 3, de 6, pt 7, ru 4, el 3; none for hy, ka, ba, br, cv, tt, whose candidates await review).
 - Study Sets: theme names now use the dictionary's own translations; picker and practice wording added in en, fr, es, it, de, pt, ru and el (other languages show English). No dictionary entries changed.
 - Study Sets: added a language → level → theme → deck picker, Learn (multiple choice) and Write (typing, with letter buttons) modes. No dictionary entries changed.
