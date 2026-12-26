@@ -3231,7 +3231,8 @@ export async function initDictionaryUI(container, options = {}) {
     filterSubTheme: 'ALL',
     showAllCategories: false,
     searchDefinitions: false,
-    brainstormSeed: 0
+    brainstormSeed: 0,
+    dailyView: 'word'
   };
 
   function navKeyFor(state) {
@@ -3765,132 +3766,142 @@ export async function initDictionaryUI(container, options = {}) {
     }
   });
 
+  function renderDailyCard() {
+    if (!wotdLightweight) return;
+
+    const wotdSection = document.createElement('section');
+    wotdSection.className = 'cosy-dict-wotd';
+    const wordLabel = i18n.wordOfTheDay || 'Word of the Day';
+    const idiomLabel = i18n.idiomOfTheDay || 'Idiom of the Day';
+    const loadingLabel = i18n.fetchingDefinition || 'Fetching definition...';
+    const unavailableLabel = i18n.definitionUnavailable || 'Definition unavailable.';
+    wotdSection.setAttribute('aria-label', `${wordLabel} / ${idiomLabel}`);
+
+    function dailyCardHtml(entry) {
+      const level = entry.level || entry.introduced_at || '';
+      const def = viewDefinitions(entry, level)[0] || '';
+      const ex = viewExamples(entry, level)[0] || '';
+      const ipa = transcriptionText(entry);
+      return `
+        <div class="cosy-dict-wotd-header">
+          ${entry.emoji ? emojiHtml(entry.emoji, { className: 'cosy-dict-wotd-emoji' }) : ''}
+          <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(entry))}</strong>
+${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transliteration ? `<span class="cosy-dict-ipa cosy-dict-translit" title="${escapeHtml(i18n.transliteration || 'Transliteration')}">${escapeHtml(entry.transliteration)}</span>` : '')}
+          <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(entry.form || entry.pos || entry.unit_type || '', lang, 'form'))}</span>
+          <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((level || 'a1').toLowerCase())}">${escapeHtml(level)}</span>
+        </div>
+        ${def ? `<p class="cosy-dict-wotd-def">${escapeHtml(def)}</p>` : ''}
+        ${ex ? `<blockquote class="cosy-dict-wotd-ex">"${escapeHtml(ex)}"</blockquote>` : ''}
+      `;
+    }
+
+    let wordHtml = dailyCardHtml(wotdLightweight);
+    let idiomHtml = null;
+    let currentView = 'word';
+    let idiomRequested = false;
+
+    wotdSection.innerHTML = `
+      <div class="cosy-dict-wotd-top">
+        <div class="cosy-dict-wotd-badge" id="cosy-daily-badge">${escapeHtml(wordLabel)}</div>
+        <button type="button" class="cosy-dict-idiom-toggle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h13l-3-3" /><path d="M20 17H7l3 3" /></svg>
+          <span class="cosy-dict-idiom-toggle-label">${escapeHtml(idiomLabel)}</span>
+        </button>
+      </div>
+      <div class="cosy-dict-wotd-card" id="cosy-wotd-card-body" aria-live="polite">${wordHtml}</div>
+    `;
+
+    mainEl.appendChild(wotdSection);
+
+    const cardBody = wotdSection.querySelector('#cosy-wotd-card-body');
+    const badge = wotdSection.querySelector('#cosy-daily-badge');
+    const toggle = wotdSection.querySelector('.cosy-dict-idiom-toggle');
+    const toggleLabel = wotdSection.querySelector('.cosy-dict-idiom-toggle-label');
+    const allIdioms = getIdiomCandidates(entries);
+    const idiomCandidates = allIdioms.length > 1
+      ? allIdioms.filter((entry) => entry && entry.id !== wotdLightweight.id)
+      : allIdioms;
+
+    function pulseCard() {
+      cardBody.classList.remove('is-swapping');
+      void cardBody.offsetWidth;
+      cardBody.classList.add('is-swapping');
+    }
+    cardBody.addEventListener('animationend', () => cardBody.classList.remove('is-swapping'));
+
+    function setMode(mode) {
+      currentView = mode;
+      activeState.dailyView = mode;
+      const isIdiom = mode === 'idiom';
+      wotdSection.classList.toggle('is-idiom', isIdiom);
+      badge.textContent = isIdiom ? idiomLabel : wordLabel;
+      toggleLabel.textContent = isIdiom ? wordLabel : idiomLabel;
+      cardBody.innerHTML = (isIdiom ? idiomHtml : wordHtml) || `<p class="cosy-dict-wotd-loading">${escapeHtml(loadingLabel)}</p>`;
+      pulseCard();
+    }
+
+    function loadIdiom() {
+      const pick = entryForVariety(getDailyPick(idiomCandidates, `idiom:${lang}`));
+      if (!pick) {
+        idiomHtml = `<p class="cosy-dict-wotd-loading">${escapeHtml(unavailableLabel)}</p>`;
+        if (currentView === 'idiom') setMode('idiom');
+        return;
+      }
+
+      idiomHtml = dailyCardHtml(pick);
+      if (currentView === 'idiom') setMode('idiom');
+
+      resolveVocab(pick.id, { baseUrl })
+        .then((fullIdiom) => {
+          if (!fullIdiom) throw new Error('Idiom entry unavailable');
+          resolvedFullEntries.set(fullIdiom.id, fullIdiom);
+          idiomHtml = dailyCardHtml(fullIdiom);
+          if (currentView === 'idiom') setMode('idiom');
+        })
+        .catch((err) => {
+          console.warn('[COSYdictionary UI] Failed to resolve Idiom of the Day entry:', err);
+          if (!idiomHtml) idiomHtml = `<p class="cosy-dict-wotd-loading">${escapeHtml(unavailableLabel)}</p>`;
+          if (currentView === 'idiom') setMode('idiom');
+        });
+    }
+
+    if (!idiomCandidates.length) {
+      toggle.hidden = true;
+    } else {
+      toggle.addEventListener('click', () => {
+        const next = currentView === 'word' ? 'idiom' : 'word';
+        setMode(next);
+        if (next === 'idiom' && !idiomRequested) {
+          idiomRequested = true;
+          loadIdiom();
+        }
+      });
+      if (activeState.dailyView === 'idiom') {
+        idiomRequested = true;
+        setMode('idiom');
+        loadIdiom();
+      }
+    }
+
+    // Enrich the lightweight Word of the Day with its full entry.
+    resolveVocab(wotdLightweight.id, { baseUrl })
+      .then((fullWotd) => {
+        if (!fullWotd) return;
+        resolvedFullEntries.set(fullWotd.id, fullWotd);
+        wordHtml = dailyCardHtml(fullWotd);
+        if (currentView === 'word') setMode('word');
+      })
+      .catch((err) => {
+        console.warn('[COSYdictionary UI] Failed to resolve full Word of the Day entry:', err);
+      });
+  }
+
   /**
    * Home View: Entry points ONLY (Letter, Category, Level, Domain, Favorites, Recent, WOTD)
    */
   function renderHomeView() {
     // 1. Word of the Day Banner
-    if (wotdLightweight) {
-      const wotdSection = document.createElement('section');
-      wotdSection.className = 'cosy-dict-wotd';
-      const wordLabel = i18n.wordOfTheDay || 'Word of the Day';
-      const idiomLabel = i18n.idiomOfTheDay || 'Idiom of the Day';
-      const loadingLabel = i18n.fetchingDefinition || 'Fetching definition...';
-      const unavailableLabel = i18n.definitionUnavailable || 'Definition unavailable.';
-      wotdSection.setAttribute('aria-label', `${wordLabel} / ${idiomLabel}`);
-
-      function dailyCardHtml(entry) {
-        const level = entry.level || entry.introduced_at || '';
-        const def = viewDefinitions(entry, level)[0] || '';
-        const ex = viewExamples(entry, level)[0] || '';
-        const ipa = transcriptionText(entry);
-        return `
-          <div class="cosy-dict-wotd-header">
-            ${entry.emoji ? emojiHtml(entry.emoji, { className: 'cosy-dict-wotd-emoji' }) : ''}
-            <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(entry))}</strong>
-${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transliteration ? `<span class="cosy-dict-ipa cosy-dict-translit" title="${escapeHtml(i18n.transliteration || 'Transliteration')}">${escapeHtml(entry.transliteration)}</span>` : '')}
-            <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(entry.form || entry.pos || entry.unit_type || '', lang, 'form'))}</span>
-            <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((level || 'a1').toLowerCase())}">${escapeHtml(level)}</span>
-          </div>
-          ${def ? `<p class="cosy-dict-wotd-def">${escapeHtml(def)}</p>` : ''}
-          ${ex ? `<blockquote class="cosy-dict-wotd-ex">"${escapeHtml(ex)}"</blockquote>` : ''}
-        `;
-      }
-
-      let wordHtml = dailyCardHtml(wotdLightweight);
-      let idiomHtml = null;
-      let currentView = 'word';
-      let idiomRequested = false;
-
-      wotdSection.innerHTML = `
-        <div class="cosy-dict-wotd-top">
-          <div class="cosy-dict-wotd-badge" id="cosy-daily-badge">${escapeHtml(wordLabel)}</div>
-          <button type="button" class="cosy-dict-idiom-toggle">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h13l-3-3" /><path d="M20 17H7l3 3" /></svg>
-            <span class="cosy-dict-idiom-toggle-label">${escapeHtml(idiomLabel)}</span>
-          </button>
-        </div>
-        <div class="cosy-dict-wotd-card" id="cosy-wotd-card-body" aria-live="polite">${wordHtml}</div>
-      `;
-
-      mainEl.appendChild(wotdSection);
-
-      const cardBody = wotdSection.querySelector('#cosy-wotd-card-body');
-      const badge = wotdSection.querySelector('#cosy-daily-badge');
-      const toggle = wotdSection.querySelector('.cosy-dict-idiom-toggle');
-      const toggleLabel = wotdSection.querySelector('.cosy-dict-idiom-toggle-label');
-      const allIdioms = getIdiomCandidates(entries);
-      const idiomCandidates = allIdioms.length > 1
-        ? allIdioms.filter((entry) => entry && entry.id !== wotdLightweight.id)
-        : allIdioms;
-
-      function pulseCard() {
-        cardBody.classList.remove('is-swapping');
-        void cardBody.offsetWidth;
-        cardBody.classList.add('is-swapping');
-      }
-      cardBody.addEventListener('animationend', () => cardBody.classList.remove('is-swapping'));
-
-      function setMode(mode) {
-        currentView = mode;
-        const isIdiom = mode === 'idiom';
-        wotdSection.classList.toggle('is-idiom', isIdiom);
-        badge.textContent = isIdiom ? idiomLabel : wordLabel;
-        toggleLabel.textContent = isIdiom ? wordLabel : idiomLabel;
-        cardBody.innerHTML = (isIdiom ? idiomHtml : wordHtml) || `<p class="cosy-dict-wotd-loading">${escapeHtml(loadingLabel)}</p>`;
-        pulseCard();
-      }
-
-      function loadIdiom() {
-        const pick = entryForVariety(getDailyPick(idiomCandidates, `idiom:${lang}`));
-        if (!pick) {
-          idiomHtml = `<p class="cosy-dict-wotd-loading">${escapeHtml(unavailableLabel)}</p>`;
-          if (currentView === 'idiom') setMode('idiom');
-          return;
-        }
-
-        idiomHtml = dailyCardHtml(pick);
-        if (currentView === 'idiom') setMode('idiom');
-
-        resolveVocab(pick.id, { baseUrl })
-          .then((fullIdiom) => {
-            if (!fullIdiom) throw new Error('Idiom entry unavailable');
-            resolvedFullEntries.set(fullIdiom.id, fullIdiom);
-            idiomHtml = dailyCardHtml(fullIdiom);
-            if (currentView === 'idiom') setMode('idiom');
-          })
-          .catch((err) => {
-            console.warn('[COSYdictionary UI] Failed to resolve Idiom of the Day entry:', err);
-            if (!idiomHtml) idiomHtml = `<p class="cosy-dict-wotd-loading">${escapeHtml(unavailableLabel)}</p>`;
-            if (currentView === 'idiom') setMode('idiom');
-          });
-      }
-
-      if (!idiomCandidates.length) {
-        toggle.hidden = true;
-      } else {
-        toggle.addEventListener('click', () => {
-          const next = currentView === 'word' ? 'idiom' : 'word';
-          setMode(next);
-          if (next === 'idiom' && !idiomRequested) {
-            idiomRequested = true;
-            loadIdiom();
-          }
-        });
-      }
-
-      // Enrich the lightweight Word of the Day with its full entry.
-      resolveVocab(wotdLightweight.id, { baseUrl })
-        .then((fullWotd) => {
-          if (!fullWotd) return;
-          resolvedFullEntries.set(fullWotd.id, fullWotd);
-          wordHtml = dailyCardHtml(fullWotd);
-          if (currentView === 'word') setMode('word');
-        })
-        .catch((err) => {
-          console.warn('[COSYdictionary UI] Failed to resolve full Word of the Day entry:', err);
-        });
-    }
+    renderDailyCard();
 
     // 2. Primary Category Level (Level 1): CEFR Level Cards (A1–C2)
     if (levels.length > 0) {
@@ -4124,15 +4135,12 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
     };
 
     const seen = new Set();
-    const picks = [];
-    for (const level of ALL_CEFR_LEVELS) {
+    const levelGroups = ALL_CEFR_LEVELS.map((level) => {
       const pool = entries.filter((entry) => entry && entry.word && entryLevels(entry).includes(level) && !seen.has(entry.id));
-      for (const entry of seededShuffle(pool, seed + level.charCodeAt(0) * 97 + level.charCodeAt(1)).slice(0, 6)) {
-        seen.add(entry.id);
-        picks.push({ entry, level });
-      }
-    }
-    const tiles = seededShuffle(picks, seed);
+      const picks = seededShuffle(pool, seed + level.charCodeAt(0) * 97 + level.charCodeAt(1)).slice(0, 6);
+      picks.forEach((entry) => seen.add(entry.id));
+      return { level, picks };
+    }).filter((group) => group.picks.length > 0);
 
     const brainstormLabel = i18n.brainstorm || 'Brainstorm';
     const section = document.createElement('section');
@@ -4150,23 +4158,33 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
         </button>
       </div>
       <p class="cosy-dict-brainstorm-hint">${escapeHtml(i18n.brainstormHint || 'Pick a word to open it.')}</p>
-      <div class="cosy-dict-brainstorm-grid">
-        ${tiles.map(({ entry, level }) => {
-          const definition = viewDefinitions(entry, level)[0] || viewDefinitions(entry, entryLevels(entry)[0])[0] || '';
-          const form = formatSlugLabelLocalized(entry.form || entry.pos || entry.unit_type || '', lang, 'form');
-          const emoji = entry.emoji ? `<span class="cosy-dict-brainstorm-emoji">${emojiHtml(entry.emoji)}</span>` : '';
-          return `
-            <button type="button" class="cosy-dict-brainstorm-tile cosy-dict-level-${level.toLowerCase()}" data-brainstorm-id="${escapeHtml(entry.id)}">
-              <span class="cosy-dict-brainstorm-tile-top">
-                ${emoji}
-                <span class="cosy-dict-brainstorm-word">${escapeHtml(displayWord(entry))}</span>
-                <span class="cosy-dict-brainstorm-level">${escapeHtml(level)}</span>
-              </span>
-              <span class="cosy-dict-brainstorm-form">${escapeHtml(form)}</span>
-              ${definition ? `<span class="cosy-dict-brainstorm-def">${escapeHtml(definition)}</span>` : ''}
-            </button>
-          `;
-        }).join('')}
+      <div class="cosy-dict-brainstorm-levels">
+        ${levelGroups.map(({ level, picks }) => `
+          <section class="cosy-dict-brainstorm-level-group" aria-labelledby="cosy-brainstorm-level-${level}">
+            <div class="cosy-dict-brainstorm-level-head">
+              <h3 class="cosy-dict-brainstorm-level-title" id="cosy-brainstorm-level-${level}">${escapeHtml(i18n.levelPrefix || 'Level')} ${escapeHtml(level)}</h3>
+              <span class="cosy-dict-brainstorm-level-count">${picks.length} ${pluralLabel(picks.length, i18n.wordSingular || 'word', i18n.words || 'words')}</span>
+            </div>
+            <div class="cosy-dict-brainstorm-grid">
+              ${picks.map((entry) => {
+                const definition = viewDefinitions(entry, level)[0] || viewDefinitions(entry, entryLevels(entry)[0])[0] || '';
+                const form = formatSlugLabelLocalized(entry.form || entry.pos || entry.unit_type || '', lang, 'form');
+                const emoji = entry.emoji ? `<span class="cosy-dict-brainstorm-emoji">${emojiHtml(entry.emoji)}</span>` : '';
+                return `
+                  <button type="button" class="cosy-dict-brainstorm-tile cosy-dict-level-${level.toLowerCase()}" data-brainstorm-id="${escapeHtml(entry.id)}">
+                    <span class="cosy-dict-brainstorm-tile-top">
+                      ${emoji}
+                      <span class="cosy-dict-brainstorm-word">${escapeHtml(displayWord(entry))}</span>
+                      <span class="cosy-dict-brainstorm-level">${escapeHtml(level)}</span>
+                    </span>
+                    <span class="cosy-dict-brainstorm-form">${escapeHtml(form)}</span>
+                    ${definition ? `<span class="cosy-dict-brainstorm-def">${escapeHtml(definition)}</span>` : ''}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </section>
+        `).join('')}
       </div>
     `;
 
@@ -4371,6 +4389,8 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
     });
 
     mainEl.appendChild(headerBar);
+
+    if (activeState.mode === 'level') renderDailyCard();
 
     if (varietyOptions.length > 1 && preferredVariety && languageVarieties && preferredVariety !== languageVarieties.default) {
       const variety = varietyByCode.get(preferredVariety);
