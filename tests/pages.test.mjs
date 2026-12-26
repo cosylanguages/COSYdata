@@ -52,7 +52,8 @@ test('generated pages hold no page-level styles and no sibling-repository assets
   const allowedExternal = [
     'https://cosylanguages.github.io/COSYdictionary',
     'https://openmoji.org',
-    'https://creativecommons.org/licenses/by-sa/4.0/'
+    'https://creativecommons.org/licenses/by-sa/4.0/',
+    'https://wa.me/'
   ];
 
   for (const entry of DICTIONARIES) {

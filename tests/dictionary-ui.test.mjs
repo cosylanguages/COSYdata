@@ -60,6 +60,51 @@ test('the dictionary page renders and its browse modes work', async () => {
   }
 });
 
+test('the idiom of the day replaces the Word of the Day card and switches back', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({
+    headless: true,
+    executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined
+  });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+    page.on('console', (message) => {
+      if (message.type() === 'error') errors.push(message.text());
+    });
+
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    const toggle = page.locator('.cosy-dict-idiom-toggle');
+    await toggle.waitFor({ timeout: 20000 });
+    await page.waitForSelector('.cosy-dict-wotd-def', { timeout: 20000 });
+
+    const wordText = await page.locator('.cosy-dict-wotd-card').innerText();
+    assert.match(await toggle.innerText(), /Idiom of the Day/i, 'the button offers the idiom first');
+    assert.match(await page.locator('.cosy-dict-wotd-badge').innerText(), /Word of the Day/i);
+    assert.equal(await page.locator('#cosy-idiom-card').count(), 0, 'the old side panel is gone');
+
+    await toggle.click();
+    await page.waitForSelector('.cosy-dict-wotd.is-idiom .cosy-dict-wotd-def', { timeout: 10000 });
+    assert.match(await toggle.innerText(), /Word of the Day/i, 'the button offers the word back');
+    assert.match(await page.locator('.cosy-dict-wotd-badge').innerText(), /Idiom of the Day/i);
+    assert.equal(await page.locator('.cosy-dict-wotd-word').count(), 1, 'the card holds one headword');
+    const idiomText = await page.locator('.cosy-dict-wotd-card').innerText();
+    assert.notEqual(idiomText, wordText, 'the idiom replaces the word content');
+
+    await toggle.click();
+    await page.waitForSelector('.cosy-dict-wotd:not(.is-idiom) .cosy-dict-wotd-def', { timeout: 10000 });
+    assert.match(await toggle.innerText(), /Idiom of the Day/i, 'the button offers the idiom again');
+    assert.match(await page.locator('.cosy-dict-wotd-badge').innerText(), /Word of the Day/i);
+    assert.equal(await page.locator('.cosy-dict-wotd-card').innerText(), wordText, 'the word content returns');
+    assert.deepEqual(errors, [], 'switching daily cards raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
 test('an entry shows its own antonyms, and placeholders never reach the chips', async () => {
   const { base, close } = await startStaticServer(ROOT);
   const browser = await chromium.launch({ headless: true });

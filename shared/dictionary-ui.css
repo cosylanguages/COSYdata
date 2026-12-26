@@ -445,12 +445,93 @@ body { background-color: var(--cosy-dict-bg); }
 
 /* Word of the Day Banner */
 .cosy-dict-wotd {
-  background-color: var(--cosy-dict-wotd-bg);
+  background: linear-gradient(135deg, var(--cosy-dict-wotd-bg), var(--cosy-dict-card-bg));
   border: 1px solid var(--cosy-dict-wotd-border);
+  border-left: 4px solid var(--cosy-dict-accent);
   border-radius: var(--cosy-dict-radius);
   padding: 18px 20px;
   margin-bottom: 28px;
   position: relative;
+  box-shadow: 0 4px 16px rgba(46, 74, 51, 0.06);
+}
+
+.cosy-dict-wotd-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.cosy-dict-wotd-top .cosy-dict-wotd-badge {
+  margin-bottom: 0;
+}
+
+.cosy-dict-idiom-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border: 1px solid var(--cosy-color-honey-mid, #fef0c7);
+  border-radius: 999px;
+  background: var(--cosy-dict-card-bg);
+  color: var(--cosy-color-honey-dark, #7d4d03);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.cosy-dict-idiom-toggle:hover,
+.cosy-dict-wotd.is-idiom .cosy-dict-idiom-toggle {
+  background: var(--cosy-color-honey-pale, #fff8e7);
+  border-color: var(--cosy-color-honey, #945e05);
+  transform: translateY(-1px);
+}
+
+.cosy-dict-idiom-toggle[hidden] {
+  display: none;
+}
+
+.cosy-dict-idiom-toggle > svg {
+  width: 14px;
+  height: 14px;
+}
+
+.cosy-dict-wotd.is-idiom {
+  background: linear-gradient(135deg, var(--cosy-color-honey-pale, #fff8e7), var(--cosy-dict-card-bg));
+  border-left-color: var(--cosy-color-honey, #945e05);
+  box-shadow: 0 4px 16px rgba(148, 94, 5, 0.08);
+}
+
+.cosy-dict-wotd.is-idiom .cosy-dict-wotd-badge {
+  background-color: var(--cosy-color-honey-mid, #fef0c7);
+  color: var(--cosy-color-honey-dark, #7d4d03);
+}
+
+.cosy-dict-wotd.is-idiom .cosy-dict-wotd-word {
+  color: var(--cosy-color-honey-dark, #7d4d03);
+}
+
+.cosy-dict-wotd.is-idiom .cosy-dict-wotd-ex {
+  border-left-color: var(--cosy-color-honey, #945e05);
+}
+
+.cosy-dict-wotd-card.is-swapping {
+  animation: cosy-dict-daily-swap 0.24s ease;
+}
+
+@keyframes cosy-dict-daily-swap {
+  from { opacity: 0.35; transform: translateY(3px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cosy-dict-wotd-card.is-swapping { animation: none; }
+  .cosy-dict-idiom-toggle { transition: none; }
 }
 
 .cosy-dict-wotd-badge {

@@ -9,6 +9,25 @@
   var menuBtn = nav.querySelector('.nav-menu-btn');
   var drawer = document.getElementById('cosy-mobile-menu');
 
+  var activeMatch = window.location.pathname.match(/\/vocabulary\/([a-z]{2})\/index\.html$/);
+  if (activeMatch) {
+    var activeCode = activeMatch[1];
+    var desktopLink = nav.querySelector('.nav-links a[href$="/vocabulary/' + activeCode + '/index.html"]');
+    if (desktopLink) {
+      desktopLink.classList.add('active');
+      desktopLink.setAttribute('aria-current', 'page');
+    } else if (moreBtn) {
+      moreBtn.classList.add('active');
+    }
+    if (drawer) {
+      var drawerLink = drawer.querySelector('a[href$="/vocabulary/' + activeCode + '/index.html"]');
+      if (drawerLink) {
+        drawerLink.classList.add('active');
+        drawerLink.setAttribute('aria-current', 'page');
+      }
+    }
+  }
+
   function setMore(open) {
     if (!more || !moreBtn) return;
     more.classList.toggle('open', open);

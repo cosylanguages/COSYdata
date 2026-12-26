@@ -63,6 +63,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "My List",
     recentlyViewed: "Recently Viewed",
     wordOfTheDay: "Word of the Day",
+    idiomOfTheDay: "Idiom of the Day",
     fetchingDefinition: "Fetching definition...",
     backToHome: "← Back to Dictionary Home",
     searchResultsFor: "Search Results for",
@@ -202,6 +203,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "Ma liste",
     recentlyViewed: "Vus récemment",
     wordOfTheDay: "Mot du jour",
+    idiomOfTheDay: "Expression du jour",
     fetchingDefinition: "Chargement de la définition...",
     backToHome: "← Retour à l accueil du dictionnaire",
     searchResultsFor: "Résultats de recherche pour",
@@ -551,6 +553,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "Мой список",
     recentlyViewed: "Недавно просмотренные",
     wordOfTheDay: "Слово дня",
+    idiomOfTheDay: "Идиома дня",
     fetchingDefinition: "Загрузка определения...",
     backToHome: "← Назад на главную словаря",
     searchResultsFor: "Результаты поиска по запросу",
@@ -793,6 +796,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "Mi lista",
     recentlyViewed: "Vistos recientemente",
     wordOfTheDay: "Palabra del día",
+    idiomOfTheDay: "Expresión del día",
     fetchingDefinition: "Cargando definición...",
     backToHome: "← Volver al inicio del diccionario",
     searchResultsFor: "Resultados de búsqueda para",
@@ -963,6 +967,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "Minha lista",
     recentlyViewed: "Vistos recentemente",
     wordOfTheDay: "Palavra do dia",
+    idiomOfTheDay: "Expressão do dia",
     fetchingDefinition: "A carregar definição...",
     backToHome: "← Voltar ao início do dicionário",
     searchResultsFor: "Resultados da pesquisa para",
@@ -1140,6 +1145,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "Meine Liste",
     recentlyViewed: "Zuletzt angesehen",
     wordOfTheDay: "Wort des Tages",
+    idiomOfTheDay: "Redewendung des Tages",
     fetchingDefinition: "Definition wird geladen...",
     backToHome: "← Zurück zur Wörterbuch-Startseite",
     searchResultsFor: "Suchergebnisse für",
@@ -1300,6 +1306,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "La mia lista",
     recentlyViewed: "Visti di recente",
     wordOfTheDay: "Parola del giorno",
+    idiomOfTheDay: "Espressione del giorno",
     fetchingDefinition: "Caricamento definizione...",
     backToHome: "← Torna alla pagina iniziale del dizionario",
     searchResultsFor: "Risultati della ricerca per",
@@ -1480,6 +1487,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "Իմ ցուցակը",
     recentlyViewed: "Վերջերս դիտված",
     wordOfTheDay: "Օրվա բառը",
+    idiomOfTheDay: "Օրվա արտահայտությունը",
     fetchingDefinition: "Բացատրության բեռնում...",
     backToHome: "← Վերադառնալ բառարանի գլխավոր էջ",
     searchResultsFor: "Որոնման արդյունքները՝",
@@ -1630,6 +1638,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "ჩემი სიები",
     recentlyViewed: "ბოლოს ნანახი",
     wordOfTheDay: "დღის სიტყვა",
+    idiomOfTheDay: "დღის იდიომა",
     fetchingDefinition: "განმარტების ჩატვირთვა...",
     backToHome: "← ლექსიკონის მთავარ გვერდზე დაბრუნება",
     searchResultsFor: "ძიების შედეგები:",
@@ -1894,6 +1903,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "Ma roll",
     recentlyViewed: "Gwelet nevez zo",
     wordOfTheDay: "Ger an deiz",
+    idiomOfTheDay: "Tro-lavar an deiz",
     fetchingDefinition: "Kargañ an termenadur...",
     backToHome: "← Distreiñ da bajenn degemer ar geriadur",
     searchResultsFor: "Disoc h ar c hlask evit",
@@ -1996,6 +2006,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "Η λίστα μου",
     recentlyViewed: "Πρόσφατα προβεβλημένα",
     wordOfTheDay: "Λέξη της ημέρας",
+    idiomOfTheDay: "Ιδιωματισμός της ημέρας",
     fetchingDefinition: "Φόρτωση ορισμού...",
     backToHome: "← Επιστροφή στην αρχική λεξικού",
     searchResultsFor: "Αποτελέσματα αναζήτησης για",
@@ -2183,6 +2194,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "Минең исемлек",
     recentlyViewed: "Һуңғы ҡаралғандар",
     wordOfTheDay: "Көн һүҙе",
+    idiomOfTheDay: "Көн идиомаһы",
     fetchingDefinition: "Аңлатма йөкләнә...",
     backToHome: "← Һүҙлектең баш биренә ҡайтыу",
     searchResultsFor: "Эҙләү нәтижәләре:",
@@ -2248,6 +2260,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "Ман ят-йыш",
     recentlyViewed: "Ողջу пăхнисем",
     wordOfTheDay: "Кун сăмахĕ",
+    idiomOfTheDay: "Кун идиоми",
     fetchingDefinition: "Ăнлантарăва тиевĕ...",
     backToHome: "← Сăмахсарăн тĕп страницене таврăнасси",
     searchResultsFor: "Шырав результатсем:",
@@ -2314,6 +2327,7 @@ const TAXONOMY_LOCALIZATIONS = {
     myList: "Минем исемлек",
     recentlyViewed: "Соңгы каралганнар",
     wordOfTheDay: "Көн сүзе",
+    idiomOfTheDay: "Көн идиомасы",
     fetchingDefinition: "Аныклама йөкләнә...",
     backToHome: "← Сүзлекнең баш биренә кайту",
     searchResultsFor: "Эзләү нәтиҗәләре:",
@@ -2723,17 +2737,36 @@ function saveVariety(lang, code) {
   }
 }
 
-// Helper: Deterministic Word of the Day
-function getWordOfTheDay(entries) {
+// Helper: Deterministic daily pick. An empty salt keeps the original Word of the Day result.
+function getDailyPick(entries, salt) {
   if (!entries || entries.length === 0) return null;
   const today = new Date().toISOString().slice(0, 10);
+  const seed = salt ? `${today}:${salt}` : today;
   let hash = 0;
-  for (let i = 0; i < today.length; i++) {
-    hash = (hash << 5) - hash + today.charCodeAt(i);
+  for (let i = 0; i < seed.length; i++) {
+    hash = (hash << 5) - hash + seed.charCodeAt(i);
     hash |= 0;
   }
   const index = Math.abs(hash) % entries.length;
   return entries[index];
+}
+
+// Helper: Deterministic Word of the Day
+function getWordOfTheDay(entries) {
+  return getDailyPick(entries, '');
+}
+
+// Helper: Idiom candidates, with a phrase fallback for languages without idioms.
+function getIdiomCandidates(entries) {
+  if (!Array.isArray(entries)) return [];
+  for (const form of ['idiom', 'proverb', 'phrase', 'expression']) {
+    const matches = entries.filter((entry) => {
+      const kind = entry && (entry.form || entry.unit_type || entry.pos);
+      return typeof kind === 'string' && kind.toLowerCase() === form;
+    });
+    if (matches.length) return matches;
+  }
+  return [];
 }
 
 // Helper: Text normalization for search matching
@@ -3658,55 +3691,122 @@ export async function initDictionaryUI(container, options = {}) {
     if (wotdLightweight) {
       const wotdSection = document.createElement('section');
       wotdSection.className = 'cosy-dict-wotd';
-      wotdSection.setAttribute('aria-label', i18n.wordOfTheDay || 'Word of the Day');
+      const wordLabel = i18n.wordOfTheDay || 'Word of the Day';
+      const idiomLabel = i18n.idiomOfTheDay || 'Idiom of the Day';
+      const loadingLabel = i18n.fetchingDefinition || 'Fetching definition...';
+      const unavailableLabel = i18n.definitionUnavailable || 'Definition unavailable.';
+      wotdSection.setAttribute('aria-label', `${wordLabel} / ${idiomLabel}`);
+
+      function dailyCardHtml(entry) {
+        const level = entry.level || entry.introduced_at || '';
+        const def = viewDefinitions(entry, level)[0] || '';
+        const ex = viewExamples(entry, level)[0] || '';
+        const ipa = transcriptionText(entry);
+        return `
+          <div class="cosy-dict-wotd-header">
+            ${entry.emoji ? emojiHtml(entry.emoji, { className: 'cosy-dict-wotd-emoji' }) : ''}
+            <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(entry))}</strong>
+${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transliteration ? `<span class="cosy-dict-ipa cosy-dict-translit" title="${escapeHtml(i18n.transliteration || 'Transliteration')}">${escapeHtml(entry.transliteration)}</span>` : '')}
+            <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(entry.form || entry.pos || entry.unit_type || '', lang, 'form'))}</span>
+            <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((level || 'a1').toLowerCase())}">${escapeHtml(level)}</span>
+          </div>
+          ${def ? `<p class="cosy-dict-wotd-def">${escapeHtml(def)}</p>` : ''}
+          ${ex ? `<blockquote class="cosy-dict-wotd-ex">"${escapeHtml(ex)}"</blockquote>` : ''}
+        `;
+      }
+
+      let wordHtml = dailyCardHtml(wotdLightweight);
+      let idiomHtml = null;
+      let currentView = 'word';
+      let idiomRequested = false;
 
       wotdSection.innerHTML = `
-        <div class="cosy-dict-wotd-badge">${escapeHtml(i18n.wordOfTheDay || "Word of the Day")}</div>
-        <div class="cosy-dict-wotd-card" id="cosy-wotd-card-body">
-          <div class="cosy-dict-wotd-header">
-            ${wotdLightweight.emoji ? emojiHtml(wotdLightweight.emoji, { className: 'cosy-dict-wotd-emoji' }) : ''}
-            <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(wotdLightweight))}</strong>
-            <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(wotdLightweight.form || wotdLightweight.pos || wotdLightweight.unit_type || '', lang, 'form'))}</span>
-            <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((wotdLightweight.level || 'a1').toLowerCase())}">${escapeHtml(wotdLightweight.level || '')}</span>
-          </div>
-          <p class="cosy-dict-wotd-loading">Fetching definition...</p>
+        <div class="cosy-dict-wotd-top">
+          <div class="cosy-dict-wotd-badge" id="cosy-daily-badge">${escapeHtml(wordLabel)}</div>
+          <button type="button" class="cosy-dict-idiom-toggle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h13l-3-3" /><path d="M20 17H7l3 3" /></svg>
+            <span class="cosy-dict-idiom-toggle-label">${escapeHtml(idiomLabel)}</span>
+          </button>
         </div>
+        <div class="cosy-dict-wotd-card" id="cosy-wotd-card-body" aria-live="polite">${wordHtml}</div>
       `;
 
       mainEl.appendChild(wotdSection);
 
-      // Asynchronously resolve full WOTD entry
+      const cardBody = wotdSection.querySelector('#cosy-wotd-card-body');
+      const badge = wotdSection.querySelector('#cosy-daily-badge');
+      const toggle = wotdSection.querySelector('.cosy-dict-idiom-toggle');
+      const toggleLabel = wotdSection.querySelector('.cosy-dict-idiom-toggle-label');
+      const allIdioms = getIdiomCandidates(entries);
+      const idiomCandidates = allIdioms.length > 1
+        ? allIdioms.filter((entry) => entry && entry.id !== wotdLightweight.id)
+        : allIdioms;
+
+      function pulseCard() {
+        cardBody.classList.remove('is-swapping');
+        void cardBody.offsetWidth;
+        cardBody.classList.add('is-swapping');
+      }
+      cardBody.addEventListener('animationend', () => cardBody.classList.remove('is-swapping'));
+
+      function setMode(mode) {
+        currentView = mode;
+        const isIdiom = mode === 'idiom';
+        wotdSection.classList.toggle('is-idiom', isIdiom);
+        badge.textContent = isIdiom ? idiomLabel : wordLabel;
+        toggleLabel.textContent = isIdiom ? wordLabel : idiomLabel;
+        cardBody.innerHTML = (isIdiom ? idiomHtml : wordHtml) || `<p class="cosy-dict-wotd-loading">${escapeHtml(loadingLabel)}</p>`;
+        pulseCard();
+      }
+
+      function loadIdiom() {
+        const pick = entryForVariety(getDailyPick(idiomCandidates, `idiom:${lang}`));
+        if (!pick) {
+          idiomHtml = `<p class="cosy-dict-wotd-loading">${escapeHtml(unavailableLabel)}</p>`;
+          if (currentView === 'idiom') setMode('idiom');
+          return;
+        }
+
+        idiomHtml = dailyCardHtml(pick);
+        if (currentView === 'idiom') setMode('idiom');
+
+        resolveVocab(pick.id, { baseUrl })
+          .then((fullIdiom) => {
+            if (!fullIdiom) throw new Error('Idiom entry unavailable');
+            resolvedFullEntries.set(fullIdiom.id, fullIdiom);
+            idiomHtml = dailyCardHtml(fullIdiom);
+            if (currentView === 'idiom') setMode('idiom');
+          })
+          .catch((err) => {
+            console.warn('[COSYdictionary UI] Failed to resolve Idiom of the Day entry:', err);
+            if (!idiomHtml) idiomHtml = `<p class="cosy-dict-wotd-loading">${escapeHtml(unavailableLabel)}</p>`;
+            if (currentView === 'idiom') setMode('idiom');
+          });
+      }
+
+      if (!idiomCandidates.length) {
+        toggle.hidden = true;
+      } else {
+        toggle.addEventListener('click', () => {
+          const next = currentView === 'word' ? 'idiom' : 'word';
+          setMode(next);
+          if (next === 'idiom' && !idiomRequested) {
+            idiomRequested = true;
+            loadIdiom();
+          }
+        });
+      }
+
+      // Enrich the lightweight Word of the Day with its full entry.
       resolveVocab(wotdLightweight.id, { baseUrl })
         .then((fullWotd) => {
-          const wotdCardBody = wotdSection.querySelector('#cosy-wotd-card-body');
-          if (wotdCardBody && fullWotd) {
-            resolvedFullEntries.set(fullWotd.id, fullWotd);
-            const wotdLevel = fullWotd.level || fullWotd.introduced_at;
-            const def = viewDefinitions(fullWotd, wotdLevel)[0] || '';
-            const ex = viewExamples(fullWotd, wotdLevel)[0] || '';
-            const wotdIpa = transcriptionText(fullWotd);
-            wotdCardBody.innerHTML = `
-              <div class="cosy-dict-wotd-header">
-                ${fullWotd.emoji ? emojiHtml(fullWotd.emoji, { className: 'cosy-dict-wotd-emoji' }) : ''}
-                <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(fullWotd))}</strong>
-${wotdIpa ? `<span class="cosy-dict-ipa">${escapeHtml(wotdIpa)}</span>` : (fullWotd.transliteration ? `<span class="cosy-dict-ipa cosy-dict-translit" title="${escapeHtml(i18n.transliteration || 'Transliteration')}">${escapeHtml(fullWotd.transliteration)}</span>` : '')}
-                <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(fullWotd.form || fullWotd.pos || fullWotd.unit_type || '', lang, 'form'))}</span>
-                <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((fullWotd.level || 'a1').toLowerCase())}">${escapeHtml(fullWotd.level || '')}</span>
-              </div>
-              ${def ? `<p class="cosy-dict-wotd-def">${escapeHtml(def)}</p>` : ''}
-              ${ex ? `<blockquote class="cosy-dict-wotd-ex">"${escapeHtml(ex)}"</blockquote>` : ''}
-            `;
-          }
+          if (!fullWotd) return;
+          resolvedFullEntries.set(fullWotd.id, fullWotd);
+          wordHtml = dailyCardHtml(fullWotd);
+          if (currentView === 'word') setMode('word');
         })
         .catch((err) => {
           console.warn('[COSYdictionary UI] Failed to resolve full Word of the Day entry:', err);
-          const wotdCardBody = wotdSection.querySelector('#cosy-wotd-card-body');
-          if (wotdCardBody) {
-            const loadingEl = wotdCardBody.querySelector('.cosy-dict-wotd-loading');
-            if (loadingEl) {
-              loadingEl.textContent = i18n.definitionUnavailable || 'Definition unavailable.';
-            }
-          }
         });
     }
 

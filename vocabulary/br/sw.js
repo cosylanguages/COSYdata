@@ -2,7 +2,7 @@
 'use strict';
 
 const LANG = "br";
-const VERSION = "a6a6fe01a8c8";
+const VERSION = "2e6f24b2a758";
 const CACHE_PREFIX = "cosy-pwa-br-";
 const SHELL_CACHE = CACHE_PREFIX + 'shell-' + VERSION;
 const PACK_CACHE = CACHE_PREFIX + 'pack-' + VERSION;
@@ -117,8 +117,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   event.respondWith((async () => {
-    // Versioned asset URLs (?v=...) must still hit the unversioned precache entry.
-    const cached = await caches.match(request, { ignoreSearch: true });
+    const cached = await caches.match(request);
     if (cached) return cached;
     try {
       const response = await fetch(request);
@@ -128,7 +127,9 @@ self.addEventListener('fetch', (event) => {
       }
       return response;
     } catch {
-      return new Response('', { status: 504, statusText: 'Offline' });
+      // Versioned asset URLs (?v=...) fall back to the unversioned precache entry offline.
+      const fallback = await caches.match(request, { ignoreSearch: true });
+      return fallback || new Response('', { status: 504, statusText: 'Offline' });
     }
   })());
 });
