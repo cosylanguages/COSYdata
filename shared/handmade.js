@@ -1,5 +1,5 @@
 /*
-  Removes the leading emoji from the shared daily widgets and ecosystem dock.
+  Removes the leading emoji from the shared daily widgets.
   Those components are vendored and keep their own markup; the hand-set pages
   use words and typographic marks, so this small runtime pass keeps the
   borrowed chrome from bringing its icon font back into the page.
@@ -13,8 +13,7 @@
     '.daily-strip-listen-btn',
     '.daily-strip-card-done',
     '.daily-directory-chip',
-    '.daily-directory-more',
-    '.cosy-eco-trigger'
+    '.daily-directory-more'
   ].join(',');
 
   function clean(el) {

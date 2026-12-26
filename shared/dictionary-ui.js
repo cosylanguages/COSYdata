@@ -3144,14 +3144,6 @@ export async function initDictionaryUI(container, options = {}) {
 
   targetEl.innerHTML = '';
 
-  // Ecosystem strip (shared component: COSYlanguages/js/ecosystem-strip.js)
-  const stripEl = document.createElement('div');
-  stripEl.setAttribute('data-ecosystem-strip', '');
-  stripEl.setAttribute('data-self', 'data');
-  stripEl.setAttribute('data-lang', lang);
-  targetEl.appendChild(stripEl);
-  if (window.COSY_EcosystemStrip) window.COSY_EcosystemStrip.render(stripEl);
-
   // Active UI Navigation State
   // mode: 'home' | 'letter' | 'category' | 'level' | 'domain' | 'favorites' | 'recent' | 'search'
   let activeState = {

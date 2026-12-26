@@ -49,16 +49,6 @@ const ASSETS = [
     note: 'Self-hosted Fraunces, Literata and Commissioner. Relative ../fonts/ paths resolve inside shared/vendor/.'
   },
   {
-    dest: 'css/ecosystem-strip.css',
-    source: `${LANGUAGES}/css/ecosystem-strip.css`,
-    note: 'Cross-site navigation strip styling.'
-  },
-  {
-    dest: 'js/ecosystem-strip.js',
-    source: `${LANGUAGES}/js/ecosystem-strip.js`,
-    note: 'Cross-site navigation strip. Reads the shared cosy-auth key; contains no asset URLs.'
-  },
-  {
     dest: 'css/daily-strip.css',
     source: `${LANGUAGES}/css/daily-strip.css`,
     note: 'Daily strip widget styling.'
