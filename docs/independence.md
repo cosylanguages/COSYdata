@@ -55,7 +55,6 @@ never to a broken page.
 | --- | --- | --- | --- |
 | Hub daily strip (speaking, writing prompts, fun facts) | `COSYpractice/data/daily/`, `COSYlanguages/data/daily/` | COSYpractice, COSYlanguages | Slot stays empty |
 | Hub daily strip (vocabulary calendars) | `COSYdictionary/daily/` | this repository | Slot stays empty |
-| Ecosystem strip sign-in state | `localStorage["cosy-auth"]` | shared platform key | Signed-in-only links stay hidden |
 
 ## Relations
 

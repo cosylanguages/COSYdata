@@ -139,33 +139,6 @@ textarea::placeholder {
   border-color: transparent;
 }
 
-.dh-topbar-tools {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin-left: auto;
-  min-width: 0;
-}
-
-
-/* Shared chrome: the ecosystem links use SVG icons on the hub pages, so the
-   emoji placeholders injected by the vendored strip are hidden here. */
-.cosy-global-link-icon,
-.cosy-global-login > span[aria-hidden="true"],
-.cosy-global-contact > span[aria-hidden="true"] {
-  display: none;
-}
-
-.dh-topbar {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: color-mix(in srgb, var(--cosy-color-cream, #faf7f2) 94%, transparent);
-  backdrop-filter: saturate(140%) blur(10px);
-  border-bottom: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.12));
-  padding-bottom: 0.75rem;
-}
-
 .cosy-dict-home-link img {
   width: 24px;
   height: 24px;

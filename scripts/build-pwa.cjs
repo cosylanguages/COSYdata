@@ -34,8 +34,6 @@ const SHARED_SHELL = [
   'shared/pwa.js',
   'shared/vendor/css/fonts.css',
   'shared/vendor/tokens.css',
-  'shared/vendor/css/ecosystem-strip.css',
-  'shared/vendor/js/ecosystem-strip.js',
   'shared/regional-forms.json',
   'shared/cosytools-catalog.json',
   'shared/id-aliases.json',

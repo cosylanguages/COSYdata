@@ -28,8 +28,6 @@ products/word-lab/favicon.png              favicon
 shared/cosy-theme.js                       theme toggle
 shared/vendor/css/fonts.css                self-hosted fonts
 shared/vendor/tokens.css                   design tokens
-shared/vendor/css/ecosystem-strip.css      ecosystem strip styling
-shared/vendor/js/ecosystem-strip.js        ecosystem strip
 shared/vendor/practice-kit/scheduler.js    canonical SRS scheduler from COSYpractice
 shared/vendor/practice-kit/store.js        canonical study store (cosy_study_v1)
 practice/manifest.json                     what COSYdictionary publishes
