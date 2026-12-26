@@ -28,10 +28,10 @@ So, against the four groups in the task:
 - **10–99**: complete in all 14 languages — all 90 values, not only the tens.
   Portuguese has 11 entries in 10–19 because `dezenove` and `dezanove` are both
   19.
-- **100–900 and 1000**: complete in 13 languages. `cv` has 100 and 1000 but no
-  200–900; the form is questioned in
-  `reports/needs-review/numbers-hundreds-2026-12-26.md`.
-- **Ordinals 1–10**: present in all 14 languages, but **at A1**, not at A2/B1.
+- **100–900 and 1000**: complete in all 14 languages. The Chuvash hundreds use
+  the short stems the owner supplied (`ик ҫӗр` … `тӑхӑр ҫӗр`), and the Breton
+  ones mutate after 1–4 (K>G) and 9 (K>C'H).
+- **Ordinals 1–10**: present in all 14 languages, now at **A2**.
 
 ## Mathematics (`numbers/general`): what already exists
 
