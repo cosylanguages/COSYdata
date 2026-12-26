@@ -7,12 +7,12 @@ A collision is two distinct headwords in the same language and part of speech th
 
 ## Completion
 
-- Entries scanned: **58,211**
-- Entries with a finalized `pos`: **58,211**
-- Entries with `sense_group`: **58,211**
-- Entries with `sense_index`: **2,042**
-- Entries whose `pos` matches the canonical `form` (`number` → `numeral`): **37,528**
-- Distinct sense groups: **57,850**
+- Entries scanned: **58,234**
+- Entries with a finalized `pos`: **58,234**
+- Entries with `sense_group`: **58,234**
+- Entries with `sense_index`: **2,045**
+- Entries whose `pos` matches the canonical `form` (`number` → `numeral`): **37,551**
+- Distinct sense groups: **57,872**
 - Entries without `pos`: **0**
 
 ## Languages
@@ -27,12 +27,12 @@ A collision is two distinct headwords in the same language and part of speech th
 | en | 18,457 | A1, A2, B1, B2, C1, C2 |
 | es | 2,872 | A1, A2, B1, B2, C1, C2 |
 | fr | 7,873 | A1, A2, B1, B2, C1, C2 |
-| hy | 1,479 | A1, A2 |
+| hy | 1,491 | A1, A2 |
 | it | 4,810 | A1, A2, B1, B2, C1, C2 |
-| ka | 2,905 | A1, A2, B1, B2, C1, C2 |
+| ka | 2,917 | A1, A2, B1, B2, C1, C2 |
 | pt | 2,719 | A1, A2, B1, B2, C1, C2 |
 | ru | 4,018 | A1, A2, B1, B2, C1, C2 |
-| tt | 2,242 | A1, A2 |
+| tt | 2,241 | A1, A2 |
 
 ## Method
 

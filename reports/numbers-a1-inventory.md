@@ -15,9 +15,9 @@ sub-theme aliasing the validator uses (`shared/metadata-aliases.json`).
 | `en` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 37: `plus` `minus` `equal` `subtract` `digit` `divided by` `times` `add` `number` `total` `count` `answer` A1; the rest A2, `calculation` B1 |
 | `es` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 14: mathematics at A1 (`más` `menos` `igual` `por` `dividido por` `número` `cifra` `cálculo` `resultado` `suma` `sumar` `restar` `contar`), `docena` A2 |
 | `fr` | 10 | 10 | 80 | 9 | 1 | 12 (A1) | 31: mathematics at A1 plus `milliard` `maximum` B2, `dizaine` B1 |
-| `hy` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | — |
+| `hy` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 13: mathematics at A1 |
 | `it` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 13: mathematics at A1, `prendere in prestito` A2 |
-| `ka` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 14 entries, `ციფრი` `ნომერი` `ერთეული` A1, rest A2 |
+| `ka` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | mathematics at A1 (`ციფრი` `ნომერი` `ერთეული` plus 12) |
 | `pt` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 13: mathematics at A1 |
 | `ru` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 12: mathematics at A1, `половина` A2 |
 | `tt` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 13: mathematics at A1, `икәү` A1, `дистә` A2 |
