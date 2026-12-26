@@ -8,8 +8,8 @@ sub-theme aliasing the validator uses (`shared/metadata-aliases.json`).
 | Language | 0–9 | 10–19 | 20–99 | 100–900 | 1000 | ordinals 1–10 (level) | `numbers/general` |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `ba` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 13: mathematics at A1 (`һан` re-levelled), `Яуап` secondary |
-| `br` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 13: mathematics at A1 |
-| `cv` | 10 | 10 | 80 | 1 | 1 | 10 (A1) | 12: mathematics at A1 (`hundreds 200–900` still missing) |
+| `br` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 21: mathematics at A1 plus the hundreds, with mutation after 1–4 and 9 |
+| `cv` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 20: mathematics at A1 plus the hundreds 200–900 |
 | `de` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 17: `plus` `minus` `geteilt durch` `gleich` `mal` `Ziffer` `Rechnung` `Summe` `addieren` `subtrahieren` `Zahl` `zählen` A1; `Nummer` `Prozent` `Hälfte` `Viertel` `Million` A2 |
 | `el` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 12: mathematics at A1 (`total` missing, only `άθροισμα` C1), `μισός` A2 |
 | `en` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 37: `plus` `minus` `equal` `subtract` `digit` `divided by` `times` `add` `number` `total` `count` `answer` A1; the rest A2, `calculation` B1 |

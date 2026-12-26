@@ -81,7 +81,7 @@ Written from grammar knowledge, not from a consulted source:
   `kontañ`, `ouzhpennañ`, `lamout` are the standard school words.
 - **Chuvash** `хут` (times), `тан` (equals), `катерт` (subtract), `пайла`
   (divide), `шут` (calculation), `суммӑ` (total). `хуш` (add) and `шутла`
-  (count) are certain.
+  (count) are certain. The hundreds and 80/90 now follow the owner's stems.
 - **Greek** has no A1 word for "total": the only candidate `άθροισμα` is
   catalogued C1 and was not downgraded.
 - **English** `calculation` stays at B1 for the same reason.
