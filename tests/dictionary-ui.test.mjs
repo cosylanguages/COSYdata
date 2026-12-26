@@ -50,6 +50,7 @@ test('the dictionary page renders and its browse modes work', async () => {
     const idiomToggle = page.locator('.cosy-dict-idiom-toggle');
     assert.equal(await idiomToggle.count(), 1, 'the home view offers the Idiom of the Day');
     assert.equal(await idiomToggle.isVisible(), true, 'the Idiom of the Day control is visible');
+    assert.equal(await page.locator('.cosy-dict-ecosystem-links').count(), 0, 'the footer carries no ecosystem promo');
 
     await tiles.first().click();
     await page.waitForSelector('.cosy-dict-subnav-chips [data-subnav]', { timeout: 10000 });
@@ -94,10 +95,14 @@ test('the level rail switches levels and opens the brainstorm mosaic', async () 
     await page.waitForSelector('.cosy-dict-results-title', { timeout: 10000 });
     assert.match(await page.locator('.cosy-dict-results-title').innerText(), /B1/);
     assert.equal(await page.locator('[data-level-rail="B1"]').getAttribute('aria-pressed'), 'true');
+    assert.equal(await page.locator('.cosy-dict-wotd').count(), 1, 'the daily card stays on the level view');
 
     await page.locator('[data-level-rail="BRAINSTORM"]').click();
     await page.waitForSelector('.cosy-dict-brainstorm-grid', { timeout: 10000 });
     assert.equal(await page.locator('.cosy-dict-brainstorm-tile').count(), 36, 'six words from each level');
+    assert.equal(await page.locator('.cosy-dict-brainstorm-level-group').count(), 6, 'the mosaic is divided into six CEFR levels');
+    const levelHeadings = await page.locator('.cosy-dict-brainstorm-level-title').allInnerTexts();
+    assert.deepEqual(levelHeadings, ['Level A1', 'Level A2', 'Level B1', 'Level B2', 'Level C1', 'Level C2']);
     assert.equal(await page.locator('[data-level-rail="BRAINSTORM"]').getAttribute('aria-pressed'), 'true');
 
     const beforeWords = await page.locator('.cosy-dict-brainstorm-word').allInnerTexts();
@@ -153,6 +158,46 @@ test('the idiom of the day replaces the Word of the Day card and switches back',
     assert.match(await page.locator('.cosy-dict-wotd-badge').innerText(), /Word of the Day/i);
     assert.equal(await page.locator('.cosy-dict-wotd-card').innerText(), wordText, 'the word content returns');
     assert.deepEqual(errors, [], 'switching daily cards raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('the daily card stays on every level and remembers the word/idiom choice', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({
+    headless: true,
+    executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined
+  });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+    page.on('console', (message) => {
+      if (message.type() === 'error') errors.push(message.text());
+    });
+
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.locator('.cosy-dict-idiom-toggle').waitFor({ timeout: 20000 });
+    await page.locator('.cosy-dict-idiom-toggle').click();
+    await page.waitForSelector('.cosy-dict-wotd.is-idiom .cosy-dict-wotd-def', { timeout: 10000 });
+
+    await page.locator('[data-level-rail="B1"]').click();
+    await page.waitForSelector('.cosy-dict-results-title', { timeout: 10000 });
+    assert.equal(await page.locator('.cosy-dict-wotd').count(), 1, 'B1 keeps the daily card');
+    assert.equal(await page.locator('.cosy-dict-wotd.is-idiom').count(), 1, 'B1 keeps the selected idiom view');
+    assert.match(await page.locator('.cosy-dict-wotd-badge').innerText(), /Idiom of the Day/i);
+
+    await page.locator('[data-level-rail="A1"]').click();
+    await page.waitForSelector('.cosy-dict-results-title', { timeout: 10000 });
+    assert.equal(await page.locator('.cosy-dict-wotd.is-idiom').count(), 1, 'A1 keeps the selected idiom view');
+
+    await page.locator('.cosy-dict-idiom-toggle').click();
+    await page.waitForSelector('.cosy-dict-wotd:not(.is-idiom) .cosy-dict-wotd-def', { timeout: 10000 });
+    assert.match(await page.locator('.cosy-dict-wotd-badge').innerText(), /Word of the Day/i);
+    assert.deepEqual(errors, [], 'the persistent daily card raises no page errors');
   } finally {
     await browser.close();
     await close();
