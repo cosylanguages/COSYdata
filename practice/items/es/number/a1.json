@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.number",
   "level": "A1",
-  "count": 457,
+  "count": 461,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3032,6 +3032,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:calculo:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "cálculo",
+        "transcription": "/ˈkalkulo/",
+        "definition": "La operación de hacer cuentas con números."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« cálculo » has a singular and a plural: « cálculos ». Example: El cálculo es correcto.",
+      "source": {
+        "entry": "es:calculo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=c%C3%A1lculo"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:calefaccion:noun#number",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -4227,6 +4274,53 @@
       "tags": [
         "food",
         "snacks_sweets"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:cifra:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "cifra",
+        "transcription": "/ˈθifɾa/",
+        "definition": "Cada uno de los signos del cero al nueve."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« cifra » has a singular and a plural: « cifras ». Example: El número 2026 tiene cuatro cifras.",
+      "source": {
+        "entry": "es:cifra:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=cifra"
+      },
+      "tags": [
+        "numbers",
+        "general"
       ]
     },
     {
@@ -14437,14 +14531,14 @@
       "source": {
         "entry": "es:numero:noun",
         "repo": "COSYdictionary",
-        "path": "vocabulary/es/a1/general.json"
+        "path": "vocabulary/es/a1/numbers.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=n%C3%BAmero"
       },
       "tags": [
-        "general",
-        "abstract_concepts"
+        "numbers",
+        "general"
       ]
     },
     {
@@ -18193,6 +18287,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:resultado-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "resultado",
+        "transcription": "/resulˈtaðo/",
+        "definition": "Lo que sale al hacer una operación."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« resultado » has a singular and a plural: « resultados ». Example: El resultado de la suma es ocho.",
+      "source": {
+        "entry": "es:resultado-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=resultado"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:rio:noun#number",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -19437,6 +19578,53 @@
       "tags": [
         "housing",
         "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:suma:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "suma",
+        "transcription": "/ˈsuma/",
+        "definition": "El resultado de juntar varios números."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« suma » has a singular and a plural: « sumas ». Example: La suma de dos y tres es cinco.",
+      "source": {
+        "entry": "es:suma:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=suma"
+      },
+      "tags": [
+        "numbers",
+        "general"
       ]
     },
     {

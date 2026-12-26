@@ -266,96 +266,6 @@
     "sense_group": "fr:impair:adjective"
   },
   {
-    "id": "fr:somme:noun",
-    "word": "somme",
-    "language": "fr",
-    "form": "noun",
-    "level": "A2",
-    "introduced_at": "A2",
-    "pos": "noun",
-    "transcription": "/sɔm/",
-    "gender": "feminine",
-    "article": "la",
-    "countability": "countable",
-    "plural_form": "sommes",
-    "no_emoji": true,
-    "no_antonym": true,
-    "cefr_views": {
-      "A2": {
-        "definitions": [
-          "Résultat d'une addition."
-        ],
-        "examples": [
-          "La somme de trois et quatre est sept."
-        ]
-      }
-    },
-    "theme": "Nombres & Mesures",
-    "sub_theme": "Général",
-    "updated": "2026-12-11",
-    "sense_group": "fr:somme:noun"
-  },
-  {
-    "id": "fr:total:noun",
-    "word": "total",
-    "language": "fr",
-    "form": "noun",
-    "level": "A2",
-    "introduced_at": "A2",
-    "pos": "noun",
-    "transcription": "/tɔ.tal/",
-    "gender": "masculine",
-    "article": "le",
-    "countability": "countable",
-    "plural_form": "totaux",
-    "no_emoji": true,
-    "no_antonym": true,
-    "cefr_views": {
-      "A2": {
-        "definitions": [
-          "Résultat complet d'une addition."
-        ],
-        "examples": [
-          "Le total de la facture est élevé."
-        ]
-      }
-    },
-    "theme": "Nombres & Mesures",
-    "sub_theme": "Général",
-    "updated": "2026-12-11",
-    "sense_group": "fr:total:noun"
-  },
-  {
-    "id": "fr:chiffre:noun",
-    "word": "chiffre",
-    "language": "fr",
-    "form": "noun",
-    "level": "A2",
-    "introduced_at": "A2",
-    "pos": "noun",
-    "transcription": "/ʃifʁ/",
-    "gender": "masculine",
-    "article": "le",
-    "countability": "countable",
-    "plural_form": "chiffres",
-    "no_emoji": true,
-    "no_antonym": true,
-    "cefr_views": {
-      "A2": {
-        "definitions": [
-          "Signe qui sert à écrire les nombres."
-        ],
-        "examples": [
-          "Le chiffre sept est écrit sur la porte."
-        ]
-      }
-    },
-    "theme": "Nombres & Mesures",
-    "sub_theme": "Général",
-    "updated": "2026-12-11",
-    "sense_group": "fr:chiffre:noun"
-  },
-  {
     "id": "fr:fraction:noun",
     "word": "fraction",
     "language": "fr",
@@ -461,36 +371,351 @@
     "sense_group": "fr:positif:adjective"
   },
   {
-    "id": "fr:calcul:noun",
-    "word": "calcul",
+    "id": "fr:premier:number",
+    "word": "premier",
     "language": "fr",
-    "form": "noun",
     "level": "A2",
     "introduced_at": "A2",
-    "pos": "noun",
-    "transcription": "/kal.kyl/",
-    "gender": "masculine",
-    "article": "le",
-    "countability": "countable",
-    "plural_form": "calculs",
+    "transcription": "/pʁə.mje/",
+    "theme": "Nombres & Mesures",
+    "sub_theme": "Nombres ordinaux",
+    "morphology": {
+      "value": 1,
+      "number_type": "ordinal"
+    },
     "no_emoji": true,
     "no_antonym": true,
     "cefr_views": {
       "A2": {
         "definitions": [
-          "Une action avec des nombres."
+          "Qui occupe le rang numéro 1."
         ],
         "examples": [
-          "Le calcul demande un peu de patience."
+          "C'est le premier jour du mois."
+        ]
+      }
+    },
+    "updated": "2026-12-26",
+    "pos": "numeral",
+    "sense_group": "fr:premier:numeral"
+  },
+  {
+    "id": "fr:deuxieme:number",
+    "word": "deuxième",
+    "language": "fr",
+    "level": "A2",
+    "introduced_at": "A2",
+    "theme": "Nombres & Mesures",
+    "sub_theme": "Nombres ordinaux",
+    "morphology": {
+      "value": 2,
+      "number_type": "ordinal"
+    },
+    "transcription": "/deuxième/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Qui occupe le rang numéro 2."
+        ],
+        "examples": [
+          "C'est le deuxième jour du mois."
+        ]
+      }
+    },
+    "updated": "2026-12-26",
+    "pos": "numeral",
+    "sense_group": "fr:deuxième:numeral"
+  },
+  {
+    "id": "fr:troisieme:number",
+    "word": "troisième",
+    "language": "fr",
+    "level": "A2",
+    "introduced_at": "A2",
+    "theme": "Nombres & Mesures",
+    "sub_theme": "Nombres ordinaux",
+    "morphology": {
+      "value": 3,
+      "number_type": "ordinal"
+    },
+    "transcription": "/troisième/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Qui occupe le rang numéro 3."
+        ],
+        "examples": [
+          "C'est le troisième jour du mois."
+        ]
+      }
+    },
+    "updated": "2026-12-26",
+    "pos": "numeral",
+    "sense_group": "fr:troisième:numeral"
+  },
+  {
+    "id": "fr:quatrieme:number",
+    "word": "quatrième",
+    "language": "fr",
+    "level": "A2",
+    "introduced_at": "A2",
+    "theme": "Nombres & Mesures",
+    "sub_theme": "Nombres ordinaux",
+    "morphology": {
+      "value": 4,
+      "number_type": "ordinal"
+    },
+    "transcription": "/quatrième/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Qui occupe le rang numéro 4."
+        ],
+        "examples": [
+          "C'est le quatrième jour du mois."
+        ]
+      }
+    },
+    "updated": "2026-12-26",
+    "pos": "numeral",
+    "sense_group": "fr:quatrième:numeral"
+  },
+  {
+    "id": "fr:cinquieme:number",
+    "word": "cinquième",
+    "language": "fr",
+    "level": "A2",
+    "introduced_at": "A2",
+    "theme": "Nombres & Mesures",
+    "sub_theme": "Nombres ordinaux",
+    "morphology": {
+      "value": 5,
+      "number_type": "ordinal"
+    },
+    "transcription": "/cinquième/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Qui occupe le rang numéro 5."
+        ],
+        "examples": [
+          "C'est le cinquième jour du mois."
+        ]
+      }
+    },
+    "updated": "2026-12-26",
+    "pos": "numeral",
+    "sense_group": "fr:cinquième:numeral"
+  },
+  {
+    "id": "fr:sixieme:number",
+    "word": "sixième",
+    "language": "fr",
+    "level": "A2",
+    "introduced_at": "A2",
+    "theme": "Nombres & Mesures",
+    "sub_theme": "Nombres ordinaux",
+    "morphology": {
+      "value": 6,
+      "number_type": "ordinal"
+    },
+    "transcription": "/sixième/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Qui occupe le rang numéro 6."
+        ],
+        "examples": [
+          "C'est le sixième jour du mois."
+        ]
+      }
+    },
+    "updated": "2026-12-26",
+    "pos": "numeral",
+    "sense_group": "fr:sixième:numeral"
+  },
+  {
+    "id": "fr:septieme:number",
+    "word": "septième",
+    "language": "fr",
+    "level": "A2",
+    "introduced_at": "A2",
+    "theme": "Nombres & Mesures",
+    "sub_theme": "Nombres ordinaux",
+    "morphology": {
+      "value": 7,
+      "number_type": "ordinal"
+    },
+    "transcription": "/septième/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Qui occupe le rang numéro 7."
+        ],
+        "examples": [
+          "C'est le septième jour du mois."
+        ]
+      }
+    },
+    "updated": "2026-12-26",
+    "pos": "numeral",
+    "sense_group": "fr:septième:numeral"
+  },
+  {
+    "id": "fr:huitieme:number",
+    "word": "huitième",
+    "language": "fr",
+    "level": "A2",
+    "introduced_at": "A2",
+    "theme": "Nombres & Mesures",
+    "sub_theme": "Nombres ordinaux",
+    "morphology": {
+      "value": 8,
+      "number_type": "ordinal"
+    },
+    "transcription": "/huitième/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Qui occupe le rang numéro 8."
+        ],
+        "examples": [
+          "C'est le huitième jour du mois."
+        ]
+      }
+    },
+    "updated": "2026-12-26",
+    "pos": "numeral",
+    "sense_group": "fr:huitième:numeral"
+  },
+  {
+    "id": "fr:neuvieme:number",
+    "word": "neuvième",
+    "language": "fr",
+    "level": "A2",
+    "introduced_at": "A2",
+    "theme": "Nombres & Mesures",
+    "sub_theme": "Nombres ordinaux",
+    "morphology": {
+      "value": 9,
+      "number_type": "ordinal"
+    },
+    "transcription": "/neuvième/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Qui occupe le rang numéro 9."
+        ],
+        "examples": [
+          "C'est le neuvième jour du mois."
+        ]
+      }
+    },
+    "updated": "2026-12-26",
+    "pos": "numeral",
+    "sense_group": "fr:neuvième:numeral"
+  },
+  {
+    "id": "fr:dixieme:number",
+    "word": "dixième",
+    "language": "fr",
+    "level": "A2",
+    "introduced_at": "A2",
+    "theme": "Nombres & Mesures",
+    "sub_theme": "Nombres ordinaux",
+    "morphology": {
+      "value": 10,
+      "number_type": "ordinal"
+    },
+    "transcription": "/dixième/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Qui occupe le rang numéro 10."
+        ],
+        "examples": [
+          "C'est le dixième jour du mois."
+        ]
+      }
+    },
+    "updated": "2026-12-26",
+    "pos": "numeral",
+    "sense_group": "fr:dixième:numeral"
+  },
+  {
+    "id": "fr:premiere:number",
+    "word": "première",
+    "language": "fr",
+    "level": "A2",
+    "introduced_at": "A2",
+    "transcription": "/pʁə.mjɛʁ/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Qui est avant les autres."
+        ],
+        "examples": [
+          "C'est la première fois."
         ]
       }
     },
     "theme": "Nombres & Mesures",
-    "sub_theme": "Général",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:fr-genre:calcul"
-    ],
-    "sense_group": "fr:calcul:noun"
+    "sub_theme": "Nombres ordinaux",
+    "updated": "2026-12-26",
+    "morphology": {
+      "value": 1,
+      "number_type": "ordinal"
+    },
+    "pos": "numeral",
+    "sense_group": "fr:première:numeral"
+  },
+  {
+    "id": "fr:premieres:number",
+    "word": "premières",
+    "language": "fr",
+    "level": "A2",
+    "introduced_at": "A2",
+    "morphology": {
+      "value": 1,
+      "number_type": "ordinal"
+    },
+    "transcription": "/pʁə.mjɛʁ/",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Qui vient avant toutes les autres."
+        ],
+        "examples": [
+          "Ce sont les premières pages."
+        ]
+      }
+    },
+    "theme": "Nombres & Mesures",
+    "sub_theme": "Nombres ordinaux",
+    "updated": "2026-12-26",
+    "pos": "numeral",
+    "sense_group": "fr:premières:numeral"
   }
 ]

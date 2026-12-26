@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "A1",
-  "count": 556,
+  "count": 558,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1509,7 +1509,7 @@
       "source": {
         "entry": "el:apantisi:noun",
         "repo": "COSYdictionary",
-        "path": "vocabulary/el/a1/education.json"
+        "path": "vocabulary/el/a1/numbers.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CE%AC%CE%BD%CF%84%CE%B7%CF%83%CE%B7",
@@ -1754,15 +1754,15 @@
       "source": {
         "entry": "el:arithmos:noun",
         "repo": "COSYdictionary",
-        "path": "vocabulary/el/a1/general.json"
+        "path": "vocabulary/el/a1/numbers.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B1%CF%81%CE%B9%CE%B8%CE%BC%CF%8C%CF%82",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
       },
       "tags": [
-        "general",
-        "common_things"
+        "numbers",
+        "general"
       ]
     },
     {
@@ -20600,6 +20600,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:psifio:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ψηφίο",
+        "definition": "Κάθε σημάδι από το μηδέν ως το εννέα.",
+        "example": "Ο αριθμός 2026 έχει τέσσερα ψηφία."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« ψηφίο » is neuter. Example: Ο αριθμός 2026 έχει τέσσερα ψηφία.",
+      "source": {
+        "entry": "el:psifio:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%88%CE%B7%CF%86%CE%AF%CE%BF",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:psomi:noun#gender",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -26548,6 +26596,54 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ypologismos:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "υπολογισμός",
+        "definition": "Η πράξη με αριθμούς για να βρεθεί αποτέλεσμα.",
+        "example": "Ο υπολογισμός είναι σωστός."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« υπολογισμός » is masculine. Example: Ο υπολογισμός είναι σωστός.",
+      "source": {
+        "entry": "el:ypologismos:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%85%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "numbers",
+        "general"
       ]
     },
     {

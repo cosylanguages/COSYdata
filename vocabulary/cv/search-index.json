@@ -149,6 +149,30 @@
     "countability": "countable"
   },
   {
+    "id": "cv:alla:number",
+    "word": "аллӑ",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "50 хисепе танлашакан хисеп"
+        ],
+        "examples": [
+          "Сӗтел ҫинче аллӑ кӗнеке пур."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "morphology": {
+      "value": 50,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "allă"
+  },
+  {
     "id": "cv:an:particle",
     "word": "ан",
     "level": "A1",
@@ -1634,6 +1658,31 @@
     "governs_case": "accusative"
   },
   {
+    "id": "cv:chich-cer:number",
+    "word": "ҫич ҫӗр",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "700 хисепе танлашакан хисеп"
+        ],
+        "examples": [
+          "Сӗтел ҫинче ҫич ҫӗр кӗнеке пур."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "unit_type": "compound",
+    "morphology": {
+      "value": 700,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "śich śĕr"
+  },
+  {
     "id": "cv:chirle:adjective",
     "word": "чирлӗ",
     "emoji": "🤒",
@@ -1795,10 +1844,10 @@
   {
     "id": "cv:cichchemesh:number",
     "word": "ҫиччӗмӗш",
-    "level": "A1",
-    "introduced_at": "A1",
+    "level": "A2",
+    "introduced_at": "A2",
     "cefr_views": {
-      "A1": {
+      "A2": {
         "definitions": [
           "7-мӗш вырӑнта тӑракан хисеп"
         ],
@@ -3911,30 +3960,6 @@
     "transliteration": "ellĕ viśĕ"
   },
   {
-    "id": "cv:elle:number",
-    "word": "еллӗ",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "50 хисепе танлашакан хисеп"
-        ],
-        "examples": [
-          "Сӗтел ҫинче еллӗ кӗнеке пур."
-        ]
-      }
-    },
-    "pos": "numeral",
-    "morphology": {
-      "value": 50,
-      "number_type": "cardinal"
-    },
-    "theme": "numbers",
-    "sub_theme": "cardinal_numbers",
-    "transliteration": "ellĕ"
-  },
-  {
     "id": "cv:ene:noun",
     "word": "ӗне",
     "emoji": "🐄",
@@ -4357,6 +4382,31 @@
     "countability": "countable"
   },
   {
+    "id": "cv:ik-cer:number",
+    "word": "ик ҫӗр",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "200 хисепе танлашакан хисеп"
+        ],
+        "examples": [
+          "Сӗтел ҫинче ик ҫӗр кӗнеке пур."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "unit_type": "compound",
+    "morphology": {
+      "value": 200,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "ik śĕr"
+  },
+  {
     "id": "cv:ike:determiner",
     "word": "икӗ",
     "level": "A1",
@@ -4428,10 +4478,10 @@
   {
     "id": "cv:ikkemesh:number",
     "word": "иккӗмӗш",
-    "level": "A1",
-    "introduced_at": "A1",
+    "level": "A2",
+    "introduced_at": "A2",
     "cefr_views": {
-      "A1": {
+      "A2": {
         "definitions": [
           "2-мӗш вырӑнта тӑракан хисеп"
         ],
@@ -5923,6 +5973,29 @@
     "governs_case": "accusative"
   },
   {
+    "id": "cv:katert:verb",
+    "word": "катерт",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Пысӑк хисепрӗн кӗҫӗн хисепе кӑларат."
+        ],
+        "examples": [
+          "Вуннӑран пиллӗке катерт."
+        ]
+      }
+    },
+    "form": "verb",
+    "pos": "verb",
+    "unit_type": "word",
+    "theme": "numbers",
+    "sub_theme": "general",
+    "transliteration": "katert",
+    "transitivity": "transitive"
+  },
+  {
     "id": "cv:kavak:adjective",
     "word": "кӑвак",
     "emoji": "🔵",
@@ -7213,7 +7286,7 @@
     },
     "form": "noun",
     "pos": "noun",
-    "theme": "education",
+    "theme": "numbers",
     "sub_theme": "general",
     "transliteration": "khisep",
     "plural_form": "хисепсем",
@@ -7596,6 +7669,53 @@
     "sub_theme": "daily_routines",
     "transliteration": "khurlansa kalama",
     "transitivity": "intransitive"
+  },
+  {
+    "id": "cv:khush:verb",
+    "word": "хуш",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Икӗ хисепе пӗрлештерет."
+        ],
+        "examples": [
+          "Эпир икӗ хисепе хушатпӑр."
+        ]
+      }
+    },
+    "form": "verb",
+    "pos": "verb",
+    "unit_type": "word",
+    "theme": "numbers",
+    "sub_theme": "general",
+    "transliteration": "khush",
+    "transitivity": "transitive"
+  },
+  {
+    "id": "cv:khut:noun",
+    "word": "хут",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Икӗ хисепе хутланине кӑтартать."
+        ],
+        "examples": [
+          "Виҫӗ хут тӑваттӑ — вуниккӗ."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "numbers",
+    "sub_theme": "general",
+    "transliteration": "khut",
+    "plural_form": "хутсем",
+    "countability": "countable"
   },
   {
     "id": "cv:khvatter:noun",
@@ -9171,6 +9291,28 @@
     "countability": "invariable"
   },
   {
+    "id": "cv:minus:particle",
+    "word": "минус",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Пӗр хисепре тепӗрне кӑларассине кӑтартать."
+        ],
+        "examples": [
+          "Вуннӑ минус виҫҫӗ — ҫиччӗ."
+        ]
+      }
+    },
+    "form": "particle",
+    "pos": "particle",
+    "unit_type": "word",
+    "theme": "numbers",
+    "sub_theme": "general",
+    "transliteration": "minus"
+  },
+  {
     "id": "cv:minut:noun",
     "word": "минут",
     "emoji": "⏱️",
@@ -9953,6 +10095,29 @@
     "transliteration": "payan"
   },
   {
+    "id": "cv:payla:verb",
+    "word": "пайла",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Хисепе пӗр пек пайсем ҫине уйӑрать."
+        ],
+        "examples": [
+          "Вуннӑна иккӗ ҫине пайла."
+        ]
+      }
+    },
+    "form": "verb",
+    "pos": "verb",
+    "unit_type": "word",
+    "theme": "numbers",
+    "sub_theme": "general",
+    "transliteration": "payla",
+    "transitivity": "transitive"
+  },
+  {
     "id": "cv:payne:postposition",
     "word": "пайне",
     "emoji": "🤝",
@@ -10396,10 +10561,10 @@
   {
     "id": "cv:perremesh:number",
     "word": "пӗрремӗш",
-    "level": "A1",
-    "introduced_at": "A1",
+    "level": "A2",
+    "introduced_at": "A2",
     "cefr_views": {
-      "A1": {
+      "A2": {
         "definitions": [
           "1-мӗш вырӑнта тӑракан хисеп"
         ],
@@ -10468,6 +10633,31 @@
     "countability": "countable"
   },
   {
+    "id": "cv:pillek-cer:number",
+    "word": "пиллӗк ҫӗр",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "500 хисепе танлашакан хисеп"
+        ],
+        "examples": [
+          "Сӗтел ҫинче пиллӗк ҫӗр кӗнеке пур."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "unit_type": "compound",
+    "morphology": {
+      "value": 500,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "pillĕk śĕr"
+  },
+  {
     "id": "cv:pillek:number",
     "word": "пиллӗк",
     "level": "A1",
@@ -10494,10 +10684,10 @@
   {
     "id": "cv:pillekmesh:number",
     "word": "пиллӗкмӗш",
-    "level": "A1",
-    "introduced_at": "A1",
+    "level": "A2",
+    "introduced_at": "A2",
     "cefr_views": {
-      "A1": {
+      "A2": {
         "definitions": [
           "5-мӗш вырӑнта тӑракан хисеп"
         ],
@@ -10635,6 +10825,28 @@
     "transliteration": "planshet",
     "plural_form": "планшетсем",
     "countability": "countable"
+  },
+  {
+    "id": "cv:plyus:particle",
+    "word": "плюс",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Икӗ хисепе хушассине кӑтартать."
+        ],
+        "examples": [
+          "Икӗ плюс икӗ — тӑваттӑ."
+        ]
+      }
+    },
+    "form": "particle",
+    "pos": "particle",
+    "unit_type": "word",
+    "theme": "numbers",
+    "sub_theme": "general",
+    "transliteration": "plyus"
   },
   {
     "id": "cv:poezd-sine-elker:phrase",
@@ -11375,6 +11587,31 @@
     "countability": "countable"
   },
   {
+    "id": "cv:sakar-cer:number",
+    "word": "сакӑр ҫӗр",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "800 хисепе танлашакан хисеп"
+        ],
+        "examples": [
+          "Сӗтел ҫинче сакӑр ҫӗр кӗнеке пур."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "unit_type": "compound",
+    "morphology": {
+      "value": 800,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "sakăr śĕr"
+  },
+  {
     "id": "cv:sakar:number",
     "word": "саккӑр",
     "level": "A1",
@@ -11625,7 +11862,7 @@
   },
   {
     "id": "cv:sakarvuna:number",
-    "word": "саккӑрвуннӑ",
+    "word": "сакӑрвуннӑ",
     "level": "A1",
     "introduced_at": "A1",
     "cefr_views": {
@@ -11634,7 +11871,7 @@
           "80 хисепе танлашакан хисеп"
         ],
         "examples": [
-          "Сӗтел ҫинче саккӑрвуннӑ кӗнеке пур."
+          "Сӗтел ҫинче сакӑрвуннӑ кӗнеке пур."
         ]
       }
     },
@@ -11645,7 +11882,7 @@
     },
     "theme": "numbers",
     "sub_theme": "cardinal_numbers",
-    "transliteration": "sakkărvunnă"
+    "transliteration": "sakărvunnă"
   },
   {
     "id": "cv:sakhal:determiner",
@@ -11718,10 +11955,10 @@
   {
     "id": "cv:sakkarmesh:number",
     "word": "саккӑрмӗш",
-    "level": "A1",
-    "introduced_at": "A1",
+    "level": "A2",
+    "introduced_at": "A2",
     "cefr_views": {
-      "A1": {
+      "A2": {
         "definitions": [
           "8-мӗш вырӑнта тӑракан хисеп"
         ],
@@ -12722,6 +12959,53 @@
     "transliteration": "shurămpuślă"
   },
   {
+    "id": "cv:shut:noun",
+    "word": "шут",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Хисепсемпе ӗҫлени."
+        ],
+        "examples": [
+          "Шут тӗрӗс пулчӗ."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "numbers",
+    "sub_theme": "general",
+    "transliteration": "shut",
+    "plural_form": "шутсем",
+    "countability": "countable"
+  },
+  {
+    "id": "cv:shutla-1:verb",
+    "word": "шутла",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Хисепсене ретлӗн калани."
+        ],
+        "examples": [
+          "Ача вуннӑ таран шутлать."
+        ]
+      }
+    },
+    "form": "verb",
+    "pos": "verb",
+    "unit_type": "word",
+    "theme": "numbers",
+    "sub_theme": "general",
+    "transliteration": "shutla",
+    "transitivity": "transitive"
+  },
+  {
     "id": "cv:shutla:adjective",
     "word": "шутлӑ",
     "emoji": "🔢",
@@ -13007,6 +13291,30 @@
     "sub_theme": "general",
     "transliteration": "sumka",
     "plural_form": "сумкасем",
+    "countability": "countable"
+  },
+  {
+    "id": "cv:summa:noun",
+    "word": "суммӑ",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Хушнипе пулнӑ виҫе."
+        ],
+        "examples": [
+          "Икӗ тата виҫҫӗ сумми — пиллӗк."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "numbers",
+    "sub_theme": "general",
+    "transliteration": "summă",
+    "plural_form": "суммӑсем",
     "countability": "countable"
   },
   {
@@ -13409,6 +13717,31 @@
     "governs_case": "accusative"
   },
   {
+    "id": "cv:takhar-cer:number",
+    "word": "тӑхӑр ҫӗр",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "900 хисепе танлашакан хисеп"
+        ],
+        "examples": [
+          "Сӗтел ҫинче тӑхӑр ҫӗр кӗнеке пур."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "unit_type": "compound",
+    "morphology": {
+      "value": 900,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "tăkhăr śĕr"
+  },
+  {
     "id": "cv:takhar:number",
     "word": "тӑххӑр",
     "level": "A1",
@@ -13659,7 +13992,7 @@
   },
   {
     "id": "cv:takharvuna:number",
-    "word": "тӑххӑрвуннӑ",
+    "word": "тӑхӑрвуннӑ",
     "level": "A1",
     "introduced_at": "A1",
     "cefr_views": {
@@ -13668,7 +14001,7 @@
           "90 хисепе танлашакан хисеп"
         ],
         "examples": [
-          "Сӗтел ҫинче тӑххӑрвуннӑ кӗнеке пур."
+          "Сӗтел ҫинче тӑхӑрвуннӑ кӗнеке пур."
         ]
       }
     },
@@ -13679,15 +14012,15 @@
     },
     "theme": "numbers",
     "sub_theme": "cardinal_numbers",
-    "transliteration": "tăkhkhărvunnă"
+    "transliteration": "tăkhărvunnă"
   },
   {
     "id": "cv:takhkharmesh:number",
     "word": "тӑххӑрмӗш",
-    "level": "A1",
-    "introduced_at": "A1",
+    "level": "A2",
+    "introduced_at": "A2",
     "cefr_views": {
-      "A1": {
+      "A2": {
         "definitions": [
           "9-мӗш вырӑнта тӑракан хисеп"
         ],
@@ -13774,6 +14107,28 @@
     "sub_theme": "daily_routines",
     "transliteration": "tăma",
     "transitivity": "intransitive"
+  },
+  {
+    "id": "cv:tan:adjective",
+    "word": "тан",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Икӗ хисеп пӗр пек пулнине кӑтартать."
+        ],
+        "examples": [
+          "Икӗ хуш икӗ тӑваттӑ тан."
+        ]
+      }
+    },
+    "form": "adjective",
+    "pos": "adjective",
+    "unit_type": "word",
+    "theme": "numbers",
+    "sub_theme": "general",
+    "transliteration": "tan"
   },
   {
     "id": "cv:taparcha:noun",
@@ -14059,6 +14414,31 @@
     "transliteration": "tăvarlă"
   },
   {
+    "id": "cv:tavat-cer:number",
+    "word": "тӑват ҫӗр",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "400 хисепе танлашакан хисеп"
+        ],
+        "examples": [
+          "Сӗтел ҫинче тӑват ҫӗр кӗнеке пур."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "unit_type": "compound",
+    "morphology": {
+      "value": 400,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "tăvat śĕr"
+  },
+  {
     "id": "cv:tavatkamesh:adjective",
     "word": "тӑваттӑмӗш",
     "emoji": "4️⃣",
@@ -14106,10 +14486,10 @@
   {
     "id": "cv:tavattamesh:number",
     "word": "тӑваттӑмӗш",
-    "level": "A1",
-    "introduced_at": "A1",
+    "level": "A2",
+    "introduced_at": "A2",
     "cefr_views": {
-      "A1": {
+      "A2": {
         "definitions": [
           "4-мӗш вырӑнта тӑракан хисеп"
         ],
@@ -14524,6 +14904,30 @@
     "sub_theme": "vehicles_transportation",
     "transliteration": "transport",
     "countability": "uncountable"
+  },
+  {
+    "id": "cv:tsifra:noun",
+    "word": "цифра",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Нульрен тӑххӑр таран паллӑ."
+        ],
+        "examples": [
+          "2026 хисепред тӑватӑ цифра."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "numbers",
+    "sub_theme": "general",
+    "transliteration": "tsifra",
+    "plural_form": "цифрасем",
+    "countability": "countable"
   },
   {
     "id": "cv:tu:noun",
@@ -15326,6 +15730,31 @@
     "countability": "countable"
   },
   {
+    "id": "cv:ult-cer:number",
+    "word": "улт ҫӗр",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "600 хисепе танлашакан хисеп"
+        ],
+        "examples": [
+          "Сӗтел ҫинче улт ҫӗр кӗнеке пур."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "unit_type": "compound",
+    "morphology": {
+      "value": 600,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "ult śĕr"
+  },
+  {
     "id": "cv:ultta:number",
     "word": "улттӑ",
     "level": "A1",
@@ -15352,10 +15781,10 @@
   {
     "id": "cv:ulttamesh:number",
     "word": "улттӑмӗш",
-    "level": "A1",
-    "introduced_at": "A1",
+    "level": "A2",
+    "introduced_at": "A2",
     "cefr_views": {
-      "A1": {
+      "A2": {
         "definitions": [
           "6-мӗш вырӑнта тӑракан хисеп"
         ],
@@ -17077,10 +17506,10 @@
   {
     "id": "cv:viccemesh:number",
     "word": "виҫҫӗмӗш",
-    "level": "A1",
-    "introduced_at": "A1",
+    "level": "A2",
+    "introduced_at": "A2",
     "cefr_views": {
-      "A1": {
+      "A2": {
         "definitions": [
           "3-мӗш вырӑнта тӑракан хисеп"
         ],
@@ -17142,6 +17571,31 @@
     "theme": "descriptors",
     "sub_theme": "general",
     "transliteration": "viśśĕmĕsh"
+  },
+  {
+    "id": "cv:vis-cer:number",
+    "word": "виҫ ҫӗр",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "300 хисепе танлашакан хисеп"
+        ],
+        "examples": [
+          "Сӗтел ҫинче виҫ ҫӗр кӗнеке пур."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "unit_type": "compound",
+    "morphology": {
+      "value": 300,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "viś śĕr"
   },
   {
     "id": "cv:vokzal:noun",
@@ -17497,10 +17951,10 @@
   {
     "id": "cv:vunnamesh:number",
     "word": "вуннӑмӗш",
-    "level": "A1",
-    "introduced_at": "A1",
+    "level": "A2",
+    "introduced_at": "A2",
     "cefr_views": {
-      "A1": {
+      "A2": {
         "definitions": [
           "10-мӗш вырӑнта тӑракан хисеп"
         ],

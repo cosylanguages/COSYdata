@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.gender",
   "level": "A1",
-  "count": 457,
+  "count": 461,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2906,6 +2906,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:calculo:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "cálculo",
+        "transcription": "/ˈkalkulo/",
+        "definition": "La operación de hacer cuentas con números.",
+        "example": "El cálculo es correcto."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« cálculo » is masculine. Example: El cálculo es correcto.",
+      "source": {
+        "entry": "es:calculo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=c%C3%A1lculo",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:calefaccion:noun#gender",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -4051,6 +4096,51 @@
       "tags": [
         "food",
         "snacks_sweets"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:cifra:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "cifra",
+        "transcription": "/ˈθifɾa/",
+        "definition": "Cada uno de los signos del cero al nueve.",
+        "example": "El número 2026 tiene cuatro cifras."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« cifra » is feminine (la cifra). Example: El número 2026 tiene cuatro cifras.",
+      "source": {
+        "entry": "es:cifra:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=cifra",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "numbers",
+        "general"
       ]
     },
     {
@@ -13834,15 +13924,15 @@
       "source": {
         "entry": "es:numero:noun",
         "repo": "COSYdictionary",
-        "path": "vocabulary/es/a1/general.json"
+        "path": "vocabulary/es/a1/numbers.json"
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=n%C3%BAmero",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
       },
       "tags": [
-        "general",
-        "abstract_concepts"
+        "numbers",
+        "general"
       ]
     },
     {
@@ -17435,6 +17525,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:resultado-1:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "resultado",
+        "transcription": "/resulˈtaðo/",
+        "definition": "Lo que sale al hacer una operación.",
+        "example": "El resultado de la suma es ocho."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« resultado » is masculine. Example: El resultado de la suma es ocho.",
+      "source": {
+        "entry": "es:resultado-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=resultado",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:rio:noun#gender",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -18627,6 +18762,51 @@
       "tags": [
         "housing",
         "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:suma:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "suma",
+        "transcription": "/ˈsuma/",
+        "definition": "El resultado de juntar varios números.",
+        "example": "La suma de dos y tres es cinco."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« suma » is feminine (la suma). Example: La suma de dos y tres es cinco.",
+      "source": {
+        "entry": "es:suma:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=suma",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
+      },
+      "tags": [
+        "numbers",
+        "general"
       ]
     },
     {

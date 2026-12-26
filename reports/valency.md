@@ -1,9 +1,9 @@
 # Valency audit
 
-Generated: 2026-12-25
+Generated: 2026-12-26
 
 Entries with `valency`: **6185**
-Entries with a complement-taking transitivity but no `valency`: **818** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **849** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -38,9 +38,9 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1506 |
-| A2 | 1489 |
-| B1 | 1039 |
+| A1 | 1508 |
+| A2 | 1488 |
+| B1 | 1038 |
 | B2 | 960 |
 | C1 | 650 |
 | C2 | 541 |
@@ -155,8 +155,17 @@ Invalid patterns or transitivity conflicts: **0**
 | `ba:heperteu:verb` | A1 | `verb` | `transitive` |
 | `ba:hoyou:verb` | A1 | `verb` | `transitive` |
 | `ba:oyrateu:verb` | A1 | `verb` | `transitive` |
+| `br:kontan-2:verb` | A1 | `verb` | `transitive` |
+| `br:ouzhpennan-2:verb` | A1 | `verb` | `transitive` |
+| `br:lamout:verb` | A1 | `verb` | `transitive` |
+| `cv:shutla-1:verb` | A1 | `verb` | `transitive` |
+| `cv:khush:verb` | A1 | `verb` | `transitive` |
+| `cv:katert:verb` | A1 | `verb` | `transitive` |
+| `cv:payla:verb` | A1 | `verb` | `transitive` |
 | `cv:tereslev-tuma:verb` | A1 | `verb` | `transitive` |
 | `cv:suylama:verb` | A1 | `verb` | `transitive` |
+| `de:addieren:verb` | A1 | `verb` | `transitive` |
+| `de:subtrahieren:verb` | A1 | `verb` | `transitive` |
 | `de:entschuldigen:verb` | A1 | `verb` | `transitive` |
 | `de:kennen:verb` | A1 | `verb` | `transitive` |
 | `de:achten:verb` | A1 | `verb` | `prepositional` |
@@ -259,6 +268,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `de:gruenden:verb` | C1 | `verb` | `transitive` |
 | `de:entkraeften:verb` | C1 | `verb` | `transitive` |
 | `de:verbreiten:verb` | C1 | `verb` | `transitive` |
+| `el:afairo:verb` | A1 | `verb` | `transitive` |
+| `el:prostheto-1:verb` | A1 | `verb` | `transitive` |
+| `el:metro-1:verb` | A1 | `verb` | `transitive` |
 | `el:afino:verb` | A1 | `verb` | `transitive` |
 | `el:chairomai:verb` | A1 | `verb` | `prepositional` |
 | `el:etoimazo:verb` | A1 | `verb` | `transitive` |
@@ -363,6 +375,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:promethevomai:verb` | C1 | `verb` | `transitive` |
 | `el:egkataleipo:verb` | C1 | `verb` | `transitive` |
 | `el:exorthologizo:verb` | C1 | `verb` | `transitive` |
+| `en:add-1:verb` | A1 | `verb` | `transitive` |
 | `en:apologize-to:verb` | A2 | `verb` | `prepositional` |
 | `en:awake:verb` | A2 | `verb` | `transitive` |
 | `en:belong-in:verb` | A2 | `verb` | `prepositional` |
@@ -502,6 +515,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `en:leave-someone-in-the-lurch:idiom` | C1 | `idiom` | `transitive` |
 | `en:have-a-whale-of-a-time:idiom` | C1 | `idiom` | `transitive` |
 | `en:keep-your-nose-to-the-grindstone:idiom` | C1 | `idiom` | `transitive` |
+| `es:sumar:verb` | A1 | `verb` | `transitive` |
+| `es:restar:verb` | A1 | `verb` | `transitive` |
+| `es:contar-1:verb` | A1 | `verb` | `transitive` |
 | `es:comprender:verb` | A1 | `verb` | `transitive` |
 | `es:detestar:verb` | A1 | `verb` | `transitive` |
 | `es:buscar:verb` | A1 | `verb` | `transitive` |
@@ -527,6 +543,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `es:rendir:verb` | C1 | `verb` | `transitive` |
 | `es:rebatir:verb` | C1 | `verb` | `transitive` |
 | `es:difundir:verb` | C1 | `verb` | `transitive` |
+| `fr:additionner:verb` | A1 | `verb` | `transitive` |
+| `fr:soustraire:verb` | A1 | `verb` | `transitive` |
 | `fr:avoir-besoin:verb` | A1 | `verb` | `prepositional` |
 | `fr:chauffer:verb` | A1 | `verb` | `transitive` |
 | `fr:embrasser:verb` | A1 | `verb` | `transitive` |
@@ -634,23 +652,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:s-opposer:verb` | B1 | `verb` | `prepositional` |
 | `fr:se-fier:verb` | B1 | `verb` | `prepositional` |
 | `fr:se-joindre:verb` | B1 | `verb` | `prepositional` |
-| `fr:s-adresser:verb` | B1 | `verb` | `prepositional` |
-| `fr:s-engager:verb` | B1 | `verb` | `prepositional` |
-| `fr:s-exposer:verb` | B1 | `verb` | `prepositional` |
-| `fr:s-informer:verb` | B1 | `verb` | `prepositional` |
-| `fr:s-amuser:verb` | B1 | `verb` | `prepositional` |
-| `fr:se-concentrer:verb` | B1 | `verb` | `prepositional` |
-| `fr:penser-de:verb` | B1 | `verb` | `prepositional` |
-| `fr:empecher:verb` | B1 | `verb` | `prepositional` |
-| `fr:sensibiliser:verb` | B1 | `verb` | `transitive` |
-| `fr:mobiliser:verb` | B1 | `verb` | `transitive` |
-| `fr:relancer:verb` | B1 | `verb` | `transitive` |
-| `fr:clarifier:verb` | B1 | `verb` | `transitive` |
-| `fr:preceder:verb` | B1 | `verb` | `transitive` |
-| `fr:contribuer:verb` | B1 | `verb` | `prepositional` |
-| `fr:aspirer:verb` | B2 | `verb` | `prepositional` |
-| `fr:combattre:verb` | B2 | `verb` | `transitive` |
-| `fr:compromettre:verb` | B2 | `verb` | `transitive` |
-| `fr:conquerir:verb` | B2 | `verb` | `transitive` |
-| … | | | 318 more |
+| … | | | 349 more |
 

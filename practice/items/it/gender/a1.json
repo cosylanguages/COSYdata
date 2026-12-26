@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "A1",
-  "count": 668,
+  "count": 672,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4003,6 +4003,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:calcolo:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "calcolo",
+        "transcription": "/ˈkalkolo/",
+        "definition": "L’operazione di fare i conti con i numeri.",
+        "example": "Il calcolo è giusto."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« calcolo » is masculine. Example: Il calcolo è giusto.",
+      "source": {
+        "entry": "it:calcolo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=calcolo",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:calendario:noun#gender",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -5925,6 +5970,51 @@
       },
       "tags": [
         "nature",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:cifra:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "cifra",
+        "transcription": "/ˈtʃifra/",
+        "definition": "Uno dei segni da zero a nove.",
+        "example": "Il numero 2026 ha quattro cifre."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« cifra » is feminine (la cifra). Example: Il numero 2026 ha quattro cifre.",
+      "source": {
+        "entry": "it:cifra:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=cifra",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "numbers",
         "general"
       ]
     },
@@ -17386,15 +17476,15 @@
       "source": {
         "entry": "it:numero:noun",
         "repo": "COSYdictionary",
-        "path": "vocabulary/it/a1/general.json"
+        "path": "vocabulary/it/a1/numbers.json"
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=numero",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
       },
       "tags": [
-        "general",
-        "common_things"
+        "numbers",
+        "general"
       ]
     },
     {
@@ -23047,6 +23137,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:risultato-1:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "risultato",
+        "transcription": "/risulˈtato/",
+        "definition": "Quello che esce da un’operazione.",
+        "example": "Il risultato della somma è otto."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« risultato » is masculine. Example: Il risultato della somma è otto.",
+      "source": {
+        "entry": "it:risultato-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=risultato",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:rubinetto:noun#gender",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -28406,6 +28541,51 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:totale:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "totale",
+        "transcription": "/toˈtale/",
+        "definition": "Somma complessiva di più quantità o elementi.",
+        "example": "Il totale della spesa è di venti euro."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« totale » is masculine. Example: Il totale della spesa è di venti euro.",
+      "source": {
+        "entry": "it:totale:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=totale",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
       ]
     },
     {
