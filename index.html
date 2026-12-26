@@ -29,14 +29,69 @@
   <link rel="stylesheet" href="./shared/vendor/css/daily-directory.css?v=20261202-3" />
   <link rel="stylesheet" href="./shared/home.css?v=20261210-4" />
   <link rel="stylesheet" href="./shared/handmade.css?v=20261210-4" />
+  <link rel="stylesheet" href="./shared/site-nav.css?v=20261226-1" />
 </head>
 <body>
 
-  <div class="dh-topbar">
-    <a class="dh-brand" href="./index.html" aria-label="COSYdictionary home">
-      <img class="dh-brand-mark" src="./images/cosylanguages-192.png" alt="" width="30" height="30" />
+  <nav id="cosy-nav" aria-label="Main navigation">
+    <a class="nav-logo" href="./index.html" aria-label="COSYdictionary home">
+      <img src="./images/cosylanguages-192.png" alt="" width="30" height="30" decoding="async" />
       <span>COSYdictionary</span>
     </a>
+    <ul class="nav-links">
+      <li><a href="./vocabulary/en/index.html">English</a></li>
+      <li><a href="./vocabulary/fr/index.html">Français</a></li>
+      <li><a href="./vocabulary/it/index.html">Italiano</a></li>
+      <li><a href="./vocabulary/el/index.html">Ελληνικά</a></li>
+      <li><a href="./vocabulary/ru/index.html">Русский</a></li>
+      <li class="cosy-nav-more-wrap">
+        <button type="button" class="cosy-nav-more-btn" aria-expanded="false" aria-haspopup="true" aria-controls="cosy-nav-more">
+          More
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+        </button>
+        <ul class="cosy-nav-more-dropdown" id="cosy-nav-more">
+          <li><a href="./vocabulary/de/index.html">Deutsch</a></li>
+          <li><a href="./vocabulary/es/index.html">Español</a></li>
+          <li><a href="./vocabulary/pt/index.html">Português</a></li>
+          <li><a href="./vocabulary/br/index.html">Brezhoneg</a></li>
+          <li><a href="./vocabulary/cv/index.html">Чӑваш чӗлхи</a></li>
+          <li><a href="./vocabulary/hy/index.html">Հայերեն</a></li>
+          <li><a href="./vocabulary/ka/index.html">ქართული</a></li>
+          <li><a href="./vocabulary/ba/index.html">Башҡорт теле</a></li>
+          <li><a href="./vocabulary/tt/index.html">Татар теле</a></li>
+        </ul>
+      </li>
+    </ul>
+    <div class="nav-right">
+      <a class="nav-cta" href="https://wa.me/330766784195?text=Hi!" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-6.2A8.5 8.5 0 1 1 21 11.5Z" /></svg>
+        Contact us
+      </a>
+      <button type="button" class="nav-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="cosy-mobile-menu">☰</button>
+    </div>
+  </nav>
+
+  <div id="cosy-mobile-menu" aria-label="Languages and contact">
+    <nav class="mm-nav">
+      <a href="./vocabulary/en/index.html">English</a>
+      <a href="./vocabulary/fr/index.html">Français</a>
+      <a href="./vocabulary/it/index.html">Italiano</a>
+      <a href="./vocabulary/el/index.html">Ελληνικά</a>
+      <a href="./vocabulary/ru/index.html">Русский</a>
+      <a href="./vocabulary/de/index.html">Deutsch</a>
+      <a href="./vocabulary/es/index.html">Español</a>
+      <a href="./vocabulary/pt/index.html">Português</a>
+      <a href="./vocabulary/br/index.html">Brezhoneg</a>
+      <a href="./vocabulary/cv/index.html">Чӑваш чӗлхи</a>
+      <a href="./vocabulary/hy/index.html">Հայերեն</a>
+      <a href="./vocabulary/ka/index.html">ქართული</a>
+      <a href="./vocabulary/ba/index.html">Башҡорт теле</a>
+      <a href="./vocabulary/tt/index.html">Татар теле</a>
+      <a class="nav-cta" href="https://wa.me/330766784195?text=Hi!" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-6.2A8.5 8.5 0 1 1 21 11.5Z" /></svg>
+        Contact us
+      </a>
+    </nav>
   </div>
 
   <header class="dh-hero" id="top">
@@ -203,6 +258,7 @@
 
     loadWordCounts();
   </script>
+  <script src="./shared/site-nav.js?v=20261226-1" defer></script>
   <script src="./shared/handmade.js?v=20261210-4" defer></script>
 </body>
 </html>

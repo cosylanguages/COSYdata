@@ -3,36 +3,8 @@
    and the brand signal (#0ABBB5 to #0CA2B0) is interactive (buttons, links, chips, focus rings).
    All colours come from the shared tokens; the ecosystem is light-only. */
 
-.dh-topbar,
 .dh-hero {
   --dh-accent: var(--cosy-signal-ink);
-}
-
-.dh-topbar {
-  max-width: 1248px;
-  margin: 0 auto;
-  padding: 0.75rem 1.5rem 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.dh-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  text-decoration: none;
-  color: var(--cosy-color-ink, #1c1917);
-  font-family: var(--cosy-font-serif, Georgia, serif);
-  font-weight: 700;
-  font-size: 1.2rem;
-}
-.dh-brand-mark {
-  display: block;
-  width: 1.9rem;
-  height: 1.9rem;
-  border-radius: 8px;
-  object-fit: cover;
 }
 
 .dh-btn:focus-visible,
@@ -142,7 +114,6 @@
   .dh-hero { padding: 1.5rem 1rem 2.25rem; }
   .dh-hero-inner { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .dh-hero-copy { padding-top: 0; }
-  .dh-topbar { padding: 0.6rem 1rem 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .dh-btn { transition: none; }
