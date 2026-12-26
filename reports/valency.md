@@ -3,7 +3,7 @@
 Generated: 2026-12-26
 
 Entries with `valency`: **6185**
-Entries with a complement-taking transitivity but no `valency`: **820** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **831** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -38,9 +38,9 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1506 |
-| A2 | 1489 |
-| B1 | 1039 |
+| A1 | 1508 |
+| A2 | 1488 |
+| B1 | 1038 |
 | B2 | 960 |
 | C1 | 650 |
 | C2 | 541 |
@@ -365,6 +365,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `el:promethevomai:verb` | C1 | `verb` | `transitive` |
 | `el:egkataleipo:verb` | C1 | `verb` | `transitive` |
 | `el:exorthologizo:verb` | C1 | `verb` | `transitive` |
+| `en:add-1:verb` | A1 | `verb` | `transitive` |
 | `en:apologize-to:verb` | A2 | `verb` | `prepositional` |
 | `en:awake:verb` | A2 | `verb` | `transitive` |
 | `en:belong-in:verb` | A2 | `verb` | `prepositional` |
@@ -504,6 +505,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `en:leave-someone-in-the-lurch:idiom` | C1 | `idiom` | `transitive` |
 | `en:have-a-whale-of-a-time:idiom` | C1 | `idiom` | `transitive` |
 | `en:keep-your-nose-to-the-grindstone:idiom` | C1 | `idiom` | `transitive` |
+| `es:sumar:verb` | A1 | `verb` | `transitive` |
+| `es:restar:verb` | A1 | `verb` | `transitive` |
+| `es:contar-1:verb` | A1 | `verb` | `transitive` |
 | `es:comprender:verb` | A1 | `verb` | `transitive` |
 | `es:detestar:verb` | A1 | `verb` | `transitive` |
 | `es:buscar:verb` | A1 | `verb` | `transitive` |
@@ -529,6 +533,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `es:rendir:verb` | C1 | `verb` | `transitive` |
 | `es:rebatir:verb` | C1 | `verb` | `transitive` |
 | `es:difundir:verb` | C1 | `verb` | `transitive` |
+| `fr:additionner:verb` | A1 | `verb` | `transitive` |
+| `fr:soustraire:verb` | A1 | `verb` | `transitive` |
 | `fr:avoir-besoin:verb` | A1 | `verb` | `prepositional` |
 | `fr:chauffer:verb` | A1 | `verb` | `transitive` |
 | `fr:embrasser:verb` | A1 | `verb` | `transitive` |
@@ -646,11 +652,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:empecher:verb` | B1 | `verb` | `prepositional` |
 | `fr:sensibiliser:verb` | B1 | `verb` | `transitive` |
 | `fr:mobiliser:verb` | B1 | `verb` | `transitive` |
-| `fr:relancer:verb` | B1 | `verb` | `transitive` |
-| `fr:clarifier:verb` | B1 | `verb` | `transitive` |
-| `fr:preceder:verb` | B1 | `verb` | `transitive` |
-| `fr:contribuer:verb` | B1 | `verb` | `prepositional` |
-| `fr:aspirer:verb` | B2 | `verb` | `prepositional` |
-| `fr:combattre:verb` | B2 | `verb` | `transitive` |
-| … | | | 320 more |
+| … | | | 331 more |
 

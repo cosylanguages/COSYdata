@@ -13,12 +13,12 @@ sub-theme aliasing the validator uses (`shared/metadata-aliases.json`).
 | `de` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 17: `plus` `minus` `geteilt durch` `gleich` `mal` `Ziffer` `Rechnung` `Summe` `addieren` `subtrahieren` `Zahl` `zählen` A1; `Nummer` `Prozent` `Hälfte` `Viertel` `Million` A2 |
 | `el` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | `μισός` A2 |
 | `en` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 37: `plus` `minus` `equal` `subtract` `digit` `divided by` `times` `add` `number` `total` `count` `answer` A1; the rest A2, `calculation` B1 |
-| `es` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | `docena` A2 |
-| `fr` | 10 | 10 | 80 | 9 | 1 | 12 (A1) | 22 entries, A2 except `nombre` A1, `milliard` `maximum` B2, `dizaine` B1 |
+| `es` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 14: mathematics at A1 (`más` `menos` `igual` `por` `dividido por` `número` `cifra` `cálculo` `resultado` `suma` `sumar` `restar` `contar`), `docena` A2 |
+| `fr` | 10 | 10 | 80 | 9 | 1 | 12 (A1) | 31: mathematics at A1 plus `milliard` `maximum` B2, `dizaine` B1 |
 | `hy` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | — |
-| `it` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | `prendere in prestito` A2 |
+| `it` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 13: mathematics at A1, `prendere in prestito` A2 |
 | `ka` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 14 entries, `ციფრი` `ნომერი` `ერთეული` A1, rest A2 |
-| `pt` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | — |
+| `pt` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 13: mathematics at A1 |
 | `ru` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | `половина` A2 |
 | `tt` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | `икәү` A1, `дистә` A2 |
 
