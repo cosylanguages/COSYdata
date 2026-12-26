@@ -23,14 +23,29 @@ words.
   grammar. Printable.
 - **Flashcards.** Word on the front, definition and example on the back. Grade
   yourself; the grade goes to the shared spaced-repetition store.
-- **Match.** Six word/meaning pairs against the clock. Records a session and the
-  fastest run for that language.
+- **Match.** Six pairs against the clock, in three flavours: word ↔ definition,
+  word ↔ emoji (an emoji or a drawn image — the page treats both as one visual
+  cue), and word ↔ opposite. Opposites use reciprocal antonym pairs from
+  `shared/data/vocabulary-relations.json`, fetched only when that flavour is
+  chosen; a word appears in at most one pair, and a set with too few pairs says
+  so instead of inventing one. Records a session and the fastest run for that
+  language.
 - **Practise a deck.** Language, level, theme, deck, then a mode. Themes with
   published sets (numbers) offer those; others are split by sub-theme.
 - **Learn.** Read the definition and choose the word. Grades the shared store.
 - **Write.** Read the definition and type the word, with on-screen buttons for
   special letters or the whole alphabet. Missed words return until answered.
   It records a session but does not grade the store.
+- **Spell.** Hear the word and type it; the meaning can be revealed as a hint.
+  Records a session but does not grade the store.
+- **Unscramble.** The definition, emoji and pronunciation are shown and the
+  word's letters are shuffled; put them in order, with a Listen hint. Records a
+  session but does not grade the store.
+- **Pronunciation.** A Listen button on flashcards and in Spell and Unscramble.
+  The page ranks the browser's installed voices so a Natural/Neural/Enhanced
+  voice is preferred over the default robotic one, and the learner can choose a
+  voice per language. There are no audio files and no server; a cloud or neural
+  engine can be swapped in behind the same `speak()` call later.
 - **Saved sets.** Kept in `localStorage` under `cosy_sets_v1`, on this device
   only. A link (`?lang=&words=`) carries up to 60 words for sharing.
 
@@ -65,6 +80,10 @@ stats.json                                 the language list and entry counts
 vocabulary/<lang>/search-index.json        the words, definitions, examples and grammar
 shared/data/study-sets/index.json          the categories and which languages publish them
 shared/data/study-sets/<lang>.json         the published sets and their entry ids
+shared/data/vocabulary-relations.json      reciprocal antonyms, fetched only for word ↔ opposite matching
+shared/emoji/openmoji/map.json             grapheme → OpenMoji hexcode, so emoji are drawn as SVG
+shared/emoji/openmoji/color/svg/*.svg      the pinned OpenMoji graphics (CC BY-SA 4.0)
+images/words/<name>.png                    project-owned drawings, used when an entry has an image
 ```
 
 `vocabulary/<lang>/search-index.json` is the same file the dictionary page
@@ -117,7 +136,7 @@ in [COSYtools Form Lab](https://cosylanguages.github.io/COSYtools/practice/) and
 
 ## Not in this version
 
-Typed production (`Write`), spelling from audio (`Spell`), the adaptive `Learn`
-round and the generated `Test` are the next phases; they need the
-`word.vocab.produce` facet added to the ownership table first. Until then this
-page only presents and grades recognition.
+Audio uses the browser's speech voices; there are no audio files and no cloud or
+neural engine. Speaking practice (`form.*`) stays in COSYtools and COSYpractice.
+There is no account and no server: sets and voice choices live in this browser.
+A generated `Test` mode is not included.

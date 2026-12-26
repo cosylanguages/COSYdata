@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Study Sets — pick words from the dictionary and drill them | COSYdictionary</title>
-  <meta name="description" content="Build a study set from the COSYdictionary entries: choose a language, narrow by level, theme and part of speech, tick the words you want or paste a list, then study them as a list, with flashcards or in a matching game. Progress is shared with the other COSY practice surfaces." />
+  <meta name="description" content="Build a study set from the COSYdictionary entries: choose a language, a level and a theme, pick a ready-made deck or your own words, then learn them with flashcards, a quiz, typing or a matching game. Progress is shared with the other COSY practice surfaces." />
   <link rel="canonical" href="https://cosylanguages.github.io/COSYdictionary/products/study-sets/" />
   <link rel="icon" href="favicon.png" type="image/png" sizes="192x192" />
 
   <meta property="og:title" content="Study Sets | COSYdictionary" />
-  <meta property="og:description" content="Pick a level, a theme or a handful of words, then study them as a list, with flashcards or in a matching game." />
+  <meta property="og:description" content="Choose a language, a level and a theme, pick a deck, then study it with flashcards, a quiz, typing or a matching game." />
   <meta property="og:url" content="https://cosylanguages.github.io/COSYdictionary/products/study-sets/" />
   <meta property="og:type" content="website" />
 
   <script src="../../shared/cosy-theme.js"></script>
   <link rel="stylesheet" href="../../shared/vendor/css/fonts.css" />
   <link rel="stylesheet" href="../../shared/vendor/tokens.css" />
-  <link rel="stylesheet" href="./study-sets.css?v=3" />
+  <link rel="stylesheet" href="./study-sets.css?v=7" />
 </head>
 <body>
 
@@ -27,140 +27,168 @@
 
   <main class="ss-main">
     <section class="ss-hero">
-      <p class="ss-eyebrow">Build a set from the words we already have</p>
+      <p class="ss-eyebrow">COSYdictionary · Practice</p>
       <h1 class="ss-title">Study sets</h1>
       <p class="ss-lede">
-        Every word here is a dictionary entry with its own definition, example and grammar. Narrow the
-        catalogue by level, theme or part of speech, tick the words you want — or paste a list — and
-        study them.
+        Pick a language, a level and a topic, then learn the words with flashcards, a quiz,
+        spelling, unscrambling or a matching game. Every word is a real dictionary entry with its own
+        definition and example.
       </p>
     </section>
+
+    <ol class="ss-steps" aria-label="How to use study sets">
+      <li><b>1</b><span>Choose a language, level and theme</span></li>
+      <li><b>2</b><span>Pick a deck, or all words</span></li>
+      <li><b>3</b><span>Study with cards, typing or a match</span></li>
+    </ol>
 
     <p class="ss-status" id="ss-status" role="status">Loading the catalogue…</p>
     <p class="ss-error" id="ss-error" role="alert" hidden></p>
 
     <section class="ss-quick" id="ss-quick" hidden aria-labelledby="ss-quick-title">
-      <h2 class="ss-colhead" id="ss-quick-title">Practise a deck</h2>
+      <div class="ss-quick-head">
+        <h2 class="ss-h2" id="ss-quick-title">Practise a deck</h2>
+        <p class="ss-quick-hint">Choose your filters, pick a deck, then a way to study.</p>
+      </div>
       <div class="ss-picks">
         <label class="ss-field"><span>Language</span><select id="ss-q-lang"></select></label>
         <label class="ss-field"><span>Level</span><select id="ss-q-level"></select></label>
         <label class="ss-field"><span>Theme</span><select id="ss-q-theme"></select></label>
         <label class="ss-field"><span>Deck</span><select id="ss-q-deck"></select></label>
       </div>
-      <div class="ss-toolbar" id="ss-q-modes">
-        <button type="button" class="ss-btn" data-quick="flash">Flashcards</button>
+      <p class="ss-modes-label">Study it</p>
+      <div class="ss-toolbar ss-quick-modes" id="ss-q-modes">
+        <button type="button" class="ss-btn is-primary" data-quick="flash">Flashcards</button>
         <button type="button" class="ss-btn" data-quick="learn">Learn</button>
         <button type="button" class="ss-btn" data-quick="write">Write</button>
+        <button type="button" class="ss-btn" data-quick="spell">Spell</button>
+        <button type="button" class="ss-btn" data-quick="unscramble">Unscramble</button>
         <button type="button" class="ss-btn" data-quick="match">Match</button>
         <button type="button" class="ss-btn" data-quick="browse">Word list</button>
+      </div>
+      <div class="ss-voice-row" id="ss-voice-row" hidden>
+        <label class="ss-voice-label" for="ss-voice">Pronunciation voice</label>
+        <select id="ss-voice"></select>
       </div>
     </section>
 
     <section class="ss-catalog" id="ss-catalog" hidden aria-labelledby="ss-catalog-title">
       <div class="ss-catalog-head">
-        <h2 class="ss-colhead" id="ss-catalog-title">Sets by category</h2>
+        <h2 class="ss-h2" id="ss-catalog-title">Ready-made decks</h2>
         <p class="ss-note" id="ss-catalog-note"></p>
       </div>
       <div id="ss-catalog-body"></div>
     </section>
 
-    <div class="ss-columns" id="ss-builder" hidden>
-      <section class="ss-col" aria-labelledby="ss-cat-title">
-        <h2 class="ss-colhead" id="ss-cat-title">Catalogue</h2>
+    <details class="ss-advanced" id="ss-advanced">
+      <summary class="ss-advanced-summary">
+        <span>Build or edit a custom set</span>
+        <small>Hand-pick words, paste a list, or save a set on this device.</small>
+      </summary>
+      <div class="ss-columns" id="ss-builder" hidden>
+        <section class="ss-col" aria-labelledby="ss-cat-title">
+          <h2 class="ss-colhead" id="ss-cat-title">Catalogue</h2>
 
-        <label class="ss-field">
-          <span>Language</span>
-          <select id="ss-lang"></select>
-        </label>
+          <label class="ss-field">
+            <span>Language</span>
+            <select id="ss-lang"></select>
+          </label>
 
-        <p class="ss-label" id="ss-levels-label">Level</p>
-        <div class="ss-levels" id="ss-levels" role="group" aria-labelledby="ss-levels-label"></div>
+          <p class="ss-label" id="ss-levels-label">Level</p>
+          <div class="ss-levels" id="ss-levels" role="group" aria-labelledby="ss-levels-label"></div>
 
-        <label class="ss-field">
-          <span>Theme</span>
-          <select id="ss-theme"></select>
-        </label>
+          <label class="ss-field">
+            <span>Theme</span>
+            <select id="ss-theme"></select>
+          </label>
 
-        <label class="ss-field">
-          <span>Sub-theme</span>
-          <select id="ss-sub"></select>
-        </label>
+          <label class="ss-field">
+            <span>Sub-theme</span>
+            <select id="ss-sub"></select>
+          </label>
 
-        <label class="ss-field">
-          <span>Part of speech</span>
-          <select id="ss-pos"></select>
-        </label>
+          <label class="ss-field">
+            <span>Part of speech</span>
+            <select id="ss-pos"></select>
+          </label>
 
-        <label class="ss-field">
-          <span>Search</span>
-          <input type="search" id="ss-search" placeholder="a word or part of a definition" autocomplete="off" />
-        </label>
+          <label class="ss-field">
+            <span>Search</span>
+            <input type="search" id="ss-search" placeholder="a word or part of a definition" autocomplete="off" />
+          </label>
 
-        <p class="ss-count"><b id="ss-count">0</b> <span>words match</span></p>
-        <p class="ss-note" id="ss-filter-note"></p>
-      </section>
+          <p class="ss-count"><b id="ss-count">0</b> <span>words match</span></p>
+          <p class="ss-note" id="ss-filter-note"></p>
+        </section>
 
-      <section class="ss-col" aria-labelledby="ss-words-title">
-        <div class="ss-colhead-row">
-          <h2 class="ss-colhead" id="ss-words-title">Words</h2>
-          <span class="ss-colhead-note" id="ss-words-note"></span>
-        </div>
-        <div class="ss-toolbar">
-          <button type="button" class="ss-btn" id="ss-add-all">Add all shown</button>
-          <button type="button" class="ss-btn" id="ss-clear">Clear set</button>
-        </div>
-        <div class="ss-list" id="ss-list"></div>
-      </section>
+        <section class="ss-col" aria-labelledby="ss-words-title">
+          <div class="ss-colhead-row">
+            <h2 class="ss-colhead" id="ss-words-title">Words</h2>
+            <span class="ss-colhead-note" id="ss-words-note"></span>
+          </div>
+          <div class="ss-toolbar">
+            <button type="button" class="ss-btn" id="ss-add-all">Add all shown</button>
+            <button type="button" class="ss-btn" id="ss-clear">Clear set</button>
+          </div>
+          <div class="ss-list" id="ss-list"></div>
+        </section>
 
-      <section class="ss-col" aria-labelledby="ss-set-title">
-        <div class="ss-colhead-row">
-          <h2 class="ss-colhead" id="ss-set-title">Your set</h2>
-          <span class="ss-colhead-note" id="ss-set-count">0 words</span>
-        </div>
+        <section class="ss-col" aria-labelledby="ss-set-title">
+          <div class="ss-colhead-row">
+            <h2 class="ss-colhead" id="ss-set-title">Your set</h2>
+            <span class="ss-colhead-note" id="ss-set-count">0 words</span>
+          </div>
 
-        <label class="ss-field">
-          <span>Name</span>
-          <input type="text" id="ss-name" placeholder="A1 numbers 0–9" autocomplete="off" />
-        </label>
+          <label class="ss-field">
+            <span>Name</span>
+            <input type="text" id="ss-name" placeholder="A1 numbers 0–9" autocomplete="off" />
+          </label>
 
-        <ol class="ss-chosen" id="ss-chosen"></ol>
+          <ol class="ss-chosen" id="ss-chosen"></ol>
 
-        <div class="ss-toolbar">
-          <button type="button" class="ss-btn" id="ss-save">Save set</button>
-          <button type="button" class="ss-btn" id="ss-share">Get link</button>
-        </div>
-        <p class="ss-note" id="ss-set-note" role="status"></p>
-        <p class="ss-note" id="ss-share-note" hidden></p>
-        <input type="text" id="ss-share-url" readonly hidden aria-label="Shareable link" />
+          <div class="ss-toolbar">
+            <button type="button" class="ss-btn" id="ss-save">Save set</button>
+            <button type="button" class="ss-btn" id="ss-share">Get link</button>
+          </div>
+          <p class="ss-note" id="ss-set-note" role="status"></p>
+          <p class="ss-note" id="ss-share-note" hidden></p>
+          <input type="text" id="ss-share-url" readonly hidden aria-label="Shareable link" />
 
-        <label class="ss-field">
-          <span>Paste a list</span>
-          <textarea id="ss-paste" rows="2" placeholder="null, eins, zwei, drei"></textarea>
-        </label>
-        <div class="ss-toolbar">
-          <button type="button" class="ss-btn" id="ss-import">Match pasted words</button>
-        </div>
-        <p class="ss-note" id="ss-import-note" role="status"></p>
+          <label class="ss-field">
+            <span>Paste a list</span>
+            <textarea id="ss-paste" rows="2" placeholder="null, eins, zwei, drei"></textarea>
+          </label>
+          <div class="ss-toolbar">
+            <button type="button" class="ss-btn" id="ss-import">Match pasted words</button>
+          </div>
+          <p class="ss-note" id="ss-import-note" role="status"></p>
 
-        <p class="ss-label">Study as</p>
-        <div class="ss-modes">
-          <button type="button" class="ss-mode" data-mode="browse">
-            <b>List</b><i>read them in a register</i>
-          </button>
-          <button type="button" class="ss-mode" data-mode="flash">
-            <b>Flashcards</b><i>flip, then grade yourself</i>
-          </button>
-          <button type="button" class="ss-mode" data-mode="match">
-            <b>Match</b><i>six pairs, against the clock</i>
-          </button>
-        </div>
+          <p class="ss-label">Study as</p>
+          <div class="ss-modes">
+            <button type="button" class="ss-mode" data-mode="browse">
+              <b>List</b><i>read them in a register</i>
+            </button>
+            <button type="button" class="ss-mode" data-mode="flash">
+              <b>Flashcards</b><i>flip, then grade yourself</i>
+            </button>
+            <button type="button" class="ss-mode" data-mode="match">
+              <b>Match</b><i>six pairs, against the clock</i>
+            </button>
+            <button type="button" class="ss-mode" data-mode="spell">
+              <b>Spell</b><i>hear the word, type it</i>
+            </button>
+            <button type="button" class="ss-mode" data-mode="unscramble">
+              <b>Unscramble</b><i>put the letters in order</i>
+            </button>
+          </div>
 
-        <div class="ss-sets">
-          <p class="ss-label">Saved on this device</p>
-          <ul class="ss-saved" id="ss-saved"></ul>
-        </div>
-      </section>
-    </div>
+          <div class="ss-sets">
+            <p class="ss-label">Saved on this device</p>
+            <ul class="ss-saved" id="ss-saved"></ul>
+          </div>
+        </section>
+      </div>
+    </details>
 
     <section class="ss-stage" id="ss-stage" hidden aria-labelledby="ss-stage-mode">
       <div class="ss-stagebar">
@@ -170,29 +198,38 @@
       <div id="ss-stage-body"></div>
     </section>
 
-    <section class="ss-about" aria-labelledby="ss-about-title">
-      <h2 class="ss-h2" id="ss-about-title">How this works</h2>
-      <p>
-        A set is a list of dictionary entry ids. The filters only help you reach the words; the set
-        itself is the list you ticked or pasted, so it survives dictionary edits and can be shared as a
-        link. Everything is read from <code>vocabulary/&lt;lang&gt;/search-index.json</code>: the word,
-        its definition and example for the level, its part of speech, transcription or transliteration,
-        emoji or drawing, and its grammar fields.
-      </p>
-      <p>
-        Flashcard grades are written to the shared <code>cosy_study_v1</code> store under
-        <code>&lt;entry id&gt;#vocab:recognize</code>, the same item id Word Lab and Practice Studio use,
-        so a word you find hard here is scheduled the same way there. Learn (multiple choice) grades the same way. Write (typing) and matching record a session without grading, and a matching game records
-        and its best time, because speed is not recall.
-      </p>
-      <p>
-        Sets live in this browser only. There is no account and no server: the link carries the words.
-        Ownership of the facets is unchanged — word knowledge belongs to COSYdictionary, forms to
-        <a href="https://cosylanguages.github.io/COSYtools/practice/">COSYtools</a> and skills to
-        <a href="https://cosylanguages.github.io/COSYpractice/">COSYpractice</a>; the contract is in
-        <a href="../../docs/practice.md">docs/practice.md</a>.
-      </p>
-    </section>
+    <details class="ss-about-details">
+      <summary>How this works</summary>
+      <section class="ss-about">
+        <p>
+          A set is a list of dictionary entry ids. The filters only help you reach the words; the set
+          itself is the list you ticked or pasted, so it survives dictionary edits and can be shared as a
+          link. Everything is read from <code>vocabulary/&lt;lang&gt;/search-index.json</code>: the word,
+          its definition and example for the level, its part of speech, transcription or transliteration,
+          emoji or drawing, and its grammar fields.
+        </p>
+        <p>
+          Flashcard grades are written to the shared <code>cosy_study_v1</code> store under
+          <code>&lt;entry id&gt;#vocab:recognize</code>, the same item id Word Lab and Practice Studio use,
+          so a word you find hard here is scheduled the same way there. Learn (multiple choice) grades the
+          same way. Write, Spell and Unscramble record a session without grading; Match records its best
+          time, because speed is not recall. Match has three flavours: word ↔ definition, word ↔ picture
+          (emoji or drawing) and word ↔ opposite. Opposites come only from pairs the dictionary records
+          both ways, so a one-sided claim never appears.
+        </p>
+        <p>
+          Audio uses the browser's speech voices. The voice picker prefers Natural, Neural or Enhanced
+          voices when the device offers them and remembers your choice for each language.
+        </p>
+        <p>
+          Sets live in this browser only. There is no account and no server: the link carries the words.
+          Ownership of the facets is unchanged — word knowledge belongs to COSYdictionary, forms to
+          <a href="https://cosylanguages.github.io/COSYtools/practice/">COSYtools</a> and skills to
+          <a href="https://cosylanguages.github.io/COSYpractice/">COSYpractice</a>; the contract is in
+          <a href="../../docs/practice.md">docs/practice.md</a>.
+        </p>
+      </section>
+    </details>
   </main>
 
   <footer class="ss-footer">
@@ -204,6 +241,6 @@
 
   <script src="../../shared/vendor/practice-kit/scheduler.js"></script>
   <script src="../../shared/vendor/practice-kit/store.js"></script>
-  <script src="./study-sets.js?v=5"></script>
+  <script src="./study-sets.js?v=7"></script>
 </body>
 </html>

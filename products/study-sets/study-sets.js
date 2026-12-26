@@ -15,6 +15,7 @@
   var LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   var SETS_KEY = 'cosy_sets_v1';
   var MATCH_PAIRS = 6;
+  var LISTEN_ICON = '<svg class="ss-listen-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var LIST_LIMIT = 300;
   var SHARE_LIMIT = 60;
   var LANG_NAMES = {
@@ -39,6 +40,12 @@
     store: null,
     flash: null,
     match: null,
+    spell: null,
+    unscramble: null,
+    relations: null,
+    relationsPromise: null,
+    openmoji: null,
+    openmojiPromise: null,
     catalogIndex: null,
     catalogPromise: null,
     loadToken: 0
@@ -57,13 +64,170 @@
       .replace(/'/g, '&#39;');
   }
 
-  function repoUrl(path) { return '../../' + path; }
+  function repoUrl(path) { return '../../' + String(path).replace(/^\//, ''); }
 
   function getJson(url) {
     return fetch(url, { credentials: 'same-origin' }).then(function (response) {
       if (!response.ok) throw new Error(url + ' answered ' + response.status);
       return response.json();
     });
+  }
+
+  /* ---------- speech ----------
+     The browser ships several voices per language and the default is often the
+     robotic "compact" one. We rank the installed voices so a "Natural"/"Neural"/
+     "Enhanced" voice wins when the device has one, and let the learner override
+     the pick. A cloud/neural engine can be swapped in behind speak() later
+     without touching the modes. */
+  var SPEECH_LOCALE = {
+    en: 'en-GB', de: 'de-DE', fr: 'fr-FR', es: 'es-ES', it: 'it-IT', pt: 'pt-PT',
+    ru: 'ru-RU', el: 'el-GR', ka: 'ka-GE', hy: 'hy-AM', ba: 'ba-RU', cv: 'cv-RU', tt: 'tt-RU', br: 'br-FR'
+  };
+  var VOICE_KEY = 'cosy_voice_v1';
+  var speech = { supported: typeof window !== 'undefined' && 'speechSynthesis' in window, voices: [], chosen: {} };
+
+  function loadVoiceChoice() {
+    try { var raw = window.localStorage.getItem(VOICE_KEY); if (raw) speech.chosen = JSON.parse(raw) || {}; } catch (error) { /* first run */ }
+  }
+  function saveVoiceChoice() {
+    try { window.localStorage.setItem(VOICE_KEY, JSON.stringify(speech.chosen)); } catch (error) { /* private mode */ }
+  }
+  function localeFor(code) { return SPEECH_LOCALE[code] || code; }
+
+  function voiceScore(voice, locale) {
+    var lang = String(voice.lang || '').replace('_', '-').toLowerCase();
+    var base = locale.split('-')[0].toLowerCase();
+    var score;
+    if (lang === locale.toLowerCase()) score = 100;
+    else if (lang.indexOf(base) === 0) score = 60;
+    else return -1;
+    var name = String(voice.name || '').toLowerCase();
+    if (/natural|neural|premium|enhanced|siri/.test(name)) score += 50;
+    if (/google/.test(name)) score += 30;
+    if (/microsoft/.test(name)) score += 22;
+    if (/compact|espeak|pico|robot/.test(name)) score -= 60;
+    score += voice.localService ? 4 : 12;
+    return score;
+  }
+
+  function voicesFor(code) {
+    var locale = localeFor(code);
+    return speech.voices.map(function (voice) { return { voice: voice, score: voiceScore(voice, locale) }; })
+      .filter(function (row) { return row.score >= 0; })
+      .sort(function (a, b) { return b.score - a.score; })
+      .map(function (row) { return row.voice; });
+  }
+
+  function pickVoice(code) {
+    var list = voicesFor(code);
+    var chosen = speech.chosen[code];
+    if (chosen) {
+      var hit = list.find(function (voice) { return voice.name === chosen; });
+      if (hit) return hit;
+    }
+    return list[0] || null;
+  }
+
+  function loadVoices() {
+    if (!speech.supported) return;
+    var list = window.speechSynthesis.getVoices() || [];
+    if (list.length) {
+      speech.voices = list;
+      refreshVoicePicker();
+    }
+  }
+
+  function speak(text) {
+    if (!speech.supported || !text) return false;
+    try {
+      window.speechSynthesis.cancel();
+      var utterance = new SpeechSynthesisUtterance(String(text));
+      var voice = pickVoice(state.lang);
+      if (voice) { utterance.voice = voice; utterance.lang = voice.lang; }
+      else { utterance.lang = localeFor(state.lang); }
+      utterance.rate = 0.92;
+      utterance.pitch = 1;
+      utterance.volume = 1;
+      window.speechSynthesis.speak(utterance);
+      return true;
+    } catch (error) { return false; }
+  }
+
+  /* ---------- visuals ----------
+     Emoji and drawn images are treated as one kind of cue: whichever the entry
+     carries, the engines show and match it the same way. Emoji are drawn with
+     the repository's pinned OpenMoji set, the same renderer the dictionary pages
+     use, so they do not depend on the device's emoji font. Swapping emoji for a
+     drawn image later does not change any mode. */
+  /* An entry's drawing is repo-relative; visualHtml adds the page prefix. */
+  function visualOf(entry) {
+    if (!entry) return null;
+    if (entry.image) return { type: 'img', value: entry.image };
+    if (entry.emoji) return { type: 'emoji', value: entry.emoji };
+    return null;
+  }
+
+  function loadOpenMoji() {
+    if (state.openmoji) return Promise.resolve(state.openmoji);
+    if (state.openmojiPromise) return state.openmojiPromise;
+    state.openmojiPromise = getJson(repoUrl('shared/emoji/openmoji/map.json')).then(function (data) {
+      state.openmoji = (data && data.map) || {};
+      return state.openmoji;
+    }).catch(function () {
+      state.openmoji = {};
+      return state.openmoji;
+    });
+    return state.openmojiPromise;
+  }
+
+  function splitEmoji(value) {
+    if (typeof Intl !== 'undefined' && typeof Intl.Segmenter === 'function') {
+      return Array.from(new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(value), function (part) { return part.segment; });
+    }
+    return Array.from(value);
+  }
+
+  function emojiHtml(value, className) {
+    var map = state.openmoji || {};
+    var parts = splitEmoji(value).map(function (grapheme) {
+      var hexcode = map[grapheme] || map[grapheme.replace(/\uFE0F/g, '')];
+      if (hexcode) {
+        var img = document.createElement('img');
+        img.className = 'ss-emoji';
+        img.alt = '';
+        img.setAttribute('aria-hidden', 'true');
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        img.src = repoUrl('shared/emoji/openmoji/color/svg/' + encodeURIComponent(hexcode) + '.svg');
+        return img.outerHTML;
+      }
+      return '<span class="ss-emoji ss-emoji-native" aria-hidden="true">' + escapeHtml(grapheme) + '</span>';
+    });
+    return '<span class="ss-emoji-group' + (className ? ' ' + className : '') + '">' + parts.join('') + '</span>';
+  }
+
+  function visualHtml(entry, className) {
+    var visual = visualOf(entry);
+    if (!visual) return '';
+    if (visual.type === 'img') {
+      var img = document.createElement('img');
+      img.className = className;
+      img.alt = '';
+      img.src = /^(?:https?:)?\/\//.test(visual.value) ? visual.value : repoUrl(visual.value);
+      return img.outerHTML;
+    }
+    return emojiHtml(visual.value, className);
+  }
+
+  /* ---------- antonyms (loaded only when needed) ---------- */
+  function loadRelations() {
+    if (state.relations) return Promise.resolve(state.relations);
+    if (state.relationsPromise) return state.relationsPromise;
+    state.relationsPromise = getJson(repoUrl('shared/data/vocabulary-relations.json')).then(function (data) {
+      state.relations = (data.langs && data.langs[state.lang]) || {};
+      return state.relations;
+    });
+    return state.relationsPromise;
   }
 
   function fail(message) {
@@ -270,6 +434,8 @@
         hide($('ss-status'));
         show($('ss-builder'));
         state.decks = null;
+        state.relations = null;
+        state.relationsPromise = null;
         hide($('ss-stage'));
         show($('ss-quick'));
         render();
@@ -313,7 +479,7 @@
     if (themes.indexOf(state.theme) < 0) state.theme = '';
     $('ss-theme').innerHTML = '<option value="">All themes</option>' + themes.map(function (theme) {
       var selected = theme === state.theme ? ' selected' : '';
-      return '<option value="' + escapeHtml(theme) + '"' + selected + '>' + escapeHtml(theme.replace(/_/g, ' ')) + '</option>';
+      return '<option value="' + escapeHtml(theme) + '"' + selected + '>' + escapeHtml(themeName(theme)) + '</option>';
     }).join('');
 
     var subs = uniqueSorted(levelsInUse
@@ -322,7 +488,7 @@
     if (subs.indexOf(state.sub) < 0) state.sub = '';
     $('ss-sub').innerHTML = '<option value="">All sub-themes</option>' + subs.map(function (sub) {
       var selected = sub === state.sub ? ' selected' : '';
-      return '<option value="' + escapeHtml(sub) + '"' + selected + '>' + escapeHtml(sub.replace(/_/g, ' ')) + '</option>';
+      return '<option value="' + escapeHtml(sub) + '"' + selected + '>' + escapeHtml(subName(sub)) + '</option>';
     }).join('');
 
     var forms = uniqueSorted(levelsInUse.map(function (entry) { return entry.pos; }));
@@ -336,8 +502,8 @@
     $('ss-count').textContent = state.filtered.length;
         $('ss-filter-note').textContent = [
       Array.from(state.levels).sort(function (a, b) { return levelRank(a) - levelRank(b); }).join(' ') || 'no level',
-      state.theme ? state.theme.replace(/_/g, ' ') : 'all themes',
-      state.sub ? state.sub.replace(/_/g, ' ') : 'all sub-themes',
+      state.theme ? themeName(state.theme) : 'all themes',
+      state.sub ? subName(state.sub) : 'all sub-themes',
       state.pos ? state.pos.replace(/_/g, ' ') : 'all parts of speech'
     ].join(' · ');
     $('ss-words-note').textContent = state.filtered.length > LIST_LIMIT
@@ -456,7 +622,7 @@
         escapeHtml(LANG_NAMES[state.lang] || state.lang) + ' yet. Build your own below.</p>';
       return;
     }
-    note.textContent = 'A category is a group of vocabulary; a set is a slice of it. Load one, then study it.';
+    note.textContent = 'Tap a deck to load it, then study it.';
     body.innerHTML = data.categories.map(function (category) {
       var sets = category.sets || [];
       return '<div class="ss-category">' +
@@ -492,6 +658,8 @@
     render();
     note('Loaded “' + set.label + '”: ' + ids.length + (ids.length === 1 ? ' word' : ' words') +
       (missing ? ' (' + missing + ' not in this language)' : '') + '.');
+    var advanced = $('ss-advanced');
+    if (advanced) advanced.open = true;
     $('ss-builder').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
@@ -556,7 +724,7 @@
         (entry.ex ? '<div class="ss-card-ex">' + escapeHtml(entry.ex) + '</div>' : '') +
         '<div class="ss-gram">' + escapeHtml(grammarLine(entry)) + '</div>';
     } else {
-      face = (entry.emoji ? '<div class="ss-glyph">' + escapeHtml(entry.emoji) + '</div>' : '') +
+      face = (visualOf(entry) ? '<div class="ss-glyph">' + visualHtml(entry, 'ss-glyph-emoji') + '</div>' : '') +
         '<div class="ss-head">' + escapeHtml(entry.word) + '</div>' +
         (entry.tr ? '<div class="ss-ipa">' + escapeHtml(entry.tr) + '</div>' : '') +
         '<div class="ss-gram">' + escapeHtml(grammarLine(entry)) + '</div>';
@@ -631,34 +799,131 @@
     $('ss-to-list').addEventListener('click', startList);
   }
 
-  function matchPairs(entries) {
+  function matchTabs(active) {
+    var tabs = [['def', 'Word ↔ Definition'], ['emoji', 'Word ↔ Emoji'], ['opp', 'Word ↔ Opposite']];
+    return '<div class="ss-match-tabs" id="ss-match-tabs">' + tabs.map(function (tab) {
+      return '<button type="button" class="ss-tab' + (tab[0] === active ? ' is-active' : '') + '" data-mt="' + tab[0] + '">' + tab[1] + '</button>';
+    }).join('') + '</div>';
+  }
+
+  function bindMatchTabs() {
+    var tabs = $('ss-match-tabs');
+    if (!tabs) return;
+    tabs.addEventListener('click', function (event) {
+      var button = event.target.closest('.ss-tab');
+      if (button) startMatch(button.dataset.mt);
+    });
+  }
+
+  /* Each pair builder returns tiles; a match is two tiles with the same `group`
+     and a different `side`. */
+  function defTiles(entries) {
     var seen = {};
-    var pairs = [];
+    var picked = [];
     entries.forEach(function (entry) {
       if (!entry.def || seen[entry.def]) return;
       seen[entry.def] = true;
-      pairs.push(entry);
+      picked.push(entry);
     });
-    return shuffle(pairs).slice(0, MATCH_PAIRS);
+    var tiles = [];
+    shuffle(picked).slice(0, MATCH_PAIRS).forEach(function (entry) {
+      tiles.push({ group: entry.id, side: 'word', text: entry.word });
+      tiles.push({ group: entry.id, side: 'def', text: entry.def });
+    });
+    return tiles;
   }
 
-  function startMatch() {
+  function emojiTiles(entries) {
+    var seen = {};
+    var picked = [];
+    entries.forEach(function (entry) {
+      var visual = visualOf(entry);
+      if (!visual) return;
+      var key = visual.type + ':' + visual.value;
+      if (seen[key]) return;
+      seen[key] = true;
+      picked.push(entry);
+    });
+    var tiles = [];
+    shuffle(picked).slice(0, MATCH_PAIRS).forEach(function (entry) {
+      tiles.push({ group: entry.id, side: 'word', text: entry.word });
+      tiles.push({ group: entry.id, side: 'visual', entry: entry });
+    });
+    return tiles;
+  }
+
+  var FUNCTION_POS = { article: 1, determiner: 1, preposition: 1, conjunction: 1, pronoun: 1, particle: 1, auxiliary: 1, interjection: 1 };
+
+  /* Opposite pairs only: both words must list each other (reciprocal), both must
+     be in the set, neither may be a function word, and a word is used at most
+     once so a tile is never ambiguous when a word has several valid opposites. */
+  function oppositePairs(entries) {
+    var rel = state.relations || {};
+    var byWord = {};
+    entries.forEach(function (entry) { byWord[answerKey(entry.word)] = entry; });
+    var used = {};
+    var pairs = [];
+    entries.forEach(function (entry) {
+      if (FUNCTION_POS[entry.pos] || used[entry.id]) return;
+      var antonyms = (rel[entry.word] && rel[entry.word].antonyms) || [];
+      for (var i = 0; i < antonyms.length; i += 1) {
+        var other = byWord[answerKey(antonyms[i])];
+        if (!other || other.id === entry.id || used[other.id]) continue;
+        if (FUNCTION_POS[other.pos]) continue;
+        var back = (rel[antonyms[i]] && rel[antonyms[i]].antonyms) || [];
+        if (back.map(answerKey).indexOf(answerKey(entry.word)) < 0) continue;
+        used[entry.id] = true;
+        used[other.id] = true;
+        pairs.push([entry, other]);
+        break;
+      }
+    });
+    return pairs;
+  }
+
+  function oppTiles(entries) {
+    var tiles = [];
+    shuffle(oppositePairs(entries)).slice(0, MATCH_PAIRS).forEach(function (pair, index) {
+      var group = 'opp:' + index;
+      tiles.push({ group: group, side: 'a', text: pair[0].word });
+      tiles.push({ group: group, side: 'b', text: pair[1].word });
+    });
+    return tiles;
+  }
+
+  function matchEmptyMessage(type) {
+    if (type === 'emoji') return 'This set has too few emoji to match. Try a theme with pictures, like animals or food.';
+    if (type === 'opp') return 'This set has too few opposite pairs. Opposites are common in adjectives and verbs, rare in numbers.';
+    return 'A matching game needs at least two words with different definitions.';
+  }
+
+  function startMatch(type) {
+    type = type || (state.match && state.match.type) || 'def';
     var entries = state.chosen.map(byId).filter(Boolean);
-    var pairs = matchPairs(entries);
-    if (pairs.length < 2) {
+    if (type === 'opp' && !state.relations) {
       $('ss-stage-mode').textContent = 'Match';
       $('ss-stage-progress').textContent = '';
-      $('ss-stage-body').innerHTML = '<p class="ss-empty">A matching game needs at least two words with different definitions.</p>';
+      $('ss-stage-body').innerHTML = matchTabs(type) + '<p class="ss-empty">Loading opposites…</p>';
+      bindMatchTabs();
+      openStage();
+      loadRelations().then(function () { beginMatch(entries, type); }).catch(function () { beginMatch(entries, type); });
+      return;
+    }
+    beginMatch(entries, type);
+  }
+
+  function beginMatch(entries, type) {
+    var tiles = type === 'emoji' ? emojiTiles(entries) : type === 'opp' ? oppTiles(entries) : defTiles(entries);
+    var total = tiles.length / 2;
+    $('ss-stage-mode').textContent = 'Match';
+    if (total < 2) {
+      $('ss-stage-progress').textContent = '';
+      $('ss-stage-body').innerHTML = matchTabs(type) + '<p class="ss-empty">' + matchEmptyMessage(type) + '</p>';
+      bindMatchTabs();
       openStage();
       return;
     }
-    var tiles = [];
-    pairs.forEach(function (entry) {
-      tiles.push({ id: entry.id, kind: 'word', text: entry.word });
-      tiles.push({ id: entry.id, kind: 'def', text: entry.def });
-    });
-    state.match = { tiles: shuffle(tiles), selected: null, matched: 0, total: pairs.length, startedAt: Date.now(), done: false };
-    $('ss-stage-mode').textContent = 'Match';
+    state.match = { type: type, tiles: shuffle(tiles), selected: null, matched: 0, total: total, startedAt: Date.now(), done: false };
     drawMatch();
     openStage();
   }
@@ -666,14 +931,19 @@
   function drawMatch() {
     var match = state.match;
     $('ss-stage-progress').textContent = match.matched + ' / ' + match.total + ' pairs';
-    $('ss-stage-body').innerHTML =
+    var note = match.type === 'emoji' ? 'Tap a word, then its emoji.'
+      : match.type === 'opp' ? 'Tap a word, then its opposite.'
+      : 'Tap a word, then its meaning.';
+    $('ss-stage-body').innerHTML = matchTabs(match.type) +
       '<div class="ss-match" id="ss-match">' + match.tiles.map(function (tile, index) {
         var classes = 'ss-tile';
         if (match.selected === index) classes += ' is-selected';
         if (tile.done) classes += ' is-done';
-        return '<button type="button" class="' + classes + '" data-index="' + index + '">' + escapeHtml(tile.text) + '</button>';
+        var inner = tile.entry ? visualHtml(tile.entry, 'ss-tile-emoji') : escapeHtml(tile.text);
+        return '<button type="button" class="' + classes + '" data-index="' + index + '" data-group="' + escapeHtml(String(tile.group)) + '">' + inner + '</button>';
       }).join('') + '</div>' +
-      '<p class="ss-status" style="text-align:center" id="ss-match-note">Tap a word, then its meaning.</p>';
+      '<p class="ss-status" style="text-align:center" id="ss-match-note">' + note + '</p>';
+    bindMatchTabs();
 
     $('ss-match').addEventListener('click', function (event) {
       var button = event.target.closest('.ss-tile');
@@ -702,7 +972,7 @@
     var first = match.tiles[match.selected];
     var buttons = $('ss-match').querySelectorAll('.ss-tile');
     var previous = buttons[match.selected];
-    if (first.id === tile.id && first.kind !== tile.kind) {
+    if (first.group === tile.group && first.side !== tile.side) {
       first.done = true;
       tile.done = true;
       match.selected = null;
@@ -715,7 +985,7 @@
     if (previous) previous.classList.remove('is-selected');
     buttons[index].classList.add('is-wrong');
     match.selected = null;
-    window.setTimeout(drawMatch, 420);
+    window.setTimeout(function () { if ($('ss-match')) drawMatch(); }, 420);
   }
 
   function finishMatch() {
@@ -745,6 +1015,166 @@
     $('ss-to-flash').addEventListener('click', startFlash);
   }
 
+  /* ---------- spell (hear the word, type it) ---------- */
+
+  function startSpell() {
+    var entries = state.chosen.map(byId).filter(Boolean);
+    if (!entries.length) return;
+    state.spell = { queue: shuffle(entries), correct: 0, total: entries.length, startedAt: Date.now() };
+    $('ss-stage-mode').textContent = 'Spell';
+    drawSpell();
+    openStage();
+  }
+
+  function drawSpell() {
+    var spell = state.spell;
+    var entry = spell.queue[0];
+    if (!entry) return finishSpell();
+    $('ss-stage-progress').textContent = 'left: ' + spell.queue.length;
+    $('ss-stage-body').innerHTML =
+      '<div class="ss-spell">' +
+      '<p class="ss-spell-prompt">Listen or reveal the meaning, then type the word.</p>' +
+      '<div class="ss-actions"><button type="button" class="ss-btn is-primary" id="ss-listen">' + LISTEN_ICON + 'Listen</button>' +
+      '<button type="button" class="ss-btn" id="ss-reveal">Show meaning</button></div>' +
+      '<p class="ss-hint" id="ss-spell-hint"></p>' +
+      '<div class="ss-write"><input id="ss-answer" type="text" lang="' + state.lang + '" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type the word" />' +
+      '<button type="button" class="ss-btn is-primary" id="ss-check">Check</button></div>' +
+      '<p class="ss-feedback" id="ss-feedback" role="status"></p>' +
+      '<div class="ss-actions" id="ss-next"></div>' +
+      '</div>';
+
+    speak(entry.word);
+    $('ss-listen').addEventListener('click', function () { speak(entry.word); });
+    $('ss-reveal').addEventListener('click', function () {
+      $('ss-spell-hint').textContent = entry.def + (entry.tr ? ' · ' + entry.tr : '');
+    });
+
+    var done = false;
+    function judge(given) {
+      if (done || !String(given).trim()) return;
+      done = true;
+      var right = answerKey(given) === answerKey(entry.word);
+      var accent = !right && plainKey(given) === plainKey(entry.word);
+      spell.queue.shift();
+      if (right) spell.correct += 1;
+      else spell.queue.push(entry);
+      $('ss-feedback').textContent = right ? 'Correct: ' + entry.word
+        : accent ? 'Check the accents: ' + entry.word
+        : 'The answer is ' + entry.word;
+      $('ss-check').disabled = true;
+      $('ss-answer').disabled = true;
+      $('ss-next').innerHTML = '<button type="button" class="ss-btn is-primary">' + (spell.queue.length ? 'Next' : 'See result') + '</button>';
+      $('ss-next').firstChild.addEventListener('click', drawSpell);
+      $('ss-next').firstChild.focus();
+    }
+    $('ss-check').addEventListener('click', function () { judge($('ss-answer').value); });
+    $('ss-answer').addEventListener('keydown', function (event) {
+      if (event.key === 'Enter' && !event.isComposing) { event.preventDefault(); judge($('ss-answer').value); }
+    });
+    $('ss-answer').focus();
+  }
+
+  function finishSpell() {
+    var spell = state.spell;
+    if (state.store) {
+      state.store.recordSession({ kind: 'spell', startedAt: spell.startedAt, durationMs: Date.now() - spell.startedAt,
+        total: spell.total, correct: spell.correct, meta: { lang: state.lang, mode: 'spell' } });
+    }
+    $('ss-stage-progress').textContent = 'finished';
+    $('ss-stage-body').innerHTML = '<p class="ss-card-def ss-clue">Correct: ' + spell.correct + ' / ' + spell.total + '</p>' +
+      '<div class="ss-actions"><button type="button" class="ss-btn is-primary" id="ss-redo">Play again</button></div>';
+    $('ss-redo').addEventListener('click', startSpell);
+  }
+
+  /* ---------- unscramble (order the letters, with a listen hint) ---------- */
+
+  function startUnscramble() {
+    var entries = state.chosen.map(byId).filter(function (entry) {
+      return entry && Array.from(entry.word).filter(function (c) { return /\p{L}/u.test(c); }).length >= 2;
+    });
+    if (!entries.length) return;
+    state.unscramble = { queue: shuffle(entries), correct: 0, total: entries.length, startedAt: Date.now(), currentId: null, answer: [], tiles: [], letters: [] };
+    $('ss-stage-mode').textContent = 'Unscramble';
+    drawUnscramble();
+    openStage();
+  }
+
+  function drawUnscramble() {
+    var game = state.unscramble;
+    var entry = game.queue[0];
+    if (!entry) return finishUnscramble();
+    if (game.currentId !== entry.id) {
+      game.currentId = entry.id;
+      game.letters = Array.from(entry.word).filter(function (c) { return /\p{L}/u.test(c); });
+      game.tiles = shuffle(game.letters.map(function (c) { return { c: c }; }));
+      game.answer = [];
+      speak(entry.word);
+    }
+    $('ss-stage-progress').textContent = 'left: ' + game.queue.length;
+    var answer = game.answer.map(function (i) { return game.tiles[i].c; }).join('');
+    var blanks = '';
+    for (var i = answer.length; i < game.letters.length; i += 1) blanks += '<span class="ss-blank"></span>';
+    $('ss-stage-body').innerHTML =
+      '<div class="ss-unscramble">' +
+      '<p class="ss-card-def ss-clue">' + escapeHtml(defClue(entry)) + '</p>' +
+      (visualOf(entry) ? '<div class="ss-glyph">' + visualHtml(entry, 'ss-glyph-emoji') + '</div>' : '') +
+      (entry.tr ? '<p class="ss-ipa">' + escapeHtml(entry.tr) + '</p>' : '') +
+      '<div class="ss-actions"><button type="button" class="ss-btn is-primary" id="ss-listen">' + LISTEN_ICON + 'Listen</button>' +
+      '<button type="button" class="ss-btn" id="ss-back">Backspace</button>' +
+      '<button type="button" class="ss-btn" id="ss-clear">Clear</button></div>' +
+      '<p class="ss-slots" id="ss-slots"><span class="ss-slot-answer">' + escapeHtml(answer) + '</span>' + blanks + '</p>' +
+      '<div class="ss-letter-tiles" id="ss-letter-tiles">' + game.tiles.map(function (tile, index) {
+        var used = game.answer.indexOf(index) >= 0;
+        return '<button type="button" class="ss-letter-tile' + (used ? ' is-used' : '') + '" data-tile="' + index + '"' + (used ? ' disabled' : '') + '>' + escapeHtml(tile.c) + '</button>';
+      }).join('') + '</div>' +
+      '<div class="ss-actions"><button type="button" class="ss-btn is-primary" id="ss-check">Check</button></div>' +
+      '<p class="ss-feedback" id="ss-feedback" role="status"></p>' +
+      '<div class="ss-actions" id="ss-next"></div>' +
+      '</div>';
+
+    $('ss-listen').addEventListener('click', function () { speak(entry.word); });
+    $('ss-back').addEventListener('click', function () {
+      if (game.answer.length) { game.answer.pop(); drawUnscramble(); }
+    });
+    $('ss-clear').addEventListener('click', function () { game.answer = []; drawUnscramble(); });
+    $('ss-letter-tiles').addEventListener('click', function (event) {
+      var button = event.target.closest('.ss-letter-tile');
+      if (!button || button.disabled) return;
+      game.answer.push(Number(button.dataset.tile));
+      drawUnscramble();
+    });
+
+    var done = false;
+    function judge() {
+      if (done) return;
+      done = true;
+      var given = game.answer.map(function (i) { return game.tiles[i].c; }).join('');
+      var right = answerKey(given) === answerKey(game.letters.join(''));
+      game.queue.shift();
+      if (right) game.correct += 1;
+      else game.queue.push(entry);
+      $('ss-feedback').textContent = (right ? 'Correct: ' : 'The answer is ') + entry.word;
+      $('ss-check').disabled = true;
+      Array.prototype.forEach.call(document.querySelectorAll('#ss-letter-tiles .ss-letter-tile, #ss-back, #ss-clear'), function (node) { node.disabled = true; });
+      $('ss-next').innerHTML = '<button type="button" class="ss-btn is-primary">' + (game.queue.length ? 'Next' : 'See result') + '</button>';
+      $('ss-next').firstChild.addEventListener('click', function () { game.currentId = null; drawUnscramble(); });
+      $('ss-next').firstChild.focus();
+    }
+    $('ss-check').addEventListener('click', judge);
+  }
+
+  function finishUnscramble() {
+    var game = state.unscramble;
+    if (state.store) {
+      state.store.recordSession({ kind: 'unscramble', startedAt: game.startedAt, durationMs: Date.now() - game.startedAt,
+        total: game.total, correct: game.correct, meta: { lang: state.lang, mode: 'unscramble' } });
+    }
+    $('ss-stage-progress').textContent = 'finished';
+    $('ss-stage-body').innerHTML = '<p class="ss-card-def ss-clue">Correct: ' + game.correct + ' / ' + game.total + '</p>' +
+      '<div class="ss-actions"><button type="button" class="ss-btn is-primary" id="ss-redo">Play again</button></div>';
+    $('ss-redo').addEventListener('click', startUnscramble);
+  }
+
   /* ---------- quick practice: language → level → theme → deck ---------- */
 
   var quick = { level: '', theme: '', deck: '' };
@@ -753,9 +1183,9 @@
      reviewed row fall back to English. */
   var SET_NAMES = { 'numbers:math': 'math', 'numbers:all': 'allNumbers', 'numbers:large': 'large',
     'numbers:ordinal': 'ordinals', 'numbers:quantities': 'quantities' };
-  var UI_KEYS = 'title lang level theme deck flash learn write match browse all math allNumbers left finished check next correct accents answer first redo turn again good large ordinals quantities'.split(' ');
+  var UI_KEYS = 'title lang level theme deck flash learn write match browse all math allNumbers left finished check next correct accents answer first redo turn again good large ordinals quantities spell unscramble'.split(' ');
   var UI = {
-    en: 'Practise a deck|Language|Level|Theme|Deck|Flashcards|Learn|Write|Match|Word list|All words|Mathematics|All numbers|left|finished|Check|Next|Correct:|Check the accents:|The answer is|right first time:|Practise again|Turn over|Again|Good|Large numbers|Ordinal numbers|Quantities',
+    en: 'Practise a deck|Language|Level|Theme|Deck|Flashcards|Learn|Write|Match|Word list|All words|Mathematics|All numbers|left|finished|Check|Next|Correct:|Check the accents:|The answer is|right first time:|Practise again|Turn over|Again|Good|Large numbers|Ordinal numbers|Quantities|Spell|Unscramble',
     fr: 'S’entraîner|Langue|Niveau|Thème|Série|Cartes|Apprendre|Écrire|Associer|Liste de mots|Tous les mots|Mathématiques|Tous les nombres|à faire|terminé|Vérifier|Suivant|Bravo :|Attention aux accents :|La réponse est|réussis du premier coup :|Recommencer|Retourner|À revoir|Je sais|Grands nombres|Nombres ordinaux|Quantités',
     es: 'Practicar|Idioma|Nivel|Tema|Mazo|Tarjetas|Aprender|Escribir|Relacionar|Lista de palabras|Todas las palabras|Matemáticas|Todos los números|pendientes|terminado|Comprobar|Siguiente|Correcto:|Revisa las tildes:|La respuesta es|aciertos a la primera:|Practicar otra vez|Dar la vuelta|Repetir|Bien|Números grandes|Números ordinales|Cantidades',
     it: 'Esercitati|Lingua|Livello|Tema|Mazzo|Schede|Impara|Scrivi|Abbina|Elenco di parole|Tutte le parole|Matematica|Tutti i numeri|da fare|finito|Controlla|Avanti|Giusto:|Controlla gli accenti:|La risposta è|giuste al primo tentativo:|Ricomincia|Gira|Ripeti|Bene|Numeri grandi|Numeri ordinali|Quantità',
@@ -766,17 +1196,21 @@
   };
 
   function t(key) {
-    return (UI[state.lang] || UI.en).split('|')[UI_KEYS.indexOf(key)];
+    var index = UI_KEYS.indexOf(key);
+    var value = (UI[state.lang] || UI.en).split('|')[index];
+    if (value == null || value === '') value = UI.en.split('|')[index];
+    return value;
   }
 
   /* Theme names come from the dictionary pages' own translations. */
   var labels = null;
   import('../../shared/dictionary-ui.js').then(function (module) {
     labels = module;
-    if (state.entries.length) renderQuick();
+    if (state.entries.length) { render(); renderQuick(); }
   }).catch(function () { /* raw theme keys still work */ });
 
   function themeName(value) { return labels ? labels.formatThemeLabel(value, state.lang) : pretty(value); }
+
   function subName(value) { return labels ? labels.formatSubThemeLabel(value, state.lang) : pretty(value); }
 
   function pretty(value) { return value.replace(/_/g, ' '); }
@@ -813,6 +1247,20 @@
     }));
   }
 
+  function refreshVoicePicker() {
+    var row = $('ss-voice-row');
+    if (!row) return;
+    if (!speech.supported || !state.lang) { row.hidden = true; return; }
+    var list = voicesFor(state.lang);
+    if (!list.length) { row.hidden = true; return; }
+    row.hidden = false;
+    var chosen = speech.chosen[state.lang] || '';
+    $('ss-voice').innerHTML = '<option value="">Auto (best available)</option>' + list.map(function (voice) {
+      return '<option value="' + escapeHtml(voice.name) + '"' + (voice.name === chosen ? ' selected' : '') + '>' +
+        escapeHtml(voice.name + ' · ' + voice.lang) + '</option>';
+    }).join('');
+  }
+
   function renderQuick() {
     var shown = UI[state.lang] ? state.lang : 'en';
     $('ss-quick').lang = shown;
@@ -832,6 +1280,7 @@
     var decks = quickDecks(atLevel.filter(function (e) { return e.theme === quick.theme; }));
     quick.deck = fillSelect('ss-q-deck', decks, quick.deck);
     quick.ids = (decks.find(function (d) { return d.value === quick.deck; }) || { ids: [] }).ids;
+    refreshVoicePicker();
   }
 
   function startQuick(mode) {
@@ -840,15 +1289,19 @@
     state.loadedSet = null;
     render();
     ({ flash: startFlash, learn: function () { startDrill('learn'); }, write: function () { startDrill('write'); },
-      match: startMatch, browse: startList })[mode]();
+      spell: startSpell, unscramble: startUnscramble, match: function () { startMatch('def'); }, browse: startList })[mode]();
   }
 
   /* ---------- learn (choose) and write (type) ---------- */
 
-  function clueFor(entry) {
+  function defClue(entry) {
     var safe = entry.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    var clue = entry.def.replace(new RegExp('(^|[^\\p{L}])' + safe + '(?![\\p{L}])', 'giu'), '$1___');
-    return (entry.emoji ? entry.emoji + ' ' : '') + clue;
+    return entry.def.replace(new RegExp('(^|[^\\p{L}])' + safe + '(?![\\p{L}])', 'giu'), '$1___');
+  }
+
+  function clueFor(entry) {
+    var visual = visualOf(entry);
+    return (visual && visual.type === 'emoji' ? visual.value + ' ' : '') + defClue(entry);
   }
 
   function answerKey(value) {
@@ -1089,6 +1542,12 @@
       var button = event.target.closest('button');
       if (button) startQuick(button.dataset.quick);
     });
+    if ($('ss-voice')) $('ss-voice').addEventListener('change', function (event) {
+      speech.chosen[state.lang] = event.target.value;
+      saveVoiceChoice();
+      var sample = state.chosen.length ? byId(state.chosen[0]) : (quick.ids.length ? byId(quick.ids[0]) : null);
+      if (sample) speak(sample.word);
+    });
 
     $('ss-lang').addEventListener('change', function (event) {
       state.chosen = [];
@@ -1177,7 +1636,9 @@
         var mode = button.dataset.mode;
         if (mode === 'browse') startList();
         else if (mode === 'flash') startFlash();
-        else startMatch();
+        else if (mode === 'spell') startSpell();
+        else if (mode === 'unscramble') startUnscramble();
+        else startMatch('def');
       });
     });
   }
@@ -1190,6 +1651,13 @@
     state.sets = readSets();
     renderSets();
     bind();
+    loadVoiceChoice();
+    loadOpenMoji();
+    if (speech.supported) {
+      loadVoices();
+      window.speechSynthesis.onvoiceschanged = loadVoices;
+      window.setTimeout(loadVoices, 250);
+    }
 
     getJson(repoUrl('stats.json'))
       .then(function (stats) {
