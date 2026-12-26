@@ -269,7 +269,11 @@
         state.levels = new Set(levels.length ? [levels[0]] : []);
         hide($('ss-status'));
         show($('ss-builder'));
+        state.decks = null;
+        hide($('ss-stage'));
+        show($('ss-quick'));
         render();
+        renderQuick();
         loadCatalogSets(code);
         if (typeof done === 'function') done();
       })
@@ -431,7 +435,9 @@
         }
         return getJson(repoUrl('shared/data/study-sets/' + category.languages[code].file)).then(function (data) {
           if (token !== state.loadToken) return;
+          state.decks = data;
           renderCatalog(data);
+          renderQuick();
         });
       })
       .catch(function () {
@@ -739,6 +745,183 @@
     $('ss-to-flash').addEventListener('click', startFlash);
   }
 
+  /* ---------- quick practice: language → level → theme → deck ---------- */
+
+  var quick = { level: '', theme: '', deck: '' };
+
+  function pretty(value) { return value.replace(/_/g, ' '); }
+
+  function fillSelect(id, options, wanted) {
+    var node = $(id);
+    node.innerHTML = options.map(function (o) {
+      return '<option value="' + escapeHtml(o.value) + '">' + escapeHtml(o.label) + '</option>';
+    }).join('');
+    var found = options.some(function (o) { return o.value === wanted; });
+    node.value = found ? wanted : (options[0] ? options[0].value : '');
+    return node.value;
+  }
+
+  function quickDecks(pool) {
+    var all = { value: 'all', label: 'All words (' + pool.length + ')', ids: pool.map(function (e) { return e.id; }) };
+    var curated = [];
+    ((state.decks && state.decks.categories) || []).forEach(function (category) {
+      var first = category.sets[0] && byId(category.sets[0].ids[0]);
+      if (!first || first.theme !== quick.theme) return;
+      category.sets.forEach(function (set) {
+        var ids = set.ids.filter(function (id) { var e = byId(id); return e && e.level === quick.level; });
+        if (ids.length) curated.push({ value: set.id, label: set.label + ' (' + ids.length + ')', ids: ids });
+      });
+    });
+    if (curated.length) return [all].concat(curated);
+    return [all].concat(uniqueSorted(pool.map(function (e) { return e.sub; })).map(function (name) {
+      var ids = pool.filter(function (e) { return e.sub === name; }).map(function (e) { return e.id; });
+      return { value: 'sub:' + name, label: pretty(name) + ' (' + ids.length + ')', ids: ids };
+    }));
+  }
+
+  function renderQuick() {
+    $('ss-q-lang').innerHTML = $('ss-lang').innerHTML;
+    $('ss-q-lang').value = state.lang;
+    quick.level = fillSelect('ss-q-level', (state.levelChoices || []).map(function (l) {
+      return { value: l, label: l };
+    }), quick.level);
+    var atLevel = state.entries.filter(function (e) { return e.level === quick.level; });
+    quick.theme = fillSelect('ss-q-theme', uniqueSorted(atLevel.map(function (e) { return e.theme; })).map(function (t) {
+      return { value: t, label: pretty(t) };
+    }), quick.theme);
+    var decks = quickDecks(atLevel.filter(function (e) { return e.theme === quick.theme; }));
+    quick.deck = fillSelect('ss-q-deck', decks, quick.deck);
+    quick.ids = (decks.find(function (d) { return d.value === quick.deck; }) || { ids: [] }).ids;
+  }
+
+  function startQuick(mode) {
+    if (!quick.ids.length) return;
+    state.chosen = quick.ids.slice();
+    state.loadedSet = null;
+    render();
+    ({ flash: startFlash, learn: function () { startDrill('learn'); }, write: function () { startDrill('write'); },
+      match: startMatch, browse: startList })[mode]();
+  }
+
+  /* ---------- learn (choose) and write (type) ---------- */
+
+  function clueFor(entry) {
+    var safe = entry.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    var clue = entry.def.replace(new RegExp('(^|[^\\p{L}])' + safe + '(?![\\p{L}])', 'giu'), '$1___');
+    return (entry.emoji ? entry.emoji + ' ' : '') + clue;
+  }
+
+  function answerKey(value) {
+    return String(value).normalize('NFC').toLocaleLowerCase(state.lang).replace(/[’ʼ]/g, "'").replace(/\s+/g, ' ').trim();
+  }
+
+  /* Letters a learner may lack on their keyboard, read from the words themselves:
+     the whole alphabet for non-Latin scripts, only the special letters otherwise. */
+  function extraLetters() {
+    var counts = {};
+    state.entries.forEach(function (entry) {
+      Array.from(entry.word.normalize('NFC').toLocaleLowerCase(state.lang)).forEach(function (c) {
+        if (/\p{L}/u.test(c) && !/[a-z]/.test(c)) counts[c] = (counts[c] || 0) + 1;
+      });
+    });
+    return Object.keys(counts).filter(function (c) { return counts[c] >= 5; })
+      .sort(function (a, b) { return a.localeCompare(b, state.lang); });
+  }
+
+  function startDrill(mode) {
+    var entries = state.chosen.map(byId).filter(function (e) { return e && e.def; });
+    if (!entries.length) return;
+    state.drill = { mode: mode, all: entries, queue: shuffle(entries), total: entries.length, first: 0, missed: {}, startedAt: Date.now() };
+    $('ss-stage-mode').textContent = mode === 'learn' ? 'Learn' : 'Write';
+    drawDrill();
+    openStage();
+  }
+
+  function drawDrill() {
+    var drill = state.drill;
+    var entry = drill.queue[0];
+    var body = $('ss-stage-body');
+    if (!entry) return finishDrill();
+    $('ss-stage-progress').textContent = drill.queue.length + ' left';
+    var answer;
+    if (drill.mode === 'learn') {
+      var others = shuffle(drill.all).concat(shuffle(state.entries.filter(function (e) {
+        return e.level === entry.level && e.theme === entry.theme;
+      })));
+      var words = [entry.word];
+      others.forEach(function (e) {
+        if (words.length < 4 && e.def !== entry.def && words.indexOf(e.word) < 0) words.push(e.word);
+      });
+      answer = '<div class="ss-choices">' + shuffle(words).map(function (w) {
+        return '<button type="button" class="ss-btn" data-word="' + escapeHtml(w) + '">' + escapeHtml(w) + '</button>';
+      }).join('') + '</div>';
+    } else {
+      answer = '<div class="ss-write"><input id="ss-answer" type="text" lang="' + state.lang + '" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Your answer" />' +
+        '<button type="button" class="ss-btn is-primary" id="ss-check">Check</button></div>' +
+        '<div class="ss-keys" id="ss-keys">' + extraLetters().map(function (c) {
+          return '<button type="button" class="ss-key">' + escapeHtml(c) + '</button>';
+        }).join('') + '</div>';
+    }
+    body.innerHTML = '<p class="ss-card-def ss-clue">' + escapeHtml(clueFor(entry)) + '</p>' + answer +
+      '<p class="ss-feedback" id="ss-feedback" role="status"></p><div class="ss-actions" id="ss-next"></div>';
+
+    var done = false;
+    function judge(given) {
+      if (done || !answerKey(given)) return;
+      done = true;
+      /* two correct spellings share a definition (pt dezenove / dezanove) */
+      var right = drill.all.some(function (e) { return e.def === entry.def && answerKey(e.word) === answerKey(given); });
+      drill.queue.shift();
+      if (right) {
+        if (!drill.missed[entry.id]) drill.first += 1;
+      } else {
+        drill.missed[entry.id] = true;
+        drill.queue.push(entry);
+      }
+      /* only recognition is graded: recall has no facet in the shared store yet */
+      if (drill.mode === 'learn' && state.store) {
+        state.store.grade({ id: entry.id + '#vocab:recognize', lang: state.lang, level: entry.level, kind: 'vocabulary', theme: entry.theme }, right ? 'good' : 'again');
+      }
+      var accent = !right && plainKey(given) === plainKey(entry.word);
+      $('ss-feedback').textContent = right ? 'Correct: ' + entry.word : (accent ? 'Check the accents: ' : 'The answer is ') + entry.word;
+      Array.prototype.forEach.call(body.querySelectorAll('.ss-choices button, #ss-check, #ss-answer, .ss-key'), function (n) { n.disabled = true; });
+      $('ss-next').innerHTML = '<button type="button" class="ss-btn is-primary">Next</button>';
+      $('ss-next').firstChild.addEventListener('click', drawDrill);
+      $('ss-next').firstChild.focus();
+    }
+
+    if (drill.mode === 'learn') {
+      body.querySelector('.ss-choices').addEventListener('click', function (event) {
+        if (event.target.dataset.word) judge(event.target.dataset.word);
+      });
+    } else {
+      $('ss-check').addEventListener('click', function () { judge($('ss-answer').value); });
+      $('ss-answer').addEventListener('keydown', function (event) {
+        if (event.key === 'Enter' && !event.isComposing) { event.preventDefault(); judge($('ss-answer').value); }
+      });
+      $('ss-keys').addEventListener('click', function (event) {
+        var key = event.target.closest('.ss-key');
+        var field = $('ss-answer');
+        if (!key || field.disabled) return;
+        field.setRangeText(key.textContent, field.selectionStart, field.selectionEnd, 'end');
+        field.focus();
+      });
+      $('ss-answer').focus();
+    }
+  }
+
+  function finishDrill() {
+    var drill = state.drill;
+    if (state.store) {
+      state.store.recordSession({ kind: drill.mode, startedAt: drill.startedAt, durationMs: Date.now() - drill.startedAt,
+        total: drill.total, correct: drill.first, meta: { lang: state.lang, mode: drill.mode } });
+    }
+    $('ss-stage-progress').textContent = 'finished';
+    $('ss-stage-body').innerHTML = '<p class="ss-card-def ss-clue">' + drill.first + ' of ' + drill.total + ' right first time.</p>' +
+      '<div class="ss-actions"><button type="button" class="ss-btn is-primary" id="ss-redo">Practise again</button></div>';
+    $('ss-redo').addEventListener('click', function () { startDrill(drill.mode); });
+  }
+
   /* ---------- import and share ---------- */
 
   function importPasted() {
@@ -852,6 +1035,21 @@
   }
 
   function bind() {
+    $('ss-q-lang').addEventListener('change', function (event) {
+      $('ss-lang').value = event.target.value;
+      $('ss-lang').dispatchEvent(new Event('change'));
+    });
+    ['level', 'theme', 'deck'].forEach(function (key) {
+      $('ss-q-' + key).addEventListener('change', function (event) {
+        quick[key] = event.target.value;
+        renderQuick();
+      });
+    });
+    $('ss-q-modes').addEventListener('click', function (event) {
+      var button = event.target.closest('button');
+      if (button) startQuick(button.dataset.quick);
+    });
+
     $('ss-lang').addEventListener('change', function (event) {
       state.chosen = [];
       state.loadedSet = null;

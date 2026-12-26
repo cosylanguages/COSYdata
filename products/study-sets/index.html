@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="../../shared/vendor/css/fonts.css" />
   <link rel="stylesheet" href="../../shared/vendor/tokens.css" />
   <link rel="stylesheet" href="../../shared/vendor/css/ecosystem-strip.css" />
-  <link rel="stylesheet" href="./study-sets.css" />
+  <link rel="stylesheet" href="./study-sets.css?v=3" />
 </head>
 <body>
   <div data-ecosystem-strip data-self="data"></div>
@@ -40,6 +40,23 @@
 
     <p class="ss-status" id="ss-status" role="status">Loading the catalogue…</p>
     <p class="ss-error" id="ss-error" role="alert" hidden></p>
+
+    <section class="ss-quick" id="ss-quick" hidden aria-labelledby="ss-quick-title">
+      <h2 class="ss-colhead" id="ss-quick-title">Practise a deck</h2>
+      <div class="ss-picks">
+        <label class="ss-field"><span>Language</span><select id="ss-q-lang"></select></label>
+        <label class="ss-field"><span>Level</span><select id="ss-q-level"></select></label>
+        <label class="ss-field"><span>Theme</span><select id="ss-q-theme"></select></label>
+        <label class="ss-field"><span>Deck</span><select id="ss-q-deck"></select></label>
+      </div>
+      <div class="ss-toolbar" id="ss-q-modes">
+        <button type="button" class="ss-btn" data-quick="flash">Flashcards</button>
+        <button type="button" class="ss-btn" data-quick="learn">Learn</button>
+        <button type="button" class="ss-btn" data-quick="write">Write</button>
+        <button type="button" class="ss-btn" data-quick="match">Match</button>
+        <button type="button" class="ss-btn" data-quick="browse">Word list</button>
+      </div>
+    </section>
 
     <section class="ss-catalog" id="ss-catalog" hidden aria-labelledby="ss-catalog-title">
       <div class="ss-catalog-head">
@@ -167,8 +184,8 @@
       <p>
         Flashcard grades are written to the shared <code>cosy_study_v1</code> store under
         <code>&lt;entry id&gt;#vocab:recognize</code>, the same item id Word Lab and Practice Studio use,
-        so a word you find hard here is scheduled the same way there. A matching game records a session
-        and its best time; it does not grade the scheduler, because speed is not recall.
+        so a word you find hard here is scheduled the same way there. Learn (multiple choice) grades the same way. Write (typing) and matching record a session without grading, and a matching game records
+        and its best time, because speed is not recall.
       </p>
       <p>
         Sets live in this browser only. There is no account and no server: the link carries the words.
@@ -189,7 +206,7 @@
 
   <script src="../../shared/vendor/practice-kit/scheduler.js"></script>
   <script src="../../shared/vendor/practice-kit/store.js"></script>
-  <script src="./study-sets.js?v=1"></script>
+  <script src="./study-sets.js?v=3"></script>
   <script src="../../shared/vendor/js/ecosystem-strip.js" defer></script>
 </body>
 </html>

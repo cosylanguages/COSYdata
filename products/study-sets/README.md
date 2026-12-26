@@ -24,6 +24,12 @@ words.
   yourself; the grade goes to the shared spaced-repetition store.
 - **Match.** Six word/meaning pairs against the clock. Records a session and the
   fastest run for that language.
+- **Practise a deck.** Language, level, theme, deck, then a mode. Themes with
+  published sets (numbers) offer those; others are split by sub-theme.
+- **Learn.** Read the definition and choose the word. Grades the shared store.
+- **Write.** Read the definition and type the word, with on-screen buttons for
+  special letters or the whole alphabet. Missed words return until answered.
+  It records a session but does not grade the store.
 - **Saved sets.** Kept in `localStorage` under `cosy_sets_v1`, on this device
   only. A link (`?lang=&words=`) carries up to 60 words for sharing.
 
@@ -36,7 +42,7 @@ the entry's own fields.
 | --- | --- |
 | `index.html` | Markup only. Empty containers, no words. |
 | `study-sets.css` | Layout and accents. Colour, spacing and type come from tokens. |
-| `study-sets.js` | Loads the catalogue, runs the builder and the three modes. |
+| `study-sets.js` | Loads the catalogue, runs the builder and the study modes. |
 | `README.md` | This file. |
 
 ## What it needs
