@@ -25,7 +25,8 @@
     'word.article.definite': { label: 'Definite article', kind: 'grammar', theme: 'article.definite' },
     'word.article.indefinite': { label: 'Indefinite article', kind: 'grammar', theme: 'article.indefinite' },
     'word.article.partitive': { label: 'Partitive article', kind: 'grammar', theme: 'article.partitive' },
-    'word.vocab.recognize': { label: 'Vocabulary', kind: 'vocab', theme: 'vocab.recognize' }
+    'word.vocab.recognize': { label: 'Vocabulary', kind: 'vocab', theme: 'vocab.recognize' },
+    'word.vocab.recall': { label: 'Recall', kind: 'vocab', theme: 'vocab.recall' }
   };
 
   var state = {
@@ -86,6 +87,15 @@
     return list;
   }
 
+  function isTyping(item) {
+    return item.format === 'type' || item.format === 'blank';
+  }
+
+  function answerKey(value) {
+    return String(value).normalize('NFC').toLocaleLowerCase(state.lang)
+      .replace(/[’ʼ]/g, "'").replace(/\s+/g, ' ').trim();
+  }
+
   function setMeta(stimulus) {
     var meta = $('wl-meta');
     meta.replaceChildren();
@@ -113,6 +123,33 @@
     var options = $('wl-options');
     options.replaceChildren();
     options.classList.toggle('is-long', state.facet === 'word.vocab.recognize');
+    options.classList.toggle('is-type', isTyping(item));
+    if (isTyping(item)) {
+      var input = document.createElement('input');
+      input.type = 'text';
+      input.id = 'wl-answer';
+      input.className = 'wl-answer';
+      input.autocomplete = 'off';
+      input.autocapitalize = 'off';
+      input.spellcheck = false;
+      input.lang = item.lang;
+      input.placeholder = 'Type the word';
+      input.setAttribute('aria-label', 'Type the word');
+      var check = document.createElement('button');
+      check.type = 'button';
+      check.id = 'wl-check';
+      check.className = 'wl-btn';
+      check.textContent = 'Check';
+      check.addEventListener('click', function () { answer(input.value); });
+      input.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter' && !event.isComposing) {
+          event.preventDefault();
+          answer(input.value);
+        }
+      });
+      options.append(input, check);
+      return;
+    }
     item.options.forEach(function (option) {
       var button = document.createElement('button');
       button.type = 'button';
@@ -142,6 +179,7 @@
     updateScore();
 
     $('wl-instruction').textContent = item.prompt || 'Choose the answer';
+    $('wl-question').classList.toggle('is-clue', isTyping(item));
     $('wl-question').textContent = item.stimulus.text;
     setMeta(item.stimulus);
     setOptions(item);
@@ -163,17 +201,23 @@
     if (!toolLink.hidden) toolLink.href = item.links.tool;
 
     if (focus) {
-      var first = $('wl-options').querySelector('button');
-      if (first) first.focus();
+      var target = $('wl-options').querySelector('input, button');
+      if (target) target.focus();
     }
   }
 
   function answer(value) {
     if (state.answered) return;
+    var item = state.queue[state.position];
+    var typing = isTyping(item);
+    if (typing && !String(value || '').trim()) {
+      var empty = $('wl-answer');
+      if (empty) empty.focus();
+      return;
+    }
     state.answered = true;
 
-    var item = state.queue[state.position];
-    var isCorrect = value === item.answer;
+    var isCorrect = typing ? answerKey(value) === answerKey(item.answer) : value === item.answer;
     if (isCorrect) state.correct += 1;
 
     var card = state.cards.find(function (candidate) { return candidate.id === item.id; });
@@ -188,6 +232,16 @@
       if (button.dataset.value === item.answer) button.classList.add('is-correct');
       else if (button.dataset.value === value) button.classList.add('is-wrong');
     });
+
+    if (typing) {
+      var typed = $('wl-answer');
+      if (typed) {
+        typed.disabled = true;
+        typed.classList.add(isCorrect ? 'is-correct' : 'is-wrong');
+      }
+      var check = $('wl-check');
+      if (check) check.disabled = true;
+    }
 
     var feedback = $('wl-feedback');
     feedback.className = 'wl-feedback ' + (isCorrect ? 'is-correct' : 'is-wrong');
@@ -429,7 +483,7 @@
     var index = Number(event.key) - 1;
     if (!Number.isInteger(index) || index < 0) return;
     var item = state.queue[state.position];
-    if (item && item.options[index]) {
+    if (item && item.options && item.options[index]) {
       event.preventDefault();
       answer(item.options[index].value);
     }

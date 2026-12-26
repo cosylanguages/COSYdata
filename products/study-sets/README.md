@@ -139,10 +139,10 @@ and its decks have one "all" entry.
 
 Flashcard and Learn grades are written to COSYpractice's study store under
 `<entry id>#vocab:recognize`. Write and In context use `<entry id>#vocab:recall`,
-the planned recall facet. Keeping the two cards separate means a word is not
-called learned just because its meaning was recognised once. The deck counts
-**learned** only when the recognition and recall cards are both in a mastered
-box.
+the recall facet published by Word Lab. Keeping the two cards separate means a
+word is not called learned just because its meaning was recognised once. The
+deck counts **learned** only when the recognition and recall cards are both in a
+mastered box.
 
 Flashcards offer Again / Hard / Good / Easy with the next interval on each
 button. The **Study** action takes due words first, then up to five new words,

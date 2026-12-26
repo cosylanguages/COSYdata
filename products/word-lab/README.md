@@ -1,14 +1,14 @@
 # Word Lab
 
-Practice what this repository knows. Vocabulary recognition runs for A1–A2 in all 14 languages.
-Number and plural run for every language; gender runs for French, Italian, Spanish, Portuguese,
-German, Russian, Greek and Breton. French also has definite/indefinite/partitive articles and
-adjective agreement. Each question uses a word from `vocabulary/<lang>/`, a short answer, and an
-explanation taken from the entry itself. Gender answers
-come from the entry's `gender` field; number and plural answers come from `countability` and
-`plural_form`; article answers come from `gender` and the article rules; agreement answers come from
-the entry's four adjective forms; vocabulary answers come from the entry's definition. None is a
-guess.
+Practice what this repository knows. Vocabulary recognition and recall run for A1–A2 in all 14
+languages. Number and plural run for every language; gender runs for French, Italian, Spanish,
+Portuguese, German, Russian, Greek and Breton. French also has definite/indefinite/partitive articles
+and adjective agreement. Each question uses a word from `vocabulary/<lang>/`, a short answer, and an
+explanation taken from the entry itself. Gender answers come from the entry's `gender` field; number
+and plural answers come from `countability` and `plural_form`; article answers come from `gender` and
+the article rules; agreement answers come from the entry's four adjective forms; vocabulary
+recognition answers come from the entry's definition; recall answers are the entry's headword. None
+is a guess.
 
 ## Files
 
@@ -47,6 +47,8 @@ practice/items/fr/article.partitive/index.json     partitive article levels and 
 practice/items/fr/article.partitive/<level>.json   partitive article shards (a1..c2)
 practice/items/<lang>/vocab.recognize/index.json   vocabulary levels and counts
 practice/items/<lang>/vocab.recognize/<level>.json vocabulary shards (a1..a2)
+practice/items/<lang>/vocab.recall/index.json      recall levels and counts
+practice/items/<lang>/vocab.recall/<level>.json    recall shards (a1..a2)
 ```
 
 Paths are relative, so the folder works at this depth. To move it deeper, move the `../../`
@@ -57,16 +59,18 @@ prefix of the shared and practice paths with it. Open `?lang=<code>` to preselec
 
 1. Read `practice/manifest.json` to find the selected facet (`word.gender`, `word.number`,
    `word.plural`, `word.agreement`, `word.article.definite`, `word.article.indefinite`,
-   `word.article.partitive` or `word.vocab.recognize`) for the selected language.
+   `word.article.partitive`, `word.vocab.recognize` or `word.vocab.recall`) for the selected
+   language.
 2. Read that deck's `index.json` to populate the level selector.
-3. Fetch one level shard. Every item carries the entry id, the prompt, the options, the answer,
-   the explanation and the source path.
+3. Fetch one level shard. Every item carries the entry id, the prompt, the answer, the explanation
+   and the source path. Choice items also carry their options; recall items carry a definition and
+   a `type` answer.
 4. Ask up to ten questions. Due items come first, then new ones; when neither is left, the set is
    filled from the level at random.
 5. Grade each answer `good` or `again` into COSYpractice's study store. The store key is
    `cosy_study_v1` and the item id is the vocabulary entry id plus `#gender`, `#number`, `#plural`,
-   `#agreement:fs`/`#agreement:ms`, `#article:<kind>` or `#vocab:recognize`, so Practice Studio
-   schedules the same word the same way.
+   `#agreement:fs`/`#agreement:ms`, `#article:<kind>`, `#vocab:recognize` or `#vocab:recall`, so
+   Practice Studio and Study Sets schedule the same word the same way.
 
 ## Editing
 
@@ -88,7 +92,8 @@ npm run test:products      # this folder still honours the product contract
 
 ## Ownership
 
-`word.gender`, `word.number`, `word.plural`, `word.article.*`, `word.agreement` and
-`word.vocab.recognize` belong to COSYdictionary. Conjugation, verb + preposition, phrasal verbs,
+`word.gender`, `word.number`, `word.plural`, `word.article.*`, `word.agreement`,
+`word.vocab.recognize` and `word.vocab.recall` belong to COSYdictionary. Conjugation, verb +
+preposition, phrasal verbs,
 declension and collocations belong to COSYtools; speaking, writing and mixed review belong to
 COSYpractice. The full contract is in [`docs/practice.md`](../../docs/practice.md).

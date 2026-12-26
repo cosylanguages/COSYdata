@@ -56,7 +56,9 @@ test('every item is the entry it claims to be', () => {
         for (const item of feed.items) {
           const entry = entries.get(item.source.entry);
           assert.ok(entry, `${item.id}: source entry exists`);
-          assert.ok(item.options.some((option) => option.value === item.answer), `${item.id}: answer is an option`);
+          if (item.options) {
+            assert.ok(item.options.some((option) => option.value === item.answer), `${item.id}: answer is an option`);
+          }
           assert.ok(item.explain.includes(entry.word), `${item.id}: explanation names the word`);
 
           if (item.facet === 'word.gender') {
@@ -80,6 +82,15 @@ test('every item is the entry it claims to be', () => {
             assert.equal(item.options.length, 3, `${item.id}: three options`);
             assert.equal(new Set(item.options.map((option) => option.value)).size, 3, `${item.id}: options are distinct`);
             assert.ok(!item.stimulus.definition, `${item.id}: stimulus does not give away the definition`);
+          } else if (item.facet === 'word.vocab.recall') {
+            const definition = String(viewDefinitions(entry, entry.level)[0] || '').trim();
+            assert.equal(item.id, `${entry.id}#vocab:recall`, `${item.id}: id is the entry id plus the facet`);
+            assert.equal(item.format, 'type', `${item.id}: recall is typed`);
+            assert.equal(item.answer, entry.word, `${item.id}: answer is the headword`);
+            assert.equal(item.stimulus.text, definition, `${item.id}: stimulus is the definition`);
+            assert.ok(!item.stimulus.definition, `${item.id}: recall does not duplicate the definition`);
+            assert.ok(!item.stimulus.emoji, `${item.id}: recall prompt is definition-only`);
+            assert.ok(!item.options, `${item.id}: recall has no options`);
           } else if (item.facet === 'word.number') {
             assert.equal(item.id, `${entry.id}#number`, `${item.id}: id is the entry id plus the facet`);
             assert.equal(item.answer, nounNumber(entry), `${item.id}: answer is the entry number`);

@@ -367,6 +367,60 @@ select:focus-visible {
   line-height: 1.45;
 }
 
+.wl-word.is-clue {
+  max-width: 48ch;
+  font-family: var(--cosy-font-sans);
+  font-size: clamp(1.35rem, 3.2vw, 1.85rem);
+  font-weight: var(--cosy-font-weight-medium);
+  line-height: 1.45;
+  letter-spacing: 0;
+}
+
+.wl-options.is-type {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: stretch;
+}
+
+.wl-answer {
+  width: 100%;
+  min-width: 0;
+  border: 1.5px solid var(--cosy-color-border);
+  border-radius: 14px;
+  padding: 0.95rem 1.1rem;
+  background: var(--cosy-color-surface);
+  color: var(--cosy-color-ink);
+  font: inherit;
+  font-size: var(--cosy-font-size-lg);
+  font-weight: var(--cosy-font-weight-semibold);
+}
+
+.wl-answer:focus-visible {
+  outline: 3px solid var(--cosy-signal);
+  outline-offset: 2px;
+}
+
+.wl-answer:disabled {
+  opacity: 1;
+}
+
+.wl-answer.is-correct {
+  border-color: var(--cosy-color-green);
+  background: var(--wl-correct-bg);
+  color: var(--wl-correct-ink);
+}
+
+.wl-answer.is-wrong {
+  border-color: var(--cosy-color-coral);
+  background: var(--wl-wrong-bg);
+  color: var(--wl-wrong-ink);
+}
+
+@media (max-width: 520px) {
+  .wl-options.is-type {
+    grid-template-columns: 1fr;
+  }
+}
+
 .wl-option {
   border: 1.5px solid var(--cosy-color-border);
   border-radius: 14px;

@@ -38,8 +38,8 @@ engine, and it does not publish another repository's facets.
 
 | Surface | Owner | Facets | Where the data comes from |
 | --- | --- | --- | --- |
-| Word Lab | COSYdictionary | `word.gender`, `word.number`, `word.plural`, `word.article.definite`, `word.article.indefinite`, `word.article.partitive`, `word.agreement`, `word.vocab.recognize`, `word.relations` (planned) | `vocabulary/<lang>/` |
-| Study Sets | COSYdictionary | `word.vocab.recognize`, `word.vocab.recall` (local pilot) | `vocabulary/<lang>/` |
+| Word Lab | COSYdictionary | `word.gender`, `word.number`, `word.plural`, `word.article.definite`, `word.article.indefinite`, `word.article.partitive`, `word.agreement`, `word.vocab.recognize`, `word.vocab.recall`, `word.relations` (planned) | `vocabulary/<lang>/` |
+| Study Sets | COSYdictionary | `word.vocab.recognize`, `word.vocab.recall` | `vocabulary/<lang>/` |
 | Form Lab | COSYtools | `form.conjugation`, `form.verb-preposition`, `form.phrasal-verb`, `form.collocation`; `form.declension` and `form.case-government` are live for Russian; `form.error-correction` is planned | `shared/data/verbs-<lang>.json`, `tools/<lang>/<tool>/data/*.json` |
 | Practice Studio | COSYpractice | `skill.speaking`, `skill.writing`, `skill.mixed-review` | COSYpractice prompts plus the published feeds |
 | Games | COSYgames | none; it consumes feeds | the published item feeds |
@@ -214,6 +214,31 @@ A vocabulary recognition item uses `format: "choice"` with the headword in `stim
 three definitions in `options`. The answer is the entry's first definition. The stimulus omits the
 definition so the page cannot show the answer before the learner chooses.
 
+A vocabulary recall item uses `format: "type"` with the definition in `stimulus.text` and the
+headword in `answer`; it has no `options`. Word Lab renders a text field, and Study Sets uses the
+same `#vocab:recall` identity for its Write and In context modes. Both grade the same card in
+`cosy_study_v1`, so recognising a word and producing it stay separate but progress travels.
+
+```json
+{
+  "schema": "cosy.practice.item/1",
+  "id": "fr:chat:noun#vocab:recall",
+  "owner": "COSYdictionary",
+  "lang": "fr",
+  "level": "A1",
+  "facet": "word.vocab.recall",
+  "format": "type",
+  "prompt": "Type the word that means this.",
+  "stimulus": {
+    "text": "Petit animal domestique qui ronronne."
+  },
+  "answer": "chat",
+  "explain": "« chat » means: Petit animal domestique qui ronronne.",
+  "source": { "entry": "fr:chat:noun", "repo": "COSYdictionary", "path": "vocabulary/fr/a1/animals.json" },
+  "links": { "entry": "vocabulary/fr/index.html?word=chat" }
+}
+```
+
 ## Feed layout
 
 Feeds are static, sharded by language, facet and level, and generated from the owner's data. They
@@ -243,7 +268,9 @@ article; h-initial nouns are skipped because the entry does not mark mute versus
 A vocabulary recognition item needs a headword and a first definition of at least 12 characters.
 Its two distractors are definitions from the same level, chosen with a deterministic shuffle; a
 distractor is skipped if it repeats the answer or contains the headword. Vocabulary recognition
-covers A1–A2 in all 14 languages. Number and plural cover every language; gender covers the
+and recall cover A1–A2 in all 14 languages. Recall uses the same definition threshold and the
+headword as its answer; it needs no distractor, so it is published even when a level has too few
+distinct definitions for recognition. Number and plural cover every language; gender covers the
 languages whose nouns carry masculine, feminine, neuter or common gender (French, Italian, Spanish,
 Portuguese, German, Russian, Greek and Breton). Articles and adjective agreement remain French.
 
@@ -251,8 +278,10 @@ Portuguese, German, Russian, Greek and Breton). Articles and adjective agreement
 
 The canonical store is COSYpractice's study store (`cosy_study_v1`), keyed by item id. Every COSY
 site is served from `cosylanguages.github.io`, so the same `localStorage` record is visible from
-COSYdictionary, COSYtools and COSYpractice. A learner who reviews `fr:chat:noun#gender` in Word Lab sees
-that item scheduled in Practice Studio.
+COSYdictionary, COSYtools and COSYpractice. A learner who reviews `fr:chat:noun#gender` in Word Lab
+sees that item scheduled in Practice Studio. Word Lab publishes `#vocab:recognize` and
+`#vocab:recall` for A1–A2 in all 14 languages; Study Sets writes the same two ids, so a recognition
+card reviewed in either surface and a production card reviewed in either surface share one schedule.
 
 The scheduler is COSYpractice's `_engine/study/scheduler.js`: boxes 0–5, four grades (`again`,
 `hard`, `good`, `easy`) and the same intervals the progress dashboard already understands. A
@@ -309,7 +338,9 @@ split:
 2. Word Lab: vocabulary recognition for all 14 languages, number and plural for all 14, gender for
    the eight languages with gendered nouns, and French articles and adjective agreement. The
    COSYtools gender tools link to Word Lab and keep lookup, ending and case practice.
-3. Word Lab: vocabulary recall, families, relations and English quantifiers.
+3. Word Lab: vocabulary recall is published for A1–A2 in all 14 languages, with a typed answer and
+   the same `#vocab:recall` card used by Study Sets. Families, relations and English quantifiers are
+   next.
 4. Form Lab: declension and case government are live for Russian; error correction is next. The existing conjugation,
    verb + preposition, phrasal verb and collocation drills follow the bare lemma rule above.
 5. Practice Studio: mixed review across every facet, plus listening and reading.

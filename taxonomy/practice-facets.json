@@ -115,11 +115,11 @@
       "id": "word.vocab.recall",
       "title": "Vocabulary recall",
       "owner": "COSYdictionary",
-      "status": "planned",
-      "formats": ["type", "blank"],
+      "status": "pilot",
+      "formats": ["type"],
       "source": ["vocabulary/<lang>/<level>/*.json:definitions", "vocabulary/<lang>/<level>/*.json:examples"],
-      "languages": [],
-      "notes": "Produce the word from its meaning, audio or a gapped example. Study Sets uses this identity for its local Write and In context modes; a shared feed is not generated yet."
+      "languages": ["en", "fr", "it", "ru", "el", "de", "es", "pt", "hy", "ka", "tt", "ba", "cv", "br"],
+      "notes": "Type the word from its definition. Covers A1-A2 in all 14 languages. Word Lab runs the published feed and Study Sets grades the same #vocab:recall card in its Write and In context modes, so production progress is shared."
     },
     {
       "id": "word.families",

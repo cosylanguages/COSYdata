@@ -485,6 +485,34 @@ function articleItem(entry, file, kind) {
   };
 }
 
+function recallItem(entry, file) {
+  const word = String(entry.word || '').trim();
+  const definition = firstDefinition(entry, entry.level);
+  if (!word || definition.length < 12 || (capitalized(word) && entry.language !== 'de')) return null;
+
+  const example = firstExample(entry, entry.level);
+  const exampleLine = example ? ` Example: ${example}` : '';
+
+  return {
+    schema: 'cosy.practice.item/1',
+    id: `${entry.id}#vocab:recall`,
+    owner: 'COSYdictionary',
+    lang: entry.language || 'fr',
+    level: entry.level,
+    facet: 'word.vocab.recall',
+    format: 'type',
+    prompt: 'Type the word that means this.',
+    stimulus: { text: definition },
+    answer: word,
+    explain: `« ${word} » means: ${definition}${exampleLine}`,
+    source: { entry: entry.id, repo: 'COSYdictionary', path: relative(file) },
+    links: {
+      entry: `vocabulary/${entry.language || 'fr'}/index.html?word=${encodeURIComponent(word)}`
+    },
+    tags: [entry.theme, entry.sub_theme].filter(Boolean)
+  };
+}
+
 function feedFor(lang, facet, byLevel) {
   const levels = {};
   let total = 0;
@@ -594,6 +622,21 @@ function buildVocabulary(lang) {
   return feedFor(lang, 'word.vocab.recognize', byLevel);
 }
 
+function buildRecall(lang) {
+  const { entries } = readEntries(path.join(ROOT, 'vocabulary', lang));
+  const byLevel = Object.fromEntries(LEVELS.map((level) => [level, []]));
+
+  for (const { entry, file } of entries) {
+    if (!VOCAB_LEVELS.has(entry.level)) continue;
+    const item = recallItem(entry, file);
+    if (!item || !byLevel[item.level]) continue;
+    byLevel[item.level].push(item);
+  }
+
+  for (const level of LEVELS) byLevel[level].sort((a, b) => a.id.localeCompare(b.id));
+  return feedFor(lang, 'word.vocab.recall', byLevel);
+}
+
 function buildNumber(lang) {
   const { entries } = readEntries(path.join(ROOT, 'vocabulary', lang));
   const byLevel = Object.fromEntries(LEVELS.map((level) => [level, []]));
@@ -663,6 +706,7 @@ function buildAll() {
       else if (facet.id === 'word.article.indefinite') builds.push(buildArticles(lang, 'indefinite'));
       else if (facet.id === 'word.article.partitive') builds.push(buildArticles(lang, 'partitive'));
       else if (facet.id === 'word.vocab.recognize') builds.push(buildVocabulary(lang));
+      else if (facet.id === 'word.vocab.recall') builds.push(buildRecall(lang));
     }
   }
   return builds;
