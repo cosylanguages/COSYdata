@@ -41,7 +41,7 @@ const CATEGORIES = [
     ],
     groups: [
       { id: 'numbers:math', label: 'Mathematics', subThemes: ['general'] },
-      { id: 'numbers:ordinal', label: 'Ordinal numbers', subThemes: ['ordinal_numbers'] }
+      { id: 'numbers:ordinal', label: 'Ordinal numbers', subThemes: ['ordinal_numbers'], maxValue: 10 }
     ],
     catchAll: { id: 'numbers:all', label: 'All numbers' }
   }
@@ -149,10 +149,13 @@ function buildLanguage(lang, category, report) {
         const secondary = (entry.secondary_themes || [])
           .map((value) => canonicalSecondaryTheme(value, lang))
           .some((value) => wanted.includes(value));
+        // a capped deck keeps only entries whose declared value is within the cap
+        const value = entry.morphology && entry.morphology.value;
+        if (group.maxValue && !(value <= group.maxValue)) return false;
         return primary || secondary;
       })
-      .map((entry) => ({ id: entry.id, word: entry.word }))
-      .sort((a, b) => String(a.word).localeCompare(String(b.word)));
+      .map((entry) => ({ id: entry.id, word: entry.word, value: (entry.morphology || {}).value }))
+      .sort((a, b) => (group.maxValue ? a.value - b.value : 0) || String(a.word).localeCompare(String(b.word)));
     if (!members.length) continue;
     sets.push({
       id: group.id,

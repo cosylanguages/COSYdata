@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Numbers decks: Ordinal numbers now stops at 10th in every language. Higher ordinals stay in the dictionary.
 - Study Sets (`products/study-sets/`): replaced the four-dropdown deck picker and the separate ready-made deck grid with a searchable theme browser. Pick a language and level, then a theme on the left; the selected-theme panel shows its words and decks. The Numbers theme surfaces the generated 0–9, 10–99, Large numbers, Mathematics, Ordinal numbers and Quantities decks; other themes use their sub-themes when at least two sub-themes hold two or more words. All seven modes, the voice picker, saved sets and the custom-set builder are unchanged. The "Browse themes" heading is translated for en, fr, es, it, de, pt, ru and el; other languages fall back to English as before. No dictionary entries changed.
 - Numbers (en): moved 14 unrelated words (broke, wealthy, budget, commercial, broad, breadth, category, combination, difference, instance, curve, layer, heap, bunch) to fitting themes.
 - Numbers: added the A1 verbs for multiply and divide in es, it, de and pt.
