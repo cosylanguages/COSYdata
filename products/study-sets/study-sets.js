@@ -436,6 +436,10 @@
         state.decks = null;
         state.relations = null;
         state.relationsPromise = null;
+        quick.theme = '';
+        quick.deck = 'all';
+        quick.search = '';
+        quick.autoTheme = true;
         hide($('ss-stage'));
         show($('ss-quick'));
         render();
@@ -596,71 +600,24 @@
           return candidate.languages && candidate.languages[code];
         });
         if (!category) {
-          renderCatalog(null);
+          state.decks = null;
+          if (quick.autoTheme) quick.theme = '';
+          renderQuick();
           return;
         }
         return getJson(repoUrl('shared/data/study-sets/' + category.languages[code].file)).then(function (data) {
           if (token !== state.loadToken) return;
           state.decks = data;
-          renderCatalog(data);
+          if (quick.autoTheme) quick.theme = '';
           renderQuick();
         });
       })
       .catch(function () {
         if (token !== state.loadToken) return;
-        renderCatalog(null);
+        state.decks = null;
+        if (quick.autoTheme) quick.theme = '';
+        renderQuick();
       });
-  }
-
-  function renderCatalog(data) {
-    show($('ss-catalog'));
-    var body = $('ss-catalog-body');
-    var note = $('ss-catalog-note');
-    if (!data) {
-      note.textContent = '';
-      body.innerHTML = '<p class="ss-empty">No published sets for ' +
-        escapeHtml(LANG_NAMES[state.lang] || state.lang) + ' yet. Build your own below.</p>';
-      return;
-    }
-    note.textContent = 'Tap a deck to load it, then study it.';
-    body.innerHTML = data.categories.map(function (category) {
-      var sets = category.sets || [];
-      return '<div class="ss-category">' +
-        '<h3 class="ss-category-title">' + escapeHtml(category.label) +
-        '<small>' + category.entries + ' words · ' + sets.length + ' sets</small></h3>' +
-        '<div class="ss-setcards">' + sets.map(function (set) {
-          return '<button type="button" class="ss-setcard" data-category="' + escapeHtml(category.label) +
-            '" data-set="' + escapeHtml(set.id) + '"><b>' + escapeHtml(set.label) + '</b>' +
-            '<i>' + set.count + (set.count === 1 ? ' word' : ' words') + '</i></button>';
-        }).join('') + '</div></div>';
-    }).join('');
-
-    body.onclick = function (event) {
-      var button = event.target.closest('.ss-setcard');
-      if (!button) return;
-      var category = data.categories.find(function (candidate) {
-        return candidate.label === button.dataset.category;
-      });
-      if (!category) return;
-      var set = (category.sets || []).find(function (candidate) {
-        return candidate.id === button.dataset.set;
-      });
-      if (set) applyCatalogSet(category.label, set);
-    };
-  }
-
-  function applyCatalogSet(categoryLabel, set) {
-    var ids = set.ids.filter(function (id) { return byId(id); });
-    var missing = set.ids.length - ids.length;
-    state.chosen = ids;
-    state.loadedSet = null;
-    $('ss-name').value = (LANG_NAMES[state.lang] || state.lang) + ' · ' + categoryLabel + ' ' + set.label;
-    render();
-    note('Loaded “' + set.label + '”: ' + ids.length + (ids.length === 1 ? ' word' : ' words') +
-      (missing ? ' (' + missing + ' not in this language)' : '') + '.');
-    var advanced = $('ss-advanced');
-    if (advanced) advanced.open = true;
-    $('ss-builder').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   /* ---------- stage ---------- */
@@ -1177,22 +1134,22 @@
 
   /* ---------- quick practice: language → level → theme → deck ---------- */
 
-  var quick = { level: '', theme: '', deck: '' };
+  var quick = { level: '', theme: '', deck: '', search: '', autoTheme: true };
 
   /* Practice wording in the language being practised. Languages without a
      reviewed row fall back to English. */
   var SET_NAMES = { 'numbers:math': 'math', 'numbers:all': 'allNumbers', 'numbers:large': 'large',
     'numbers:ordinal': 'ordinals', 'numbers:quantities': 'quantities' };
-  var UI_KEYS = 'title lang level theme deck flash learn write match browse all math allNumbers left finished check next correct accents answer first redo turn again good large ordinals quantities spell unscramble'.split(' ');
+  var UI_KEYS = 'title lang level theme deck flash learn write match browse all math allNumbers left finished check next correct accents answer first redo turn again good large ordinals quantities spell unscramble browseThemes'.split(' ');
   var UI = {
-    en: 'Practise a deck|Language|Level|Theme|Deck|Flashcards|Learn|Write|Match|Word list|All words|Mathematics|All numbers|left|finished|Check|Next|Correct:|Check the accents:|The answer is|right first time:|Practise again|Turn over|Again|Good|Large numbers|Ordinal numbers|Quantities|Spell|Unscramble',
-    fr: 'S’entraîner|Langue|Niveau|Thème|Série|Cartes|Apprendre|Écrire|Associer|Liste de mots|Tous les mots|Mathématiques|Tous les nombres|à faire|terminé|Vérifier|Suivant|Bravo :|Attention aux accents :|La réponse est|réussis du premier coup :|Recommencer|Retourner|À revoir|Je sais|Grands nombres|Nombres ordinaux|Quantités',
-    es: 'Practicar|Idioma|Nivel|Tema|Mazo|Tarjetas|Aprender|Escribir|Relacionar|Lista de palabras|Todas las palabras|Matemáticas|Todos los números|pendientes|terminado|Comprobar|Siguiente|Correcto:|Revisa las tildes:|La respuesta es|aciertos a la primera:|Practicar otra vez|Dar la vuelta|Repetir|Bien|Números grandes|Números ordinales|Cantidades',
-    it: 'Esercitati|Lingua|Livello|Tema|Mazzo|Schede|Impara|Scrivi|Abbina|Elenco di parole|Tutte le parole|Matematica|Tutti i numeri|da fare|finito|Controlla|Avanti|Giusto:|Controlla gli accenti:|La risposta è|giuste al primo tentativo:|Ricomincia|Gira|Ripeti|Bene|Numeri grandi|Numeri ordinali|Quantità',
-    de: 'Üben|Sprache|Niveau|Thema|Kartenset|Karteikarten|Lernen|Schreiben|Zuordnen|Wortliste|Alle Wörter|Mathematik|Alle Zahlen|übrig|fertig|Prüfen|Weiter|Richtig:|Achte auf die Sonderzeichen:|Die Antwort ist|beim ersten Versuch richtig:|Noch einmal üben|Umdrehen|Nochmal|Gut|Große Zahlen|Ordnungszahlen|Mengenangaben',
-    pt: 'Praticar|Língua|Nível|Tema|Baralho|Cartões|Aprender|Escrever|Associar|Lista de palavras|Todas as palavras|Matemática|Todos os números|por fazer|concluído|Verificar|Seguinte|Certo:|Atenção aos acentos:|A resposta é|certas à primeira:|Praticar outra vez|Virar|Repetir|Bom|Números grandes|Números ordinais|Quantidades',
-    ru: 'Тренировка|Язык|Уровень|Тема|Набор|Карточки|Учить|Писать|Пары|Список слов|Все слова|Математика|Все числа|осталось|готово|Проверить|Дальше|Верно:|Проверьте буквы:|Правильный ответ:|с первой попытки:|Ещё раз|Перевернуть|Повторить|Знаю|Большие числа|Порядковые числительные|Количество',
-    el: 'Εξάσκηση|Γλώσσα|Επίπεδο|Θέμα|Σετ|Κάρτες|Μάθηση|Γραφή|Αντιστοίχιση|Λίστα λέξεων|Όλες οι λέξεις|Μαθηματικά|Όλοι οι αριθμοί|απομένουν|τέλος|Έλεγχος|Επόμενο|Σωστά:|Πρόσεξε τους τόνους:|Η απάντηση είναι|σωστά με την πρώτη:|Ξανά από την αρχή|Γύρισμα|Πάλι|Καλά|Μεγάλοι αριθμοί|Τακτικοί αριθμοί|Ποσότητες'
+    en: 'Practise a deck|Language|Level|Theme|Deck|Flashcards|Learn|Write|Match|Word list|All words|Mathematics|All numbers|left|finished|Check|Next|Correct:|Check the accents:|The answer is|right first time:|Practise again|Turn over|Again|Good|Large numbers|Ordinal numbers|Quantities|Spell|Unscramble|Browse themes',
+    fr: 'S’entraîner|Langue|Niveau|Thème|Série|Cartes|Apprendre|Écrire|Associer|Liste de mots|Tous les mots|Mathématiques|Tous les nombres|à faire|terminé|Vérifier|Suivant|Bravo :|Attention aux accents :|La réponse est|réussis du premier coup :|Recommencer|Retourner|À revoir|Je sais|Grands nombres|Nombres ordinaux|Quantités|Spell|Unscramble|Parcourir les thèmes',
+    es: 'Practicar|Idioma|Nivel|Tema|Mazo|Tarjetas|Aprender|Escribir|Relacionar|Lista de palabras|Todas las palabras|Matemáticas|Todos los números|pendientes|terminado|Comprobar|Siguiente|Correcto:|Revisa las tildes:|La respuesta es|aciertos a la primera:|Practicar otra vez|Dar la vuelta|Repetir|Bien|Números grandes|Números ordinales|Cantidades|Spell|Unscramble|Explorar temas',
+    it: 'Esercitati|Lingua|Livello|Tema|Mazzo|Schede|Impara|Scrivi|Abbina|Elenco di parole|Tutte le parole|Matematica|Tutti i numeri|da fare|finito|Controlla|Avanti|Giusto:|Controlla gli accenti:|La risposta è|giuste al primo tentativo:|Ricomincia|Gira|Ripeti|Bene|Numeri grandi|Numeri ordinali|Quantità|Spell|Unscramble|Esplora i temi',
+    de: 'Üben|Sprache|Niveau|Thema|Kartenset|Karteikarten|Lernen|Schreiben|Zuordnen|Wortliste|Alle Wörter|Mathematik|Alle Zahlen|übrig|fertig|Prüfen|Weiter|Richtig:|Achte auf die Sonderzeichen:|Die Antwort ist|beim ersten Versuch richtig:|Noch einmal üben|Umdrehen|Nochmal|Gut|Große Zahlen|Ordnungszahlen|Mengenangaben|Spell|Unscramble|Themen durchsuchen',
+    pt: 'Praticar|Língua|Nível|Tema|Baralho|Cartões|Aprender|Escrever|Associar|Lista de palavras|Todas as palavras|Matemática|Todos os números|por fazer|concluído|Verificar|Seguinte|Certo:|Atenção aos acentos:|A resposta é|certas à primeira:|Praticar outra vez|Virar|Repetir|Bom|Números grandes|Números ordinais|Quantidades|Spell|Unscramble|Explorar temas',
+    ru: 'Тренировка|Язык|Уровень|Тема|Набор|Карточки|Учить|Писать|Пары|Список слов|Все слова|Математика|Все числа|осталось|готово|Проверить|Дальше|Верно:|Проверьте буквы:|Правильный ответ:|с первой попытки:|Ещё раз|Перевернуть|Повторить|Знаю|Большие числа|Порядковые числительные|Количество|Spell|Unscramble|Темы',
+    el: 'Εξάσκηση|Γλώσσα|Επίπεδο|Θέμα|Σετ|Κάρτες|Μάθηση|Γραφή|Αντιστοίχιση|Λίστα λέξεων|Όλες οι λέξεις|Μαθηματικά|Όλοι οι αριθμοί|απομένουν|τέλος|Έλεγχος|Επόμενο|Σωστά:|Πρόσεξε τους τόνους:|Η απάντηση είναι|σωστά με την πρώτη:|Ξανά από την αρχή|Γύρισμα|Πάλι|Καλά|Μεγάλοι αριθμοί|Τακτικοί αριθμοί|Ποσότητες|Spell|Unscramble|Θέματα',
   };
 
   function t(key) {
@@ -1209,9 +1166,15 @@
     if (state.entries.length) { render(); renderQuick(); }
   }).catch(function () { /* raw theme keys still work */ });
 
-  function themeName(value) { return labels ? labels.formatThemeLabel(value, state.lang) : pretty(value); }
+  function themeName(value) {
+    var label = labels ? labels.formatThemeLabel(value, state.lang) : '';
+    return label || pretty(value);
+  }
 
-  function subName(value) { return labels ? labels.formatSubThemeLabel(value, state.lang) : pretty(value); }
+  function subName(value) {
+    var label = labels ? labels.formatSubThemeLabel(value, state.lang) : '';
+    return label || pretty(value);
+  }
 
   function pretty(value) { return value.replace(/_/g, ' '); }
 
@@ -1225,26 +1188,122 @@
     return node.value;
   }
 
-  function quickDecks(pool) {
-    var all = { value: 'all', label: t('all') + ' (' + pool.length + ')', ids: pool.map(function (e) { return e.id; }) };
+  function quickThemes(pool) {
+    var groups = {};
+    pool.forEach(function (entry) {
+      (groups[entry.theme] = groups[entry.theme] || []).push(entry);
+    });
+    return Object.keys(groups)
+      .filter(function (theme) { return groups[theme].length >= 2; })
+      .map(function (theme) {
+        return { key: theme, label: themeName(theme), count: groups[theme].length, entries: groups[theme] };
+      })
+      .sort(function (a, b) { return a.label.localeCompare(b.label, state.lang); });
+  }
+
+  function isNumbersTheme(themeKey) {
+    if (themeKey === 'numbers') return true;
+    var category = ((state.decks && state.decks.categories) || []).find(function (candidate) {
+      return candidate.id === 'numbers';
+    });
+    var first = category && category.sets[0] && byId(category.sets[0].ids[0]);
+    return Boolean(first && first.theme === themeKey);
+  }
+
+  function themeDecks(themeKey, pool) {
+    var all = { value: 'all', label: t('all'), count: pool.length, ids: pool.map(function (entry) { return entry.id; }) };
+    if (isNumbersTheme(themeKey) && !state.decks) return [all];
+
     var curated = [];
     ((state.decks && state.decks.categories) || []).forEach(function (category) {
       var first = category.sets[0] && byId(category.sets[0].ids[0]);
-      if (!first || first.theme !== quick.theme) return;
+      if (!first || first.theme !== themeKey) return;
       category.sets.forEach(function (set) {
+        if (set.id === 'numbers:all') return;
         /* a set with its own level keeps every word, whatever each entry's level */
         var ids = set.ids.filter(function (id) {
-          var e = byId(id);
-          return e && (set.level ? set.level === quick.level : e.level === quick.level);
+          var entry = byId(id);
+          return entry && (set.level ? set.level === quick.level : entry.level === quick.level);
         });
-        if (ids.length) curated.push({ value: set.id, label: (SET_NAMES[set.id] ? t(SET_NAMES[set.id]) : set.label) + ' (' + ids.length + ')', ids: ids });
+        if (ids.length >= 2) {
+          curated.push({
+            value: set.id,
+            label: SET_NAMES[set.id] ? t(SET_NAMES[set.id]) : set.label,
+            count: ids.length,
+            ids: ids
+          });
+        }
       });
     });
     if (curated.length) return [all].concat(curated);
-    return [all].concat(uniqueSorted(pool.map(function (e) { return e.sub; })).map(function (name) {
-      var ids = pool.filter(function (e) { return e.sub === name; }).map(function (e) { return e.id; });
-      return { value: 'sub:' + name, label: subName(name) + ' (' + ids.length + ')', ids: ids };
-    }));
+
+    var subs = {};
+    pool.forEach(function (entry) {
+      (subs[entry.sub] = subs[entry.sub] || []).push(entry);
+    });
+    var keys = Object.keys(subs).filter(function (sub) { return subs[sub].length >= 2; });
+    if (keys.length > 1) {
+      keys.sort(function (a, b) { return subName(a).localeCompare(subName(b), state.lang); });
+      return [all].concat(keys.map(function (sub) {
+        return {
+          value: 'sub:' + sub,
+          label: subName(sub),
+          count: subs[sub].length,
+          ids: subs[sub].map(function (entry) { return entry.id; })
+        };
+      }));
+    }
+    return [all];
+  }
+
+  function renderThemeBrowser() {
+    var atLevel = state.entries.filter(function (entry) { return entry.level === quick.level; });
+    var themes = quickThemes(atLevel);
+    var theme = themes.find(function (candidate) { return candidate.key === quick.theme; });
+    if (!theme) {
+      $('ss-theme-list').innerHTML = '<p class="ss-empty">No theme with at least two words at this level.</p>';
+      $('ss-theme-panel').innerHTML = '';
+      $('ss-q-note').textContent = '';
+      quick.ids = [];
+      return;
+    }
+
+    var decks = themeDecks(theme.key, theme.entries);
+    if (!decks.some(function (candidate) { return candidate.value === quick.deck; })) quick.deck = 'all';
+    var deck = decks.find(function (candidate) { return candidate.value === quick.deck; }) || decks[0];
+    quick.ids = deck ? deck.ids.slice() : [];
+
+    var query = plainKey(quick.search);
+    var visible = themes.filter(function (candidate) {
+      return !query || plainKey(candidate.label).indexOf(query) >= 0;
+    });
+    $('ss-theme-list').innerHTML = visible.length ? visible.map(function (candidate) {
+      var selected = candidate.key === theme.key;
+      return '<button type="button" class="ss-theme' + (selected ? ' is-selected' : '') +
+        '" data-theme="' + escapeHtml(candidate.key) + '" aria-pressed="' + selected + '">' +
+        '<span>' + escapeHtml(candidate.label) + '</span><b>' + candidate.count + '</b></button>';
+    }).join('') : '<p class="ss-empty">No theme matches.</p>';
+
+    var list = $('ss-theme-list');
+    var selectedNode = list.querySelector('.ss-theme.is-selected');
+    if (selectedNode) {
+      var listBox = list.getBoundingClientRect();
+      var itemBox = selectedNode.getBoundingClientRect();
+      if (itemBox.top < listBox.top || itemBox.bottom > listBox.bottom) {
+        list.scrollTop += itemBox.top - listBox.top - (listBox.height - itemBox.height) / 2;
+      }
+    }
+
+    $('ss-theme-panel').innerHTML =
+      '<div class="ss-theme-head"><h3>' + escapeHtml(theme.label) + '</h3>' +
+      '<p>' + theme.count + ' · ' + escapeHtml(quick.level) + '</p></div>' +
+      '<div class="ss-decks">' + decks.map(function (candidate) {
+        var selected = candidate.value === deck.value;
+        return '<button type="button" class="ss-deck' + (selected ? ' is-selected' : '') +
+          '" data-deck="' + escapeHtml(candidate.value) + '" aria-pressed="' + selected + '">' +
+          escapeHtml(candidate.label) + ' <b>' + candidate.count + '</b></button>';
+      }).join('') + '</div>';
+    $('ss-q-note').textContent = theme.label + ' · ' + deck.label + ' · ' + deck.count;
   }
 
   function refreshVoicePicker() {
@@ -1265,21 +1324,26 @@
     var shown = UI[state.lang] ? state.lang : 'en';
     $('ss-quick').lang = shown;
     $('ss-stage').lang = shown;
-    $('ss-quick-title').textContent = t('title');
-    ['lang', 'level', 'theme', 'deck'].forEach(function (key) { $('ss-q-' + key).previousElementSibling.textContent = t(key); });
+    $('ss-quick-title').textContent = t('browseThemes');
+    ['lang', 'level'].forEach(function (key) { $('ss-q-' + key).previousElementSibling.textContent = t(key); });
     Array.prototype.forEach.call($('ss-q-modes').children, function (node) { node.textContent = t(node.dataset.quick); });
     $('ss-q-lang').innerHTML = $('ss-lang').innerHTML;
     $('ss-q-lang').value = state.lang;
-    quick.level = fillSelect('ss-q-level', (state.levelChoices || []).map(function (l) {
-      return { value: l, label: l };
+    quick.level = fillSelect('ss-q-level', (state.levelChoices || []).map(function (level) {
+      return { value: level, label: level };
     }), quick.level);
-    var atLevel = state.entries.filter(function (e) { return e.level === quick.level; });
-    quick.theme = fillSelect('ss-q-theme', uniqueSorted(atLevel.map(function (e) { return e.theme; })).map(function (theme) {
-      return { value: theme, label: themeName(theme) };
-    }), quick.theme);
-    var decks = quickDecks(atLevel.filter(function (e) { return e.theme === quick.theme; }));
-    quick.deck = fillSelect('ss-q-deck', decks, quick.deck);
-    quick.ids = (decks.find(function (d) { return d.value === quick.deck; }) || { ids: [] }).ids;
+    $('ss-theme-search').value = quick.search;
+
+    var atLevel = state.entries.filter(function (entry) { return entry.level === quick.level; });
+    var themes = quickThemes(atLevel);
+    if (!themes.some(function (theme) { return theme.key === quick.theme; })) {
+      var preferred = themes.find(function (theme) { return isNumbersTheme(theme.key); }) || themes[0];
+      quick.theme = preferred ? preferred.key : '';
+      quick.deck = 'all';
+      quick.autoTheme = true;
+    }
+
+    renderThemeBrowser();
     refreshVoicePicker();
   }
 
@@ -1532,11 +1596,29 @@
       $('ss-lang').value = event.target.value;
       $('ss-lang').dispatchEvent(new Event('change'));
     });
-    ['level', 'theme', 'deck'].forEach(function (key) {
-      $('ss-q-' + key).addEventListener('change', function (event) {
-        quick[key] = event.target.value;
-        renderQuick();
-      });
+    $('ss-q-level').addEventListener('change', function (event) {
+      quick.level = event.target.value;
+      quick.deck = 'all';
+      quick.search = '';
+      renderQuick();
+    });
+    $('ss-theme-search').addEventListener('input', function (event) {
+      quick.search = event.target.value;
+      renderThemeBrowser();
+    });
+    $('ss-theme-list').addEventListener('click', function (event) {
+      var button = event.target.closest('.ss-theme');
+      if (!button) return;
+      quick.theme = button.dataset.theme;
+      quick.deck = 'all';
+      quick.autoTheme = false;
+      renderThemeBrowser();
+    });
+    $('ss-theme-panel').addEventListener('click', function (event) {
+      var button = event.target.closest('.ss-deck');
+      if (!button) return;
+      quick.deck = button.dataset.deck;
+      renderThemeBrowser();
     });
     $('ss-q-modes').addEventListener('click', function (event) {
       var button = event.target.closest('button');

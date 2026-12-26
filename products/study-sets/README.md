@@ -9,16 +9,18 @@ words.
 
 ## What it does
 
-- **Sets by category.** A category is a group of vocabulary — `numbers` today —
-  and a category holds several sets: `0–9`, `10–99`, `Large numbers`, `Mathematics`,
-  `Ordinal numbers`, `Quantities` (listed in `shared/audit/quantity-set.json`) and
-  `all numbers`. One click loads a set; the counts are the real entry counts.
-- **Catalogue.** Language, level (multi-select), theme, sub-theme, part of speech
-  and a text search over words and definitions. The count updates as you narrow.
+- **Theme browser.** Pick a language and level, then a theme on the left. The
+  right panel lists the theme's words and its decks. Themes with published sets
+  (`numbers` today) use the generated ranges; other themes split into sub-decks
+  when at least two sub-themes hold two or more words. The selected deck feeds
+  every mode below.
+- **Custom set filters.** The collapsed builder keeps the full catalogue:
+  multi-select level, theme, sub-theme, part of speech and a text search over
+  words and definitions. The count updates as you narrow.
 - **Your set.** Tick words in the list, add everything the current filter shows,
   or paste a list of words. A set is a list of entry ids, so it survives
-  dictionary edits. Loading a published set fills the same working set, so you
-  can then add or remove words.
+  dictionary edits. A theme deck fills the same working set, so you can add or
+  remove words before saving.
 - **List.** The set as a register: word, transcription, definition, example,
   grammar. Printable.
 - **Flashcards.** Word on the front, definition and example on the back. Grade
@@ -30,8 +32,8 @@ words.
   chosen; a word appears in at most one pair, and a set with too few pairs says
   so instead of inventing one. Records a session and the fastest run for that
   language.
-- **Practise a deck.** Language, level, theme, deck, then a mode. Themes with
-  published sets (numbers) offer those; others are split by sub-theme.
+- **Practice modes.** Flashcards, Learn, Write, Spell, Unscramble, Match and the
+  printable word list all run on the selected theme deck.
 - **Learn.** Read the definition and choose the word. Grades the shared store.
 - **Write.** Read the definition and type the word, with on-screen buttons for
   special letters or the whole alphabet. Missed words return until answered.
@@ -109,6 +111,10 @@ node scripts/build-study-sets.cjs --check   # part of npm run validate
 
 The gate also fails when a language with numerals loses a basic set (0–9,
 10–99), so a data regression cannot quietly empty the catalogue.
+
+The Numbers theme shows these generated ranges directly. The catalogue's
+`all numbers` set is replaced by the theme-wide `All words` deck, so the theme
+and its decks have one "all" entry.
 
 ## Progress
 

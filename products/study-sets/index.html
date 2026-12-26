@@ -16,7 +16,7 @@
   <script src="../../shared/cosy-theme.js"></script>
   <link rel="stylesheet" href="../../shared/vendor/css/fonts.css" />
   <link rel="stylesheet" href="../../shared/vendor/tokens.css" />
-  <link rel="stylesheet" href="./study-sets.css?v=7" />
+  <link rel="stylesheet" href="./study-sets.css?v=8" />
 </head>
 <body>
 
@@ -30,15 +30,15 @@
       <p class="ss-eyebrow">COSYdictionary · Practice</p>
       <h1 class="ss-title">Study sets</h1>
       <p class="ss-lede">
-        Pick a language, a level and a topic, then learn the words with flashcards, a quiz,
-        spelling, unscrambling or a matching game. Every word is a real dictionary entry with its own
-        definition and example.
+        Pick a language, a level and a theme, then choose a deck. Every word is a real dictionary
+        entry with its own definition and example; study it with flashcards, a quiz, spelling,
+        unscrambling or a matching game.
       </p>
     </section>
 
     <ol class="ss-steps" aria-label="How to use study sets">
-      <li><b>1</b><span>Choose a language, level and theme</span></li>
-      <li><b>2</b><span>Pick a deck, or all words</span></li>
+      <li><b>1</b><span>Choose a language and level</span></li>
+      <li><b>2</b><span>Pick a theme, then a deck</span></li>
       <li><b>3</b><span>Study with cards, typing or a match</span></li>
     </ol>
 
@@ -47,37 +47,42 @@
 
     <section class="ss-quick" id="ss-quick" hidden aria-labelledby="ss-quick-title">
       <div class="ss-quick-head">
-        <h2 class="ss-h2" id="ss-quick-title">Practise a deck</h2>
-        <p class="ss-quick-hint">Choose your filters, pick a deck, then a way to study.</p>
+        <h2 class="ss-h2" id="ss-quick-title">Browse themes</h2>
+        <p class="ss-quick-hint">Choose a theme, then a deck.</p>
       </div>
-      <div class="ss-picks">
+      <div class="ss-picks ss-picks-2">
         <label class="ss-field"><span>Language</span><select id="ss-q-lang"></select></label>
         <label class="ss-field"><span>Level</span><select id="ss-q-level"></select></label>
-        <label class="ss-field"><span>Theme</span><select id="ss-q-theme"></select></label>
-        <label class="ss-field"><span>Deck</span><select id="ss-q-deck"></select></label>
       </div>
-      <p class="ss-modes-label">Study it</p>
-      <div class="ss-toolbar ss-quick-modes" id="ss-q-modes">
-        <button type="button" class="ss-btn is-primary" data-quick="flash">Flashcards</button>
-        <button type="button" class="ss-btn" data-quick="learn">Learn</button>
-        <button type="button" class="ss-btn" data-quick="write">Write</button>
-        <button type="button" class="ss-btn" data-quick="spell">Spell</button>
-        <button type="button" class="ss-btn" data-quick="unscramble">Unscramble</button>
-        <button type="button" class="ss-btn" data-quick="match">Match</button>
-        <button type="button" class="ss-btn" data-quick="browse">Word list</button>
+      <div class="ss-theme-browser">
+        <div class="ss-theme-index">
+          <label class="ss-field ss-theme-search">
+            <span>Find a theme</span>
+            <input type="search" id="ss-theme-search" placeholder="Numbers, family, food…" autocomplete="off" />
+          </label>
+          <div class="ss-theme-list" id="ss-theme-list"></div>
+        </div>
+        <div class="ss-theme-panel-wrap">
+          <div class="ss-theme-panel" id="ss-theme-panel"></div>
+          <div class="ss-theme-modes">
+            <p class="ss-modes-label">Study it</p>
+            <div class="ss-toolbar ss-quick-modes" id="ss-q-modes">
+              <button type="button" class="ss-btn is-primary" data-quick="flash">Flashcards</button>
+              <button type="button" class="ss-btn" data-quick="learn">Learn</button>
+              <button type="button" class="ss-btn" data-quick="write">Write</button>
+              <button type="button" class="ss-btn" data-quick="spell">Spell</button>
+              <button type="button" class="ss-btn" data-quick="unscramble">Unscramble</button>
+              <button type="button" class="ss-btn" data-quick="match">Match</button>
+              <button type="button" class="ss-btn" data-quick="browse">Word list</button>
+            </div>
+            <p class="ss-deck-note" id="ss-q-note"></p>
+          </div>
+        </div>
       </div>
       <div class="ss-voice-row" id="ss-voice-row" hidden>
         <label class="ss-voice-label" for="ss-voice">Pronunciation voice</label>
         <select id="ss-voice"></select>
       </div>
-    </section>
-
-    <section class="ss-catalog" id="ss-catalog" hidden aria-labelledby="ss-catalog-title">
-      <div class="ss-catalog-head">
-        <h2 class="ss-h2" id="ss-catalog-title">Ready-made decks</h2>
-        <p class="ss-note" id="ss-catalog-note"></p>
-      </div>
-      <div id="ss-catalog-body"></div>
     </section>
 
     <details class="ss-advanced" id="ss-advanced">
@@ -241,6 +246,6 @@
 
   <script src="../../shared/vendor/practice-kit/scheduler.js"></script>
   <script src="../../shared/vendor/practice-kit/store.js"></script>
-  <script src="./study-sets.js?v=7"></script>
+  <script src="./study-sets.js?v=8"></script>
 </body>
 </html>
