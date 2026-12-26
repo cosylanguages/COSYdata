@@ -50,14 +50,23 @@ numeral pattern, but it was written from grammar knowledge, not from a source
 consulted in this session. If a Breton grammar disagrees, the eight entries are
 the only ones to correct.
 
-## Not started
+## Mathematics: German done, thirteen languages to go
 
-- **Mathematics** (`plus`, `minus`, `equals`, `times`, `divided by`, `number`,
-  `digit`, `calculation`, `answer`, `total`, `count`, `add`, `subtract`):
-  `numbers/general`. The lemma and part of speech differ per language
-  (German `geteilt durch` is a phrase, `mal` is a particle, Russian
-  `сложить`/`вычесть` are perfective verbs), so this needs a per-language
-  table before anything is written.
+German is written (see the CHANGELOG). Points for the owner to confirm:
+
+- `de:gleich-1:adjective` and `de:mal-1:particle` are second entries for
+  `gleich` and `mal` because the existing A1/A2 entries carry other senses
+  ("soon/same" and the modal particle). Both new entries carry `sense: math` and
+  an in-language `sense_label`.
+- `de:rechnung-1:noun` ("calculation") sits beside `de:rechnung:noun` (A1,
+  "restaurant bill").
+- `addieren`, `subtrahieren` and `Summe` are catalogued at A1 because the task
+  asks for the mathematics list at A1; they are usually taught a little later.
+- `Ergebnis` ("answer of a sum") is **not** at A1: `de:ergebnis:noun` already
+  exists at B1 and was left alone rather than downgraded.
+
+The same decisions are needed per language, so the remaining thirteen follow one
+at a time.
 - **Ordinals at A2/B1**: the ordinals first–tenth already exist in every
   language, but they are at A1, not A2/B1. Moving 140 entries between levels
   changes A1 counts, floors, daily calendars and exports, so it is a separate

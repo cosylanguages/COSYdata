@@ -39,6 +39,7 @@ const CATEGORIES = [
       { id: 'numbers:100-900', label: '100–900', range: [100, 900] },
       { id: 'numbers:1000', label: '1000', range: [1000, 1000] }
     ],
+    groups: [{ id: 'numbers:math', label: 'Mathematics', subThemes: ['general'] }],
     catchAll: { id: 'numbers:all', label: 'All numbers' }
   }
 ];
@@ -80,18 +81,15 @@ function definitionOf(entry) {
   return definitions[0] || '';
 }
 
-function numeralsFor(lang, category) {
+function themeEntries(lang, category) {
   const { entries } = readEntries(path.join(ROOT, 'vocabulary', lang));
-  const picked = [];
-  for (const { entry } of entries) {
-    if (!entry || typeof entry.id !== 'string') continue;
-    const theme = canonicalTheme(entry.theme, lang);
-    const subTheme = canonicalSubTheme(entry.sub_theme, lang);
-    if (theme !== category.theme) continue;
-    if (!category.subThemes.includes(subTheme)) continue;
-    picked.push(entry);
-  }
-  return picked;
+  return entries
+    .map((row) => row.entry)
+    .filter((entry) => entry && typeof entry.id === 'string' && canonicalTheme(entry.theme, lang) === category.theme);
+}
+
+function numeralsFor(lang, category) {
+  return themeEntries(lang, category).filter((entry) => category.subThemes.includes(canonicalSubTheme(entry.sub_theme, lang)));
 }
 
 function buildLanguage(lang, category, report) {
@@ -138,6 +136,20 @@ function buildLanguage(lang, category, report) {
       label: set.label,
       count: items.length,
       ids: items.map((item) => item.id)
+    });
+  }
+
+  for (const group of category.groups || []) {
+    const members = themeEntries(lang, category)
+      .filter((entry) => group.subThemes.includes(canonicalSubTheme(entry.sub_theme, lang)))
+      .map((entry) => ({ id: entry.id, word: entry.word }))
+      .sort((a, b) => String(a.word).localeCompare(String(b.word)));
+    if (!members.length) continue;
+    sets.push({
+      id: group.id,
+      label: group.label,
+      count: members.length,
+      ids: members.map((member) => member.id)
     });
   }
 

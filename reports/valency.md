@@ -1,9 +1,9 @@
 # Valency audit
 
-Generated: 2026-12-25
+Generated: 2026-12-26
 
 Entries with `valency`: **6185**
-Entries with a complement-taking transitivity but no `valency`: **818** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **820** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -157,6 +157,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `ba:oyrateu:verb` | A1 | `verb` | `transitive` |
 | `cv:tereslev-tuma:verb` | A1 | `verb` | `transitive` |
 | `cv:suylama:verb` | A1 | `verb` | `transitive` |
+| `de:addieren:verb` | A1 | `verb` | `transitive` |
+| `de:subtrahieren:verb` | A1 | `verb` | `transitive` |
 | `de:entschuldigen:verb` | A1 | `verb` | `transitive` |
 | `de:kennen:verb` | A1 | `verb` | `transitive` |
 | `de:achten:verb` | A1 | `verb` | `prepositional` |
@@ -650,7 +652,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:contribuer:verb` | B1 | `verb` | `prepositional` |
 | `fr:aspirer:verb` | B2 | `verb` | `prepositional` |
 | `fr:combattre:verb` | B2 | `verb` | `transitive` |
-| `fr:compromettre:verb` | B2 | `verb` | `transitive` |
-| `fr:conquerir:verb` | B2 | `verb` | `transitive` |
-| … | | | 318 more |
+| … | | | 320 more |
 
