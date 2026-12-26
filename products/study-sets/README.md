@@ -9,11 +9,15 @@ words.
 
 ## What it does
 
+- **Sets by category.** A category is a group of vocabulary — `numbers` today —
+  and a category holds several sets: `0–9`, `10–19`, `20–99`, `100`, `1000` and
+  `all numbers`. One click loads a set; the counts are the real entry counts.
 - **Catalogue.** Language, level (multi-select), theme, sub-theme, part of speech
   and a text search over words and definitions. The count updates as you narrow.
 - **Your set.** Tick words in the list, add everything the current filter shows,
   or paste a list of words. A set is a list of entry ids, so it survives
-  dictionary edits.
+  dictionary edits. Loading a published set fills the same working set, so you
+  can then add or remove words.
 - **List.** The set as a register: word, transcription, definition, example,
   grammar. Printable.
 - **Flashcards.** Word on the front, definition and example on the back. Grade
@@ -54,11 +58,33 @@ shared/vendor/practice-kit/scheduler.js    canonical SRS scheduler from COSYprac
 shared/vendor/practice-kit/store.js        canonical study store (cosy_study_v1)
 stats.json                                 the language list and entry counts
 vocabulary/<lang>/search-index.json        the words, definitions, examples and grammar
+shared/data/study-sets/index.json          the categories and which languages publish them
+shared/data/study-sets/<lang>.json         the published sets and their entry ids
 ```
 
 `vocabulary/<lang>/search-index.json` is the same file the dictionary page
 searches, so the browser already has it warm for a reader who searched first.
 German is 1.8 MB raw and 232 KB gzipped; only one language is fetched at a time.
+
+## Where the sets come from
+
+`scripts/build-study-sets.cjs` reads the entries themselves and takes the numeric
+value of a numeral from its own definition ("Die Kardinalzahl gleich 8." → 8,
+"66 саны." → 66). A definition that yields anything other than exactly one
+integer is not guessed at: the entry stays out of the ranged sets and is named in
+`reports/study-sets.md`. Two correct spellings of one number both stay in the
+set — Portuguese `dezenove` and `dezanove` are both 19, so `10–19` has 11 words
+in Portuguese.
+
+Do not hand-edit the generated files:
+
+```
+npm run build:study-sets            # regenerate the catalog and the report
+node scripts/build-study-sets.cjs --check   # part of npm run validate
+```
+
+The gate also fails when a language with numerals loses a basic set (0–9,
+10–19, 20–99), so a data regression cannot quietly empty the catalogue.
 
 ## Progress
 
@@ -71,8 +97,9 @@ scheduler, because speed is not recall.
 ## Checking
 
 ```
-npm run test:products     # this folder honours the product contract
-npm run validate          # repository gates (no feed or index is changed by this page)
+npm run test:products            # this folder honours the product contract
+npm run build:study-sets         # regenerate the catalog this page reads
+npm run validate                 # repository gates, including the catalog check
 ```
 
 ## Ownership

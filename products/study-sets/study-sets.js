@@ -39,6 +39,8 @@
     store: null,
     flash: null,
     match: null,
+    catalogIndex: null,
+    catalogPromise: null,
     loadToken: 0
   };
 
@@ -268,6 +270,7 @@
         hide($('ss-status'));
         show($('ss-builder'));
         render();
+        loadCatalogSets(code);
         if (typeof done === 'function') done();
       })
       .catch(function (error) {
@@ -399,6 +402,91 @@
     });
     render();
     return added;
+  }
+
+  /* ---------- curated sets ---------- */
+
+  function catalogReady() {
+    if (state.catalogIndex) return Promise.resolve(state.catalogIndex);
+    if (!state.catalogPromise) {
+      state.catalogPromise = getJson(repoUrl('shared/data/study-sets/index.json')).then(function (index) {
+        state.catalogIndex = index;
+        return index;
+      });
+    }
+    return state.catalogPromise;
+  }
+
+  function loadCatalogSets(code) {
+    var token = state.loadToken;
+    catalogReady()
+      .then(function (index) {
+        if (token !== state.loadToken) return;
+        var category = (index.categories || []).find(function (candidate) {
+          return candidate.languages && candidate.languages[code];
+        });
+        if (!category) {
+          renderCatalog(null);
+          return;
+        }
+        return getJson(repoUrl('shared/data/study-sets/' + category.languages[code].file)).then(function (data) {
+          if (token !== state.loadToken) return;
+          renderCatalog(data);
+        });
+      })
+      .catch(function () {
+        if (token !== state.loadToken) return;
+        renderCatalog(null);
+      });
+  }
+
+  function renderCatalog(data) {
+    show($('ss-catalog'));
+    var body = $('ss-catalog-body');
+    var note = $('ss-catalog-note');
+    if (!data) {
+      note.textContent = '';
+      body.innerHTML = '<p class="ss-empty">No published sets for ' +
+        escapeHtml(LANG_NAMES[state.lang] || state.lang) + ' yet. Build your own below.</p>';
+      return;
+    }
+    note.textContent = 'A category is a group of vocabulary; a set is a slice of it. Load one, then study it.';
+    body.innerHTML = data.categories.map(function (category) {
+      var sets = category.sets || [];
+      return '<div class="ss-category">' +
+        '<h3 class="ss-category-title">' + escapeHtml(category.label) +
+        '<small>' + category.entries + ' words · ' + sets.length + ' sets</small></h3>' +
+        '<div class="ss-setcards">' + sets.map(function (set) {
+          return '<button type="button" class="ss-setcard" data-category="' + escapeHtml(category.label) +
+            '" data-set="' + escapeHtml(set.id) + '"><b>' + escapeHtml(set.label) + '</b>' +
+            '<i>' + set.count + (set.count === 1 ? ' word' : ' words') + '</i></button>';
+        }).join('') + '</div></div>';
+    }).join('');
+
+    body.onclick = function (event) {
+      var button = event.target.closest('.ss-setcard');
+      if (!button) return;
+      var category = data.categories.find(function (candidate) {
+        return candidate.label === button.dataset.category;
+      });
+      if (!category) return;
+      var set = (category.sets || []).find(function (candidate) {
+        return candidate.id === button.dataset.set;
+      });
+      if (set) applyCatalogSet(category.label, set);
+    };
+  }
+
+  function applyCatalogSet(categoryLabel, set) {
+    var ids = set.ids.filter(function (id) { return byId(id); });
+    var missing = set.ids.length - ids.length;
+    state.chosen = ids;
+    state.loadedSet = null;
+    $('ss-name').value = (LANG_NAMES[state.lang] || state.lang) + ' · ' + categoryLabel + ' ' + set.label;
+    render();
+    note('Loaded “' + set.label + '”: ' + ids.length + (ids.length === 1 ? ' word' : ' words') +
+      (missing ? ' (' + missing + ' not in this language)' : '') + '.');
+    $('ss-builder').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   /* ---------- stage ---------- */

@@ -87,6 +87,92 @@
   font-size: var(--cosy-font-size-sm);
 }
 
+.ss-catalog {
+  border: 2px solid var(--cosy-color-ink);
+  border-bottom: 0;
+  padding: var(--cosy-space-md) var(--cosy-space-lg) var(--cosy-space-lg);
+  background: var(--cosy-color-surface);
+}
+
+.ss-catalog-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--cosy-space-md);
+  border-bottom: 1px solid var(--cosy-color-border);
+  margin-bottom: var(--cosy-space-md);
+}
+
+.ss-catalog-head .ss-colhead {
+  border: 0;
+  margin: 0 0 var(--cosy-space-sm);
+}
+
+.ss-catalog-head .ss-note {
+  margin: 0 0 var(--cosy-space-sm);
+}
+
+.ss-category + .ss-category {
+  margin-top: var(--cosy-space-md);
+  border-top: 1px dotted var(--cosy-color-border);
+  padding-top: var(--cosy-space-md);
+}
+
+.ss-category-title {
+  font-family: var(--cosy-font-serif);
+  font-size: var(--cosy-font-size-lg);
+  font-weight: var(--cosy-font-weight-semibold);
+  margin: 0 0 var(--cosy-space-sm);
+}
+
+.ss-category-title small {
+  font-family: var(--cosy-font-sans);
+  font-size: var(--cosy-font-size-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cosy-color-ink-muted);
+  margin-left: var(--cosy-space-sm);
+  font-weight: var(--cosy-font-weight-normal);
+}
+
+.ss-setcards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--cosy-space-sm);
+}
+
+.ss-setcard {
+  border: 1px solid var(--cosy-color-ink);
+  border-radius: 0;
+  background: var(--cosy-color-cream);
+  padding: var(--cosy-space-sm) var(--cosy-space-md);
+  min-width: 104px;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 rgba(28, 25, 23, 0.14);
+}
+
+.ss-setcard:hover {
+  border-color: var(--cosy-color-coral);
+  transform: translate(-1px, -1px);
+}
+
+.ss-setcard b {
+  display: block;
+  font-family: var(--cosy-font-serif);
+  font-size: var(--cosy-font-size-base);
+  font-weight: var(--cosy-font-weight-semibold);
+}
+
+.ss-setcard i {
+  font-style: normal;
+  font-family: var(--cosy-font-sans);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cosy-color-ink-muted);
+}
+
 .ss-columns {
   display: grid;
   grid-template-columns: 250px minmax(0, 1fr) 320px;
@@ -302,6 +388,10 @@
   text-transform: uppercase;
   color: var(--cosy-color-ink-muted);
   text-align: right;
+}
+
+#ss-set-note {
+  margin: 0 0 var(--cosy-space-md);
 }
 
 .ss-chosen {
