@@ -7,7 +7,7 @@
  *
  * Everything is read from vocabulary/<lang>/search-index.json, the same file the
  * dictionary page searches. Flashcard grades go to COSYpractice's study store
- * under <entry id>#vocab:recognize, the item id Word Lab already uses.
+ * under <entry id>#vocab:recognize; produced forms use #vocab:recall.
  */
 (function () {
   'use strict';
@@ -15,6 +15,10 @@
   var LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   var SETS_KEY = 'cosy_sets_v1';
   var MATCH_PAIRS = 6;
+  var RECOGNIZE = '#vocab:recognize';
+  var RECALL = '#vocab:recall';
+  var SESSION_LIMIT = 20;
+  var SESSION_NEW = 5;
   var LISTEN_ICON = '<svg class="ss-listen-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
   var LIST_LIMIT = 300;
   var SHARE_LIMIT = 60;
@@ -35,6 +39,7 @@
     pos: '',
     query: '',
     chosen: [],
+    statusIds: [],
     sets: [],
     loadedSet: null,
     store: null,
@@ -391,12 +396,16 @@
       state.chosen = set.ids.slice();
       loadLanguage(set.lang, function () {
         state.chosen = state.chosen.filter(function (entryId) { return byId(entryId); });
+        state.statusIds = state.chosen.slice();
         render();
+        renderQuickStatus();
       });
       return;
     }
     state.chosen = set.ids.filter(function (entryId) { return byId(entryId); });
+    state.statusIds = state.chosen.slice();
     render();
+    renderQuickStatus();
   }
 
   function note(message) {
@@ -668,7 +677,7 @@
 
   function flashGradeButtons(entry) {
     var sched = window.COSYStudy.scheduler;
-    var cardState = state.store ? state.store.getState(entry.id + '#vocab:recognize') : null;
+    var cardState = state.store ? state.store.getState(entry.id + RECOGNIZE) : null;
     var intervals = sched.previewIntervals(cardState, Date.now());
     return ['again', 'hard', 'good', 'easy'].map(function (grade) {
       return '<button type="button" class="ss-btn ss-grade' + (grade === 'good' ? ' is-primary' : '') +
@@ -732,7 +741,7 @@
     if (grade === 'again' || grade === 'hard') flash.missed[entry.id] = true;
     if (state.store) {
       state.store.grade({
-        id: entry.id + '#vocab:recognize',
+        id: entry.id + RECOGNIZE,
         lang: state.lang,
         level: entry.level,
         kind: 'vocabulary',
@@ -762,7 +771,7 @@
     $('ss-stage-progress').textContent = 'finished';
     $('ss-stage-body').innerHTML =
       '<p class="ss-eyebrow" style="text-align:center;margin-top:24px">Set finished</p>' +
-      '<p class="ss-card-def" style="text-align:center">' + flash.correct + ' of ' + total + ' recalled.</p>' +
+      '<p class="ss-card-def" style="text-align:center">' + flash.correct + ' of ' + total + ' correct.</p>' +
       '<div class="ss-actions">' +
       '<button type="button" class="ss-btn is-primary" id="ss-restart">Study again</button>' +
       (missed.length ? '<button type="button" class="ss-btn" id="ss-review-mistakes">' +
@@ -972,10 +981,7 @@
   function finishMatch() {
     var match = state.match;
     match.done = true;
-    var seconds = Math.round((Date.now() - match.startedAt) / 100) / 10;
-    var best = false;
     if (state.store) {
-      best = state.store.putBest('match:' + state.lang, seconds, true);
       state.store.recordSession({
         kind: 'match',
         startedAt: match.startedAt,
@@ -988,8 +994,7 @@
     $('ss-stage-progress').textContent = 'finished';
     $('ss-stage-body').innerHTML =
       '<p class="ss-eyebrow" style="text-align:center;margin-top:24px">All pairs matched</p>' +
-      '<p class="ss-card-def" style="text-align:center">' + seconds.toFixed(1) + ' seconds' +
-      (best ? ' — your fastest run in this language.' : '.') + '</p>' +
+      '<p class="ss-card-def" style="text-align:center">A warm-up, not a graded test. Use Write, In context or Study for recall.</p>' +
       '<div class="ss-actions"><button type="button" class="ss-btn is-primary" id="ss-rematch">Play again</button>' +
       '<button type="button" class="ss-btn" id="ss-to-flash">Use flashcards</button></div>';
     $('ss-rematch').addEventListener('click', startMatch);
@@ -1179,14 +1184,14 @@
   /* Labels added after the original wording table. Keeping them separate avoids
      reindexing every long row above. */
   var UI_EXTRA = {
-    en: { hard: 'Hard', easy: 'Easy', cloze: 'In context', newWords: 'new', due: 'due', learning: 'learning', mastered: 'learned', reviewDue: 'Review due', noDue: 'Nothing due', reviewMistakes: 'Review mistakes' },
-    fr: { hard: 'Difficile', easy: 'Facile', cloze: 'En contexte', newWords: 'nouveaux', due: 'à revoir', learning: 'en cours', mastered: 'appris', reviewDue: 'Réviser', noDue: 'Rien à revoir', reviewMistakes: 'Revoir les erreurs' },
-    es: { hard: 'Difícil', easy: 'Fácil', cloze: 'En contexto', newWords: 'nuevas', due: 'pendientes', learning: 'en aprendizaje', mastered: 'aprendidas', reviewDue: 'Repasar', noDue: 'Nada pendiente', reviewMistakes: 'Repasar errores' },
-    it: { hard: 'Difficile', easy: 'Facile', cloze: 'Nel contesto', newWords: 'nuove', due: 'da rivedere', learning: 'in apprendimento', mastered: 'apprese', reviewDue: 'Ripassa', noDue: 'Niente da ripassare', reviewMistakes: 'Ripassa gli errori' },
-    de: { hard: 'Schwer', easy: 'Leicht', cloze: 'Im Kontext', newWords: 'neu', due: 'fällig', learning: 'im Lernen', mastered: 'gelernt', reviewDue: 'Wiederholen', noDue: 'Nichts fällig', reviewMistakes: 'Fehler wiederholen' },
-    pt: { hard: 'Difícil', easy: 'Fácil', cloze: 'Em contexto', newWords: 'novas', due: 'por rever', learning: 'em aprendizagem', mastered: 'aprendidas', reviewDue: 'Rever', noDue: 'Nada por rever', reviewMistakes: 'Rever erros' },
-    ru: { hard: 'Сложно', easy: 'Легко', cloze: 'В контексте', newWords: 'новые', due: 'к повторению', learning: 'в процессе', mastered: 'выучено', reviewDue: 'Повторить', noDue: 'Нет повторений', reviewMistakes: 'Повторить ошибки' },
-    el: { hard: 'Δύσκολο', easy: 'Εύκολο', cloze: 'Στο κείμενο', newWords: 'νέα', due: 'προς επανάληψη', learning: 'σε μάθηση', mastered: 'μαθημένα', reviewDue: 'Επανάληψη', noDue: 'Τίποτα προς επανάληψη', reviewMistakes: 'Επανάληψη λαθών' },
+    en: { hard: 'Hard', easy: 'Easy', cloze: 'In context', mixed: 'Mixed review', study: 'Study', newWords: 'new', due: 'due', learning: 'learning', mastered: 'learned', reviewDue: 'Review due', noDue: 'Nothing due', reviewMistakes: 'Review mistakes' },
+    fr: { hard: 'Difficile', easy: 'Facile', cloze: 'En contexte', mixed: 'Révision mixte', study: 'Étudier', newWords: 'nouveaux', due: 'à revoir', learning: 'en cours', mastered: 'appris', reviewDue: 'Réviser', noDue: 'Rien à revoir', reviewMistakes: 'Revoir les erreurs' },
+    es: { hard: 'Difícil', easy: 'Fácil', cloze: 'En contexto', mixed: 'Repaso mixto', study: 'Estudiar', newWords: 'nuevas', due: 'pendientes', learning: 'en aprendizaje', mastered: 'aprendidas', reviewDue: 'Repasar', noDue: 'Nada pendiente', reviewMistakes: 'Repasar errores' },
+    it: { hard: 'Difficile', easy: 'Facile', cloze: 'Nel contesto', mixed: 'Ripasso misto', study: 'Studia', newWords: 'nuove', due: 'da rivedere', learning: 'in apprendimento', mastered: 'apprese', reviewDue: 'Ripassa', noDue: 'Niente da ripassare', reviewMistakes: 'Ripassa gli errori' },
+    de: { hard: 'Schwer', easy: 'Leicht', cloze: 'Im Kontext', mixed: 'Gemischte Wiederholung', study: 'Üben', newWords: 'neu', due: 'fällig', learning: 'im Lernen', mastered: 'gelernt', reviewDue: 'Wiederholen', noDue: 'Nichts fällig', reviewMistakes: 'Fehler wiederholen' },
+    pt: { hard: 'Difícil', easy: 'Fácil', cloze: 'Em contexto', mixed: 'Revisão mista', study: 'Estudar', newWords: 'novas', due: 'por rever', learning: 'em aprendizagem', mastered: 'aprendidas', reviewDue: 'Rever', noDue: 'Nada por rever', reviewMistakes: 'Rever erros' },
+    ru: { hard: 'Сложно', easy: 'Легко', cloze: 'В контексте', mixed: 'Смешанное повторение', study: 'Занятие', newWords: 'новые', due: 'к повторению', learning: 'в процессе', mastered: 'выучено', reviewDue: 'Повторить', noDue: 'Нет повторений', reviewMistakes: 'Повторить ошибки' },
+    el: { hard: 'Δύσκολο', easy: 'Εύκολο', cloze: 'Στο κείμενο', mixed: 'Μικτή επανάληψη', study: 'Μελέτη', newWords: 'νέα', due: 'προς επανάληψη', learning: 'σε μάθηση', mastered: 'μαθημένα', reviewDue: 'Επανάληψη', noDue: 'Τίποτα προς επανάληψη', reviewMistakes: 'Επανάληψη λαθών' },
   };
 
   function t(key) {
@@ -1348,40 +1353,115 @@
     renderQuickStatus();
   }
 
+  function wordStates(ids) {
+    var cards = [];
+    ids.forEach(function (id) {
+      cards.push({ id: id + RECOGNIZE }, { id: id + RECALL });
+    });
+    return state.store.statesFor(cards);
+  }
+
+  function wordView(states, id, now) {
+    var sched = window.COSYStudy.scheduler;
+    var rec = states[id + RECOGNIZE];
+    var recall = states[id + RECALL];
+    var recNew = sched.isNew(rec);
+    var recallNew = sched.isNew(recall);
+    var newWord = recNew && recallNew;
+    var needsWork = recNew || recallNew;
+    var mastered = !needsWork && sched.bucket(rec) === 'mastered' && sched.bucket(recall) === 'mastered';
+    var dueTimes = [];
+    if (sched.isDue(rec, now)) dueTimes.push(rec.due);
+    if (sched.isDue(recall, now)) dueTimes.push(recall.due);
+    return {
+      id: id,
+      rec: rec,
+      recall: recall,
+      newWord: newWord,
+      needsWork: needsWork,
+      mastered: mastered,
+      due: dueTimes.length > 0,
+      dueAt: dueTimes.length ? Math.min.apply(null, dueTimes) : Infinity
+    };
+  }
+
+  function wordViews(ids, now) {
+    var states = wordStates(ids);
+    return ids.map(function (id) { return wordView(states, id, now); });
+  }
+
+  function studyPlan(ids, now) {
+    var views = wordViews(ids, now);
+    var due = views.filter(function (view) { return view.due; })
+      .sort(function (a, b) { return a.dueAt - b.dueAt; });
+    var dueIds = {};
+    due.forEach(function (view) { dueIds[view.id] = true; });
+    var fresh = shuffle(views.filter(function (view) { return view.needsWork && !dueIds[view.id]; }));
+    var dueTaken = due.slice(0, SESSION_LIMIT);
+    var freshTaken = fresh.slice(0, Math.max(0, Math.min(SESSION_NEW, SESSION_LIMIT - dueTaken.length)));
+    return { views: views, due: due, fresh: fresh, queue: dueTaken.concat(freshTaken) };
+  }
+
+  /* A mixed session introduces what is new, asks for written production next,
+     and uses the example sentence once a word has both sides. */
+  function drillModeFor(entry) {
+    if (!state.store) return 'write';
+    var sched = window.COSYStudy.scheduler;
+    var now = Date.now();
+    var rec = state.store.getState(entry.id + RECOGNIZE);
+    var recall = state.store.getState(entry.id + RECALL);
+    if (sched.isNew(rec)) return 'learn';
+    if (sched.isDue(rec, now)) return 'learn';
+    if (sched.isNew(recall)) return 'write';
+    if (sched.isDue(recall, now)) return 'cloze';
+    if (sched.bucket(rec) === 'learning') return 'learn';
+    if (sched.bucket(recall) === 'learning') return 'write';
+    return 'cloze';
+  }
+
+  function startStudySession() {
+    var ids = state.statusIds && state.statusIds.length ? state.statusIds : quick.ids;
+    if (!state.store || !ids.length) return;
+    var plan = studyPlan(ids, Date.now());
+    if (!plan.queue.length) return;
+    state.chosen = plan.queue.map(function (view) { return view.id; });
+    state.loadedSet = null;
+    render();
+    startDrill('mixed', plan.queue.map(function (view) { return byId(view.id); }).filter(Boolean));
+  }
+
   function renderQuickStatus() {
     var node = $('ss-q-status');
     if (!node) return;
-    if (!state.store || !quick.ids.length) {
+    var ids = state.statusIds && state.statusIds.length ? state.statusIds : quick.ids;
+    if (!state.store || !ids.length) {
       node.hidden = true;
       node.innerHTML = '';
       return;
     }
-    var sched = window.COSYStudy.scheduler;
     var now = Date.now();
-    var cards = quick.ids.map(function (id) { return { id: id + '#vocab:recognize' }; });
-    var states = state.store.statesFor(cards);
-    var stats = sched.stats(cards, states, now);
-    var dueIds = quick.ids.filter(function (id) {
-      return sched.isDue(states[id + '#vocab:recognize'], now);
+    var views = wordViews(ids, now);
+    var stats = { new: 0, due: 0, learning: 0, mastered: 0 };
+    views.forEach(function (view) {
+      if (view.newWord) stats.new += 1;
+      else if (view.mastered) stats.mastered += 1;
+      else stats.learning += 1;
+      if (view.due) stats.due += 1;
     });
+    var plan = studyPlan(ids, now);
     node.hidden = false;
     node.innerHTML = '<div class="ss-q-counts">' +
       '<span><b>' + stats.new + '</b> ' + escapeHtml(t('newWords')) + '</span>' +
       '<span><b>' + stats.due + '</b> ' + escapeHtml(t('due')) + '</span>' +
-      '<span><b>' + (stats.learning + stats.reviewing) + '</b> ' + escapeHtml(t('learning')) + '</span>' +
+      '<span><b>' + stats.learning + '</b> ' + escapeHtml(t('learning')) + '</span>' +
       '<span><b>' + stats.mastered + '</b> ' + escapeHtml(t('mastered')) + '</span>' +
       '</div>' +
-      (stats.due
-        ? '<button type="button" class="ss-btn is-primary ss-review-due" id="ss-review-due">' +
-          escapeHtml(t('reviewDue')) + ' (' + stats.due + ')</button>'
+      (plan.queue.length
+        ? '<button type="button" class="ss-btn is-primary ss-review-due" id="ss-study">' +
+          escapeHtml(t('study')) + ' (' + plan.queue.length + ')</button>'
         : '<span class="ss-q-clear">' + escapeHtml(t('noDue')) + '</span>');
-    if (stats.due) {
-      $('ss-review-due').addEventListener('click', function () {
-        state.chosen = dueIds.slice();
-        state.loadedSet = null;
-        render();
-        startFlash();
-      });
+    if (plan.queue.length) {
+      $('ss-study').addEventListener('click', startStudySession);
     }
   }
 
@@ -1429,10 +1509,12 @@
   function startQuick(mode) {
     if (!quick.ids.length) return;
     state.chosen = quick.ids.slice();
+    state.statusIds = quick.ids.slice();
     state.loadedSet = null;
     render();
+    renderQuickStatus();
     ({ flash: startFlash, learn: function () { startDrill('learn'); }, write: function () { startDrill('write'); },
-      cloze: function () { startDrill('cloze'); },
+      cloze: function () { startDrill('cloze'); }, mixed: function () { startDrill('mixed'); },
       spell: startSpell, unscramble: startUnscramble, match: function () { startMatch('def'); }, browse: startList })[mode]();
   }
 
@@ -1449,9 +1531,11 @@
 
   function clozeFor(entry) {
     var example = entry.ex || '';
-    if (!example) return clueFor(entry);
-    var re = new RegExp('(^|[^\\p{L}])(' + escapeRegExp(entry.word) + ')(?![\\p{L}])', 'iu');
-    return re.test(example) ? example.replace(re, '$1___') : clueFor(entry);
+    if (example) {
+      var re = new RegExp('(^|[^\\p{L}])(' + escapeRegExp(entry.word) + ')(?![\\p{L}])', 'iu');
+      if (re.test(example)) return { text: example.replace(re, '$1___'), context: true };
+    }
+    return { text: clueFor(entry), context: false };
   }
 
   function clueFor(entry) {
@@ -1476,10 +1560,14 @@
       .sort(function (a, b) { return a.localeCompare(b, state.lang); });
   }
 
-  function startDrill(mode) {
+  function startDrill(mode, plannedEntries) {
     var entries = state.chosen.map(byId).filter(function (e) { return e && e.def; });
     if (!entries.length) return;
-    state.drill = { mode: mode, all: entries, queue: shuffle(entries), total: entries.length, first: 0, missed: {}, startedAt: Date.now() };
+    if (plannedEntries && plannedEntries.length) {
+      entries = plannedEntries.filter(function (e) { return e && e.def; });
+    }
+    var queue = plannedEntries && plannedEntries.length ? entries.slice() : shuffle(entries);
+    state.drill = { mode: mode, all: entries, queue: queue, total: entries.length, first: 0, missed: {}, startedAt: Date.now() };
     $('ss-stage-mode').textContent = t(mode);
     drawDrill();
     openStage();
@@ -1501,9 +1589,11 @@
     var entry = drill.queue[0];
     var body = $('ss-stage-body');
     if (!entry) return finishDrill();
+    var mode = drill.mode === 'mixed' ? drillModeFor(entry) : drill.mode;
+    drill.currentMode = mode;
     $('ss-stage-progress').textContent = t('left') + ': ' + drill.queue.length;
     var answer;
-    if (drill.mode === 'learn') {
+    if (mode === 'learn') {
       var others = shuffle(drill.all).concat(shuffle(state.entries.filter(function (e) {
         return e.level === entry.level && e.theme === entry.theme;
       })));
@@ -1515,14 +1605,17 @@
         return '<button type="button" class="ss-btn" data-word="' + escapeHtml(w) + '">' + escapeHtml(w) + '</button>';
       }).join('') + '</div>';
     } else {
-      answer = '<div class="ss-write"><input id="ss-answer" type="text" lang="' + state.lang + '" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="' + t('write') + '" />' +
+      answer = '<div class="ss-write"><input id="ss-answer" type="text" lang="' + state.lang + '" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="' + escapeHtml(t(mode)) + '" />' +
         '<button type="button" class="ss-btn is-primary" id="ss-check">' + t('check') + '</button></div>' +
         '<div class="ss-keys" id="ss-keys">' + extraLetters().map(function (c) {
           return '<button type="button" class="ss-key">' + escapeHtml(c) + '</button>';
         }).join('') + '</div>';
     }
-    var clue = drill.mode === 'cloze' ? clozeFor(entry) : clueFor(entry);
-    body.innerHTML = '<p class="ss-card-def ss-clue">' + escapeHtml(clue) + '</p>' + answer +
+    var cloze = mode === 'cloze' ? clozeFor(entry) : null;
+    var clue = cloze ? cloze.text : clueFor(entry);
+    body.innerHTML = '<p class="ss-card-def ss-clue">' + escapeHtml(clue) + '</p>' +
+      (cloze && !cloze.context ? '<p class="ss-hint">No example contains the exact headword; this is a definition cue.</p>' : '') +
+      answer +
       '<p class="ss-feedback" id="ss-feedback" role="status"></p><div id="ss-detail"></div>' +
       '<div class="ss-actions" id="ss-next"></div>';
 
@@ -1539,9 +1632,10 @@
         drill.missed[entry.id] = true;
         drill.queue.push(entry);
       }
-      /* Recognition, production and context all advance the same word card. */
-      if ((drill.mode === 'learn' || drill.mode === 'write' || drill.mode === 'cloze') && state.store) {
-        state.store.grade({ id: entry.id + '#vocab:recognize', lang: state.lang, level: entry.level, kind: 'vocabulary', theme: entry.theme }, right ? 'good' : 'again');
+      /* Recognition and production are separate cards. Learn tests recognition;
+         Write and In context test recall. */
+      if ((mode === 'learn' || mode === 'write' || mode === 'cloze') && state.store) {
+        state.store.grade({ id: entry.id + (mode === 'learn' ? RECOGNIZE : RECALL), lang: state.lang, level: entry.level, kind: 'vocabulary', theme: entry.theme }, right ? 'good' : 'again');
       }
       var accent = !right && plainKey(given) === plainKey(entry.word);
       $('ss-feedback').textContent = t(right ? 'correct' : accent ? 'accents' : 'answer') + ' ' + entry.word;
@@ -1553,7 +1647,7 @@
       $('ss-next').firstChild.focus();
     }
 
-    if (drill.mode === 'learn') {
+    if (mode === 'learn') {
       body.querySelector('.ss-choices').addEventListener('click', function (event) {
         if (event.target.dataset.word) judge(event.target.dataset.word);
       });
@@ -1629,6 +1723,8 @@
       }
     });
     render();
+    state.statusIds = state.chosen.slice();
+    renderQuickStatus();
     var message = added.length ? 'Added ' + added.length + ': ' + added.join(', ') + '.' : 'Nothing new to add.';
     if (ambiguous.length) message += ' More than one entry matches: ' + ambiguous.join(', ') + '.';
     if (missing.length) message += ' Not in this language: ' + missing.join(', ') + '.';
@@ -1676,7 +1772,10 @@
       if (matches.length === 1) resolved.push(matches[0].id);
     });
     state.chosen = resolved;
+    state.statusIds = resolved.slice();
+    state.loadedSet = null;
     render();
+    renderQuickStatus();
     note(resolved.length === words.length
       ? 'Loaded ' + resolved.length + ' words from the link.'
       : 'Loaded ' + resolved.length + ' of ' + words.length + ' words from the link; the rest are not in this language.');
@@ -1714,18 +1813,21 @@
       $('ss-lang').dispatchEvent(new Event('change'));
     });
     $('ss-q-level').addEventListener('change', function (event) {
+      state.statusIds = [];
       quick.level = event.target.value;
       quick.deck = 'all';
       quick.search = '';
       renderQuick();
     });
     $('ss-theme-search').addEventListener('input', function (event) {
+      state.statusIds = [];
       quick.search = event.target.value;
       renderThemeBrowser();
     });
     $('ss-theme-list').addEventListener('click', function (event) {
       var button = event.target.closest('.ss-theme');
       if (!button) return;
+      state.statusIds = [];
       quick.theme = button.dataset.theme;
       quick.deck = 'all';
       quick.autoTheme = false;
@@ -1734,6 +1836,7 @@
     $('ss-theme-panel').addEventListener('click', function (event) {
       var button = event.target.closest('.ss-deck');
       if (!button) return;
+      state.statusIds = [];
       quick.deck = button.dataset.deck;
       renderThemeBrowser();
     });
@@ -1750,6 +1853,7 @@
 
     $('ss-lang').addEventListener('change', function (event) {
       state.chosen = [];
+      state.statusIds = [];
       state.loadedSet = null;
       $('ss-name').value = '';
       loadLanguage(event.target.value);
@@ -1790,25 +1894,33 @@
       } else {
         state.chosen = state.chosen.filter(function (entryId) { return entryId !== id; });
       }
+      state.statusIds = state.chosen.slice();
       renderChosen();
+      renderQuickStatus();
     });
 
     $('ss-chosen').addEventListener('click', function (event) {
       var id = event.target.dataset.id;
       if (!id) return;
       state.chosen = state.chosen.filter(function (entryId) { return entryId !== id; });
+      state.statusIds = state.chosen.slice();
       render();
+      renderQuickStatus();
     });
 
     $('ss-add-all').addEventListener('click', function () {
       var added = addIds(state.filtered.map(function (entry) { return entry.id; }));
+      state.statusIds = state.chosen.slice();
+      renderQuickStatus();
       note(added ? 'Added ' + added + ' words from this filter.' : 'Every word in this filter is already in the set.');
     });
 
     $('ss-clear').addEventListener('click', function () {
       state.chosen = [];
+      state.statusIds = [];
       state.loadedSet = null;
       render();
+      renderQuickStatus();
       note('Set cleared.');
     });
 
@@ -1832,12 +1944,15 @@
           note('Choose at least one word first.');
           return;
         }
+        state.statusIds = state.chosen.slice();
+        renderQuickStatus();
         var mode = button.dataset.mode;
         if (mode === 'browse') startList();
         else if (mode === 'flash') startFlash();
         else if (mode === 'learn') startDrill('learn');
         else if (mode === 'write') startDrill('write');
         else if (mode === 'cloze') startDrill('cloze');
+        else if (mode === 'mixed') startDrill('mixed');
         else if (mode === 'spell') startSpell();
         else if (mode === 'unscramble') startUnscramble();
         else startMatch('def');

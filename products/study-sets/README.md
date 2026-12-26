@@ -24,35 +24,39 @@ words.
 - **List.** The set as a register: word, transcription, definition, example,
   grammar. Printable.
 - **Deck status.** For the selected deck, the panel shows how many words are new,
-  due, learning and learned, and offers **Review due** when an interval has
-  elapsed. The counts come from the shared store and describe words, not a
-  learner profile: there is no account and no recommendation layer.
+  due, learning and learned. **Study** starts the due words first, then up to five
+  new words, with at most 20 words in the session. The counts come from the
+  shared store and describe words, not a learner profile: there is no account and
+  no recommendation layer.
 - **Flashcards.** Word on the front, definition and example on the back. Turn
   the card over, then grade it Again / Hard / Good / Easy; each button shows the
-  interval it will schedule. The grade goes to the shared spaced-repetition
-  store.
-- **In context.** Fill the blank in the word's own example sentence. The answer
-  is typed with the same letter buttons as Write; after an attempt the card shows
-  the word, transcription, definition, example and audio. Grades the shared
-  store. If the example does not contain the exact headword, the mode falls back
-  to the definition clue rather than inventing a sentence.
-- **Review mistakes.** After Flashcards, Learn, Write or In context, the words
-  that were missed stay together behind one button, so a weak set can be
-  repeated immediately instead of replaying the whole deck.
-- **Match.** A warm-up, not a graded test: six pairs against the clock, in
-  three flavours: word ↔ definition, word ↔ emoji (an emoji or a drawn image —
-  the page treats both as one visual cue), and word ↔ opposite. Opposites use
-  reciprocal antonym pairs from `shared/data/vocabulary-relations.json`, fetched
-  only when that flavour is chosen; a word appears in at most one pair, and a set
-  with too few pairs says so instead of inventing one. Records a session and the
-  fastest run for that language.
-- **Practice modes.** Flashcards, Learn, Write, In context, Spell, Unscramble,
-  Match and the printable word list all run on the selected theme deck.
-- **Learn.** Read the definition and choose the word. Grades the shared store.
+  interval it will schedule. This is recognition practice and goes to the
+  recognition card.
+- **Learn.** Read the definition and choose the word. This is also recognition
+  practice.
 - **Write.** Read the definition and type the word, with on-screen buttons for
   special letters or the whole alphabet. Missed words return until answered.
-  Grades the shared store and shows the word, definition, example and audio
-  after an attempt.
+  This is production practice and goes to the recall card.
+- **In context.** Fill the blank in the word's own example sentence. The answer
+  is typed with the same letter buttons as Write; after an attempt the card shows
+  the word, transcription, definition, example and audio. This is also production
+  practice. If the example does not contain the exact headword, the mode falls
+  back to the definition clue rather than inventing a sentence.
+- **Mixed review.** A session chooses the task per word: Learn a new word, Write
+  it once recognition is in place, and use In context when both sides have been
+  seen. The due-plus-new **Study** button uses this mode.
+- **Review mistakes.** After Flashcards, Learn, Write, In context or Mixed
+  review, the words that were missed stay together behind one button, so a weak
+  set can be repeated immediately instead of replaying the whole deck.
+- **Match.** A warm-up, not a graded test: six pairs at your own pace, in three
+  flavours: word ↔ definition, word ↔ emoji (an emoji or a drawn image — the page
+  treats both as one visual cue), and word ↔ opposite. Opposites use reciprocal
+  antonym pairs from `shared/data/vocabulary-relations.json`, fetched only when
+  that flavour is chosen; a word appears in at most one pair, and a set with too
+  few pairs says so instead of inventing one. Records a session; it does not
+  touch the scheduler or keep a speed score.
+- **Practice modes.** Flashcards, Learn, Write, In context, Mixed review, Spell,
+  Unscramble, Match and the printable word list all run on the selected deck.
 - **Spell.** Hear the word and type it; the meaning can be revealed as a hint.
   Records a session but does not grade the store.
 - **Unscramble.** The definition, emoji and pronunciation are shown and the
@@ -133,16 +137,20 @@ and its decks have one "all" entry.
 
 ## Progress
 
-Flashcard, Learn, Write and In context grades are written to COSYpractice's
-study store under `<entry id>#vocab:recognize` — the item id Word Lab uses for
-vocabulary recognition — so a word that is hard here is scheduled the same way
-there. Flashcards offer Again / Hard / Good / Easy with the next interval on
-each button. A matching game records a session and a best time; it does not
-touch the scheduler, because speed is not recall.
+Flashcard and Learn grades are written to COSYpractice's study store under
+`<entry id>#vocab:recognize`. Write and In context use `<entry id>#vocab:recall`,
+the planned recall facet. Keeping the two cards separate means a word is not
+called learned just because its meaning was recognised once. The deck counts
+**learned** only when the recognition and recall cards are both in a mastered
+box.
+
+Flashcards offer Again / Hard / Good / Easy with the next interval on each
+button. The **Study** action takes due words first, then up to five new words,
+and never more than 20 words. Match records a session but does not touch the
+scheduler or keep a speed score, because speed is not recall.
 
 The store lives in this browser. The deck status counts words by scheduler
-state and the Review due button reads the due dates; neither is a learner
-profile, a login or a recommendation layer.
+state; it is not a learner profile, a login or a recommendation layer.
 
 ## Checking
 
@@ -165,5 +173,6 @@ in [COSYtools Form Lab](https://cosylanguages.github.io/COSYtools/practice/) and
 Audio uses the browser's speech voices; there are no audio files and no cloud or
 neural engine. Speaking practice (`form.*`) stays in COSYtools and COSYpractice.
 There is no account and no server: sets, progress and voice choices live in this
-browser. A generated mixed `Test` session is not included; the deck status and
-Review due queue are the spaced-review layer.
+browser. Pronunciation scoring, account sync and a separate timed speed mode are
+not included; the deck status and the due-plus-new Study session are the spaced
+review layer.

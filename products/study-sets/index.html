@@ -187,8 +187,11 @@
             <button type="button" class="ss-mode" data-mode="cloze">
               <b>In context</b><i>fill the blank in its example</i>
             </button>
+            <button type="button" class="ss-mode" data-mode="mixed">
+              <b>Mixed review</b><i>recognition, writing and context in one session</i>
+            </button>
             <button type="button" class="ss-mode" data-mode="match">
-              <b>Match</b><i>six pairs, against the clock</i>
+              <b>Match</b><i>six pairs, at your own pace</i>
             </button>
             <button type="button" class="ss-mode" data-mode="spell">
               <b>Spell</b><i>hear the word, type it</i>
@@ -225,20 +228,22 @@
           emoji or drawing, and its grammar fields.
         </p>
         <p>
-          Flashcard grades are written to the shared <code>cosy_study_v1</code> store under
-          <code>&lt;entry id&gt;#vocab:recognize</code>, the same item id Word Lab and Practice Studio use,
-          so a word you find hard here is scheduled the same way there. Learn, Write and In context advance
-          the same card. Write and In context reveal the word, definition, example and audio after an
-          attempt. Spell and Unscramble record a session without grading; Match records its best time,
-          because speed is not recall. Match has three flavours: word ↔ definition, word ↔ picture
-          (emoji or drawing) and word ↔ opposite. Opposites come only from pairs the dictionary records
-          both ways, so a one-sided claim never appears.
+          Flashcard and Learn grades are written to the shared <code>cosy_study_v1</code> store under
+          <code>&lt;entry id&gt;#vocab:recognize</code>, the same item id Word Lab and Practice Studio use.
+          Write and In context use <code>&lt;entry id&gt;#vocab:recall</code>, so recognising a word and
+          producing it are separate cards. A word counts as learned only when both are stable. Write and
+          In context reveal the word, definition, example and audio after an attempt. Spell and Unscramble
+          record a session without grading; Match is a warm-up with no speed score, because speed is not
+          recall. Match has three flavours: word ↔ definition, word ↔ picture (emoji or drawing) and
+          word ↔ opposite. Opposites come only from pairs the dictionary records both ways, so a one-sided
+          claim never appears.
         </p>
         <p>
           The deck status counts new, due, learning and learned words from that store. It is item state,
-          not a learner profile: no account, no recommendation layer. Review due starts the cards whose
-          interval has elapsed. After a Flashcards, Learn, Write or In context session, Review mistakes
-          keeps the words that were missed together.
+          not a learner profile: no account, no recommendation layer. <strong>Study</strong> starts due words
+          first, then up to five new words, with a 20-word ceiling. <strong>Mixed review</strong> chooses
+          Learn, Write or In context for each word. After a session, Review mistakes keeps the words that
+          were missed together.
         </p>
         <p>
           Audio uses the browser's speech voices. The voice picker prefers Natural, Neural or Enhanced

@@ -39,6 +39,7 @@ engine, and it does not publish another repository's facets.
 | Surface | Owner | Facets | Where the data comes from |
 | --- | --- | --- | --- |
 | Word Lab | COSYdictionary | `word.gender`, `word.number`, `word.plural`, `word.article.definite`, `word.article.indefinite`, `word.article.partitive`, `word.agreement`, `word.vocab.recognize`, `word.relations` (planned) | `vocabulary/<lang>/` |
+| Study Sets | COSYdictionary | `word.vocab.recognize`, `word.vocab.recall` (local pilot) | `vocabulary/<lang>/` |
 | Form Lab | COSYtools | `form.conjugation`, `form.verb-preposition`, `form.phrasal-verb`, `form.collocation`; `form.declension` and `form.case-government` are live for Russian; `form.error-correction` is planned | `shared/data/verbs-<lang>.json`, `tools/<lang>/<tool>/data/*.json` |
 | Practice Studio | COSYpractice | `skill.speaking`, `skill.writing`, `skill.mixed-review` | COSYpractice prompts plus the published feeds |
 | Games | COSYgames | none; it consumes feeds | the published item feeds |
@@ -109,6 +110,7 @@ The facet path follows the registry facet id (`taxonomy/practice-facets.json`): 
 | `word.gender` | `#gender` |
 | `word.article.definite` | `#article:definite` |
 | `word.vocab.recognize` | `#vocab:recognize` |
+| `word.vocab.recall` | `#vocab:recall` |
 | `form.conjugation` | `#conjugation:<tense>` |
 | `form.declension` | `#declension:<case>` |
 
