@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Study Sets (`products/study-sets/`): a new surface that builds a word list from the dictionary (language, level, theme, part of speech, search, or a pasted list) and studies it as a printable register, as flashcards and as a matching game. Sets live in `localStorage` under `cosy_sets_v1` and travel in a `?lang=&words=` link; flashcard grades go to the shared `cosy_study_v1` store under `<entry id>#vocab:recognize`, and a matching game records a session and a best time without grading the scheduler. Linked from the hub and `sitemap.xml`; the product contract now allows products to read `vocabulary/`.
+
 - Renamed the repository from COSYdata to COSYdictionary: 479 files updated (package name, docs, page templates, generated artifacts, cross-repository URLs, `owner`/`repo` metadata and the `cosydictionary_entry_ids` field) and `reports/cosylanguages-vs-cosydata-audit.md` renamed; PWA manifests, service workers, indexes, exports and practice items rebuilt.
 - A1 Week 1 Lesson 3 vocabulary: added family, mother, father, son, daughter, brother, sister, wife, husband, friend, boyfriend, girlfriend, cat, dog and pet across all 14 languages, linked them to the COSYplatform W1 L3 lesson, moved four A2 family/pet entries to A1, and added five family antonym pairs.
 - A1 Week 1 Lesson 2 vocabulary: added man, woman, boy, girl, thing, person, what, who, no problem and nice to meet you across all 14 languages, linked to the COSYplatform W1 L2 lesson, moved five A2 cash/thing entries to A1, and added man/woman and boy/girl antonym pairs.
