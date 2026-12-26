@@ -19,7 +19,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const { readEntries } = require('./lib/vocabulary-scan.cjs');
-const { canonicalTheme, canonicalSubTheme } = require('./lib/metadata-aliases.cjs');
+const { canonicalTheme, canonicalSubTheme, canonicalSecondaryTheme } = require('./lib/metadata-aliases.cjs');
 
 const ROOT = path.join(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'shared', 'data', 'study-sets');
@@ -140,8 +140,15 @@ function buildLanguage(lang, category, report) {
   }
 
   for (const group of category.groups || []) {
+    const wanted = group.subThemes.map((subTheme) => `${category.theme}/${subTheme}`);
     const members = themeEntries(lang, category)
-      .filter((entry) => group.subThemes.includes(canonicalSubTheme(entry.sub_theme, lang)))
+      .filter((entry) => {
+        const primary = group.subThemes.includes(canonicalSubTheme(entry.sub_theme, lang));
+        const secondary = (entry.secondary_themes || [])
+          .map((value) => canonicalSecondaryTheme(value, lang))
+          .some((value) => wanted.includes(value));
+        return primary || secondary;
+      })
       .map((entry) => ({ id: entry.id, word: entry.word }))
       .sort((a, b) => String(a.word).localeCompare(String(b.word)));
     if (!members.length) continue;

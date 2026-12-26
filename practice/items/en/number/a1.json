@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "A1",
-  "count": 925,
+  "count": 926,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -668,7 +668,7 @@
       "source": {
         "entry": "en:answer:noun",
         "repo": "COSYdictionary",
-        "path": "vocabulary/en/a1/education.json"
+        "path": "vocabulary/en/a1/numbers.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=answer"
@@ -10416,6 +10416,53 @@
       "tags": [
         "health",
         "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:digit:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "digit",
+        "transcription": "/ˈdɪdʒ.ɪt/",
+        "definition": "one of the symbols from 0 to 9 that make up a number"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« digit » has a singular and a plural: « digits ». Example: The number 2026 has four digits.",
+      "source": {
+        "entry": "en:digit:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=digit"
+      },
+      "tags": [
+        "numbers",
+        "general"
       ]
     },
     {
@@ -25657,14 +25704,14 @@
       "source": {
         "entry": "en:number:noun",
         "repo": "COSYdictionary",
-        "path": "vocabulary/en/a1/measurement.json"
+        "path": "vocabulary/en/a1/numbers.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=number"
       },
       "tags": [
-        "measurement",
-        "units_scales"
+        "numbers",
+        "general"
       ]
     },
     {
@@ -40190,14 +40237,14 @@
       "source": {
         "entry": "en:total:noun",
         "repo": "COSYdictionary",
-        "path": "vocabulary/en/a1/measurement.json"
+        "path": "vocabulary/en/a1/numbers.json"
       },
       "links": {
         "entry": "vocabulary/en/index.html?word=total"
       },
       "tags": [
-        "measurement",
-        "units_scales"
+        "numbers",
+        "general"
       ]
     },
     {

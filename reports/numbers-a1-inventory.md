@@ -12,7 +12,7 @@ sub-theme aliasing the validator uses (`shared/metadata-aliases.json`).
 | `cv` | 10 | 10 | 80 | 1 | 1 | 10 (A1) | — |
 | `de` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 17: `plus` `minus` `geteilt durch` `gleich` `mal` `Ziffer` `Rechnung` `Summe` `addieren` `subtrahieren` `Zahl` `zählen` A1; `Nummer` `Prozent` `Hälfte` `Viertel` `Million` A2 |
 | `el` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | `μισός` A2 |
-| `en` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 29 entries, A2 except `total` C1, `round` B2, `fifth` B1 |
+| `en` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 37: `plus` `minus` `equal` `subtract` `digit` `divided by` `times` `add` `number` `total` `count` `answer` A1; the rest A2, `calculation` B1 |
 | `es` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | `docena` A2 |
 | `fr` | 10 | 10 | 80 | 9 | 1 | 12 (A1) | 22 entries, A2 except `nombre` A1, `milliard` `maximum` B2, `dizaine` B1 |
 | `hy` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | — |
