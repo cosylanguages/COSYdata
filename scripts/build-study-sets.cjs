@@ -36,7 +36,7 @@ const CATEGORIES = [
       { id: 'numbers:0-9', label: '0–9', range: [0, 9] },
       { id: 'numbers:10-19', label: '10–19', range: [10, 19] },
       { id: 'numbers:20-99', label: '20–99', range: [20, 99] },
-      { id: 'numbers:100', label: '100', range: [100, 100] },
+      { id: 'numbers:100-900', label: '100–900', range: [100, 900] },
       { id: 'numbers:1000', label: '1000', range: [1000, 1000] }
     ],
     catchAll: { id: 'numbers:all', label: 'All numbers' }
@@ -189,7 +189,7 @@ function buildReport(report) {
     '',
     '## Coverage',
     '',
-    '| Language | Numerals | Values read | 0–9 | 10–19 | 20–99 | 100 | 1000 | All | Unresolved |',
+    '| Language | Numerals | Values read | 0–9 | 10–19 | 20–99 | 100–900 | 1000 | All | Unresolved |',
     '| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |'
   ];
   const size = (row, id) => {
@@ -199,7 +199,7 @@ function buildReport(report) {
   for (const row of report.languages) {
     lines.push(
       `| ${row.lang} | ${row.entries} | ${row.parsed} | ${size(row, 'numbers:0-9')} | ${size(row, 'numbers:10-19')} | ` +
-      `${size(row, 'numbers:20-99')} | ${size(row, 'numbers:100')} | ${size(row, 'numbers:1000')} | ` +
+      `${size(row, 'numbers:20-99')} | ${size(row, 'numbers:100-900')} | ${size(row, 'numbers:1000')} | ` +
       `${size(row, 'numbers:all')} | ${row.unresolved.length} |`
     );
   }
