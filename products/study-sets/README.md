@@ -10,7 +10,8 @@ words.
 ## What it does
 
 - **Sets by category.** A category is a group of vocabulary — `numbers` today —
-  and a category holds several sets: `0–9`, `10–19`, `20–99`, `100`, `1000` and
+  and a category holds several sets: `0–9`, `10–99`, `Large numbers`, `Mathematics`,
+  `Ordinal numbers`, `Quantities` (listed in `shared/audit/quantity-set.json`) and
   `all numbers`. One click loads a set; the counts are the real entry counts.
 - **Catalogue.** Language, level (multi-select), theme, sub-theme, part of speech
   and a text search over words and definitions. The count updates as you narrow.
@@ -90,7 +91,7 @@ node scripts/build-study-sets.cjs --check   # part of npm run validate
 ```
 
 The gate also fails when a language with numerals loses a basic set (0–9,
-10–19, 20–99), so a data regression cannot quietly empty the catalogue.
+10–99), so a data regression cannot quietly empty the catalogue.
 
 ## Progress
 

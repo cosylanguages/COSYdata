@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Numbers decks: merged into 0–9, 10–99 and Large numbers; added Ordinal numbers and an A1 Quantities deck. Added 38 quantity determiners (en 1, fr 4, es 10, it 3, de 6, pt 7, ru 4, el 3; none for hy, ka, ba, br, cv, tt, whose candidates await review).
 - Study Sets: theme names now use the dictionary's own translations; picker and practice wording added in en, fr, es, it, de, pt, ru and el (other languages show English). No dictionary entries changed.
 - Study Sets: added a language → level → theme → deck picker, Learn (multiple choice) and Write (typing, with letter buttons) modes. No dictionary entries changed.
 - Numbers at A1, stage 4 (English): `plus`, `minus` and `subtract` re-levelled A2→A1, `equal` (verb) re-levelled B1→A1 as the maths "equals", `number`, `total` and `count` (verb) re-themed to `numbers/general` with their old theme kept as a secondary theme, `answer` given `numbers/general` as a secondary theme, and four new entries: `digit`, `divided by`, `times` (sense `math`) and `add` (sense `math`). `calculation` stays at B1 — the English word is not A1 and was not downgraded. The English `Mathematics` set therefore holds 37 words, 13 of them A1.

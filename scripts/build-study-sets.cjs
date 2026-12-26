@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
  * Builds the curated study sets: a category (a theme) is a group of vocabulary,
- * and inside it a category has several sets (numbers → 0–9, 10–19, 20–99, 100,
- * 1000, all numbers).
+ * and inside it a category has several sets (numbers → 0–9, 10–99, large numbers,
+ * mathematics, ordinals, quantities, all numbers).
  *
  * A set is a list of entry ids. Nothing is hand-typed: the numeric value of a
  * numeral is read from its own definition ("Die Kardinalzahl gleich 8." →
@@ -25,6 +25,8 @@ const ROOT = path.join(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'shared', 'data', 'study-sets');
 const REPORT = path.join(ROOT, 'reports', 'study-sets.md');
 const CHECK = process.argv.includes('--check');
+// Quantity words live under many themes, so this one deck is an explicit id list.
+const QUANTITIES = require('../shared/audit/quantity-set.json');
 
 const CATEGORIES = [
   {
@@ -34,12 +36,13 @@ const CATEGORIES = [
     subThemes: ['cardinal_numbers'],
     sets: [
       { id: 'numbers:0-9', label: '0–9', range: [0, 9] },
-      { id: 'numbers:10-19', label: '10–19', range: [10, 19] },
-      { id: 'numbers:20-99', label: '20–99', range: [20, 99] },
-      { id: 'numbers:100-900', label: '100–900', range: [100, 900] },
-      { id: 'numbers:1000', label: '1000', range: [1000, 1000] }
+      { id: 'numbers:10-99', label: '10–99', range: [10, 99] },
+      { id: 'numbers:large', label: 'Large numbers', range: [100, Infinity] }
     ],
-    groups: [{ id: 'numbers:math', label: 'Mathematics', subThemes: ['general'] }],
+    groups: [
+      { id: 'numbers:math', label: 'Mathematics', subThemes: ['general'] },
+      { id: 'numbers:ordinal', label: 'Ordinal numbers', subThemes: ['ordinal_numbers'] }
+    ],
     catchAll: { id: 'numbers:all', label: 'All numbers' }
   }
 ];
@@ -47,8 +50,7 @@ const CATEGORIES = [
 // Values a language must cover before the category counts as complete.
 const REQUIRED_RANGES = [
   { id: 'numbers:0-9', min: 10 },
-  { id: 'numbers:10-19', min: 10 },
-  { id: 'numbers:20-99', min: 80 }
+  { id: 'numbers:10-99', min: 90 }
 ];
 
 function languages() {
@@ -160,6 +162,14 @@ function buildLanguage(lang, category, report) {
     });
   }
 
+  const quantityIds = QUANTITIES.languages[lang] || [];
+  if (quantityIds.length) {
+    const known = new Set(readEntries(path.join(ROOT, 'vocabulary', lang)).entries.map((row) => row.entry.id));
+    const gone = quantityIds.filter((id) => !known.has(id));
+    if (gone.length) throw new Error(`${lang}: quantity-set.json names missing entries: ${gone.join(', ')}`);
+    sets.push({ id: 'numbers:quantities', label: 'Quantities', level: QUANTITIES.level, count: quantityIds.length, ids: quantityIds });
+  }
+
   if (category.catchAll) {
     const all = entries
       .slice()
@@ -208,7 +218,7 @@ function buildReport(report) {
     '',
     '## Coverage',
     '',
-    '| Language | Numerals | Values read | 0–9 | 10–19 | 20–99 | 100–900 | 1000 | All | Unresolved |',
+    '| Language | Numerals | Values read | 0–9 | 10–99 | Large | Ordinals | Quantities | All | Unresolved |',
     '| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |'
   ];
   const size = (row, id) => {
@@ -217,8 +227,8 @@ function buildReport(report) {
   };
   for (const row of report.languages) {
     lines.push(
-      `| ${row.lang} | ${row.entries} | ${row.parsed} | ${size(row, 'numbers:0-9')} | ${size(row, 'numbers:10-19')} | ` +
-      `${size(row, 'numbers:20-99')} | ${size(row, 'numbers:100-900')} | ${size(row, 'numbers:1000')} | ` +
+      `| ${row.lang} | ${row.entries} | ${row.parsed} | ${size(row, 'numbers:0-9')} | ${size(row, 'numbers:10-99')} | ` +
+      `${size(row, 'numbers:large')} | ${size(row, 'numbers:ordinal')} | ${size(row, 'numbers:quantities')} | ` +
       `${size(row, 'numbers:all')} | ${row.unresolved.length} |`
     );
   }
