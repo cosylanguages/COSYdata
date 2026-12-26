@@ -44,6 +44,13 @@ test('the dictionary page renders and its browse modes work', async () => {
     const tileText = await tiles.first().innerText();
     assert.match(tileText, /sub-themes/, 'a theme tile reports how many sub-themes it has');
 
+    const levelCards = page.locator('.cosy-dict-level-card');
+    assert.equal(await levelCards.count(), 6, 'the home view lists all six CEFR level cards');
+
+    const idiomToggle = page.locator('.cosy-dict-idiom-toggle');
+    assert.equal(await idiomToggle.count(), 1, 'the home view offers the Idiom of the Day');
+    assert.equal(await idiomToggle.isVisible(), true, 'the Idiom of the Day control is visible');
+
     await tiles.first().click();
     await page.waitForSelector('.cosy-dict-subnav-chips [data-subnav]', { timeout: 10000 });
     const subChips = await page.locator('.cosy-dict-subnav-chips [data-subnav]').count();

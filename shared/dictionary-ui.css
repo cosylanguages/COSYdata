@@ -704,6 +704,40 @@ body { background-color: var(--cosy-dict-bg); }
   color: var(--cosy-dict-text-muted);
 }
 
+/* Level Grid */
+.cosy-dict-level-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.cosy-dict-level-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 8px;
+  border-radius: 10px;
+  border: 1px solid var(--cosy-dict-border);
+  background-color: var(--cosy-dict-card-bg);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+
+  strong {
+    font-size: 18px;
+    font-weight: 800;
+  }
+
+  span {
+    font-size: 12px;
+    margin-top: 2px;
+  }
+}
+
 /* Persistent CEFR level rail */
 .cosy-dict-level-rail {
   position: sticky;

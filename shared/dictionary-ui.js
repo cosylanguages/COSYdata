@@ -3106,7 +3106,7 @@ export async function initDictionaryUI(container, options = {}) {
   `;
 
   // Fetch lightweight search index only
-  const { entries, entryMap, letters, categories, domains, subCategoryMap, levelThemeMap } = await loadSearchIndex(lang, baseUrl);
+  const { entries, entryMap, letters, categories, levels, domains, subCategoryMap, levelThemeMap } = await loadSearchIndex(lang, baseUrl);
 
   // Regional variety state. The registry names the teaching standard for the
   // language and the varieties a learner may switch to.
@@ -3892,7 +3892,46 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
         });
     }
 
-    // 2. Secondary Category Level (Level 2 & Level 3): Lexical Themes & Sub-Themes
+    // 2. Primary Category Level (Level 1): CEFR Level Cards (A1–C2)
+    if (levels.length > 0) {
+      const levelSection = document.createElement('section');
+      levelSection.className = 'cosy-dict-browse-section';
+      levelSection.innerHTML = `
+        <h2 class="cosy-dict-section-title">${escapeHtml(cleanLabel(i18n.primaryCategoryTitle, "Primary Category: CEFR Proficiency Level"))}</h2>
+        <p class="cosy-dict-section-subtitle" style="margin-bottom: 12px; color: var(--cosy-dict-text-muted); font-size: 14px;">${i18n.primaryCategorySubtitle || "Select a level:"}</p>
+        <div class="cosy-dict-level-grid">
+          ${levels
+            .map((lvl) => {
+              const count = entries.filter((e) => entryLevels(e).includes(lvl)).length;
+              return `
+                <button type="button" class="cosy-dict-level-card cosy-dict-level-${lvl.toLowerCase()}" data-level="${lvl}">
+                  <strong>${escapeHtml(i18n.levelPrefix || "Level")} ${lvl}</strong>
+                  <span>${count.toLocaleString()} ${pluralLabel(count, i18n.wordSingular || "word", i18n.words || "words")}</span>
+                </button>
+              `;
+            })
+            .join('')}
+        </div>
+      `;
+
+      levelSection.querySelectorAll('.cosy-dict-level-card').forEach((cardBtn) => {
+        cardBtn.addEventListener('click', () => {
+          activeState.mode = 'level';
+          activeState.value = cardBtn.getAttribute('data-level');
+          activeState.subValue = null;
+          activeState.visibleCount = PAGE_SIZE;
+          activeState.expandedEntryId = null;
+          activeState.filterLevel = 'ALL';
+          activeState.filterForm = 'ALL';
+          activeState.filterSubTheme = 'ALL';
+          renderApp();
+        });
+      });
+
+      mainEl.appendChild(levelSection);
+    }
+
+    // 3. Secondary Category Level (Level 2 & Level 3): Lexical Themes & Sub-Themes
     if (categories.length > 0) {
       const isNarrow = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(max-width: 700px)').matches;
       const visibleCategories = isNarrow && !activeState.showAllCategories ? categories.slice(0, 12) : categories;
@@ -3944,7 +3983,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
       mainEl.appendChild(catSection);
     }
 
-    // 3. Browse-by-Letter Row (A–Z)
+    // 4. Browse-by-Letter Row (A–Z)
     if (letters.length > 0) {
       const letterSection = document.createElement('section');
       letterSection.className = 'cosy-dict-browse-section';
@@ -3974,7 +4013,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
       mainEl.appendChild(letterSection);
     }
 
-    // 4. User Saved & Recent Quick Entry Points
+    // 5. User Saved & Recent Quick Entry Points
     const recents = getRecentlyViewed(lang);
     if (favorites.size > 0 || recents.length > 0) {
       const userSection = document.createElement('section');
@@ -4025,7 +4064,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
       mainEl.appendChild(userSection);
     }
 
-    // 5. Browse-by-Domain Tiles
+    // 6. Browse-by-Domain Tiles
     if (domains.length > 0) {
       const domSection = document.createElement('section');
       domSection.className = 'cosy-dict-browse-section';
