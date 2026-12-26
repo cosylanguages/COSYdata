@@ -71,3 +71,21 @@ at a time.
   language, but they are at A1, not A2/B1. Moving 140 entries between levels
   changes A1 counts, floors, daily calendars and exports, so it is a separate
   decision rather than a silent edit.
+
+## Mathematics: forms that want a native check
+
+Written from grammar knowledge, not from a consulted source:
+
+- **Breton** `mui` (plus), `nemet` (minus), `gwech` (times), `rannet dre`
+  (divided by). `kevatal`, `niver`, `sifr`, `jedadenn`, `respont`, `hollad`,
+  `kontañ`, `ouzhpennañ`, `lamout` are the standard school words.
+- **Chuvash** `хут` (times), `тан` (equals), `катерт` (subtract), `пайла`
+  (divide), `шут` (calculation), `суммӑ` (total). `хуш` (add) and `шутла`
+  (count) are certain.
+- **Greek** has no A1 word for "total": the only candidate `άθροισμα` is
+  catalogued C1 and was not downgraded.
+- **English** `calculation` stays at B1 for the same reason.
+
+Everything else came from an entry that already existed in the dictionary
+(re-themed or re-levelled) or from a word already present next to it (the
+digits for the hundreds, the existing `Zahl`, `число`, `сан` for "number").
