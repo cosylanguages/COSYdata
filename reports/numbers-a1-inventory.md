@@ -7,7 +7,7 @@ sub-theme aliasing the validator uses (`shared/metadata-aliases.json`).
 
 | Language | 0–9 | 10–19 | 20–99 | 100–900 | 1000 | ordinals 1–10 (level) | `numbers/general` |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `ba` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | `һан` A2 |
+| `ba` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 13: mathematics at A1 (`һан` re-levelled), `Яуап` secondary |
 | `br` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | — |
 | `cv` | 10 | 10 | 80 | 1 | 1 | 10 (A1) | — |
 | `de` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 17: `plus` `minus` `geteilt durch` `gleich` `mal` `Ziffer` `Rechnung` `Summe` `addieren` `subtrahieren` `Zahl` `zählen` A1; `Nummer` `Prozent` `Hälfte` `Viertel` `Million` A2 |
@@ -20,7 +20,7 @@ sub-theme aliasing the validator uses (`shared/metadata-aliases.json`).
 | `ka` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 14 entries, `ციფრი` `ნომერი` `ერთეული` A1, rest A2 |
 | `pt` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 13: mathematics at A1 |
 | `ru` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 12: mathematics at A1, `половина` A2 |
-| `tt` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | `икәү` A1, `дистә` A2 |
+| `tt` | 10 | 10 | 80 | 9 | 1 | 10 (A1) | 13: mathematics at A1, `икәү` A1, `дистә` A2 |
 
 So, against the four groups in the task:
 

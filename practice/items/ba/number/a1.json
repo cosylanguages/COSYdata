@@ -4,7 +4,7 @@
   "lang": "ba",
   "facet": "word.number",
   "level": "A1",
-  "count": 478,
+  "count": 486,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -283,6 +283,52 @@
       },
       "tags": [
         "clothing",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:alyu:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "алыу",
+        "definition": "Ҙураҡ һандан бәләкәй һанды кәметеү."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« алыу » is uncountable, so it is used in the singular only. Example: Алыу ғәмәлен өйрәнәбеҙ.",
+      "source": {
+        "entry": "ba:alyu:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%B0%D0%BB%D1%8B%D1%83"
+      },
+      "tags": [
+        "numbers",
         "general"
       ]
     },
@@ -3722,6 +3768,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ba:buleu:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "бүлеү",
+        "definition": "Бер һанды тигеҙ өлөштәргә айырыу."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« бүлеү » is uncountable, so it is used in the singular only. Example: Бүлеү ғәмәлен өйрәнәбеҙ.",
+      "source": {
+        "entry": "ba:buleu:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%B1%D2%AF%D0%BB%D0%B5%D2%AF"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ba:bulma:noun#number",
       "owner": "COSYdictionary",
       "lang": "ba",
@@ -6042,6 +6134,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ba:han:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "һан",
+        "definition": "Нәмәләрҙең күләмен белдергән төшөнсә."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« һан » has a singular and a plural: « һандар ». Example: Был һан миңә оҡшай.",
+      "source": {
+        "entry": "ba:han:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D2%BB%D0%B0%D0%BD"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:hanau:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "һанау",
+        "definition": "Һандарҙы тәртип менән әйтеү."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« һанау » is uncountable, so it is used in the singular only. Example: Һанау балаға еңел.",
+      "source": {
+        "entry": "ba:hanau:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D2%BB%D0%B0%D0%BD%D0%B0%D1%83"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ba:handyq:noun#number",
       "owner": "COSYdictionary",
       "lang": "ba",
@@ -7932,6 +8116,52 @@
       },
       "tags": [
         "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:isap:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "иҫәп",
+        "definition": "Һандар менән эшләү."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« иҫәп » has a singular and a plural: « иҫәптәр ». Example: Иҫәп дөрөҫ булды.",
+      "source": {
+        "entry": "ba:isap:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%B8%D2%AB%D3%99%D0%BF"
+      },
+      "tags": [
+        "numbers",
         "general"
       ]
     },
@@ -14835,6 +15065,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ba:qushyu:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ҡушыу",
+        "definition": "Ике йәки күберәк һанды берләштереү."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« ҡушыу » is uncountable, so it is used in the singular only. Example: Ҡушыу ғәмәле еңел.",
+      "source": {
+        "entry": "ba:qushyu:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D2%A1%D1%83%D1%88%D1%8B%D1%83"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ba:qusty:noun#number",
       "owner": "COSYdictionary",
       "lang": "ba",
@@ -16735,6 +17011,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ba:summa:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "сумма",
+        "definition": "Ҡушыу һөҙөмтәһе."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« сумма » has a singular and a plural: « суммалар ». Example: Ике һәм өс суммаһы бишкә тигеҙ.",
+      "source": {
+        "entry": "ba:summa:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D1%81%D1%83%D0%BC%D0%BC%D0%B0"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ba:synayaq:noun#number",
       "owner": "COSYdictionary",
       "lang": "ba",
@@ -18624,6 +18946,52 @@
       "tags": [
         "work",
         "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:tsifra:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "цифра",
+        "definition": "Нулдән туғыҙға тиклем билдә."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« цифра » has a singular and a plural: « цифралар ». Example: 2026 һанында дүрт цифра бар.",
+      "source": {
+        "entry": "ba:tsifra:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D1%86%D0%B8%D1%84%D1%80%D0%B0"
+      },
+      "tags": [
+        "numbers",
+        "general"
       ]
     },
     {
