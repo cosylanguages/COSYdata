@@ -37,8 +37,7 @@
 
 .dh-btn:focus-visible,
 .dh-chip:focus-visible,
-.dh-link:focus-visible,
-.dh-sub a:focus-visible { outline: 3px solid var(--dh-accent); outline-offset: 2px; }
+.dh-link:focus-visible { outline: 3px solid var(--dh-accent); outline-offset: 2px; }
 
 .dh-hero {
   padding: 2.5rem 1.5rem 3rem;
@@ -80,15 +79,6 @@
   color: var(--cosy-color-ink, #1c1917);
 }
 .dh-title em { font-style: italic; font-weight: 400; color: var(--cosy-color-honey, #945e05); }
-
-.dh-sub {
-  max-width: 36rem;
-  margin: 0 0 1.5rem;
-  font-size: 1.08rem;
-  line-height: 1.65;
-  color: var(--cosy-color-ink-soft, #4a4a4a);
-}
-.dh-sub a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 
 .dh-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; margin-bottom: 1.5rem; }
 
