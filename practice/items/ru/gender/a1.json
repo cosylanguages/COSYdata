@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.gender",
   "level": "A1",
-  "count": 516,
+  "count": 520,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2103,15 +2103,15 @@
       "source": {
         "entry": "ru:chislo:noun",
         "repo": "COSYdictionary",
-        "path": "vocabulary/ru/a1/general.json"
+        "path": "vocabulary/ru/a1/numbers.json"
       },
       "links": {
         "entry": "vocabulary/ru/index.html?word=%D1%87%D0%B8%D1%81%D0%BB%D0%BE",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
       },
       "tags": [
-        "general",
-        "miscellaneous"
+        "numbers",
+        "general"
       ]
     },
     {
@@ -11795,6 +11795,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:otvet:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ответ",
+        "emoji": "💬",
+        "definition": "Слово или письмо, которым отвечают на вопрос.",
+        "example": "Учитель дал правильный ответ."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« ответ » is masculine. Example: Учитель дал правильный ответ.",
+      "source": {
+        "entry": "ru:otvet:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BE%D1%82%D0%B2%D0%B5%D1%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:ovoshch:noun#gender",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -18838,6 +18883,50 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:summa-1:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "сумма",
+        "definition": "То, что получается при сложении чисел.",
+        "example": "Сумма двух и трёх равна пяти."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« сумма » is feminine. Example: Сумма двух и трёх равна пяти.",
+      "source": {
+        "entry": "ru:summa-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D1%83%D0%BC%D0%BC%D0%B0",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:summa:noun#gender",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -19641,6 +19730,50 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:tsifra:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "цифра",
+        "definition": "Знак от нуля до девяти.",
+        "example": "В числе 2026 четыре цифры."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« цифра » is feminine. Example: В числе 2026 четыре цифры.",
+      "source": {
+        "entry": "ru:tsifra:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%86%D0%B8%D1%84%D1%80%D0%B0",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "numbers",
+        "general"
       ]
     },
     {
@@ -21793,6 +21926,50 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:vychislenie:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "вычисление",
+        "definition": "Действие с числами для получения результата.",
+        "example": "Вычисление оказалось верным."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« вычисление » is neuter. Example: Вычисление оказалось верным.",
+      "source": {
+        "entry": "ru:vychislenie:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D1%8B%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "numbers",
+        "general"
       ]
     },
     {

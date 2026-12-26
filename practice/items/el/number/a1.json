@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A1",
-  "count": 556,
+  "count": 558,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1448,7 +1448,7 @@
       "source": {
         "entry": "el:apantisi:noun",
         "repo": "COSYdictionary",
-        "path": "vocabulary/el/a1/education.json"
+        "path": "vocabulary/el/a1/numbers.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CE%AC%CE%BD%CF%84%CE%B7%CF%83%CE%B7"
@@ -1683,14 +1683,14 @@
       "source": {
         "entry": "el:arithmos:noun",
         "repo": "COSYdictionary",
-        "path": "vocabulary/el/a1/general.json"
+        "path": "vocabulary/el/a1/numbers.json"
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B1%CF%81%CE%B9%CE%B8%CE%BC%CF%8C%CF%82"
       },
       "tags": [
-        "general",
-        "common_things"
+        "numbers",
+        "general"
       ]
     },
     {
@@ -19756,6 +19756,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:psifio:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ψηφίο",
+        "definition": "Κάθε σημάδι από το μηδέν ως το εννέα."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ψηφίο » has a singular and a plural: « ψηφία ». Example: Ο αριθμός 2026 έχει τέσσερα ψηφία.",
+      "source": {
+        "entry": "el:psifio:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%88%CE%B7%CF%86%CE%AF%CE%BF"
+      },
+      "tags": [
+        "numbers",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:psomi:noun#number",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -25460,6 +25506,52 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ypologismos:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "υπολογισμός",
+        "definition": "Η πράξη με αριθμούς για να βρεθεί αποτέλεσμα."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« υπολογισμός » has a singular and a plural: « υπολογισμοί ». Example: Ο υπολογισμός είναι σωστός.",
+      "source": {
+        "entry": "el:ypologismos:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%85%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82"
+      },
+      "tags": [
+        "numbers",
+        "general"
       ]
     },
     {
