@@ -445,6 +445,46 @@
   color: var(--cosy-color-ink-muted);
 }
 
+/* Deck state is item-based, never a user profile. */
+.ss-q-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-top: var(--cosy-space-md);
+  padding-top: var(--cosy-space-sm);
+  border-top: 1px dashed var(--ss-line);
+  font-family: var(--cosy-font-sans);
+  font-size: var(--cosy-font-size-xs);
+  color: var(--cosy-color-ink-muted);
+}
+
+.ss-q-status[hidden] { display: none; }
+
+.ss-q-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+.ss-q-counts b {
+  color: var(--cosy-color-ink);
+  font-size: var(--cosy-font-size-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.ss-q-clear { color: var(--cosy-color-ink-muted); }
+
+.ss-review-due {
+  padding: 6px 10px;
+  margin-left: auto;
+  font-size: var(--cosy-font-size-xs);
+}
+
+@media (max-width: 560px) {
+  .ss-review-due { margin-left: 0; }
+}
+
 @media (max-width: 900px) {
   .ss-theme-browser {
     grid-template-columns: 1fr;
@@ -851,6 +891,39 @@
   justify-content: center;
   margin-top: var(--cosy-space-md);
 }
+
+.ss-grade-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--cosy-space-sm);
+  margin-top: var(--cosy-space-md);
+}
+
+.ss-grade small {
+  margin-left: 4px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--cosy-color-ink-muted);
+}
+
+.ss-grade.is-primary small {
+  color: var(--ss-on-accent);
+  opacity: 0.8;
+}
+
+.ss-detail-card {
+  max-width: 38rem;
+  margin: var(--cosy-space-md) auto 0;
+  padding: var(--cosy-space-lg);
+  text-align: center;
+  background: var(--cosy-color-surface);
+  border: 1px solid var(--ss-line);
+  border-radius: var(--ss-radius);
+  box-shadow: var(--ss-shadow-sm);
+}
+
+.ss-detail-card .ss-actions { margin-top: var(--cosy-space-sm); }
 
 .ss-register {
   width: 100%;

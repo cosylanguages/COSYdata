@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Study Sets — pick words from the dictionary and drill them | COSYdictionary</title>
-  <meta name="description" content="Build a study set from the COSYdictionary entries: choose a language, a level and a theme, pick a ready-made deck or your own words, then learn them with flashcards, a quiz, typing or a matching game. Progress is shared with the other COSY practice surfaces." />
+  <meta name="description" content="Build a study set from the COSYdictionary entries: choose a language, a level and a theme, pick a ready-made deck or your own words, then recall with flashcards, type from meaning, use in context and review what is due. Progress is local and shared with the other COSY practice surfaces." />
   <link rel="canonical" href="https://cosylanguages.github.io/COSYdictionary/products/study-sets/" />
   <link rel="icon" href="favicon.png" type="image/png" sizes="192x192" />
 
   <meta property="og:title" content="Study Sets | COSYdictionary" />
-  <meta property="og:description" content="Choose a language, a level and a theme, pick a deck, then study it with flashcards, a quiz, typing or a matching game." />
+  <meta property="og:description" content="Choose a language, a level and a theme, pick a deck, then recall with flashcards, type from meaning, use in context and review what is due." />
   <meta property="og:url" content="https://cosylanguages.github.io/COSYdictionary/products/study-sets/" />
   <meta property="og:type" content="website" />
 
   <script src="../../shared/cosy-theme.js"></script>
   <link rel="stylesheet" href="../../shared/vendor/css/fonts.css" />
   <link rel="stylesheet" href="../../shared/vendor/tokens.css" />
-  <link rel="stylesheet" href="./study-sets.css?v=8" />
+  <link rel="stylesheet" href="./study-sets.css?v=9" />
 </head>
 <body>
 
@@ -31,15 +31,15 @@
       <h1 class="ss-title">Study sets</h1>
       <p class="ss-lede">
         Pick a language, a level and a theme, then choose a deck. Every word is a real dictionary
-        entry with its own definition and example; study it with flashcards, a quiz, spelling,
-        unscrambling or a matching game.
+        entry with its own definition and example. Recall it with cards, type it from its meaning,
+        use it in a sentence, then come back to the words that are due.
       </p>
     </section>
 
     <ol class="ss-steps" aria-label="How to use study sets">
       <li><b>1</b><span>Choose a language and level</span></li>
       <li><b>2</b><span>Pick a theme, then a deck</span></li>
-      <li><b>3</b><span>Study with cards, typing or a match</span></li>
+      <li><b>3</b><span>Recall, type and review what is due</span></li>
     </ol>
 
     <p class="ss-status" id="ss-status" role="status">Loading the catalogue…</p>
@@ -64,12 +64,14 @@
         </div>
         <div class="ss-theme-panel-wrap">
           <div class="ss-theme-panel" id="ss-theme-panel"></div>
+          <div class="ss-q-status" id="ss-q-status" hidden></div>
           <div class="ss-theme-modes">
             <p class="ss-modes-label">Study it</p>
             <div class="ss-toolbar ss-quick-modes" id="ss-q-modes">
               <button type="button" class="ss-btn is-primary" data-quick="flash">Flashcards</button>
               <button type="button" class="ss-btn" data-quick="learn">Learn</button>
               <button type="button" class="ss-btn" data-quick="write">Write</button>
+              <button type="button" class="ss-btn" data-quick="cloze">In context</button>
               <button type="button" class="ss-btn" data-quick="spell">Spell</button>
               <button type="button" class="ss-btn" data-quick="unscramble">Unscramble</button>
               <button type="button" class="ss-btn" data-quick="match">Match</button>
@@ -174,7 +176,16 @@
               <b>List</b><i>read them in a register</i>
             </button>
             <button type="button" class="ss-mode" data-mode="flash">
-              <b>Flashcards</b><i>flip, then grade yourself</i>
+              <b>Flashcards</b><i>recall, then grade yourself</i>
+            </button>
+            <button type="button" class="ss-mode" data-mode="learn">
+              <b>Learn</b><i>choose the word from its meaning</i>
+            </button>
+            <button type="button" class="ss-mode" data-mode="write">
+              <b>Write</b><i>type the word from its meaning</i>
+            </button>
+            <button type="button" class="ss-mode" data-mode="cloze">
+              <b>In context</b><i>fill the blank in its example</i>
             </button>
             <button type="button" class="ss-mode" data-mode="match">
               <b>Match</b><i>six pairs, against the clock</i>
@@ -216,11 +227,18 @@
         <p>
           Flashcard grades are written to the shared <code>cosy_study_v1</code> store under
           <code>&lt;entry id&gt;#vocab:recognize</code>, the same item id Word Lab and Practice Studio use,
-          so a word you find hard here is scheduled the same way there. Learn (multiple choice) grades the
-          same way. Write, Spell and Unscramble record a session without grading; Match records its best
-          time, because speed is not recall. Match has three flavours: word ↔ definition, word ↔ picture
+          so a word you find hard here is scheduled the same way there. Learn, Write and In context advance
+          the same card. Write and In context reveal the word, definition, example and audio after an
+          attempt. Spell and Unscramble record a session without grading; Match records its best time,
+          because speed is not recall. Match has three flavours: word ↔ definition, word ↔ picture
           (emoji or drawing) and word ↔ opposite. Opposites come only from pairs the dictionary records
           both ways, so a one-sided claim never appears.
+        </p>
+        <p>
+          The deck status counts new, due, learning and learned words from that store. It is item state,
+          not a learner profile: no account, no recommendation layer. Review due starts the cards whose
+          interval has elapsed. After a Flashcards, Learn, Write or In context session, Review mistakes
+          keeps the words that were missed together.
         </p>
         <p>
           Audio uses the browser's speech voices. The voice picker prefers Natural, Neural or Enhanced
@@ -246,6 +264,6 @@
 
   <script src="../../shared/vendor/practice-kit/scheduler.js"></script>
   <script src="../../shared/vendor/practice-kit/store.js"></script>
-  <script src="./study-sets.js?v=8"></script>
+  <script src="./study-sets.js?v=9"></script>
 </body>
 </html>

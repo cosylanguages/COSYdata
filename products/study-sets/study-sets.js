@@ -660,10 +660,21 @@
   function startFlash() {
     var entries = state.chosen.map(byId).filter(Boolean);
     if (!entries.length) return;
-    state.flash = { queue: shuffle(entries), index: 0, flipped: false, correct: 0, startedAt: Date.now() };
+    state.flash = { queue: shuffle(entries), index: 0, flipped: false, correct: 0, missed: {}, startedAt: Date.now() };
     $('ss-stage-mode').textContent = t('flash');
     drawFlash();
     openStage();
+  }
+
+  function flashGradeButtons(entry) {
+    var sched = window.COSYStudy.scheduler;
+    var cardState = state.store ? state.store.getState(entry.id + '#vocab:recognize') : null;
+    var intervals = sched.previewIntervals(cardState, Date.now());
+    return ['again', 'hard', 'good', 'easy'].map(function (grade) {
+      return '<button type="button" class="ss-btn ss-grade' + (grade === 'good' ? ' is-primary' : '') +
+        '" data-grade="' + grade + '">' + escapeHtml(t(grade)) +
+        ' <small>' + sched.formatInterval(intervals[grade]) + '</small></button>';
+    }).join('');
   }
 
   function drawFlash() {
@@ -690,10 +701,9 @@
       '<div class="ss-card" id="ss-card" tabindex="0" role="button" aria-label="Turn the card over">' + face + '</div>' +
       '<div class="ss-actions">' +
       '<button type="button" class="ss-btn" id="ss-flip">' + t('turn') + '</button>' +
-      '<button type="button" class="ss-btn" id="ss-again">' + t('again') + '</button>' +
-      '<button type="button" class="ss-btn is-primary" id="ss-good">' + t('good') + '</button>' +
+      '<button type="button" class="ss-btn" id="ss-flash-listen">' + LISTEN_ICON + 'Listen</button>' +
       '</div>' +
-      '';
+      (flash.flipped ? '<div class="ss-grade-row" id="ss-flash-grades">' + flashGradeButtons(entry) + '</div>' : '');
 
     var flip = function () {
       flash.flipped = !flash.flipped;
@@ -707,15 +717,19 @@
       }
     });
     $('ss-flip').addEventListener('click', flip);
-    $('ss-again').addEventListener('click', function () { gradeFlash('again'); });
-    $('ss-good').addEventListener('click', function () { gradeFlash('good'); });
+    $('ss-flash-listen').addEventListener('click', function () { speak(entry.word); });
+    if ($('ss-flash-grades')) $('ss-flash-grades').addEventListener('click', function (event) {
+      var button = event.target.closest('[data-grade]');
+      if (button) gradeFlash(button.dataset.grade);
+    });
   }
 
   function gradeFlash(grade) {
     var flash = state.flash;
     var entry = flash.queue[flash.index];
     if (!entry) return;
-    if (grade === 'good') flash.correct += 1;
+    if (grade !== 'again') flash.correct += 1;
+    if (grade === 'again' || grade === 'hard') flash.missed[entry.id] = true;
     if (state.store) {
       state.store.grade({
         id: entry.id + '#vocab:recognize',
@@ -733,6 +747,7 @@
   function finishFlash() {
     var flash = state.flash;
     var total = flash.queue.length;
+    var missed = Object.keys(flash.missed).map(byId).filter(Boolean);
     if (state.store) {
       state.store.recordSession({
         kind: 'flashcards',
@@ -747,13 +762,22 @@
     $('ss-stage-progress').textContent = 'finished';
     $('ss-stage-body').innerHTML =
       '<p class="ss-eyebrow" style="text-align:center;margin-top:24px">Set finished</p>' +
-      '<p class="ss-card-def" style="text-align:center">' + flash.correct + ' of ' + total + ' marked good.</p>' +
+      '<p class="ss-card-def" style="text-align:center">' + flash.correct + ' of ' + total + ' recalled.</p>' +
       '<div class="ss-actions">' +
       '<button type="button" class="ss-btn is-primary" id="ss-restart">Study again</button>' +
+      (missed.length ? '<button type="button" class="ss-btn" id="ss-review-mistakes">' +
+        escapeHtml(t('reviewMistakes')) + ' (' + missed.length + ')</button>' : '') +
       '<button type="button" class="ss-btn" id="ss-to-list">Read the set</button>' +
       '</div>';
     $('ss-restart').addEventListener('click', startFlash);
     $('ss-to-list').addEventListener('click', startList);
+    if (missed.length) $('ss-review-mistakes').addEventListener('click', function () {
+      state.chosen = missed.map(function (entry) { return entry.id; });
+      state.loadedSet = null;
+      render();
+      startFlash();
+    });
+    renderQuickStatus();
   }
 
   function matchTabs(active) {
@@ -888,9 +912,9 @@
   function drawMatch() {
     var match = state.match;
     $('ss-stage-progress').textContent = match.matched + ' / ' + match.total + ' pairs';
-    var note = match.type === 'emoji' ? 'Tap a word, then its emoji.'
-      : match.type === 'opp' ? 'Tap a word, then its opposite.'
-      : 'Tap a word, then its meaning.';
+    var note = match.type === 'emoji' ? 'Warm-up — tap a word, then its emoji.'
+      : match.type === 'opp' ? 'Warm-up — tap a word, then its opposite.'
+      : 'Warm-up — tap a word, then its meaning.';
     $('ss-stage-body').innerHTML = matchTabs(match.type) +
       '<div class="ss-match" id="ss-match">' + match.tiles.map(function (tile, index) {
         var classes = 'ss-tile';
@@ -1152,9 +1176,25 @@
     el: 'Εξάσκηση|Γλώσσα|Επίπεδο|Θέμα|Σετ|Κάρτες|Μάθηση|Γραφή|Αντιστοίχιση|Λίστα λέξεων|Όλες οι λέξεις|Μαθηματικά|Όλοι οι αριθμοί|απομένουν|τέλος|Έλεγχος|Επόμενο|Σωστά:|Πρόσεξε τους τόνους:|Η απάντηση είναι|σωστά με την πρώτη:|Ξανά από την αρχή|Γύρισμα|Πάλι|Καλά|Μεγάλοι αριθμοί|Τακτικοί αριθμοί|Ποσότητες|Spell|Unscramble|Θέματα',
   };
 
+  /* Labels added after the original wording table. Keeping them separate avoids
+     reindexing every long row above. */
+  var UI_EXTRA = {
+    en: { hard: 'Hard', easy: 'Easy', cloze: 'In context', newWords: 'new', due: 'due', learning: 'learning', mastered: 'learned', reviewDue: 'Review due', noDue: 'Nothing due', reviewMistakes: 'Review mistakes' },
+    fr: { hard: 'Difficile', easy: 'Facile', cloze: 'En contexte', newWords: 'nouveaux', due: 'à revoir', learning: 'en cours', mastered: 'appris', reviewDue: 'Réviser', noDue: 'Rien à revoir', reviewMistakes: 'Revoir les erreurs' },
+    es: { hard: 'Difícil', easy: 'Fácil', cloze: 'En contexto', newWords: 'nuevas', due: 'pendientes', learning: 'en aprendizaje', mastered: 'aprendidas', reviewDue: 'Repasar', noDue: 'Nada pendiente', reviewMistakes: 'Repasar errores' },
+    it: { hard: 'Difficile', easy: 'Facile', cloze: 'Nel contesto', newWords: 'nuove', due: 'da rivedere', learning: 'in apprendimento', mastered: 'apprese', reviewDue: 'Ripassa', noDue: 'Niente da ripassare', reviewMistakes: 'Ripassa gli errori' },
+    de: { hard: 'Schwer', easy: 'Leicht', cloze: 'Im Kontext', newWords: 'neu', due: 'fällig', learning: 'im Lernen', mastered: 'gelernt', reviewDue: 'Wiederholen', noDue: 'Nichts fällig', reviewMistakes: 'Fehler wiederholen' },
+    pt: { hard: 'Difícil', easy: 'Fácil', cloze: 'Em contexto', newWords: 'novas', due: 'por rever', learning: 'em aprendizagem', mastered: 'aprendidas', reviewDue: 'Rever', noDue: 'Nada por rever', reviewMistakes: 'Rever erros' },
+    ru: { hard: 'Сложно', easy: 'Легко', cloze: 'В контексте', newWords: 'новые', due: 'к повторению', learning: 'в процессе', mastered: 'выучено', reviewDue: 'Повторить', noDue: 'Нет повторений', reviewMistakes: 'Повторить ошибки' },
+    el: { hard: 'Δύσκολο', easy: 'Εύκολο', cloze: 'Στο κείμενο', newWords: 'νέα', due: 'προς επανάληψη', learning: 'σε μάθηση', mastered: 'μαθημένα', reviewDue: 'Επανάληψη', noDue: 'Τίποτα προς επανάληψη', reviewMistakes: 'Επανάληψη λαθών' },
+  };
+
   function t(key) {
+    var shown = UI[state.lang] ? state.lang : 'en';
+    if (UI_EXTRA[shown] && UI_EXTRA[shown][key]) return UI_EXTRA[shown][key];
+    if (UI_EXTRA.en[key]) return UI_EXTRA.en[key];
     var index = UI_KEYS.indexOf(key);
-    var value = (UI[state.lang] || UI.en).split('|')[index];
+    var value = (UI[shown] || UI.en).split('|')[index];
     if (value == null || value === '') value = UI.en.split('|')[index];
     return value;
   }
@@ -1265,6 +1305,7 @@
       $('ss-theme-panel').innerHTML = '';
       $('ss-q-note').textContent = '';
       quick.ids = [];
+      renderQuickStatus();
       return;
     }
 
@@ -1304,6 +1345,44 @@
           escapeHtml(candidate.label) + ' <b>' + candidate.count + '</b></button>';
       }).join('') + '</div>';
     $('ss-q-note').textContent = theme.label + ' · ' + deck.label + ' · ' + deck.count;
+    renderQuickStatus();
+  }
+
+  function renderQuickStatus() {
+    var node = $('ss-q-status');
+    if (!node) return;
+    if (!state.store || !quick.ids.length) {
+      node.hidden = true;
+      node.innerHTML = '';
+      return;
+    }
+    var sched = window.COSYStudy.scheduler;
+    var now = Date.now();
+    var cards = quick.ids.map(function (id) { return { id: id + '#vocab:recognize' }; });
+    var states = state.store.statesFor(cards);
+    var stats = sched.stats(cards, states, now);
+    var dueIds = quick.ids.filter(function (id) {
+      return sched.isDue(states[id + '#vocab:recognize'], now);
+    });
+    node.hidden = false;
+    node.innerHTML = '<div class="ss-q-counts">' +
+      '<span><b>' + stats.new + '</b> ' + escapeHtml(t('newWords')) + '</span>' +
+      '<span><b>' + stats.due + '</b> ' + escapeHtml(t('due')) + '</span>' +
+      '<span><b>' + (stats.learning + stats.reviewing) + '</b> ' + escapeHtml(t('learning')) + '</span>' +
+      '<span><b>' + stats.mastered + '</b> ' + escapeHtml(t('mastered')) + '</span>' +
+      '</div>' +
+      (stats.due
+        ? '<button type="button" class="ss-btn is-primary ss-review-due" id="ss-review-due">' +
+          escapeHtml(t('reviewDue')) + ' (' + stats.due + ')</button>'
+        : '<span class="ss-q-clear">' + escapeHtml(t('noDue')) + '</span>');
+    if (stats.due) {
+      $('ss-review-due').addEventListener('click', function () {
+        state.chosen = dueIds.slice();
+        state.loadedSet = null;
+        render();
+        startFlash();
+      });
+    }
   }
 
   function refreshVoicePicker() {
@@ -1353,14 +1432,26 @@
     state.loadedSet = null;
     render();
     ({ flash: startFlash, learn: function () { startDrill('learn'); }, write: function () { startDrill('write'); },
+      cloze: function () { startDrill('cloze'); },
       spell: startSpell, unscramble: startUnscramble, match: function () { startMatch('def'); }, browse: startList })[mode]();
   }
 
   /* ---------- learn (choose) and write (type) ---------- */
 
+  function escapeRegExp(value) {
+    return String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
   function defClue(entry) {
-    var safe = entry.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    var safe = escapeRegExp(entry.word);
     return entry.def.replace(new RegExp('(^|[^\\p{L}])' + safe + '(?![\\p{L}])', 'giu'), '$1___');
+  }
+
+  function clozeFor(entry) {
+    var example = entry.ex || '';
+    if (!example) return clueFor(entry);
+    var re = new RegExp('(^|[^\\p{L}])(' + escapeRegExp(entry.word) + ')(?![\\p{L}])', 'iu');
+    return re.test(example) ? example.replace(re, '$1___') : clueFor(entry);
   }
 
   function clueFor(entry) {
@@ -1394,6 +1485,17 @@
     openStage();
   }
 
+  function answerDetail(entry) {
+    return '<div class="ss-detail-card">' +
+      '<div class="ss-head">' + escapeHtml(entry.word) + '</div>' +
+      (entry.tr ? '<div class="ss-ipa">' + escapeHtml(entry.tr) + '</div>' : '') +
+      (grammarLine(entry) ? '<div class="ss-gram">' + escapeHtml(grammarLine(entry)) + '</div>' : '') +
+      (entry.def ? '<div class="ss-card-def">' + escapeHtml(entry.def) + '</div>' : '') +
+      (entry.ex ? '<div class="ss-card-ex">' + escapeHtml(entry.ex) + '</div>' : '') +
+      '<div class="ss-actions"><button type="button" class="ss-btn" id="ss-detail-listen">' +
+      LISTEN_ICON + 'Listen</button></div></div>';
+  }
+
   function drawDrill() {
     var drill = state.drill;
     var entry = drill.queue[0];
@@ -1419,8 +1521,10 @@
           return '<button type="button" class="ss-key">' + escapeHtml(c) + '</button>';
         }).join('') + '</div>';
     }
-    body.innerHTML = '<p class="ss-card-def ss-clue">' + escapeHtml(clueFor(entry)) + '</p>' + answer +
-      '<p class="ss-feedback" id="ss-feedback" role="status"></p><div class="ss-actions" id="ss-next"></div>';
+    var clue = drill.mode === 'cloze' ? clozeFor(entry) : clueFor(entry);
+    body.innerHTML = '<p class="ss-card-def ss-clue">' + escapeHtml(clue) + '</p>' + answer +
+      '<p class="ss-feedback" id="ss-feedback" role="status"></p><div id="ss-detail"></div>' +
+      '<div class="ss-actions" id="ss-next"></div>';
 
     var done = false;
     function judge(given) {
@@ -1435,12 +1539,14 @@
         drill.missed[entry.id] = true;
         drill.queue.push(entry);
       }
-      /* only recognition is graded: recall has no facet in the shared store yet */
-      if (drill.mode === 'learn' && state.store) {
+      /* Recognition, production and context all advance the same word card. */
+      if ((drill.mode === 'learn' || drill.mode === 'write' || drill.mode === 'cloze') && state.store) {
         state.store.grade({ id: entry.id + '#vocab:recognize', lang: state.lang, level: entry.level, kind: 'vocabulary', theme: entry.theme }, right ? 'good' : 'again');
       }
       var accent = !right && plainKey(given) === plainKey(entry.word);
       $('ss-feedback').textContent = t(right ? 'correct' : accent ? 'accents' : 'answer') + ' ' + entry.word;
+      $('ss-detail').innerHTML = answerDetail(entry);
+      $('ss-detail-listen').addEventListener('click', function () { speak(entry.word); });
       Array.prototype.forEach.call(body.querySelectorAll('.ss-choices button, #ss-check, #ss-answer, .ss-key'), function (n) { n.disabled = true; });
       $('ss-next').innerHTML = '<button type="button" class="ss-btn is-primary">' + t('next') + '</button>';
       $('ss-next').firstChild.addEventListener('click', drawDrill);
@@ -1469,14 +1575,25 @@
 
   function finishDrill() {
     var drill = state.drill;
+    var missed = Object.keys(drill.missed).map(byId).filter(Boolean);
     if (state.store) {
       state.store.recordSession({ kind: drill.mode, startedAt: drill.startedAt, durationMs: Date.now() - drill.startedAt,
         total: drill.total, correct: drill.first, meta: { lang: state.lang, mode: drill.mode } });
     }
     $('ss-stage-progress').textContent = t('finished');
     $('ss-stage-body').innerHTML = '<p class="ss-card-def ss-clue">' + t('first') + ' ' + drill.first + ' / ' + drill.total + '</p>' +
-      '<div class="ss-actions"><button type="button" class="ss-btn is-primary" id="ss-redo">' + t('redo') + '</button></div>';
+      '<div class="ss-actions"><button type="button" class="ss-btn is-primary" id="ss-redo">' + t('redo') + '</button>' +
+      (missed.length ? '<button type="button" class="ss-btn" id="ss-review-mistakes">' +
+        escapeHtml(t('reviewMistakes')) + ' (' + missed.length + ')</button>' : '') +
+      '</div>';
     $('ss-redo').addEventListener('click', function () { startDrill(drill.mode); });
+    if (missed.length) $('ss-review-mistakes').addEventListener('click', function () {
+      state.chosen = missed.map(function (entry) { return entry.id; });
+      state.loadedSet = null;
+      render();
+      startDrill(drill.mode);
+    });
+    renderQuickStatus();
   }
 
   /* ---------- import and share ---------- */
@@ -1718,6 +1835,9 @@
         var mode = button.dataset.mode;
         if (mode === 'browse') startList();
         else if (mode === 'flash') startFlash();
+        else if (mode === 'learn') startDrill('learn');
+        else if (mode === 'write') startDrill('write');
+        else if (mode === 'cloze') startDrill('cloze');
         else if (mode === 'spell') startSpell();
         else if (mode === 'unscramble') startUnscramble();
         else startMatch('def');
