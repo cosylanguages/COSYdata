@@ -64,6 +64,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Recently Viewed",
     wordOfTheDay: "Word of the Day",
     idiomOfTheDay: "Idiom of the Day",
+    brainstorm: "Brainstorm",
+    brainstormSubtitle: "A random handful of words from every level.",
+    brainstormHint: "Pick a word to open it.",
+    shuffle: "Shuffle",
     fetchingDefinition: "Fetching definition...",
     backToHome: "← Back to Dictionary Home",
     searchResultsFor: "Search Results for",
@@ -204,6 +208,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Vus récemment",
     wordOfTheDay: "Mot du jour",
     idiomOfTheDay: "Expression du jour",
+    brainstorm: "Remue-méninges",
+    brainstormSubtitle: "Une poignée de mots au hasard dans tous les niveaux.",
+    brainstormHint: "Choisissez un mot pour l’ouvrir.",
+    shuffle: "Mélanger",
     fetchingDefinition: "Chargement de la définition...",
     backToHome: "← Retour à l accueil du dictionnaire",
     searchResultsFor: "Résultats de recherche pour",
@@ -554,6 +562,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Недавно просмотренные",
     wordOfTheDay: "Слово дня",
     idiomOfTheDay: "Идиома дня",
+    brainstorm: "Мозговой штурм",
+    brainstormSubtitle: "Случайная подборка слов со всех уровней.",
+    brainstormHint: "Выберите слово, чтобы открыть его.",
+    shuffle: "Перемешать",
     fetchingDefinition: "Загрузка определения...",
     backToHome: "← Назад на главную словаря",
     searchResultsFor: "Результаты поиска по запросу",
@@ -797,6 +809,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Vistos recientemente",
     wordOfTheDay: "Palabra del día",
     idiomOfTheDay: "Expresión del día",
+    brainstorm: "Lluvia de ideas",
+    brainstormSubtitle: "Un puñado de palabras al azar de todos los niveles.",
+    brainstormHint: "Elige una palabra para abrirla.",
+    shuffle: "Mezclar",
     fetchingDefinition: "Cargando definición...",
     backToHome: "← Volver al inicio del diccionario",
     searchResultsFor: "Resultados de búsqueda para",
@@ -968,6 +984,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Vistos recentemente",
     wordOfTheDay: "Palavra do dia",
     idiomOfTheDay: "Expressão do dia",
+    brainstorm: "Chuva de ideias",
+    brainstormSubtitle: "Um punhado de palavras aleatórias de todos os níveis.",
+    brainstormHint: "Escolha uma palavra para abri-la.",
+    shuffle: "Misturar",
     fetchingDefinition: "A carregar definição...",
     backToHome: "← Voltar ao início do dicionário",
     searchResultsFor: "Resultados da pesquisa para",
@@ -1146,6 +1166,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Zuletzt angesehen",
     wordOfTheDay: "Wort des Tages",
     idiomOfTheDay: "Redewendung des Tages",
+    brainstorm: "Brainstorming",
+    brainstormSubtitle: "Eine zufällige Auswahl von Wörtern aus allen Stufen.",
+    brainstormHint: "Wähle ein Wort, um es zu öffnen.",
+    shuffle: "Mischen",
     fetchingDefinition: "Definition wird geladen...",
     backToHome: "← Zurück zur Wörterbuch-Startseite",
     searchResultsFor: "Suchergebnisse für",
@@ -1307,6 +1331,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Visti di recente",
     wordOfTheDay: "Parola del giorno",
     idiomOfTheDay: "Espressione del giorno",
+    brainstorm: "Brainstorming",
+    brainstormSubtitle: "Una manciata di parole casuali da tutti i livelli.",
+    brainstormHint: "Scegli una parola per aprirla.",
+    shuffle: "Mescola",
     fetchingDefinition: "Caricamento definizione...",
     backToHome: "← Torna alla pagina iniziale del dizionario",
     searchResultsFor: "Risultati della ricerca per",
@@ -1488,6 +1516,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Վերջերս դիտված",
     wordOfTheDay: "Օրվա բառը",
     idiomOfTheDay: "Օրվա արտահայտությունը",
+    brainstorm: "Մտքերի փոթորիկ",
+    brainstormSubtitle: "Պատահական բառեր բոլոր մակարդակներից։",
+    brainstormHint: "Ընտրեք բառը՝ այն բացելու համար։",
+    shuffle: "Խառնել",
     fetchingDefinition: "Բացատրության բեռնում...",
     backToHome: "← Վերադառնալ բառարանի գլխավոր էջ",
     searchResultsFor: "Որոնման արդյունքները՝",
@@ -1639,6 +1671,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "ბოლოს ნანახი",
     wordOfTheDay: "დღის სიტყვა",
     idiomOfTheDay: "დღის იდიომა",
+    brainstorm: "იდეების შტორმი",
+    brainstormSubtitle: "შემთხვევითი სიტყვები ყველა დონიდან.",
+    brainstormHint: "აირჩიეთ სიტყვა გასახსნელად.",
+    shuffle: "არევა",
     fetchingDefinition: "განმარტების ჩატვირთვა...",
     backToHome: "← ლექსიკონის მთავარ გვერდზე დაბრუნება",
     searchResultsFor: "ძიების შედეგები:",
@@ -1904,6 +1940,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Gwelet nevez zo",
     wordOfTheDay: "Ger an deiz",
     idiomOfTheDay: "Tro-lavar an deiz",
+    brainstorm: "Stern-brez",
+    brainstormSubtitle: "Un dornad gerioù dre zegouezh eus an holl liveoù.",
+    brainstormHint: "Dibabit ur ger evit e zigeriñ.",
+    shuffle: "Meskañ",
     fetchingDefinition: "Kargañ an termenadur...",
     backToHome: "← Distreiñ da bajenn degemer ar geriadur",
     searchResultsFor: "Disoc h ar c hlask evit",
@@ -2007,6 +2047,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Πρόσφατα προβεβλημένα",
     wordOfTheDay: "Λέξη της ημέρας",
     idiomOfTheDay: "Ιδιωματισμός της ημέρας",
+    brainstorm: "Ιδεοθύελλα",
+    brainstormSubtitle: "Μια τυχαία χούφτα λέξεων από όλα τα επίπεδα.",
+    brainstormHint: "Επιλέξτε μια λέξη για να την ανοίξετε.",
+    shuffle: "Ανακάτεμα",
     fetchingDefinition: "Φόρτωση ορισμού...",
     backToHome: "← Επιστροφή στην αρχική λεξικού",
     searchResultsFor: "Αποτελέσματα αναζήτησης για",
@@ -2195,6 +2239,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Һуңғы ҡаралғандар",
     wordOfTheDay: "Көн һүҙе",
     idiomOfTheDay: "Көн идиомаһы",
+    brainstorm: "Фекер һөжүме",
+    brainstormSubtitle: "Бөтә кимәлдәрҙән осраҡлы һүҙҙәр.",
+    brainstormHint: "Һүҙҙе асыу өсөн һайлағыҙ.",
+    shuffle: "Ҡатнаштырыу",
     fetchingDefinition: "Аңлатма йөкләнә...",
     backToHome: "← Һүҙлектең баш биренә ҡайтыу",
     searchResultsFor: "Эҙләү нәтижәләре:",
@@ -2261,6 +2309,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Ողջу пăхнисем",
     wordOfTheDay: "Кун сăмахĕ",
     idiomOfTheDay: "Кун идиоми",
+    brainstorm: "Шухăшсен çаврашки",
+    brainstormSubtitle: "Тĕрлĕ шайри случайлă сăмахсем.",
+    brainstormHint: "Сăмаха уçма суйлăр.",
+    shuffle: "Хутăштар",
     fetchingDefinition: "Ăнлантарăва тиевĕ...",
     backToHome: "← Сăмахсарăн тĕп страницене таврăнасси",
     searchResultsFor: "Шырав результатсем:",
@@ -2328,6 +2380,10 @@ const TAXONOMY_LOCALIZATIONS = {
     recentlyViewed: "Соңгы каралганнар",
     wordOfTheDay: "Көн сүзе",
     idiomOfTheDay: "Көн идиомасы",
+    brainstorm: "Фикер һөҗүме",
+    brainstormSubtitle: "Барлык дәрәҗәләрдән очраклы сүзләр.",
+    brainstormHint: "Сүзне ачу өчен сайлагыз.",
+    shuffle: "Кушарга",
     fetchingDefinition: "Аныклама йөкләнә...",
     backToHome: "← Сүзлекнең баш биренә кайту",
     searchResultsFor: "Эзләү нәтиҗәләре:",
@@ -2633,22 +2689,6 @@ const SUPPORTED_LANGUAGES = [
   { code: 'ba', name: 'Bashkir' },
   { code: 'tt', name: 'Tatar' }
 ];
-
-let languageMenuPromise = null;
-function ensureLanguageMenu() {
-  if (typeof window === 'undefined' || typeof document === 'undefined') return Promise.resolve();
-  if (window.COSYLanguageMenu) return Promise.resolve();
-  if (languageMenuPromise) return languageMenuPromise;
-  languageMenuPromise = new Promise((resolve) => {
-    const script = document.createElement('script');
-    script.src = new URL('./vendor/language-menu.js', import.meta.url).href;
-    script.defer = true;
-    script.onload = () => resolve();
-    script.onerror = () => resolve();
-    document.head.appendChild(script);
-  });
-  return languageMenuPromise;
-}
 
 const ECOSYSTEM_REPOS = [
   { name: 'COSYlanguages', desc: 'Learning Platform', descFr: "Plateforme d'apprentissage", pagesUrl: 'https://cosylanguages.github.io/COSYlanguages/' },
@@ -3066,7 +3106,7 @@ export async function initDictionaryUI(container, options = {}) {
   `;
 
   // Fetch lightweight search index only
-  const { entries, entryMap, letters, categories, levels, domains, subCategoryMap, levelThemeMap } = await loadSearchIndex(lang, baseUrl);
+  const { entries, entryMap, letters, categories, domains, subCategoryMap, levelThemeMap } = await loadSearchIndex(lang, baseUrl);
 
   // Regional variety state. The registry names the teaching standard for the
   // language and the varieties a learner may switch to.
@@ -3178,7 +3218,7 @@ export async function initDictionaryUI(container, options = {}) {
   targetEl.innerHTML = '';
 
   // Active UI Navigation State
-  // mode: 'home' | 'letter' | 'category' | 'level' | 'domain' | 'favorites' | 'recent' | 'search'
+  // mode: 'home' | 'letter' | 'category' | 'level' | 'domain' | 'favorites' | 'recent' | 'brainstorm' | 'search'
   let activeState = {
     mode: 'home',
     value: null,
@@ -3190,7 +3230,8 @@ export async function initDictionaryUI(container, options = {}) {
     filterForm: 'ALL',
     filterSubTheme: 'ALL',
     showAllCategories: false,
-    searchDefinitions: false
+    searchDefinitions: false,
+    brainstormSeed: 0
   };
 
   function navKeyFor(state) {
@@ -3208,6 +3249,7 @@ export async function initDictionaryUI(container, options = {}) {
     }
     const query = (params.get('q') || '').trim();
     if (query) return { mode: 'search', searchQuery: query, expandedEntryId: null, searchDefinitions };
+    if (params.get('brainstorm') === '1') return { mode: 'brainstorm', brainstormSeed: Date.now() };
     const level = (params.get('level') || '').toUpperCase();
     const theme = params.get('theme');
     if (level && ALL_CEFR_LEVELS.includes(level)) {
@@ -3240,6 +3282,8 @@ export async function initDictionaryUI(container, options = {}) {
     } else if (activeState.mode === 'level' && activeState.value) {
       params.set('level', activeState.value);
       if (activeState.subValue) params.set('theme', activeState.subValue);
+    } else if (activeState.mode === 'brainstorm') {
+      params.set('brainstorm', '1');
     } else if (activeState.mode === 'domain' && activeState.value) {
       params.set('domain', activeState.value);
     }
@@ -3344,31 +3388,6 @@ export async function initDictionaryUI(container, options = {}) {
   titleEl.appendChild(wordCountBadge);
 
   titleRow.appendChild(titleEl);
-
-  // Language Switcher
-  const langSelectWrapper = document.createElement('div');
-  langSelectWrapper.className = 'cosy-dict-lang-switcher';
-  langSelectWrapper.innerHTML = `
-    <label for="cosy-lang-select" class="cosy-dict-lang-label">${i18n.language || 'Language'}:</label>
-    <select id="cosy-lang-select" class="cosy-dict-lang-select" data-language-menu data-language-more-label="+ 9 languages" aria-label="${i18n.switchLanguage || 'Switch dictionary language'}">
-      ${SUPPORTED_LANGUAGES.map(
-        (l) => `<option value="${l.code}" ${l.code === lang ? 'selected' : ''}>${(i18n.languageNames && i18n.languageNames[l.code]) || l.name}</option>`
-      ).join('')}
-    </select>
-  `;
-
-  const langSelect = langSelectWrapper.querySelector('#cosy-lang-select');
-  langSelect.addEventListener('change', (e) => {
-    const newLang = e.target.value;
-    if (newLang !== lang) {
-      window.location.href = `../../vocabulary/${newLang}/index.html`;
-    }
-  });
-
-  titleRow.appendChild(langSelectWrapper);
-  ensureLanguageMenu().then(() => {
-    if (window.COSYLanguageMenu) window.COSYLanguageMenu.enhance(langSelect);
-  });
 
   if (varietyOptions.length > 1) {
     const varietySelectWrapper = document.createElement('div');
@@ -3594,6 +3613,55 @@ export async function initDictionaryUI(container, options = {}) {
   headerEl.appendChild(searchHeroSection);
   targetEl.appendChild(headerEl);
 
+  // CEFR level rail: a persistent switcher that stays within reach on every view.
+  const levelRail = document.createElement('nav');
+  levelRail.className = 'cosy-dict-level-rail';
+  levelRail.setAttribute('aria-label', i18n.level || 'CEFR Level');
+  const levelCounts = new Map(
+    ALL_CEFR_LEVELS.map((lvl) => [lvl, entries.filter((entry) => entryLevels(entry).includes(lvl)).length])
+  );
+  levelRail.innerHTML = `
+    <span class="cosy-dict-level-rail-label">${escapeHtml(i18n.level || 'CEFR Level')}</span>
+    <div class="cosy-dict-level-rail-track">
+      ${ALL_CEFR_LEVELS.map((lvl) => `
+        <button type="button" class="cosy-dict-level-pill cosy-dict-level-${lvl.toLowerCase()}" data-level-rail="${lvl}" aria-pressed="false">
+          <span class="cosy-dict-level-pill-code">${lvl}</span>
+          <span class="cosy-dict-level-pill-count">${levelCounts.get(lvl).toLocaleString()}</span>
+        </button>
+      `).join('')}
+      <button type="button" class="cosy-dict-level-pill cosy-dict-level-brainstorm" data-level-rail="BRAINSTORM" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v2" /><path d="M5.6 5.6 7 7" /><path d="M3 12h2" /><path d="M19 12h2" /><path d="m17 7 1.4-1.4" /><path d="M9.5 9.5a3.5 3.5 0 0 1 5 0c1.4 1.4 1.4 3.6 0 5L12 17l-2.5-2.5c-1.4-1.4-1.4-3.6 0-5Z" /><path d="M12 17v4" /></svg>
+        <span>${escapeHtml(i18n.brainstorm || 'Brainstorm')}</span>
+      </button>
+    </div>
+  `;
+  levelRail.querySelectorAll('[data-level-rail]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const value = btn.getAttribute('data-level-rail');
+      if (value === 'BRAINSTORM') {
+        activeState.mode = 'brainstorm';
+        activeState.value = null;
+        activeState.subValue = null;
+        activeState.brainstormSeed = Date.now();
+      } else {
+        activeState.mode = 'level';
+        activeState.value = value;
+        activeState.subValue = null;
+        activeState.brainstormSeed = 0;
+      }
+      activeState.searchQuery = '';
+      activeState.visibleCount = PAGE_SIZE;
+      activeState.expandedEntryId = null;
+      activeState.filterLevel = 'ALL';
+      activeState.filterForm = 'ALL';
+      activeState.filterSubTheme = 'ALL';
+      searchInput.value = '';
+      clearSearchBtn.style.display = 'none';
+      renderApp();
+    });
+  });
+  targetEl.appendChild(levelRail);
+
   // Main Content Landmark
   const mainEl = document.createElement('main');
   mainEl.className = 'cosy-dict-main';
@@ -3642,14 +3710,28 @@ export async function initDictionaryUI(container, options = {}) {
   targetEl.appendChild(footerEl);
 
   // Render App State
+  function syncLevelRail() {
+    const activeValue = activeState.mode === 'level'
+      ? activeState.value
+      : activeState.mode === 'brainstorm' ? 'BRAINSTORM' : null;
+    levelRail.querySelectorAll('[data-level-rail]').forEach((btn) => {
+      const active = btn.getAttribute('data-level-rail') === activeValue;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+  }
+
   function renderApp() {
     mainEl.innerHTML = '';
 
     if (activeState.mode === 'home') {
       renderHomeView();
+    } else if (activeState.mode === 'brainstorm') {
+      renderBrainstormView();
     } else {
       renderResultsView();
     }
+    syncLevelRail();
     syncUrl();
   }
 
@@ -3810,46 +3892,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
         });
     }
 
-    // 2. Primary Category Level (Level 1): CEFR Level Cards (A1–C2)
-    if (levels.length > 0) {
-      const levelSection = document.createElement('section');
-      levelSection.className = 'cosy-dict-browse-section';
-      levelSection.innerHTML = `
-        <h2 class="cosy-dict-section-title">${escapeHtml(cleanLabel(i18n.primaryCategoryTitle, "Primary Category: CEFR Proficiency Level"))}</h2>
-        <p class="cosy-dict-section-subtitle" style="margin-bottom: 12px; color: var(--cosy-dict-text-muted); font-size: 14px;">${i18n.primaryCategorySubtitle || "Select a level:"}</p>
-        <div class="cosy-dict-level-grid">
-          ${levels
-            .map((lvl) => {
-              const count = entries.filter((e) => entryLevels(e).includes(lvl)).length;
-              return `
-                <button type="button" class="cosy-dict-level-card cosy-dict-level-${lvl.toLowerCase()}" data-level="${lvl}">
-                  <strong>${escapeHtml(i18n.levelPrefix || "Level")} ${lvl}</strong>
-                  <span>${count.toLocaleString()} ${pluralLabel(count, i18n.wordSingular || "word", i18n.words || "words")}</span>
-                </button>
-              `;
-            })
-            .join('')}
-        </div>
-      `;
-
-      levelSection.querySelectorAll('.cosy-dict-level-card').forEach((cardBtn) => {
-        cardBtn.addEventListener('click', () => {
-          activeState.mode = 'level';
-          activeState.value = cardBtn.getAttribute('data-level');
-          activeState.subValue = null;
-          activeState.visibleCount = PAGE_SIZE;
-          activeState.expandedEntryId = null;
-          activeState.filterLevel = 'ALL';
-          activeState.filterForm = 'ALL';
-          activeState.filterSubTheme = 'ALL';
-          renderApp();
-        });
-      });
-
-      mainEl.appendChild(levelSection);
-    }
-
-    // 3. Secondary Category Level (Level 2 & Level 3): Lexical Themes & Sub-Themes
+    // 2. Secondary Category Level (Level 2 & Level 3): Lexical Themes & Sub-Themes
     if (categories.length > 0) {
       const isNarrow = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(max-width: 700px)').matches;
       const visibleCategories = isNarrow && !activeState.showAllCategories ? categories.slice(0, 12) : categories;
@@ -3901,7 +3944,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
       mainEl.appendChild(catSection);
     }
 
-    // 4. Browse-by-Letter Row (A–Z)
+    // 3. Browse-by-Letter Row (A–Z)
     if (letters.length > 0) {
       const letterSection = document.createElement('section');
       letterSection.className = 'cosy-dict-browse-section';
@@ -3931,7 +3974,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
       mainEl.appendChild(letterSection);
     }
 
-    // 5. User Saved & Recent Quick Entry Points
+    // 4. User Saved & Recent Quick Entry Points
     const recents = getRecentlyViewed(lang);
     if (favorites.size > 0 || recents.length > 0) {
       const userSection = document.createElement('section');
@@ -3982,7 +4025,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
       mainEl.appendChild(userSection);
     }
 
-    // 6. Browse-by-Domain Tiles
+    // 5. Browse-by-Domain Tiles
     if (domains.length > 0) {
       const domSection = document.createElement('section');
       domSection.className = 'cosy-dict-browse-section';
@@ -4015,6 +4058,125 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
 
       mainEl.appendChild(domSection);
     }
+  }
+
+  /**
+   * Brainstorm View: a colorful, shuffled handful of words from every CEFR level.
+   */
+  function renderBrainstormView() {
+    const seed = activeState.brainstormSeed || 1;
+    const seededRandom = (value) => {
+      let state = value >>> 0;
+      return () => {
+        state += 0x6d2b79f5;
+        let r = Math.imul(state ^ (state >>> 15), 1 | state);
+        r ^= r + Math.imul(r ^ (r >>> 7), 61 | r);
+        return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
+      };
+    };
+    const seededShuffle = (items, value) => {
+      const random = seededRandom(value);
+      const copy = items.slice();
+      for (let i = copy.length - 1; i > 0; i -= 1) {
+        const j = Math.floor(random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    };
+
+    const seen = new Set();
+    const picks = [];
+    for (const level of ALL_CEFR_LEVELS) {
+      const pool = entries.filter((entry) => entry && entry.word && entryLevels(entry).includes(level) && !seen.has(entry.id));
+      for (const entry of seededShuffle(pool, seed + level.charCodeAt(0) * 97 + level.charCodeAt(1)).slice(0, 6)) {
+        seen.add(entry.id);
+        picks.push({ entry, level });
+      }
+    }
+    const tiles = seededShuffle(picks, seed);
+
+    const brainstormLabel = i18n.brainstorm || 'Brainstorm';
+    const section = document.createElement('section');
+    section.className = 'cosy-dict-brainstorm';
+    section.innerHTML = `
+      <div class="cosy-dict-brainstorm-head">
+        <div class="cosy-dict-brainstorm-heading">
+          <button type="button" class="cosy-dict-back-btn" id="cosy-brainstorm-back">${escapeHtml(i18n.backToHome || '← Back to Dictionary Home')}</button>
+          <h2 class="cosy-dict-brainstorm-title">${escapeHtml(brainstormLabel)}</h2>
+          <p class="cosy-dict-brainstorm-subtitle">${escapeHtml(i18n.brainstormSubtitle || 'A random handful of words from every level.')}</p>
+        </div>
+        <button type="button" class="cosy-dict-brainstorm-shuffle" id="cosy-brainstorm-shuffle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3l3 5 3-5h3" /><path d="M4 17h3l3-5 3 5h3" /><path d="m16 4 4 3-4 3" /><path d="m16 14 4 3-4 3" /></svg>
+          <span>${escapeHtml(i18n.shuffle || 'Shuffle')}</span>
+        </button>
+      </div>
+      <p class="cosy-dict-brainstorm-hint">${escapeHtml(i18n.brainstormHint || 'Pick a word to open it.')}</p>
+      <div class="cosy-dict-brainstorm-grid">
+        ${tiles.map(({ entry, level }) => {
+          const definition = viewDefinitions(entry, level)[0] || viewDefinitions(entry, entryLevels(entry)[0])[0] || '';
+          const form = formatSlugLabelLocalized(entry.form || entry.pos || entry.unit_type || '', lang, 'form');
+          const emoji = entry.emoji ? `<span class="cosy-dict-brainstorm-emoji">${emojiHtml(entry.emoji)}</span>` : '';
+          return `
+            <button type="button" class="cosy-dict-brainstorm-tile cosy-dict-level-${level.toLowerCase()}" data-brainstorm-id="${escapeHtml(entry.id)}">
+              <span class="cosy-dict-brainstorm-tile-top">
+                ${emoji}
+                <span class="cosy-dict-brainstorm-word">${escapeHtml(displayWord(entry))}</span>
+                <span class="cosy-dict-brainstorm-level">${escapeHtml(level)}</span>
+              </span>
+              <span class="cosy-dict-brainstorm-form">${escapeHtml(form)}</span>
+              ${definition ? `<span class="cosy-dict-brainstorm-def">${escapeHtml(definition)}</span>` : ''}
+            </button>
+          `;
+        }).join('')}
+      </div>
+    `;
+
+    section.querySelector('#cosy-brainstorm-back').addEventListener('click', () => {
+      activeState.mode = 'home';
+      activeState.value = null;
+      activeState.subValue = null;
+      activeState.searchQuery = '';
+      activeState.visibleCount = PAGE_SIZE;
+      activeState.expandedEntryId = null;
+      activeState.filterLevel = 'ALL';
+      activeState.filterForm = 'ALL';
+      activeState.filterSubTheme = 'ALL';
+      searchInput.value = '';
+      clearSearchBtn.style.display = 'none';
+      renderApp();
+    });
+
+    section.querySelector('#cosy-brainstorm-shuffle').addEventListener('click', () => {
+      activeState.brainstormSeed = Date.now();
+      renderApp();
+    });
+
+    section.querySelectorAll('[data-brainstorm-id]').forEach((tile) => {
+      tile.addEventListener('click', () => {
+        const entry = entryMap.get(tile.getAttribute('data-brainstorm-id'));
+        if (!entry) return;
+        activeState.mode = 'search';
+        activeState.searchQuery = displayWord(entry);
+        activeState.expandedEntryId = entry.id;
+        activeState.visibleCount = PAGE_SIZE;
+        activeState.filterLevel = 'ALL';
+        activeState.filterForm = 'ALL';
+        activeState.filterSubTheme = 'ALL';
+        searchInput.value = activeState.searchQuery;
+        clearSearchBtn.style.display = 'block';
+        addRecentlyViewed(lang, entry.id);
+        renderApp();
+        if (!resolvedFullEntries.has(entry.id)) {
+          resolveVocab(entry.id, { baseUrl }).then((full) => {
+            if (!full) return;
+            resolvedFullEntries.set(entry.id, full);
+            if (activeState.expandedEntryId === entry.id) renderApp();
+          });
+        }
+      });
+    });
+
+    mainEl.appendChild(section);
   }
 
   /**

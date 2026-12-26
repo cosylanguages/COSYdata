@@ -21,7 +21,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 test('the dictionary page renders and its browse modes work', async () => {
   const { base, close } = await startStaticServer(ROOT);
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({
+    headless: true,
+    executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined
+  });
 
   try {
     const page = await (await browser.newContext()).newPage();
@@ -47,13 +50,57 @@ test('the dictionary page renders and its browse modes work', async () => {
     assert.ok(subChips > 1, 'opening a theme lists its sub-themes');
 
     await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
-    await page.waitForSelector('.cosy-dict-level-card', { timeout: 20000 });
-    await page.locator('.cosy-dict-level-card').first().click();
+    await page.waitForSelector('.cosy-dict-level-rail [data-level-rail="B1"]', { timeout: 20000 });
+    await page.locator('[data-level-rail="B1"]').click();
     await page.waitForSelector('.cosy-dict-subnav-chips [data-subnav-theme]', { timeout: 10000 });
     const themeChips = await page.locator('.cosy-dict-subnav-chips [data-subnav-theme]').count();
     assert.ok(themeChips > 1, 'opening a level lists its themes');
+    assert.equal(await page.locator('[data-level-rail="B1"]').getAttribute('aria-pressed'), 'true', 'the active level is marked');
 
     assert.deepEqual(errors, [], 'browsing raises no page errors');
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('the level rail switches levels and opens the brainstorm mosaic', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({
+    headless: true,
+    executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined
+  });
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+    page.on('console', (message) => {
+      if (message.type() === 'error') errors.push(message.text());
+    });
+
+    await page.goto(base + 'vocabulary/en/', { waitUntil: 'networkidle' });
+    await page.waitForSelector('.cosy-dict-level-rail', { timeout: 20000 });
+    assert.equal(await page.locator('.cosy-dict-level-pill').count(), 7, 'the rail lists six levels and Brainstorm');
+
+    await page.locator('[data-level-rail="B1"]').click();
+    await page.waitForSelector('.cosy-dict-results-title', { timeout: 10000 });
+    assert.match(await page.locator('.cosy-dict-results-title').innerText(), /B1/);
+    assert.equal(await page.locator('[data-level-rail="B1"]').getAttribute('aria-pressed'), 'true');
+
+    await page.locator('[data-level-rail="BRAINSTORM"]').click();
+    await page.waitForSelector('.cosy-dict-brainstorm-grid', { timeout: 10000 });
+    assert.equal(await page.locator('.cosy-dict-brainstorm-tile').count(), 36, 'six words from each level');
+    assert.equal(await page.locator('[data-level-rail="BRAINSTORM"]').getAttribute('aria-pressed'), 'true');
+
+    const beforeWords = await page.locator('.cosy-dict-brainstorm-word').allInnerTexts();
+    await page.locator('#cosy-brainstorm-shuffle').click();
+    const afterWords = await page.locator('.cosy-dict-brainstorm-word').allInnerTexts();
+    assert.notDeepEqual(afterWords, beforeWords, 'Shuffle changes the selection');
+
+    await page.locator('.cosy-dict-brainstorm-tile').first().click();
+    await page.waitForSelector('.cosy-dict-card.is-expanded', { timeout: 10000 });
+    assert.deepEqual(errors, [], 'the rail and brainstorm raise no page errors');
   } finally {
     await browser.close();
     await close();

@@ -704,37 +704,297 @@ body { background-color: var(--cosy-dict-bg); }
   color: var(--cosy-dict-text-muted);
 }
 
-/* Level Grid */
-.cosy-dict-level-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
-  gap: 10px;
+/* Persistent CEFR level rail */
+.cosy-dict-level-rail {
+  position: sticky;
+  top: 65px;
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 -16px 20px;
+  padding: 10px 16px;
+  background: color-mix(in srgb, var(--cosy-dict-bg, #faf7f2) 94%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid color-mix(in srgb, var(--cosy-dict-border, #d6d3d1) 80%, transparent);
 }
 
-.cosy-dict-level-card {
+.cosy-dict-level-rail-label {
+  flex: 0 0 auto;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cosy-dict-text-muted);
+  white-space: nowrap;
+}
+
+.cosy-dict-level-rail-track {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  overflow-x: auto;
+  padding: 2px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.cosy-dict-level-rail-track::-webkit-scrollbar {
+  display: none;
+}
+
+.cosy-dict-level-pill {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 12px 8px;
-  border-radius: 10px;
-  border: 1px solid var(--cosy-dict-border);
-  background-color: var(--cosy-dict-card-bg);
+  gap: 6px;
+  min-height: 38px;
+  padding: 6px 12px;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
   cursor: pointer;
-  transition: transform 0.15s ease;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
 
-  &:hover {
-    transform: translateY(-1px);
+.cosy-dict-level-pill:hover {
+  transform: translateY(-1px);
+  filter: saturate(1.08);
+}
+
+.cosy-dict-level-pill.is-active {
+  box-shadow: inset 0 0 0 2px currentColor, 0 2px 0 color-mix(in srgb, currentColor 18%, transparent);
+  transform: translateY(-1px);
+}
+
+.cosy-dict-level-pill-code {
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+}
+
+.cosy-dict-level-pill-count {
+  font-size: 11px;
+  font-weight: 700;
+  opacity: 0.7;
+}
+
+.cosy-dict-level-pill svg {
+  width: 16px;
+  height: 16px;
+}
+
+.cosy-dict-level-brainstorm {
+  background-color: var(--cosy-color-honey-pale, #fef3c7);
+  color: var(--cosy-ink-honey, #78350f);
+  border-color: color-mix(in srgb, var(--cosy-ink-honey, #78350f) 28%, transparent);
+}
+
+/* Brainstorm mosaic */
+.cosy-dict-brainstorm {
+  padding: 8px 0 20px;
+}
+
+.cosy-dict-brainstorm-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.cosy-dict-brainstorm-heading {
+  min-width: 0;
+}
+
+.cosy-dict-brainstorm-title {
+  margin: 8px 0 4px;
+  font-family: var(--cosy-font-serif, Georgia, serif);
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--cosy-dict-text);
+}
+
+.cosy-dict-brainstorm-subtitle {
+  margin: 0;
+  max-width: 560px;
+  font-size: 15px;
+  color: var(--cosy-dict-text-muted);
+}
+
+.cosy-dict-brainstorm-shuffle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  padding: 10px 16px;
+  border: 1px solid color-mix(in srgb, var(--cosy-dict-accent, #0f766e) 70%, transparent);
+  border-radius: 999px;
+  background: var(--cosy-dict-accent, #0f766e);
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 2px 2px 0 color-mix(in srgb, var(--cosy-color-ink, #1c1917) 20%, transparent);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cosy-dict-brainstorm-shuffle:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 color-mix(in srgb, var(--cosy-color-ink, #1c1917) 24%, transparent);
+}
+
+.cosy-dict-brainstorm-shuffle svg {
+  width: 18px;
+  height: 18px;
+}
+
+.cosy-dict-brainstorm-hint {
+  margin: 0 0 14px;
+  font-size: 12px;
+  color: var(--cosy-dict-text-muted);
+}
+
+.cosy-dict-brainstorm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.cosy-dict-brainstorm-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-height: 140px;
+  padding: 14px;
+  border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  border-radius: 0;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 color-mix(in srgb, currentColor 14%, transparent);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cosy-dict-brainstorm-tile:hover {
+  transform: translate(-1px, -2px);
+  box-shadow: 5px 5px 0 color-mix(in srgb, currentColor 18%, transparent);
+}
+
+.cosy-dict-brainstorm-tile-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.cosy-dict-brainstorm-emoji {
+  display: inline-flex;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.cosy-dict-brainstorm-word {
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+}
+
+.cosy-dict-brainstorm-level {
+  margin-left: auto;
+  padding: 3px 7px;
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 12%, transparent);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+}
+
+.cosy-dict-brainstorm-form {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.cosy-dict-brainstorm-def {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  font-size: 13px;
+  line-height: 1.45;
+  opacity: 0.9;
+}
+
+@media (max-width: 700px) {
+  .cosy-dict-level-rail {
+    gap: 6px;
+    padding: 8px 10px;
+    margin: 0 -16px 16px;
   }
 
-  strong {
-    font-size: 18px;
-    font-weight: 800;
+  .cosy-dict-level-rail-label {
+    display: none;
   }
 
-  span {
+  .cosy-dict-level-rail-track {
+    gap: 6px;
+  }
+
+  .cosy-dict-level-pill {
+    min-height: 36px;
+    padding: 6px 9px;
     font-size: 12px;
-    margin-top: 2px;
+  }
+
+  .cosy-dict-level-brainstorm svg {
+    display: none;
+  }
+
+  .cosy-dict-level-pill-count {
+    display: none;
+  }
+
+  .cosy-dict-brainstorm-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .cosy-dict-brainstorm-shuffle {
+    align-self: flex-start;
+  }
+
+  .cosy-dict-brainstorm-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .cosy-dict-brainstorm-tile {
+    min-height: 150px;
+    padding: 12px;
+  }
+
+  .cosy-dict-brainstorm-word {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .cosy-dict-brainstorm-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -1564,7 +1824,6 @@ input::placeholder, textarea::placeholder {
 .cosy-dict-letter-btn,
 .cosy-dict-user-card,
 .cosy-dict-tile-card,
-.cosy-dict-level-card,
 .cosy-dict-domain-card,
 .cosy-dict-empty,
 .cosy-dict-audio-btn,
@@ -1577,7 +1836,6 @@ input::placeholder, textarea::placeholder {
 
 .cosy-dict-wotd,
 .cosy-dict-tile-card,
-.cosy-dict-level-card,
 .cosy-dict-domain-card,
 .cosy-dict-footer-content {
   box-shadow: 3px 3px 0 color-mix(in srgb, var(--cosy-color-ink, #1c1917) 12%, transparent);
