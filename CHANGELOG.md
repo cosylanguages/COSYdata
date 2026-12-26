@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Numbers (en): moved 14 unrelated words (broke, wealthy, budget, commercial, broad, breadth, category, combination, difference, instance, curve, layer, heap, bunch) to fitting themes.
 - Numbers: added the A1 verbs for multiply and divide in es, it, de and pt.
 - Study Sets (`products/study-sets/`): added Spell and Unscramble modes, three Match flavours (word ↔ definition, word ↔ emoji, word ↔ opposite) and a pronunciation layer. Emoji and drawn images are treated as one visual cue and rendered with the pinned OpenMoji set; opposite pairs use reciprocal antonyms only and a word appears in at most one pair, so sets without them say so instead of inventing pairs. The browser's best installed voice is preferred (Natural/Neural/Enhanced over the default robotic one), the learner can pick a voice per language, and the choice is remembered per language. Theme and sub-theme names in the custom-set builder now use the dictionary's own translations. No dictionary entries changed.
 - Study Sets (`products/study-sets/`): restyled to the repository's brand teal (`#0ABBB5` / `#0CA2B0`) and simplified for a calmer first screen — a short 1-2-3 intro, the deck picker promoted to the primary card, ready-made decks as a card grid, and the custom-set builder and "How this works" moved into collapsed `<details>` panels. No dictionary entries changed; the page still reads the same data and grades the same shared store.
