@@ -29,8 +29,6 @@ const TAXONOMY_LOCALIZATIONS = {
     subThemeSingular: "sub-theme",
     showingResults: "Showing {shown} of {total} {word}",
     searchDefinitionsLabel: "Search definitions & related words",
-    ecosystemTitle: "COSYlanguages Ecosystem",
-    ecosystemDesc: "Explore connected tools, learning modules, and manuals in the COSY ecosystem:",
     definitionUnavailable: "Definition unavailable.",
     savedWords: "{count} saved word(s)",
     recentWords: "{count} word(s)",
@@ -157,8 +155,6 @@ const TAXONOMY_LOCALIZATIONS = {
     subThemeSingular: "sous-thème",
     showingResults: "Affichage de {shown} sur {total} {word}",
     searchDefinitionsLabel: "Rechercher dans les définitions et mots associés",
-    ecosystemTitle: "Écosystème COSYlanguages",
-    ecosystemDesc: "Explorez les outils, modules d'apprentissage et manuels connectés de l'écosystème COSY :",
     definitionUnavailable: "Définition indisponible.",
     savedWords: "{count} mot(s) enregistré(s)",
     recentWords: "{count} mot(s)",
@@ -1620,8 +1616,6 @@ const TAXONOMY_LOCALIZATIONS = {
     subThemeSingular: "ქვეთემა",
     showingResults: "ნაჩვენებია {shown} / {total} {word}",
     searchDefinitionsLabel: "განმარტებებისა და დაკავშირებული სიტყვების ძიება",
-    ecosystemTitle: "COSYlanguages ეკოსისტემა",
-    ecosystemDesc: "გამოიკვლიეთ დაკავშირებული ხელსაწყოები, სასწავლო მოდულები და სახელმძღვანელოები COSY ეკოსისტემაში:",
     definitionUnavailable: "განმარტება მიუწვდომელია.",
     savedWords: "{count} შენახული სიტყვა",
     recentWords: "{count} სიტყვა",
@@ -2690,13 +2684,6 @@ const SUPPORTED_LANGUAGES = [
   { code: 'tt', name: 'Tatar' }
 ];
 
-const ECOSYSTEM_REPOS = [
-  { name: 'COSYlanguages', desc: 'Learning Platform', descFr: "Plateforme d'apprentissage", pagesUrl: 'https://cosylanguages.github.io/COSYlanguages/' },
-  { name: 'COSYmanuals', desc: 'Grammar Manuals', descFr: 'Manuels de grammaire', pagesUrl: 'https://cosylanguages.github.io/COSYmanuals/' },
-  { name: 'COSYgames', desc: 'Language Games', descFr: 'Jeux de langue', pagesUrl: 'https://cosylanguages.github.io/COSYgames/' },
-  { name: 'COSYtools', desc: 'Language Tools', descFr: 'Outils linguistiques', pagesUrl: 'https://cosylanguages.github.io/COSYtools/' }
-];
-
 // Helper: Favorites in localStorage
 function getFavorites(lang) {
   try {
@@ -3668,24 +3655,12 @@ export async function initDictionaryUI(container, options = {}) {
   mainEl.className = 'cosy-dict-main';
   targetEl.appendChild(mainEl);
 
-  // Ecosystem Footer Landmark
+  // Tools Footer Landmark
   const footerEl = document.createElement('footer');
   footerEl.className = 'cosy-dict-footer';
   footerEl.setAttribute('role', 'contentinfo');
   footerEl.innerHTML = `
     <div class="cosy-dict-footer-content">
-      <h3 class="cosy-dict-footer-title">${i18n.ecosystemTitle || "COSYlanguages Ecosystem"}</h3>
-      <p class="cosy-dict-footer-desc">${i18n.ecosystemDesc || "Explore connected tools, learning modules, and manuals in the COSY ecosystem:"}</p>
-      <div class="cosy-dict-ecosystem-links">
-        ${ECOSYSTEM_REPOS.map(
-          (repo) => `
-          <a href="${repo.pagesUrl}" class="cosy-dict-eco-link" target="_blank" rel="noopener noreferrer">
-            <strong>${repo.name}</strong>
-            <span>${lang === "fr" && repo.descFr ? repo.descFr : repo.desc}</span>
-          </a>
-        `
-        ).join('')}
-      </div>
       ${renderCosytoolsLinks(cosytoolsCatalog, cosytoolsToolsForLanguage(cosytoolsCatalog, lang), `${i18n.cosytoolsFor || 'COSYtools for'} ${languageName}`, lang)}
       <div class="cosy-dict-tools">
         <div class="cosy-dict-tools-title">Word Lab</div>

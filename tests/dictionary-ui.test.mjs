@@ -50,6 +50,7 @@ test('the dictionary page renders and its browse modes work', async () => {
     const idiomToggle = page.locator('.cosy-dict-idiom-toggle');
     assert.equal(await idiomToggle.count(), 1, 'the home view offers the Idiom of the Day');
     assert.equal(await idiomToggle.isVisible(), true, 'the Idiom of the Day control is visible');
+    assert.equal(await page.locator('.cosy-dict-ecosystem-links').count(), 0, 'the footer carries no ecosystem promo');
 
     await tiles.first().click();
     await page.waitForSelector('.cosy-dict-subnav-chips [data-subnav]', { timeout: 10000 });

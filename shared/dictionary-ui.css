@@ -3,7 +3,7 @@
  *
  * Clean, Oxford/Cambridge-style dictionary layout with serif typography for headwords,
  * responsive search-first home view and high-contrast accessible focus states.
- * The ecosystem is light-only; palette values come from the shared tokens.
+ * The dictionary is light-only; palette values come from the shared tokens.
  */
 
 :root {
@@ -1460,53 +1460,6 @@ body { background-color: var(--cosy-dict-bg); }
   box-shadow: var(--cosy-dict-shadow);
 }
 
-.cosy-dict-footer-title {
-  font-size: 18px;
-  font-weight: 700;
-  margin: 0 0 6px 0;
-  color: var(--cosy-dict-accent);
-}
-
-.cosy-dict-footer-desc {
-  font-size: 13px;
-  color: var(--cosy-dict-text-muted);
-  margin: 0 0 16px 0;
-}
-
-.cosy-dict-ecosystem-links {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 12px;
-}
-
-.cosy-dict-eco-link {
-  display: flex;
-  flex-direction: column;
-  padding: 10px 12px;
-  background-color: var(--cosy-dict-bg);
-  border: 1px solid var(--cosy-dict-border);
-  border-radius: 8px;
-  text-decoration: none;
-  color: var(--cosy-dict-text);
-  transition: border-color 0.15s ease, transform 0.15s ease;
-
-  &:hover {
-    border-color: var(--cosy-dict-accent);
-    transform: translateY(-1px);
-  }
-
-  strong {
-    font-size: 14px;
-    color: var(--cosy-dict-accent);
-    margin-bottom: 2px;
-  }
-
-  span {
-    font-size: 12px;
-    color: var(--cosy-dict-text-muted);
-  }
-}
-
 .cosy-dict-tools {
   margin-top: 18px;
   padding-top: 16px;
@@ -1892,7 +1845,6 @@ input::placeholder, textarea::placeholder {
 .cosy-dict-empty,
 .cosy-dict-audio-btn,
 .cosy-dict-footer-content,
-.cosy-dict-eco-link,
 .cosy-dict-tool-link,
 .cosy-dict-regional-notes {
   border-radius: 0;
